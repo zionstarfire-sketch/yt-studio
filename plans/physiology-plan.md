@@ -12,18 +12,18 @@
 |---|---|---|
 | Script, shot list, prompts, questions, upload text | Claude | ~20 min |
 | Review the script for accuracy | You | 10–15 min |
-| Record the voiceover | You | 30–45 min |
+| AI voiceover (Kokoro, free) | Claude | ~3 min of computer time |
 | Generate the Google Flow clips (incl. re-rolls) | You | 45–90 min |
 | Thumbnail in ChatGPT | You | 10–15 min |
 | Upload files to GitHub | You | 5–10 min |
 | Edit, sound design, hand-drawn layer, Theo, render | Claude | 1–2 h of computer time (you don't wait) |
 | Shorts cut + render | Claude | ~30 min of computer time |
 | Final watch + YouTube upload | You | 15–20 min |
-| **Your total** | | **≈ 2–3.5 hours per video** |
+| **Your total** | | **≈ 1.5–2.5 hours per video** |
 
 ## The real limits (in order)
 1. **Your Google Flow credits.** This is the real cap. Each 8-second clip costs credits, more for the "Quality" model than "Fast". Before we scale up, check in Flow: (a) your monthly credit balance and (b) the credits per clip for the model you use. Divide (a) by (b): that's your clips per month. A long video needs about 15 new clips at first.
-2. **Your time.** 2–3.5 hours per video.
+2. **Your time.** 1.5–2.5 hours per video (no recording needed any more).
 3. **Not a limit:** Claude's scripting and rendering. I can script 10 videos in a day; rendering runs in the background.
 
 ## How to stretch Flow credits

@@ -5,3 +5,4 @@ renders/
 !videos/*/clips/*.mp4
 *.wav
 .DS_Store
+tools/tts/models/

@@ -1,0 +1,13 @@
+# How the AI voice should say tricky words. Format: written word = how to say it (spelled the way it sounds).
+# Matched as whole words, case-sensitive. Add a line whenever the voice says something wrong.
+milieu intérieur = meel-yuh an-tay-ree-ur
+Na+ = sodium
+K+ = potassium
+Cl- = chloride
+Ca2+ = calcium
+mV = millivolts
+haemoglobin = heema-globin
+ICF = I-C-F
+ECF = E-C-F
+GFR = G-F-R
+ABG = A-B-G

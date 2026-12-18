@@ -32,7 +32,7 @@ videos/
     shorts.md           Written by Claude: which moments get cut into Shorts / TikToks
     upload.md           Written by Claude: YouTube title, description, chapters, tags
     clips/              YOU upload: shot01.mp4, shot02.mp4, ...
-    voice/              YOU upload: vo01.mp3, vo02.mp3, ... (one per script section)
+    voice/              Claude makes these with the free AI voice: vo01.mp3, vo02.mp3, ...
     thumbnail.png       YOU upload
 tools/                  Editing and render code (Claude's side)
 ```
