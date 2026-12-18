@@ -39,6 +39,10 @@ tools/                  Editing and render code (Claude's side)
 
 ## How to upload files
 
+**Easiest: Google Drive.** Put the clips (named `shot01.mp4`, `shot02.mp4`, …) and `thumbnail.png` in one Drive folder, set sharing to **Anyone with the link → Viewer**, and paste the folder link in chat. Claude downloads everything and files it into the right video folder.
+
+**Or upload to GitHub directly:**
+
 1. Open the folder on github.com in a browser. On a phone, switch the browser to "desktop site".
 2. Click **Add file → Upload files** and drag the files in.
 3. Click **Commit changes**, then tell Claude in chat what you uploaded.
