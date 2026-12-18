@@ -6,7 +6,7 @@ Reads script.md, takes every "## VO.." section, speaks its "> " lines (skipping 
 and writes voice/vo01.mp3, voice/vo02.mp3, ... A direction like *(pause 3 seconds ...)* becomes silence.
 Fix mispronunciations in tools/tts/pronounce.txt.
 """
-import argparse, re, subprocess, sys, tempfile
+import argparse, json, re, subprocess, sys, tempfile
 from pathlib import Path
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
@@ -53,20 +53,25 @@ def main():
     for name, lines in sections((video / "script.md").read_text()):
         if a.only and int(name[2:]) != a.only:
             continue
-        parts, sr = [], 24000
+        parts, sr, t, timing = [], 24000, 0.0, []
         for line in lines:
             pause = re.match(r"\*\(pause (\d+) seconds?", line)
             if pause:
-                parts.append(np.zeros(int(sr * int(pause.group(1))), dtype=np.float32)); continue
+                parts.append(np.zeros(int(sr * int(pause.group(1))), dtype=np.float32))
+                timing.append({"pause": True, "start": round(t, 3), "end": round(t + int(pause.group(1)), 3)})
+                t += int(pause.group(1)); continue
             if line.startswith("*("):
                 continue
             audio, sr = k.create(clean(line, rules), voice=a.voice, speed=a.speed, lang=lang)
             parts += [audio.astype(np.float32), np.zeros(int(sr * 0.45), dtype=np.float32)]
+            timing.append({"text": line, "start": round(t, 3), "end": round(t + len(audio) / sr, 3)})
+            t += len(audio) / sr + 0.45
         with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
             sf.write(tmp.name, np.concatenate(parts), sr)
             out = video / "voice" / f"{name}.mp3"
             subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", tmp.name,
                             "-af", "loudnorm=I=-16:TP=-1.5", "-c:a", "libmp3lame", "-b:a", "160k", str(out)], check=True)
+        (video / "voice" / f"{name}.json").write_text(json.dumps(timing, indent=1, ensure_ascii=False))
         print("made", out)
 
 if __name__ == "__main__":

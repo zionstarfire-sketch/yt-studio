@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Kalam;font-weight:700;src:url(/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
+@font-face{font-family:Kalam;font-weight:400;src:url(/node_modules/@fontsource/kalam/files/kalam-latin-400-normal.woff2)}
+@font-face{font-family:Caveat;font-weight:700;src:url(/node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2)}
+@font-face{font-family:Caveat;font-weight:500;src:url(/node_modules/@fontsource/caveat/files/caveat-latin-500-normal.woff2)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#FAF6EE}
+#stage{position:absolute;inset:0;overflow:hidden}
+#paper{position:absolute;inset:0}
+#card{position:absolute;left:150px;top:60px;width:540px;height:960px;border-radius:26px;overflow:hidden;
+  box-shadow:0 18px 40px rgba(60,40,20,.22),0 3px 8px rgba(60,40,20,.15);transform-origin:50% 50%;background:#ddd}
+#card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#cardline{position:absolute;left:138px;top:48px;width:564px;height:984px;overflow:visible;pointer-events:none}
+#ink{position:absolute;inset:0}
+.t{position:absolute;white-space:pre;color:#1F1F23;line-height:1.05}
+.k{font-family:Kalam;font-weight:700}
+.c{font-family:Caveat;font-weight:700}
+.theo{position:absolute;transform-origin:50% 100%;filter:drop-shadow(0 6px 10px rgba(60,40,20,.12))}
+svg.layer{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:visible}
+.hl{mix-blend-mode:multiply}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+ <defs>
+  <filter id="b0" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="b1" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="14"/><feDisplacementMap in="SourceGraphic" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="b2" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="27"/><feDisplacementMap in="SourceGraphic" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.28  0 0 0 0.07 0"/></filter>
+ </defs>
+</svg>
+<div id="stage">
+ <svg id="paper" width="1920" height="1080"><rect width="1920" height="1080" fill="#FAF6EE"/><rect width="1920" height="1080" filter="url(#grain)"/>
+  <radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#5a4020" stop-opacity=".10"/></radialGradient>
+  <rect width="1920" height="1080" fill="url(#vig)"/></svg>
+ <div id="card"><img id="imgB"><img id="imgA"></div>
+ <div id="ink"></div>
+</div>
+<script>
+const VID='/videos/phys-01-01-what-is-physiology';
+const GAP=0.8, LEAD=0.6, OUTRO=6;
+const INK='#1F1F23', YEL='#FFD45C', SOFT='#6b6660', RED='#C8524A';
+let T={}, S={}, END=0;
+const items=[], sfx=[], clips=[];
+const ink=document.getElementById('ink');
+
+// ---------- timing helpers ----------
+function c(v,l,f=0){const x=T[v][l];return S[v]+x.start+f*(x.end-x.start);}
+function w(v,l,word,n=0){const x=T[v][l];let i=-1;for(let k=0;k<=n;k++)i=x.text.indexOf(word,i+1);
+  if(i<0){console.log('cue missing',v,l,word);i=0}return c(v,l,i/x.text.length);}
+function lineEnd(v,l){return S[v]+T[v][l].end}
+
+// ---------- element builders ----------
+let curPage=null;
+function page(tin,tout,fn){const g=document.createElement('div');g.style.cssText='position:absolute;inset:0';ink.appendChild(g);
+  const p={el:g,tin,tout,kind:'page'};items.push(p);const prev=curPage;curPage=p;fn();curPage=prev;return p;}
+function host(){return curPage?curPage.el:ink}
+function txt(x,y,s,o={}){const d=document.createElement('div');d.className='t '+(o.font||'c');d.textContent=s;
+  d.style.left=x+'px';d.style.top=y+'px';d.style.fontSize=(o.size||52)+'px';if(o.color)d.style.color=o.color;
+  if(o.align==='center'){d.style.transform='translateX(-50%)'}
+  host().appendChild(d);const dur=o.dur??Math.min(1.6,0.25+s.length*0.035);
+  const it={el:d,tin:o.t,dur,kind:o.pop?'pop':'write',tout:o.out};items.push(it);
+  if(!o.silent)sfx.push({t:o.t,s:o.pop?'ui/pop-in':(s.length>14?'ui/pen-write-long':'ui/pen-write-short'),v:o.pop?0.5:0.55});return it;}
+function svg(){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('class','layer');host().appendChild(s);return s;}
+function path(d,o={}){const s=svg();const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);
+  p.setAttribute('fill',o.fill||'none');p.setAttribute('stroke',o.color||INK);p.setAttribute('stroke-width',o.width||5);
+  p.setAttribute('stroke-linecap','round');p.setAttribute('stroke-linejoin','round');p.setAttribute('pathLength','1');
+  if(o.hl){s.classList.add('hl');p.setAttribute('stroke-opacity','.9')}
+  if(o.dash)p.setAttribute('stroke-dasharray',o.dash);
+  s.appendChild(p);const it={el:p,svg:s,tin:o.t,dur:o.dur||0.6,kind:o.dash?'fadein':'draw',tout:o.out,fillAfter:o.fillAfter};items.push(it);
+  if(o.sfx!==false)sfx.push({t:o.t,s:o.sfx||(o.hl?'ui/marker-underline':'ui/pen-write-short'),v:0.45});return it;}
+function img(src,x,y,h,o={}){const d=document.createElement('img');d.src=src;d.className='theo';d.style.left=x+'px';d.style.top=y+'px';d.style.height=h+'px';
+  host().appendChild(d);const it={el:d,tin:o.t,tout:o.out,kind:'theo',dur:0.5,bob:o.bob!==false};items.push(it);sfx.push({t:o.t,s:'ui/pop-in',v:0.4});return it;}
+function underline(x,y,len,t,o={}){return path(`M${x} ${y} C ${x+len*.3} ${y+4}, ${x+len*.7} ${y-5}, ${x+len} ${y+2}`,{t,dur:0.45,hl:true,color:YEL,width:o.width||16,...o})}
+function highlight(x,y,len,t,h=46){return path(`M${x} ${y} L ${x+len} ${y-3}`,{t,dur:0.5,hl:true,color:YEL,width:h,sfx:'ui/marker-underline'})}
+function circle(cx,cy,rx,ry,t,o={}){const d=`M${cx+rx} ${cy} C ${cx+rx} ${cy-ry*1.1}, ${cx-rx*1.05} ${cy-ry*1.05}, ${cx-rx} ${cy} C ${cx-rx} ${cy+ry*1.1}, ${cx+rx*0.9} ${cy+ry*1.15}, ${cx+rx*1.08} ${cy-ry*0.25}`;
+  return path(d,{t,dur:0.6,color:o.color||YEL,width:o.width||9,sfx:'ui/marker-circle',hl:o.hl!==false,...o})}
+function arrow(x1,y1,x2,y2,t,o={}){const a=Math.atan2(y2-y1,x2-x1),L=22;
+  const d=`M${x1} ${y1} Q ${(x1+x2)/2+(y2-y1)*.12} ${(y1+y2)/2-(x2-x1)*.12} ${x2} ${y2} M ${x2-L*Math.cos(a-0.45)} ${y2-L*Math.sin(a-0.45)} L ${x2} ${y2} L ${x2-L*Math.cos(a+0.45)} ${y2-L*Math.sin(a+0.45)}`;
+  return path(d,{t,dur:0.45,width:o.width||5,color:o.color||INK,sfx:o.sfx??'ui/pen-write-short'})}
+function tick(x,y,t){return path(`M${x} ${y} l 14 16 l 30 -38`,{t,dur:0.3,width:7,color:INK})}
+function clip(t0,t1,n,o={}){clips.push({t0,t1,n,speed:o.speed??0.5,off:o.off||0,frames:o.frames||(n==6||n==7||n==8||n==11?192:96)});}
+
+// ---------- the edit ----------
+function build(){
+ const X=800; // text column
+ // ===== VO01 hook =====
+ clip(0,lineEnd(1,1)+0.3,1,{speed:0.5});
+ clip(lineEnd(1,1)+0.3,c(1,3),2,{speed:0.5});
+ clip(c(1,3),w(1,3,'your exam'),11,{speed:0.6});
+ clip(w(1,3,'your exam'),lineEnd(1,3)+0.4,3,{speed:0.5});
+ page(c(1,0),lineEnd(1,1)+0.3,()=>{
+   txt(X,170,'When did you last tell',{t:c(1,0)+0.1,size:66});
+   txt(X,250,'your heart to beat?',{t:c(1,0,.2),size:66});
+   underline(X+250,330,330,c(1,0,.35));
+   txt(X,400,'or your kidneys to clean your blood?',{t:w(1,0,'kidneys'),size:50,color:SOFT});
+   const hp=path('M0 0',{t:w(1,1,'since'),dur:0.4,color:RED,width:6,fill:'none'});
+   hp.el.setAttribute('d','M1000 640 C 1000 600, 940 590, 940 640 C 940 690, 1000 720, 1000 750 C 1000 720, 1060 690, 1060 640 C 1060 590, 1000 600, 1000 640 Z');
+   hp.fillAfter='#E9877F';
+   const cnt=txt(1090,600,'x 0',{t:w(1,1,'since'),size:110,font:'k',pop:true});cnt.counter={from:w(1,1,'since'),to:w(1,1,'about ten')+0.6,max:10};
+   txt(X+120,800,'without asking you',{t:w(1,1,'without'),size:52,color:SOFT});
+ });
+ page(lineEnd(1,1)+0.3,c(1,3)-0.1,()=>{
+   txt(X,170,'Running 24/7 in the background:',{t:c(1,2),size:56});
+   txt(X+40,270,'a power plant',{t:w(1,2,'power'),size:62}); tick(X-10,300,w(1,2,'power')+0.3);
+   txt(X+40,355,'a water company',{t:w(1,2,'water'),size:62}); tick(X-10,385,w(1,2,'water')+0.3);
+   txt(X+40,440,'a small hospital',{t:w(1,2,'hospital'),size:62}); tick(X-10,470,w(1,2,'hospital')+0.3);
+   txt(X,560,'zero input from you',{t:w(1,2,'zero'),size:58,font:'k'}); underline(X,640,470,w(1,2,'zero')+0.6);
+   // wilting houseplant
+   const t0=w(1,2,'Meanwhile');
+   path('M1500 900 L1520 760 L1640 760 L1660 900 Z',{t:t0,dur:0.5});
+   path('M1580 760 C 1580 700, 1570 660, 1540 640 M1580 740 C 1600 690, 1640 680, 1660 700 M1575 700 C 1545 700, 1520 720, 1505 750',{t:t0+0.3,dur:0.7,color:'#5D8A4A',width:6});
+   txt(X,760,"...meanwhile, us",{t:t0,size:50,color:SOFT});
+   txt(X,820,'and one houseplant',{t:t0+0.6,size:50,color:SOFT});
+ });
+ page(c(1,3),lineEnd(1,3)+0.4,()=>{
+   txt(X,230,'What is',{t:c(1,3),size:110,font:'k'});
+   txt(X,360,'Physiology?',{t:c(1,3)+0.5,size:140,font:'k'});
+   highlight(X,470,640,c(1,3)+1.4,40);
+   txt(X,560,'Physiology  |  Video 1',{t:w(1,3,'video one'),size:48,color:SOFT});
+   txt(X,640,'topic by topic, in lecture order',{t:w(1,3,'topic by'),size:48,color:SOFT});
+   img('/characters/theo/poses/theo_wave_cut.png',1360,600,480,{t:w(1,3,'right place')-0.6});
+ });
+
+ // ===== VO02 what is physiology =====
+ clip(lineEnd(1,3)+0.4,c(2,1),11,{speed:0.6,off:40});
+ clip(c(2,1),c(2,2),4,{speed:0.5});
+ clip(c(2,2),c(2,3),5,{speed:0.5});
+ clip(c(2,3),lineEnd(2,3)+0.4,3,{speed:0.45,off:20});
+ page(c(2,0),c(2,1)-0.1,()=>{
+   txt(X,180,'Physiology =',{t:c(2,0)+0.2,size:80,font:'k'});
+   txt(X,290,'how the body WORKS',{t:w(2,0,'study'),size:80,font:'k'}); underline(X+290,385,330,w(2,0,'works')+0.3);
+   txt(X+30,470,'how your heart pumps',{t:w(2,0,'heart'),size:56});
+   txt(X+30,545,'how you breathe',{t:w(2,0,'breathe'),size:56});
+   txt(X+30,620,'how you pee',{t:w(2,0,'pee'),size:56});
+   txt(X+340,625,'(big chapter. trust me)',{t:w(2,0,'A big'),size:42,color:SOFT});
+ });
+ page(c(2,1),lineEnd(2,3)+0.4,()=>{
+   const bx=[X,X+360,X+720],lab=[['Anatomy','structure'],['Physiology','function'],['Pathology','disease']];
+   const cue=[w(2,1,'Anatomy'),w(2,1,'Physiology is'),w(2,1,'Pathology')];
+   const car=[['parts list',w(2,2,'parts')],['engine running',w(2,2,'engine')],['weird noise',w(2,2,'funny noise')]];
+   bx.forEach((x,i)=>{path(`M${x} 170 L${x+320} 166 L${x+324} 400 L${x-2} 404 Z`,{t:cue[i]-0.2,dur:0.5});
+     txt(x+160,195,lab[i][0],{t:cue[i],size:54,font:'k',align:'center'});
+     txt(x+160,290,'= '+lab[i][1],{t:cue[i]+0.5,size:54,align:'center'});
+     txt(x+160,430,car[i][0],{t:car[i][1],size:44,color:SOFT,align:'center'});});
+   circle(X+520,285,200,150,w(2,1,'function')+0.2,{width:10});
+   txt(X,560,'In your exam, write:',{t:c(2,3),size:48,color:RED});
+   txt(X,630,'"Physiology is the study of the normal',{t:w(2,3,'physiology is'),size:56,font:'k',dur:1.2});
+   txt(X,705,'functions of living organisms',{t:w(2,3,'functions'),size:56,font:'k',dur:1});
+   txt(X,780,'and their parts."',{t:w(2,3,'and their'),size:56,font:'k',dur:0.8});
+   highlight(X,880,560,lineEnd(2,3)-0.6,14);
+ });
+
+ // ===== VO03 levels of organisation =====
+ clip(lineEnd(2,3)+0.4,c(3,1),2,{speed:0.45});
+ clip(c(3,1),c(3,2),6,{speed:0.6});
+ clip(c(3,2),c(3,3),7,{speed:0.6});
+ clip(c(3,3),w(3,3,'four basic'),8,{speed:0.7});
+ clip(w(3,3,'four basic'),c(3,4),9,{speed:0.45});
+ clip(c(3,4),c(3,5),1,{speed:0.5,off:30});
+ clip(c(3,5),c(3,6),10,{speed:0.5});
+ clip(c(3,6),c(3,7),11,{speed:0.7,off:60});
+ clip(c(3,7),lineEnd(3,7)+0.4,2,{speed:0.4,off:40});
+ page(c(3,0),c(3,1)-0.1,()=>{
+   txt(X,170,'Your body is organised like',{t:c(3,0),size:56});
+   txt(X,245,'your university',{t:w(3,0,'university'),size:76,font:'k'}); underline(X,335,520,w(3,0,'university')+0.6);
+   const u=['students','a class','a department','a faculty','the university'];
+   const uc=[w(3,0,'students'),w(3,0,'class'),w(3,0,'department'),w(3,0,'faculty'),w(3,0,'faculties make')+0.6];
+   u.forEach((s,i)=>{txt(X+40+i*30,420+i*85,s,{t:uc[i],size:52}); if(i)arrow(X+20+i*30,360+i*85,X+20+i*30,405+i*85,uc[i]-0.15,{sfx:false});});
+ });
+ page(c(3,1),lineEnd(3,7)+0.4,()=>{
+   // ladder: 6 steps rising to the right
+   const st=['chemical','cell','tissue','organ','organ system','organism'];
+   const cue=[c(3,1),c(3,2),c(3,3),c(3,4),c(3,5),c(3,6)];
+   const uni=['','student','class','department','faculty','university'];
+   const x0=X-10,y0=980,dx=180,dy=118;
+   st.forEach((s,i)=>{const x=x0+i*dx,y=y0-i*dy;
+     path(`M${x} ${y} L${x} ${y-dy} L${x+dx} ${y-dy}`,{t:cue[i],dur:0.45,width:6});
+     const lab=s==='organ system'?'system':s;
+     txt(x+10,y-dy-60,lab,{t:cue[i]+0.2,size:i==5?58:48,font:i==5?'k':'c'});
+     if(uni[i])txt(x+10,y-dy+10,uni[i],{t:c(3,7,0.08+i*0.15),size:36,color:'#8a7a52',silent:i>1});
+   });
+   highlight(x0+5*dx+5,y0-6*dy-18,200,w(3,6,'You'),40);
+   txt(X,120,'Levels of organisation',{t:c(3,1)-0.2,size:64,font:'k'});
+   ['atoms + molecules:','water, glucose, protein'].forEach((q,j)=>txt(1240,700+j*52,q,{t:w(3,1,'molecules')+j*0.5,size:42,color:SOFT,out:c(3,2),silent:j>0}));
+   ['smallest living unit','~30 trillion of them'].forEach((q,j)=>txt(1240,700+j*52,q,{t:w(3,2,'smallest')+j*0.5,size:42,color:SOFT,out:c(3,3),silent:j>0}));
+   ['only 4 tissue types:','epithelial, connective,','muscle, nervous'].forEach((q,j)=>txt(1240,700+j*52,q,{t:w(3,3,'four basic')+j*0.5,size:42,color:SOFT,out:c(3,4),silent:j>0}));
+   ['heart = muscle + connective','+ epithelium + nerves'].forEach((q,j)=>txt(1240,700+j*52,q,{t:w(3,4,'The heart')+j*0.5,size:42,color:SOFT,out:c(3,5),silent:j>0}));
+   ['heart + vessels + blood','= cardiovascular system'].forEach((q,j)=>txt(1240,700+j*52,q,{t:w(3,5,'Heart,')+j*0.5,size:42,color:SOFT,out:c(3,6),silent:j>0}));
+   txt(1240,760,'(hopefully a better',{t:w(3,7,'Hopefully'),size:42,color:SOFT}); txt(1240,812,'funded one)',{t:w(3,7,'Hopefully')+0.5,size:42,color:SOFT,silent:true});
+ });
+
+ // ===== VO04 structure fits function =====
+ clip(c(4,0),w(4,1,'squeeze'),12,{speed:0.45});
+ clip(w(4,1,'squeeze'),c(4,2),13,{speed:0.45});
+ clip(c(4,2),c(4,3),14,{speed:0.45});
+ clip(c(4,3),c(4,4),15,{speed:0.45});
+ clip(c(4,4),lineEnd(4,4)+0.4,8,{speed:0.6,off:20});
+ page(c(4,0),lineEnd(4,4)+0.4,()=>{
+   txt(X,110,'STRUCTURE',{t:w(4,0,'structure'),size:78,font:'k'});
+   arrow(X+430,150,X+560,150,w(4,0,'fits')-0.1,{width:6}); arrow(X+560,170,X+430,170,w(4,0,'fits'),{width:6,sfx:false});
+   txt(X+590,110,'FUNCTION',{t:w(4,0,'function'),size:78,font:'k'});
+   highlight(X,215,950,w(4,0,'The shape'),14);
+ });
+ page(c(4,1),c(4,2)-0.1,()=>{
+   const cx=1080,cy=480;
+   path(`M${cx-130} ${cy} C ${cx-130} ${cy-130}, ${cx+130} ${cy-130}, ${cx+130} ${cy} C ${cx+130} ${cy+130}, ${cx-130} ${cy+130}, ${cx-130} ${cy} Z`,{t:c(4,1),dur:0.7,color:'#A8443C',width:6,fillAfter:'#F0A39A'});
+   path(`M${cx-50} ${cy} C ${cx-50} ${cy-50}, ${cx+50} ${cy-50}, ${cx+50} ${cy} C ${cx+50} ${cy+50}, ${cx-50} ${cy+50}, ${cx-50} ${cy} Z`,{t:c(4,1)+0.5,dur:0.4,color:'#C46A60',width:3,fillAfter:'#F7C9C2'});
+   const sx=1080,sy=770;
+   path(`M${sx-130} ${sy} C ${sx-130} ${sy-44} ${sx-86} ${sy-44} ${sx-44} ${sy-20} C ${sx-16} ${sy-9} ${sx+16} ${sy-9} ${sx+44} ${sy-20} C ${sx+86} ${sy-44} ${sx+130} ${sy-44} ${sx+130} ${sy} C ${sx+130} ${sy+44} ${sx+86} ${sy+44} ${sx+44} ${sy+20} C ${sx+16} ${sy+9} ${sx-16} ${sy+9} ${sx-44} ${sy+20} C ${sx-86} ${sy+44} ${sx-130} ${sy+44} ${sx-130} ${sy} Z`,{t:w(4,1,'thinner'),dur:0.7,color:'#A8443C',width:6,fillAfter:'#F0A39A'});
+   txt(1240,410,'flat disc,',{t:w(4,1,'flat'),size:50}); txt(1240,470,'thinner in the middle',{t:w(4,1,'thinner'),size:50});
+   txt(1240,560,'"a doughnut that didn\'t',{t:w(4,1,'doughnut'),size:44,color:SOFT}); txt(1260,612,'finish the job"',{t:w(4,1,'finish'),size:44,color:SOFT});
+   txt(1250,720,'big surface: fast O2 in and out',{t:w(4,1,'big surface'),size:44}); tick(1205,755,w(4,1,'big surface')+0.3);
+   txt(1250,790,'bends through tiny capillaries',{t:w(4,1,'fold'),size:44}); tick(1205,825,w(4,1,'fold')+0.3);
+   txt(1250,860,'no nucleus: more haemoglobin',{t:w(4,1,'nucleus'),size:44}); tick(1205,895,w(4,1,'nucleus')+0.3);
+   txt(820,560,'top',{t:c(4,1)+0.6,size:38,color:SOFT}); txt(820,750,'side',{t:w(4,1,'thinner')+0.4,size:38,color:SOFT});
+ });
+ page(c(4,2),c(4,3)-0.1,()=>{
+   path('M1080 260 L1080 380 M1080 380 C 1060 420, 1010 440, 980 470 M1080 380 C 1100 420, 1150 440, 1180 470',{t:c(4,2),dur:0.6,width:7});
+   const balls=[[960,500],[1010,540],[940,560],[990,600],[1200,500],[1150,540],[1220,560],[1170,600],[1080,620],[1040,660],[1120,660]];
+   balls.forEach(([x,y],i)=>path(`M${x+38} ${y} a38 38 0 1 0 -76 0 a38 38 0 1 0 76 0`,{t:w(4,2,'air sacs')+i*0.08,dur:0.3,color:'#B5615B',width:4,fillAfter:'#F6CFC8',sfx:i?false:undefined}));
+   txt(1290,330,'alveoli',{t:w(4,2,'alveoli'),size:60,font:'k'});
+   txt(1290,420,'walls super thin',{t:w(4,2,'thin'),size:48}); underline(1290,480,330,w(4,2,'thin')+0.5);
+   txt(1290,520,'~70 m2 of surface',{t:w(4,2,'seventy'),size:48});
+   txt(1290,590,'(bigger than most',{t:w(4,2,'apartments'),size:42,color:SOFT}); txt(1300,640,'apartments)',{t:w(4,2,'apartments')+0.3,size:42,color:SOFT,silent:true});
+ });
+ page(c(4,3),c(4,4)-0.1,()=>{
+   const base=820;
+   path(`M840 ${base} C 880 ${base-20}, 920 ${base+20}, 960 ${base} C 1000 ${base-20}, 1040 ${base+20}, 1080 ${base} C 1120 ${base-20}, 1160 ${base+20}, 1200 ${base} C 1240 ${base-20}, 1280 ${base+20}, 1320 ${base}`,{t:c(4,3),dur:0.7,width:6});
+   [900,1020,1140,1260].forEach((x,i)=>{path(`M${x-34} ${base} L${x-34} ${base-260} C ${x-34} ${base-330}, ${x+34} ${base-330}, ${x+34} ${base-260} L${x+34} ${base}`,{t:w(4,3,'villi')+i*0.15,dur:0.5,color:'#B5615B',width:5,fillAfter:'#F8D8C8',sfx:i?false:undefined});
+     let fr='';for(let a=0;a<=12;a++){const th=Math.PI*(a/12);const px=x-34*Math.cos(th),py=base-280-36*Math.sin(th);fr+=`M${px} ${py} L${px-10*Math.cos(th)} ${py-14*Math.sin(th)} `;}
+     path(fr,{t:w(4,3,'microvilli')+i*0.12,dur:0.4,color:'#B5615B',width:3,sfx:i?false:undefined});});
+   txt(1380,380,'folds',{t:w(4,3,'folded'),size:54}); txt(1380,460,'on folds',{t:w(4,3,'folds on'),size:54}); txt(1380,540,'on folds',{t:w(4,3,'on folds,'),size:54});
+   txt(1380,640,'= more surface',{t:w(4,3,'more surface'),size:54,font:'k'}); underline(1380,725,380,w(4,3,'more surface')+0.5);
+ });
+ page(c(4,4),lineEnd(4,4)+0.4,()=>{
+   txt(X,380,'Strange shape?',{t:c(4,4),size:80,font:'k'});
+   txt(X,500,'Ask: what job does it',{t:w(4,4,'ask'),size:70});
+   txt(X,590,'make easier?',{t:w(4,4,'make easier'),size:70}); highlight(X,690,400,w(4,4,'make easier')+0.5,16);
+ });
+
+ // ===== VO05 internal environment =====
+ clip(c(5,0),c(5,2),11,{speed:0.5,off:100});
+ clip(c(5,2),c(5,4),16,{speed:0.4});
+ clip(c(5,4),c(5,5),7,{speed:0.45,off:80});
+ clip(c(5,5),lineEnd(5,5)+0.4,17,{speed:0.4});
+ page(c(5,0),c(5,2)-0.1,()=>{
+   txt(X,140,'Last big idea',{t:c(5,0),size:70,font:'k'});
+   const bx=1150,by=600,body='M -28 -188 L -28 -175 C -90 -170 -110 -150 -115 -110 L -135 40 C -137 55 -115 60 -110 45 L -88 -70 L -80 60 L -95 250 C -97 268 -70 270 -66 252 L -15 80 L 15 80 L 66 252 C 70 270 97 268 95 250 L 80 60 L 88 -70 L 110 45 C 115 60 137 55 135 40 L 115 -110 C 110 -150 90 -170 28 -175 L 28 -188 Z';
+   const s=svg();s.innerHTML=`<defs><clipPath id="bodyclip"><path transform="translate(${bx} ${by}) scale(1.35)" d="${body}"/><circle cx="${bx}" cy="${by-310*1.0}" r="${42*1.35}"/></clipPath></defs>
+     <rect id="water" x="${bx-200}" y="${by+370}" width="400" height="0" fill="#9FD3DA" clip-path="url(#bodyclip)" opacity=".85"/>`;
+   const wt={el:s.querySelector('#water'),tin:w(5,1,'sixty'),dur:2.2,kind:'water',top:by+362,bottom:by-305,frac:0.6};items.push(wt);sfx.push({t:wt.tin,s:'body/bubbles-underwater',v:0.35});
+   path(`M ${bx} ${by} m -28 -188 l 0 0`,{t:c(5,1),dur:0.1,sfx:false});
+   const bp=path('M0 0',{t:c(5,1),dur:1.0,width:6}); bp.el.setAttribute('d',body); bp.el.setAttribute('transform',`translate(${bx} ${by}) scale(1.35)`);
+   path(`M${bx+57} ${by-310} a57 57 0 1 0 -114 0 a57 57 0 1 0 114 0`,{t:c(5,1)+0.2,dur:0.5,width:6,sfx:false});
+   txt(X,330,'about',{t:w(5,1,'sixty')-0.3,size:54});
+   txt(X,390,'60%',{t:w(5,1,'sixty'),size:150,font:'k',pop:true});
+   txt(X,560,'of your weight',{t:w(5,1,'body weight'),size:54});
+   txt(X,620,'is water',{t:w(5,1,'water'),size:54}); underline(X,690,200,w(5,1,'water')+0.4);
+   txt(X,760,'(a bit less in women',{t:w(5,1,'lower'),size:40,color:SOFT}); txt(X,805,'and older people)',{t:w(5,1,'older'),size:40,color:SOFT});
+ });
+ page(c(5,2),c(5,4)-0.1,()=>{
+   const bx0=X,by0=300,W=1000,H=120;
+   path(`M${bx0} ${by0} L${bx0+W} ${by0-3} L${bx0+W+2} ${by0+H} L${bx0} ${by0+H+3} Z`,{t:c(5,2),dur:0.6,width:6});
+   path(`M${bx0+W*2/3} ${by0-10} L${bx0+W*2/3} ${by0+H+10}`,{t:w(5,2,'two-thirds'),dur:0.3,width:6});
+   path(`M${bx0+20} ${by0+60} L${bx0+W*2/3-20} ${by0+60}`,{t:w(5,2,'inside'),dur:0.7,hl:true,color:'#F3C9A8',width:90,sfx:'ui/marker-underline'});
+   path(`M${bx0+W*2/3+20} ${by0+60} L${bx0+W-20} ${by0+60}`,{t:w(5,2,'other third'),dur:0.5,hl:true,color:'#A9DCE2',width:90,sfx:'ui/marker-underline'});
+   txt(bx0+W/3,by0+20,'ICF  2/3',{t:w(5,2,'intracellular'),size:64,font:'k',align:'center'});
+   txt(bx0+W*5/6,by0+20,'ECF  1/3',{t:w(5,2,'extracellular'),size:64,font:'k',align:'center'});
+   txt(bx0+W/3,by0+H+20,'inside cells',{t:w(5,2,'intracellular')+0.4,size:44,color:SOFT,align:'center'});
+   txt(bx0+W*5/6,by0+H+20,'outside cells',{t:w(5,2,'extracellular')+0.4,size:44,color:SOFT,align:'center'});
+   arrow(bx0+W*5/6,by0+H+80,bx0+W*5/6-140,by0+H+190,w(5,2,'between'));
+   arrow(bx0+W*5/6,by0+H+80,bx0+W*5/6+90,by0+H+190,w(5,2,'plasma'),{sfx:false});
+   txt(bx0+W*5/6-330,by0+H+200,'interstitial fluid',{t:w(5,2,'interstitial'),size:46});
+   txt(bx0+W*5/6+30,by0+H+200,'plasma',{t:w(5,2,'plasma'),size:46});
+   txt(X,690,'Your cells live in the ECF.',{t:c(5,3,.3),size:62,font:'k'}); underline(X,775,760,w(5,3,'extracellular')+0.3);
+   const probs=['too hot','too salty','too acidic','no glucose'];const pw=[w(5,3,'too hot'),w(5,3,'salty'),w(5,3,'acidic'),w(5,3,'glucose')];
+   probs.forEach((p,i)=>{txt(X+i*250,840,p,{t:pw[i],size:46,color:RED});});
+   txt(X,920,'= trouble, whatever the weather outside',{t:w(5,3,'whatever'),size:44,color:SOFT});
+ });
+ page(c(5,4),c(5,5)-0.1,()=>{
+   path(`M${X} 220 L${X+900} 214 L${X+906} 640 L${X-4} 646 Z`,{t:c(5,4),dur:0.6,width:5,fillAfter:'#FFFDF7'});
+   txt(X+50,250,'Claude Bernard',{t:w(5,4,'Claude'),size:80,font:'k'});
+   txt(X+50,360,'French physiologist, 1800s',{t:w(5,4,'French'),size:48,color:SOFT});
+   txt(X+50,450,'milieu interieur',{t:w(5,4,'milieu'),size:70,font:'k'}); highlight(X+50,540,500,w(5,4,'milieu')+0.6,18);
+   txt(X+50,560,'= the internal environment',{t:w(5,4,'internal environment'),size:54});
+   txt(X,720,'keep it constant',{t:w(5,4,'constant'),size:56}); arrow(X+380,750,X+480,750,w(5,4,'constant')+0.3);
+   txt(X+510,720,'live freely',{t:w(5,4,'live freely'),size:56,font:'k'});
+ });
+ page(c(5,5),lineEnd(5,5)+0.4,()=>{
+   txt(X,200,'OUTSIDE',{t:c(5,5),size:64,font:'k'});
+   ['rain','heat','noise','power cut'].forEach((s,i)=>txt(X+20,300+i*75,'- '+s,{t:w(5,5,i==3?'power cut':['rain','heat','noise'][i]),size:52,color:SOFT}));
+   path('M1330 180 L1330 640',{t:w(5,5,'But if'),dur:0.4,width:4,dash:'10 14'});
+   txt(1400,200,'YOUR ROOM',{t:w(5,5,'your room'),size:64,font:'k'});
+   ['cool','quiet','light works'].forEach((s,i)=>{txt(1430,300+i*75,s,{t:w(5,5,['cool','quiet','light works'][i]),size:52}); tick(1395,335+i*75,w(5,5,['cool','quiet','light works'][i])+0.3);});
+   txt(X,720,'Cells just want their room',{t:w(5,5,'Your cells'),size:60,font:'k'});
+   txt(X,800,'to stay the same.',{t:w(5,5,'stay the same'),size:60,font:'k'}); highlight(X+40,880,420,w(5,5,'stay the same')+0.5,16);
+ });
+
+ // ===== VO06 homeostasis =====
+ clip(c(6,0),c(6,1),8,{speed:0.5,off:60});
+ clip(c(6,1),lineEnd(6,1)+0.4,18,{speed:0.45});
+ page(c(6,0),c(6,1)-0.1,()=>{
+   path(`M${X} 200 L${X+900} 196 L${X+904} 560 L${X-2} 566 Z`,{t:c(6,0),dur:0.6,width:5,fillAfter:'#FFFDF7'});
+   txt(X+50,230,'Walter Cannon',{t:w(6,0,'Walter'),size:80,font:'k'});
+   txt(X+50,340,'American physiologist, 1920s',{t:w(6,0,'American'),size:48,color:SOFT});
+   txt(X+50,420,'HOMEOSTASIS',{t:w(6,0,'homeostasis'),size:86,font:'k'}); highlight(X+50,530,560,w(6,0,'homeostasis')+0.6,18);
+   txt(X,640,'homeo = similar',{t:w(6,0,'Homeo,'),size:56}); txt(X+460,640,'stasis = standing',{t:w(6,0,'Stasis'),size:56});
+ });
+ page(c(6,1),lineEnd(6,1)+0.4,()=>{
+   txt(X,150,'steady is not frozen',{t:w(6,1,'Steady'),size:70,font:'k'});
+   const y1=380,y2=660;
+   path(`M${X} ${y1} L${X+1000} ${y1}`,{t:w(6,1,'Steady')+0.6,dur:0.5,width:4,dash:'14 14'});
+   path(`M${X} ${y2} L${X+1000} ${y2}`,{t:w(6,1,'Steady')+0.8,dur:0.5,width:4,dash:'14 14',sfx:false});
+   txt(X+1010,y1-30,'max',{t:w(6,1,'Steady')+0.6,size:40,color:SOFT,silent:true}); txt(X+1010,y2-30,'min',{t:w(6,1,'Steady')+0.8,size:40,color:SOFT,silent:true});
+   let d=`M${X} 520`;for(let i=1;i<=40;i++){const x=X+i*25;const y=520+Math.sin(i*0.55)*70+(i>8&&i<16?-60*Math.sin((i-8)/8*Math.PI):0)+(i>24&&i<32?55*Math.sin((i-24)/8*Math.PI):0);d+=` L${x} ${y.toFixed(1)}`;}
+   path(d,{t:w(6,1,'blood glucose'),dur:9,width:7,color:'#B5615B'});
+   txt(X+190,250,'after jollof: up',{t:w(6,1,'jollof'),size:46}); arrow(X+290,320,X+290,380,w(6,1,'jollof')+0.3,{sfx:false});
+   txt(X+620,700,'long walk: down',{t:w(6,1,'long walk'),size:46});
+   txt(X+420,430,'normal range',{t:w(6,1,'healthy range'),size:44,color:SOFT});
+   txt(X,800,'bicycle, not a chair',{t:w(6,1,'bicycle'),size:62,font:'k'}); underline(X,880,500,w(6,1,'bicycle')+0.6);
+ });
+
+ // ===== VO07 exam tip (Theo replaces the card) =====
+ clips.push({t0:c(7,0)-0.2,t1:lineEnd(7,2)+0.4,n:0});
+ page(c(7,0)-0.2,lineEnd(7,2)+0.4,()=>{
+   img('/characters/theo/poses/theo_tip_cut.png',90,250,830,{t:c(7,0)-0.1});
+   const nx=860,ny=150;
+   const n=path(`M${nx} ${ny} L${nx+960} ${ny-8} L${nx+968} ${ny+700} L${nx-6} ${ny+708} Z`,{t:c(7,0),dur:0.25,width:3,color:'#D9A92E',fillAfter:YEL,sfx:'ui/sticky-note-slap'});
+   n.instantFill=true;
+   sfx.push({t:c(7,0)+0.15,s:'ui/exam-tip-ding',v:0.5});
+   txt(nx+50,ny+30,'EXAM TIP',{t:c(7,0)+0.2,size:70,font:'k',silent:true});
+   txt(nx+50,ny+150,'Bernard = milieu interieur',{t:w(7,0,'Claude Bernard'),size:58,font:'k'});
+   txt(nx+80,ny+225,'(internal environment)',{t:w(7,0,'internal environment'),size:46});
+   txt(nx+50,ny+310,'Cannon = homeostasis',{t:w(7,0,'Walter Cannon'),size:58,font:'k'});
+   txt(nx+50,ny+420,'B before C',{t:w(7,1,'B comes'),size:76,font:'k'}); underline(nx+50,ny+510,360,w(7,1,'B comes')+0.6,{color:INK,width:6,hl:false});
+   txt(nx+50,ny+560,'Internal environment = ECF',{t:w(7,2,'extracellular'),size:56,font:'k'});
+   txt(nx+80,ny+630,'(not the fluid inside cells)',{t:w(7,2,'not the fluid'),size:44});
+ });
+
+ // ===== VO08 recap + question =====
+ clip(c(8,0)-0.2,c(8,1),11,{speed:0.45,off:20});
+ clip(c(8,1),lineEnd(8,4)+0.4,6,{speed:0.4,off:30});
+ page(c(8,0),c(8,1)-0.1,()=>{
+   txt(X,140,'Quick recap',{t:c(8,0),size:76,font:'k'});
+   const r=[['Physiology = how the normal body works','normal body'],['chemical > cell > tissue > organ > system > you','organised'],['structure fits function','Structure'],['cells live in the ECF, homeostasis keeps it steady','extracellular']];
+   r.forEach(([s,cue],i)=>{tick(X,330+i*120,w(8,0,cue)); txt(X+70,280+i*120,s,{t:w(8,0,cue)+0.15,size:50});});
+ });
+ page(c(8,1),lineEnd(8,4)+0.4,()=>{
+   txt(X,120,'Your turn',{t:c(8,1),size:76,font:'k'}); txt(X+380,140,'(pause the video)',{t:w(8,1,'Pause'),size:48,color:SOFT});
+   path(`M${X} 250 L${X+780} 244 L${X+786} 940 L${X-4} 946 Z`,{t:c(8,2),dur:0.6,width:5,fillAfter:'#FFFDF7'});
+   txt(X+40,280,'Bernard\'s "internal environment"',{t:c(8,2),size:46,font:'k'});
+   txt(X+40,345,'refers to which fluid?',{t:w(8,2,'refers'),size:46,font:'k'});
+   const op=[['A','intracellular fluid'],['B','extracellular fluid'],['C','cerebrospinal fluid only'],['D','urine']];
+   op.forEach(([L,s],i)=>txt(X+70,480+i*105,L+')  '+s,{t:w(8,2,L+':'),size:56}));
+   const p0=T[8][3].start+S[8];
+   ['3','2','1'].forEach((n,i)=>{txt(1720,300,n,{t:p0+i,size:220,font:'k',pop:true,out:p0+i+0.72,silent:true,align:'center'});sfx.push({t:p0+i,s:'ui/soft-tick',v:0.6});});
+   circle(X+330,620,300,52,c(8,4)+0.1,{width:9});
+   sfx.push({t:c(8,4)+0.1,s:'ui/correct-answer-chime',v:0.5});
+   img('/characters/theo/poses/theo_think_cut.png',1530,620,460,{t:c(8,1)+0.3,out:c(8,4)+0.2});
+   img('/characters/theo/poses/theo_surprised_cut.png',1530,620,460,{t:w(8,4,'if you picked')});
+   txt(X+60,1000-50,'D? ...we need to talk.',{t:w(8,4,'we need'),size:46,color:RED});
+ });
+
+ // ===== VO09 end screen =====
+ clips.push({t0:c(9,0)-0.2,t1:END,n:0});
+ page(c(9,0)-0.2,END+1,()=>{
+   txt(960,90,'Next video',{t:c(9,0),size:70,font:'k',align:'center'});
+   path('M160 230 L960 224 L966 680 L156 686 Z',{t:c(9,0)+0.2,dur:0.7,width:6,dash:'18 16'});
+   txt(560,400,'Homeostasis',{t:w(9,0,'homeostasis'),size:80,font:'k',align:'center'});
+   txt(560,500,'set points + sensors',{t:w(9,0,'Set points'),size:48,color:SOFT,align:'center'});
+   txt(560,560,'+ that thermostat nobody touches',{t:w(9,0,'thermostat'),size:44,color:SOFT,align:'center'});
+   path('M1430 470 a170 170 0 1 0 -340 0 a170 170 0 1 0 340 0',{t:c(9,0)+0.8,dur:0.7,width:6,dash:'18 16'});
+   txt(1260,400,'subscribe',{t:c(9,0)+1.0,size:56,font:'k',align:'center'});
+   img('/characters/theo/poses/theo_wave_cut.png',1450,560,520,{t:c(9,0)+0.4});
+   txt(960,800,'See you there.',{t:w(9,0,'See you'),size:64,font:'k',align:'center'});
+ });
+ // card swooshes
+ clips.sort((a,b)=>a.t0-b.t0);
+ clips.forEach((k,i)=>{if(i&&k.n)sfx.push({t:k.t0,s:'ui/whoosh-transition',v:0.22});});
+}
+
+// ---------- render ----------
+const imgA=document.getElementById('imgA'),imgB=document.getElementById('imgB'),card=document.getElementById('card');
+function ease(x){x=Math.min(1,Math.max(0,x));return 1-Math.pow(1-x,3)}
+function back(x){x=Math.min(1,Math.max(0,x));const s=1.7;return 1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2)}
+function frameSrc(k,t){if(!k||!k.n)return null;let f=Math.floor((t-k.t0)*k.speed*24+k.off);const n=k.frames,per=2*n-2;f=((f%per)+per)%per;if(f>=n)f=per-f;
+  return `/renders/p0101/c${String(k.n).padStart(2,'0')}/${String(f+1).padStart(4,'0')}.jpg`;}
+function load(el,src){return new Promise(r=>{if(!src){r();return}if(el.getAttribute('src')===src&&el.complete){r();return}el.onload=el.onerror=()=>r();el.src=src;});}
+window.renderAt=async function(t){
+  const boil='url(#b'+(Math.floor(t*8)%3)+')';ink.style.filter=boil;
+  // clips
+  let i=clips.findIndex(k=>t>=k.t0&&t<k.t1);if(i<0){for(let j=clips.length-1;j>=0;j--)if(clips[j].t0<=t){i=j;break}}const k=clips[i],prev=i>0?clips[i-1]:null;
+  const visible=k&&k.n, cardIn=ease((t-0.15)/0.6);
+  let cx=0;
+  if(!visible){ // slide card out for Theo sections
+    const kk=clips.find(q=>q.n===0&&t>=q.t0&&t<q.t1);const o=kk?ease((t-kk.t0)/0.5):1;cx=-900*o;
+  } else if(prev&&prev.n===0){cx=-900*(1-ease((t-k.t0)/0.5));}
+  card.style.transform=`translateX(${cx-900*(1-cardIn)}px) rotate(-1.2deg)`;
+  const fade=prev&&prev.n&&visible?Math.min(1,(t-k.t0)/0.35):1;
+  await Promise.all([load(imgA,frameSrc(k,t)),load(imgB,fade<1?frameSrc(prev,t):null)]);
+  imgA.style.opacity=fade;imgB.style.opacity=fade<1?1:0;
+  // items
+  for(const it of items){
+    if(it.tin===undefined)continue;
+    const on=t>=it.tin, gone=it.tout!==undefined&&t>=it.tout;
+    const p=(t-it.tin)/it.dur;
+    if(it.kind==='page'){const fo=gone?Math.max(0,1-(t-it.tout)/0.35):1;it.el.style.display=(on&&fo>0)?'block':'none';it.el.style.opacity=fo;continue;}
+    const fo=gone?Math.max(0,1-(t-it.tout)/0.25):1;
+    if(it.kind==='write'){it.el.style.visibility=on&&fo>0?'visible':'hidden';it.el.style.opacity=fo;it.el.style.clipPath=`inset(-20% ${p>=1?-15:100-115*ease(p)}% -20% -4%)`;
+      if(it.counter){const cc=it.counter;const n=Math.max(0,Math.min(cc.max,Math.floor((t-cc.from)/(cc.to-cc.from)*cc.max+0.5)));it.el.textContent='x '+n;}}
+    else if(it.kind==='pop'){it.el.style.visibility=on&&fo>0?'visible':'hidden';const sc=0.5+0.5*back(p*1.6);const base=it.el.style.transform.includes('translateX')?'translateX(-50%) ':'';
+      it.el.style.transform=base+`scale(${sc})`;it.el.style.opacity=Math.min(1,p*3)*fo;
+      if(it.counter){const cc=it.counter;const n=Math.max(0,Math.min(cc.max,Math.floor((t-cc.from)/(cc.to-cc.from)*cc.max+0.5)));it.el.textContent='x '+n;}}
+    else if(it.kind==='draw'){it.svg.style.visibility=on&&fo>0?'visible':'hidden';it.svg.style.opacity=fo;
+      it.el.setAttribute('stroke-dasharray','1 1');it.el.setAttribute('stroke-dashoffset',String(1-ease(p)));
+      if(it.fillAfter){const fp=it.instantFill?1:Math.max(0,Math.min(1,(p-0.7)/0.6));it.el.setAttribute('fill',it.fillAfter);it.el.setAttribute('fill-opacity',on?fp:0);}}
+    else if(it.kind==='fadein'){it.svg.style.visibility=on&&fo>0?'visible':'hidden';it.svg.style.opacity=Math.min(1,p)*fo;}
+    else if(it.kind==='theo'){it.el.style.visibility=on&&fo>0?'visible':'hidden';const e=back(p);
+      const bob=it.bob?Math.sin((t-it.tin)*2.1)*4:0;it.el.style.transform=`translateY(${(1-e)*260+bob}px) rotate(${Math.sin((t-it.tin)*1.3)*0.6}deg)`;it.el.style.opacity=Math.min(1,p*2)*fo;}
+    else if(it.kind==='water'){const e=ease(p);const top=it.top+(it.bottom-it.top)*it.frac*e;it.el.setAttribute('y',top);it.el.setAttribute('height',Math.max(0,it.top-top+10));}
+  }
+};
+(async()=>{
+  for(let v=1;v<=9;v++){T[v]=await (await fetch(`${VID}/voice/vo0${v}.json`)).json();}
+  S[1]=LEAD;for(let v=2;v<=9;v++)S[v]=S[v-1]+T[v-1][T[v-1].length-1].end+GAP;
+  END=S[9]+T[9][T[9].length-1].end+OUTRO;
+  build();
+  // the last clip/page ends at END
+  window.timeline={S,END,sfx:sfx.filter(e=>e.t!==undefined).sort((a,b)=>a.t-b.t),clips:clips.map(k=>({t0:k.t0,t1:k.t1,n:k.n}))};
+  await document.fonts.ready;
+  window.ready=true;
+})();
+</script>
+</body></html>

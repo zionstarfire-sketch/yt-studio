@@ -9,19 +9,19 @@
 >
 > Chapters
 > 0:00 Your body works without you
-> 0:35 What physiology is (vs anatomy and pathology)
-> 1:20 Levels of organisation
-> 2:35 Structure fits function
-> 3:40 The internal environment: ICF and ECF
-> 4:50 Walter Cannon and homeostasis
-> 5:25 Exam tip
-> 5:55 Practice question
+> 0:39 What physiology is (vs anatomy and pathology)
+> 1:17 Levels of organisation
+> 2:29 Structure fits function
+> 3:24 The internal environment: ICF and ECF
+> 4:29 Walter Cannon and homeostasis
+> 4:55 Exam tip
+> 5:20 Recap and practice question
 >
 > Next: Homeostasis explained.
 >
-> [Claude adds the sound credit line here if Oculus sounds were used]
+> Music and sound effects: original / CC0.
 
-(Claude updates the chapter times to the final edit.)
+(Chapter times match the v1 edit.)
 
 **Tags:** physiology, physiology lecture 1, levels of organisation, introduction to physiology, homeostasis, internal environment, milieu interieur, ICF ECF, medical student, nursing student, health sciences
 
