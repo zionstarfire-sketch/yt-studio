@@ -41,7 +41,7 @@ def clean(text, rules):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video")
-    ap.add_argument("--voice", default="am_michael")
+    ap.add_argument("--voice", default="bm_fable")
     ap.add_argument("--speed", type=float, default=1.05)
     ap.add_argument("--only", type=int, help="make just this section number")
     a = ap.parse_args()
