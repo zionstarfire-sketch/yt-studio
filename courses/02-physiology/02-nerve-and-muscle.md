@@ -8,7 +8,7 @@ How excitable cells generate and conduct signals, how neurons communicate at syn
 |---|---|---|---|
 | 1 | Neurons and glia: structure and function | Dendrites, soma, axon hillock, axon, terminals; classification of neurons; astrocytes, oligodendrocytes, Schwann cells, microglia, ependymal cells | idea |
 | 2 | Graded potentials vs action potentials | Local, decremental, summate; all-or-none action potential; threshold; electrotonic spread | idea |
-| 3 | The action potential step by step | Voltage-gated Na+ channel activation and inactivation; K+ efflux and repolarisation; afterhyperpolarisation; ionic basis of each phase | idea |
+| 3 | The action potential step by step | Voltage-gated Na+ channel activation and inactivation; K+ efflux and repolarisation; afterhyperpolarisation; ionic basis of each phase | scripted |
 | 4 | Refractory periods and the strength-duration curve | Absolute vs relative refractory period; Na+ channel inactivation gate; rheobase and chronaxie; accommodation | idea |
 | 5 | Conduction of the nerve impulse | Local circuit currents; length and time constants; effect of axon diameter; unidirectional conduction | idea |
 | 6 | Myelination and saltatory conduction | Nodes of Ranvier; reduced capacitance, increased membrane resistance; speed and energy efficiency; demyelination (multiple sclerosis, Guillain-Barre) | idea |

@@ -8,10 +8,16 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 - The owner rejected: dark navy multi-colour UI, crowded tile layouts, flat vector characters. Keep screens clean: one idea and one text block at a time.
 - Guide character "Theo": an original male medical student, hand-drawn ink + marker style, poses in `characters/theo/`. Appears only at the hook, exam tips and the end screen. Talking = swap closed/open mouth images.
 
+## Script voice (owner's request)
+- Funny, relatable, real-life examples, and it must NOT sound like AI. Follow `guides/script-style.md` (banned phrases, real-life analogy then exam wording, one light joke every 30–45 s, never joke about patients or groups).
+
+## Google Flow is inconsistent: design around it
+- Follow `guides/flow.md`: every shot self-contained, no recurring people, precision only in Claude's hand-drawn layer, one look line per video pasted into every prompt, clips on screen 3–6 s, colour-grade everything the same. Write every prompt in full (never "same as before").
+
 ## Workflow
-1. Copy `videos/_template` to `videos/NN-topic/`. Write `script.md` and `shotlist.md` (8-second shots, each with a Flow prompt that starts with the fixed style line and ends with "no text", a medical-accuracy check, and the hand-drawn layer to add).
-2. The owner uploads `clips/shotNN.mp4` and `voice/voiceover.mp3`.
-3. Edit: cut voice pauses, time annotations to the words, composite with ffmpeg / headless Chromium (`tools/render.js`), add simple sound effects. Deliver the final MP4 to the owner in chat; don't commit rendered videos.
+1. Videos follow the course order (`plans/physiology-plan.md`). Copy `videos/_template` to `videos/<course>-<subcourse>-<topic>-<slug>/` (e.g. `phys-01-01-what-is-physiology`). Write `script.md` (sections VO01, VO02…, one recording each), `shotlist.md`, `thumbnail.md` (ChatGPT prompts), `questions.md`, `shorts.md`, `upload.md`. Mark the course topic `scripted`.
+2. The owner uploads `clips/shotNN.mp4`, `voice/voNN.mp3` and `thumbnail.png`.
+3. Edit: cut voice pauses and retakes, time annotations to the words, composite with ffmpeg / headless Chromium (`tools/render.js`), add sound. Copy good clips into `broll/` and update `broll/catalogue.md`. Deliver the final MP4 to the owner in chat; don't commit rendered videos.
 4. Medical accuracy matters: check facts (PubMed connector when available) and flag anything the owner should verify.
 
 ## Courses and sound
