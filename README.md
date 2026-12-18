@@ -15,8 +15,10 @@ Production pipeline for the health sciences YouTube channel.
 ## Folder layout
 
 ```
+courses/                Full course outlines: every course, sub-course and topic (video ideas + status)
 characters/theo/        Theo's poses (upload once, see the README inside)
 music/                  Music tracks you want to use (reusable)
+sfx/                    Sound effects library (body sounds + hand-drawn layer sounds), see sfx/README.md
 videos/
   _template/            Copied for every new video
   01-<topic>/

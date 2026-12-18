@@ -14,6 +14,10 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 3. Edit: cut voice pauses, time annotations to the words, composite with ffmpeg / headless Chromium (`tools/render.js`), add simple sound effects. Deliver the final MP4 to the owner in chat; don't commit rendered videos.
 4. Medical accuracy matters: check facts (PubMed connector when available) and flag anything the owner should verify.
 
+## Courses and sound
+- `courses/NN-course/NN-subcourse.md` hold the curriculum. Each topic row has a Status column: idea → scripted → recorded → published. Update it when a video moves forward.
+- `sfx/` holds the synthesized sound library; regenerate with `python3 tools/sfx/make_sfx.py` (needs numpy, scipy). Ambiences sit about 20–25 dB under the voice.
+
 ## Tools
 - `npm install` at the repo root (three.js + fonts). Chromium and Playwright are preinstalled in the cloud container; ffmpeg is at /usr/bin/ffmpeg.
 - `node tools/render.js <scene.html relative to repo root> <out_dir> [comma-separated times]` renders frames by calling `window.renderAt(t)`; env `DUR` sets seconds (default 25). Encode with `ffmpeg -framerate 30 -i out/%04d.jpg -c:v libx264 -crf 18 -pix_fmt yuv420p out.mp4`.
