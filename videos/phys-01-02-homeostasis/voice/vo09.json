@@ -1,0 +1,27 @@
+[
+ {
+  "text": "Recap. Homeostasis keeps the internal environment inside a range. Each system has a set point. A sensor detects the change, an integrator compares and decides, and an effector responds, usually pushing the opposite way. The regulated variable stays stable. The controlled variables change to make that happen.",
+  "start": 0.0,
+  "end": 17.067
+ },
+ {
+  "text": "Your turn. Pause the video and answer this.",
+  "start": 17.517,
+  "end": 20.439
+ },
+ {
+  "text": "In blood pressure regulation, which of these is a controlled variable, not the regulated one? A: mean arterial pressure. B: heart rate. C: the set point. D: the pressure sensor.",
+  "start": 20.889,
+  "end": 31.151
+ },
+ {
+  "pause": true,
+  "start": 31.601,
+  "end": 34.601
+ },
+ {
+  "text": "It's B, heart rate. Blood pressure is what's being regulated. Heart rate is one of the things your body changes to keep it there. The pressure sensor is, well, the sensor. And the set point is the target.",
+  "start": 34.601,
+  "end": 45.353
+ }
+]

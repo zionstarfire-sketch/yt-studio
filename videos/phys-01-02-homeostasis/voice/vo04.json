@@ -1,0 +1,32 @@
+[
+ {
+  "text": "To defend a set point, your body uses a loop with three main players. Let's watch it work.",
+  "start": 0.0,
+  "end": 5.077
+ },
+ {
+  "text": "You're standing in the afternoon sun, waiting for a bus that is clearly not coming. Your temperature starts creeping up. That rise is the stimulus.",
+  "start": 5.527,
+  "end": 13.591
+ },
+ {
+  "text": "Player one: the sensor, also called the receptor. It detects the change. Here, temperature sensors in your skin and in your brain notice you're heating up.",
+  "start": 14.041,
+  "end": 22.511
+ },
+ {
+  "text": "Player two: the integrator, or control centre. It compares the reading with the set point and decides what to do. For temperature, that's the hypothalamus, deep in your brain. It's the person holding the AC remote.",
+  "start": 22.961,
+  "end": 34.353
+ },
+ {
+  "text": "Player three: the effector, the part that does the actual work. Your sweat glands start pouring out sweat, and the blood vessels in your skin widen to dump heat. That's why you end up red and shiny at the bus stop.",
+  "start": 34.803,
+  "end": 45.64
+ },
+ {
+  "text": "And that leads to the response. Sweat evaporates, heat leaves, and your temperature drifts back toward thirty-seven. The sensors notice, and the loop calms down.",
+  "start": 46.09,
+  "end": 54.837
+ }
+]

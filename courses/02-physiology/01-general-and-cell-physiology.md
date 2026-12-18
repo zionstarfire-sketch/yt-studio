@@ -7,7 +7,7 @@ The foundation of physiology: how the body keeps its internal environment stable
 | # | Topic | Key points a video must cover | Status |
 |---|---|---|---|
 | 1 | What is physiology? Levels of organisation | Cell to tissue to organ to system; structure-function relationship; internal environment (milieu interieur); Claude Bernard and Walter Cannon | scripted |
-| 2 | Homeostasis explained | Set point, sensor, integrator, effector; regulated vs controlled variables; examples (blood glucose, body temperature, blood pressure) | idea |
+| 2 | Homeostasis explained | Set point, sensor, integrator, effector; regulated vs controlled variables; examples (blood glucose, body temperature, blood pressure) | scripted |
 | 3 | Negative and positive feedback | Negative feedback restores set point; gain of a control system; positive feedback amplifies (oxytocin in labour, LH surge, clotting); feedforward control | idea |
 | 4 | The cell and its organelles: a physiologist's tour | Nucleus, ER, Golgi, mitochondria, lysosomes, peroxisomes; cytoskeleton; functional role of each organelle | idea |
 | 5 | The cell membrane: structure and fluid mosaic model | Phospholipid bilayer; cholesterol; integral and peripheral proteins; glycocalyx; selective permeability | idea |

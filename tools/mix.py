@@ -67,6 +67,7 @@ def music(dur, seed=3):
 
 def main():
     video, tl_path, out = Path(sys.argv[1]), sys.argv[2], sys.argv[3]
+    clipdir = Path(sys.argv[4]) if len(sys.argv) > 4 else video / "clips"
     tl = json.loads(Path(tl_path).read_text())
     dur = tl["END"]
     N = int(dur * SR)
@@ -78,7 +79,7 @@ def main():
     for k in tl["clips"]:
         if not k["n"]: continue
         if k["n"] not in cache:
-            a = load(video / "clips" / f"shot{k['n']:02d}.mp4")
+            a = load(clipdir / f"shot{k['n']:02d}.mp4")
             rms = np.sqrt(np.mean(a ** 2)) + 1e-9
             cache[k["n"]] = a / rms * db(-38)
         a = cache[k["n"]]; L = int((k["t1"] - k["t0"]) * SR)
@@ -94,10 +95,11 @@ def main():
         if e["s"] not in sfx_cache: sfx_cache[e["s"]] = load(ROOT / "sfx" / f"{e['s']}.mp3")
         place(fx, sfx_cache[e["s"]], e["t"], e.get("v", 0.5) * db(-9))
     # heartbeat under the hook
-    hb = load(ROOT / "sfx/body/heartbeat-70bpm-loop.mp3")
-    hook_end = tl["clips"][1]["t0"] if len(tl["clips"]) > 1 else 10
-    L = int(hook_end * SR); seg = np.tile(hb, L // len(hb) + 1)[:L] * np.clip((hook_end - np.arange(L) / SR) / 1.5, 0, 1)
-    place(fx, seg, 0, db(-14))
+    if tl.get("heartbeat", True):
+        hb = load(ROOT / "sfx/body/heartbeat-70bpm-loop.mp3")
+        hook_end = tl["clips"][1]["t0"] if len(tl["clips"]) > 1 else 10
+        L = int(hook_end * SR); seg = np.tile(hb, L // len(hb) + 1)[:L] * np.clip((hook_end - np.arange(L) / SR) / 1.5, 0, 1)
+        place(fx, seg, 0, db(-14))
     # music, ducked under the voice
     mus = music(dur)
     env = movavg(np.abs(voice), int(0.3 * SR))

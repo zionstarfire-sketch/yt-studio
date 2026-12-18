@@ -24,7 +24,7 @@ const srv = http.createServer((q, r) => {
 }).listen(0, async () => {
   const port = srv.address().port;
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
-  const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+  const p = await b.newPage({ viewport: { width: +(process.env.W || 1920), height: +(process.env.H || 1080) } });
   p.on('pageerror', e => console.log('page error:', e.message));
   await p.goto(`http://localhost:${port}/${scene}`);
   await p.waitForFunction('window.ready === true', null, { timeout: 60000 });

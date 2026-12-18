@@ -1,0 +1,22 @@
+[
+ {
+  "text": "Here's a distinction lecturers love and most students skip.",
+  "start": 0.0,
+  "end": 3.691
+ },
+ {
+  "text": "The regulated variable is the thing being kept stable: the thing with a set point and a sensor watching it. Body temperature. Blood pressure. Blood glucose.",
+  "start": 4.141,
+  "end": 12.994
+ },
+ {
+  "text": "The controlled variables are the things your body changes to keep it stable. For blood pressure, that's your heart rate, how hard your heart squeezes, and how wide your blood vessels are. They can swing a lot, so the regulated variable doesn't have to.",
+  "start": 13.444,
+  "end": 26.116
+ },
+ {
+  "text": "Think of your monthly allowance. The regulated variable is your account balance: the goal is that it never hits zero before the month ends. The controlled variables are how often you buy food outside and how many times you take a ride instead of walking. You change those so the balance survives.",
+  "start": 26.566,
+  "end": 41.542
+ }
+]
