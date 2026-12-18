@@ -8,6 +8,10 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 - The owner rejected: dark navy multi-colour UI, crowded tile layouts, flat vector characters. Keep screens clean: one idea and one text block at a time.
 - Guide character "Theo": an original male medical student, hand-drawn ink + marker style, poses in `characters/theo/`. Appears only at the hook, exam tips and the end screen. Talking = swap closed/open mouth images.
 
+## Edit layout (from video 1)
+- Flow exports vertical 720x1280 clips. Long videos use an off-white paper page (#FAF6EE) with the clip as a rounded card on the left and dark-ink hand-drawn notes on the right (matches the thumbnails). Template: `videos/phys-01-01-what-is-physiology/edit/scene.html`; notes are cued to words via voice/voNN.json; Theo uses `characters/theo/poses/theo_*_cut.png`.
+- Build: extract clip frames to `renders/<id>/cNN/` (540x960), `FROM/TO` chunks of `tools/render.js` in parallel (4 cores ≈ 7 min for 6 min of video), `python3 tools/mix.py <video> <timeline.json> mix.wav`, then ffmpeg encode.
+
 ## Script voice (owner's request)
 - Funny, relatable, real-life examples, and it must NOT sound like AI. Follow `guides/script-style.md` (banned phrases, real-life analogy then exam wording, one light joke every 30–45 s, never joke about patients or groups).
 
