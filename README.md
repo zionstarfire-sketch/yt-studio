@@ -18,12 +18,14 @@ Production pipeline for the health sciences YouTube channel.
 courses/                Full course outlines: every course, sub-course and topic (video ideas + status)
 characters/theo/        Theo's poses (upload once, see the README inside)
 music/                  Music tracks you want to use (reusable)
-sfx/                    Sound effects library (body sounds + hand-drawn layer sounds), see sfx/README.md
+sfx/                    Sound effects: our own synthesized sounds + 2 free libraries (sfx/library), see sfx/README.md
 videos/
   _template/            Copied for every new video
   01-<topic>/
     script.md           Written by Claude
     shotlist.md         Written by Claude: one Google Flow prompt per shot
+    questions.md        Written by Claude: practice question, pinned comment, quiz Shorts, community post
+    shorts.md           Written by Claude: which moments get cut into Shorts / TikToks
     clips/              YOU upload: shot01.mp4, shot02.mp4, ...
     voice/              YOU upload: voiceover.mp3
 tools/                  Editing and render code (Claude's side)

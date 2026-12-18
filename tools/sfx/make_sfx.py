@@ -213,7 +213,8 @@ def main():
             print(f"{cat}/{name}.mp3  {len(x)/SR:.1f}s")
     # catalogue
     lines = ["# Sound effects", "", "All sounds are synthesized by `tools/sfx/make_sfx.py`, so they are original and safe to use on YouTube.",
-             "Re-run the script to regenerate them. Mix them quietly under the voiceover (about -20 to -25 dB for ambiences).", ""]
+             "Re-run the script to regenerate them. Mix them quietly under the voiceover (about -20 to -25 dB for ambiences).", "",
+             "**More sounds:** `library/` holds two downloaded free libraries (348 more sounds: real writing and paper recordings, water, bubbles, squishes, breathing, whooshes). See `library/README.md` for the go-to picks and the credit line the Oculus sounds need.", ""]
     for cat, title in (("body", "Inside the body"), ("ui", "Hand-drawn layer and on-screen moments")):
         lines += [f"## {title}", "", "| File | Use it for | Length |", "|---|---|---|"]
         for (c, name), (fn, desc) in SOUNDS.items():

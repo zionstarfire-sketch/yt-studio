@@ -3,6 +3,8 @@
 All sounds are synthesized by `tools/sfx/make_sfx.py`, so they are original and safe to use on YouTube.
 Re-run the script to regenerate them. Mix them quietly under the voiceover (about -20 to -25 dB for ambiences).
 
+**More sounds:** `library/` holds two downloaded free libraries (348 more sounds: real writing and paper recordings, water, bubbles, squishes, breathing, whooshes). See `library/README.md` for the go-to picks and the credit line the Oculus sounds need.
+
 ## Inside the body
 
 | File | Use it for | Length |
