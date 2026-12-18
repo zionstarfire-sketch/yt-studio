@@ -1,0 +1,12 @@
+{
+  "name": "yt-studio",
+  "private": true,
+  "description": "Render pipeline for the channel",
+  "scripts": { "setup": "bash tools/setup.sh" },
+  "dependencies": {
+    "three": "0.170.0",
+    "@fontsource/inter": "^5",
+    "@fontsource/kalam": "^5",
+    "@fontsource/caveat": "^5"
+  }
+}

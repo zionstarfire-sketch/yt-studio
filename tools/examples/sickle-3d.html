@@ -1,0 +1,148 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:400;src:url(/node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:500;src:url(/node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(/node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000;font-family:Inter,sans-serif}
+#c{position:absolute;inset:0}
+.ov{position:absolute;inset:0;pointer-events:none}
+#vig{background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)}
+#scrim{background:linear-gradient(to top,rgba(0,0,0,.55),rgba(0,0,0,0) 45%),linear-gradient(to right,rgba(0,0,0,.35),rgba(0,0,0,0) 50%)}
+#fade{background:#000;opacity:0}
+.kicker{position:absolute;left:140px;top:660px;color:#fff;font-size:26px;font-weight:600;letter-spacing:.22em}
+.title{position:absolute;left:140px;top:706px;color:#fff;font-size:76px;font-weight:700;line-height:1.08;width:1300px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.title span{display:inline-block;margin-right:.25em}
+.accent{color:#FFD45C}
+.card{position:absolute;background:#fff;color:#111;border-radius:18px;padding:22px 28px;box-shadow:0 12px 40px rgba(0,0,0,.35);width:480px}
+.card b{display:block;font-size:34px;font-weight:700;margin-bottom:6px}
+.card p{margin:0;font-size:25px;line-height:1.35;color:#333}
+.cap{position:absolute;left:140px;top:110px;color:#fff;font-size:40px;font-weight:600;width:1400px;text-shadow:0 2px 20px rgba(0,0,0,.4)}
+.steps{position:absolute;left:140px;top:560px;display:flex;flex-direction:column;gap:22px}
+.step{display:flex;align-items:center;gap:22px;color:#fff;font-size:48px;font-weight:600;text-shadow:0 2px 20px rgba(0,0,0,.45)}
+.num{width:64px;height:64px;border-radius:50%;background:#fff;color:#111;font-size:30px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.pill{position:absolute;left:140px;top:170px;background:#FFD45C;color:#111;font-weight:700;font-size:26px;letter-spacing:.14em;padding:10px 22px;border-radius:999px}
+.tip{position:absolute;left:140px;top:240px;color:#fff;font-size:58px;font-weight:700;width:1500px;line-height:1.15;text-shadow:0 2px 24px rgba(0,0,0,.45)}
+</style></head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<div class="ov" id="vig"></div>
+<div class="ov" id="scrim"></div>
+<svg class="ov" width="1920" height="1080" id="lines"><circle id="ring" r="0" fill="none" stroke="#fff" stroke-width="4"/><line id="lead" stroke="#fff" stroke-width="3"/></svg>
+<div class="ov" id="txt">
+  <div class="kicker" id="kick">SICKLE CELL ANEMIA</div>
+  <div class="title" id="title"></div>
+  <div class="card" id="card"><b id="cardT"></b><p id="cardP"></p></div>
+  <div class="cap" id="cap">One change in the β-globin gene: <span class="accent">Glu → Val</span> makes HbS</div>
+  <div class="steps" id="steps"></div>
+  <div class="pill" id="pill">EXAM TIP</div>
+  <div class="tip" id="tip">Sickle cell = <span class="accent">Glu → Val at position 6</span><br>of β-globin. Low O₂ triggers sickling.</div>
+</div>
+<div class="ov" id="fade"></div>
+<script type="module">
+import * as THREE from '/node_modules/three/build/three.module.min.js';
+const W=1920,H=1080;
+const renderer=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(W,H,false);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=0.9;
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+const scene=new THREE.Scene();
+const fogCol=new THREE.Color('#2a0405');scene.background=fogCol;scene.fog=new THREE.FogExp2(fogCol,0.06);
+const cam=new THREE.PerspectiveCamera(50,W/H,0.1,200);
+scene.add(new THREE.HemisphereLight('#ffb3a0','#3a0000',1.2));
+const key=new THREE.PointLight('#ffe2d0',220,40,1.6);scene.add(key);
+const rim=new THREE.DirectionalLight('#ff8a7a',1.6);rim.position.set(-4,6,-10);scene.add(rim);
+// seeded random
+let s=12345;const rnd=()=>{s=(s*16807)%2147483647;return (s-1)/2147483646};
+// wall texture
+const tc=document.createElement('canvas');tc.width=512;tc.height=512;const g=tc.getContext('2d');
+g.fillStyle='#7a1414';g.fillRect(0,0,512,512);
+for(let i=0;i<900;i++){g.fillStyle=`rgba(${150+rnd()*80|0},${20+rnd()*30|0},${25+rnd()*30|0},${0.08+rnd()*0.15})`;g.beginPath();g.ellipse(rnd()*512,rnd()*512,4+rnd()*30,2+rnd()*10,rnd()*3,0,7);g.fill();}
+const wtex=new THREE.CanvasTexture(tc);wtex.wrapS=wtex.wrapT=THREE.RepeatWrapping;wtex.repeat.set(3,12);wtex.colorSpace=THREE.SRGBColorSpace;
+const R=7;
+const vessel=new THREE.Mesh(new THREE.CylinderGeometry(R,R,260,64,1,true),new THREE.MeshStandardMaterial({map:wtex,side:THREE.BackSide,roughness:.55,color:'#d86a6a',emissive:'#300404'}));
+vessel.rotation.x=Math.PI/2;vessel.position.z=-100;scene.add(vessel);
+// RBC: Evans-Fung biconcave lathe
+const pts=[];const N=40;
+for(let i=0;i<=N;i++){const r=Math.sin(i/N*Math.PI/2);const t=0.5*Math.sqrt(Math.max(0,1-r*r))*(0.207+2.003*r*r-1.123*r**4);pts.push(new THREE.Vector2(r,t*1.25));}
+for(let i=N-1;i>=0;i--){pts.push(new THREE.Vector2(pts[i].x,-pts[i].y));}
+const rbcGeo=new THREE.LatheGeometry(pts,64);rbcGeo.computeVertexNormals();
+const rbcMat=new THREE.MeshPhysicalMaterial({color:'#9e0f16',roughness:.38,clearcoat:.35,clearcoatRoughness:.35,sheen:.5,sheenColor:new THREE.Color('#ff5a4a'),emissive:'#1e0202'});
+// sickle: bent, tapered ellipsoid
+const sg=new THREE.SphereGeometry(1,64,32);const p=sg.attributes.position;
+for(let i=0;i<p.count;i++){let x=p.getX(i),y=p.getY(i),z=p.getZ(i);
+ const taper=Math.pow(Math.max(0,1-x*x),0.35);
+ const L=2.1,ax=x*L, ty=y*0.32*taper, tz=z*0.62*taper;
+ const Rb=2.2,ang=ax/Rb; const rr=Rb+tz;
+ p.setXYZ(i,rr*Math.sin(ang),ty,rr*Math.cos(ang)-Rb);}
+sg.computeVertexNormals();
+const sickMat=new THREE.MeshPhysicalMaterial({color:'#8c0f14',roughness:.45,clearcoat:.25,sheen:.6,sheenColor:new THREE.Color('#ff6050'),emissive:'#2a0202'});
+// populations
+function makeCells(geo,mat,n,scale){const m=new THREE.InstancedMesh(geo,mat,n);const d=[];
+ for(let i=0;i<n;i++){const a=rnd()*Math.PI*2,rr=Math.sqrt(rnd())*(R-1.6);d.push({x:Math.cos(a)*rr,y:Math.sin(a)*rr,z0:-rnd()*110,sp:0.8+rnd()*0.5,rx:rnd()*6,ry:rnd()*6,wx:(rnd()-.5)*1.2,wy:(rnd()-.5)*1.2,sc:scale*(0.9+rnd()*0.2)});}
+ scene.add(m);return {m,d};}
+const normals=makeCells(rbcGeo,rbcMat,115,0.95);
+const sickles=makeCells(sg,sickMat,65,0.8);
+const hero=new THREE.Mesh(rbcGeo,rbcMat);hero.scale.setScalar(1.3);scene.add(hero);
+const heroS=new THREE.Mesh(sg,sickMat);heroS.scale.setScalar(1.15);scene.add(heroS);
+const M=new THREE.Matrix4(),Q=new THREE.Quaternion(),E=new THREE.Euler(),V=new THREE.Vector3(),S=new THREE.Vector3();
+function place(pop,t,flow,camZ,clump){pop.d.forEach((c,i)=>{
+ let z=c.z0+flow*c.sp; z=((z-camZ+110)%110+110)%110-110+camZ+4; // wrap window ahead of camera
+ let x=c.x,y=c.y;
+ if(clump){const k=Math.min(1,Math.max(0,clump));const cz=camZ-18;const dz=z-cz;const pull=k*Math.exp(-dz*dz/40);x*=1-0.55*pull;y*=1-0.55*pull;}
+ const d=z-camZ; if(d>-11&&d<1.5){const f=Math.min(1,Math.max(0,-d/7.3));const hx=2.2*f+cam.position.x*(1-f),hy=cam.position.y*(1-f);let dx=x-hx,dy=y-hy;const dd=Math.hypot(dx,dy)||1e-3;const need=1.3+1.4*f;if(dd<need){x=hx+dx/dd*need;y=hy+dy/dd*need;}}
+ E.set(c.rx+t*c.wx,c.ry+t*c.wy,0);Q.setFromEuler(E);S.setScalar(c.sc);V.set(x,y,z);M.compose(V,Q,S);pop.m.setMatrixAt(i,M);});
+ pop.m.instanceMatrix.needsUpdate=true;}
+// text helpers
+const $=id=>document.getElementById(id);
+const titleWords='Why do sickle cells block blood flow?'.split(' ');
+$('title').innerHTML=titleWords.map(w=>`<span>${w==='block'?'<span class=accent style=margin:0>block</span>':w}</span>`).join('');
+const stepsTxt=['Low oxygen','HbS polymerises','Red cells sickle','Vessels block → pain crisis'];
+$('steps').innerHTML=stepsTxt.map((s,i)=>`<div class=step><div class=num>${i+1}</div><div>${s}</div></div>`).join('');
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const ease=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const win=(t,a,b,fi=.5,fo=.5)=>cl((t-a)/fi)*cl((b-t)/fo); // fade in/out window
+function rise(el,t,a,dur=.6,dist=30){const k=ease((t-a)/dur);el.style.opacity=k;el.style.transform=`translateY(${(1-k)*dist}px)`;return k;}
+window.renderAt=function(t){
+ const sickPhase=t>=12.5;
+ const camZ=-t*(sickPhase?1.2:3.2)-(sickPhase?20:0);
+ cam.position.set(Math.sin(t*.35)*.6,Math.cos(t*.27)*.4,camZ);cam.lookAt(Math.sin(t*.2)*.8,0,camZ-20);
+ key.position.copy(cam.position).add(new THREE.Vector3(2,2,-2));
+ const flow=sickPhase?(t-12.5)*1.2:t*3.2; // cells drift toward camera relative
+ normals.m.visible=true;
+ place(normals,t,sickPhase?flow*0.4:-flow*0.6+flow,camZ,sickPhase?(t-12.5)/3:0);
+ sickles.m.visible=sickPhase;if(sickPhase)place(sickles,t,flow*0.2,camZ,(t-12.5)/2.5);
+ // hero cells
+ hero.visible=!sickPhase&&t>5.2; heroS.visible=sickPhase&&t>13;
+ let heroObj=null;
+ if(hero.visible){const k=t-5.2;hero.position.set(2.3-k*.05,-.3+Math.sin(k*.8)*.15,camZ-7.5);hero.rotation.set(1.1+k*.18,.4+k*.12,0);heroObj=hero;}
+ if(heroS.visible){const k=t-13;heroS.position.set(2.1,0.1+Math.sin(k*.7)*.12,camZ-7);heroS.rotation.set(.5+k*.1,-.6+k*.15,.3);heroObj=heroS;}
+ renderer.render(scene,cam);
+ // fade cut at 12.5
+ $('fade').style.opacity=Math.max(cl(1-t/0.6),cl(1-Math.abs(t-12.5)/0.45),cl((t-24.4)/0.6));
+ // scene 1 title
+ const s1=win(t,0.6,5.6,.6,.5);$('kick').style.opacity=s1*ease((t-.6)/.6);
+ const spans=$('title').children;for(let i=0;i<spans.length;i++){const k=ease((t-1.1-i*.13)/.55);spans[i].style.opacity=k*cl((5.6-t)/.5);spans[i].style.transform=`translateY(${(1-k)*40}px)`;}
+ // callouts
+ const cardOn=(t>6&&t<11.8)||(t>13.6&&t<18.2);
+ if(cardOn&&heroObj){
+  const a=t<12?6:13.6,b=t<12?11.8:18.2;const k=ease((t-a)/.5)*cl((b-t)/.4);
+  V.copy(heroObj.position).project(cam);const sx=(V.x+1)/2*W,sy=(1-V.y)/2*H;
+  const ring=$('ring'),lead=$('lead');ring.setAttribute('cx',sx);ring.setAttribute('cy',sy);ring.setAttribute('r',150*k);ring.style.opacity=k;
+  const cx=sx-760,cy=sy-60;const lk=ease((t-a-.3)/.5)*cl((b-t)/.4);
+  lead.setAttribute('x1',sx-150);lead.setAttribute('y1',sy);lead.setAttribute('x2',sx-150-(150*lk));lead.setAttribute('y2',sy);lead.style.opacity=lk;
+  const card=$('card');card.style.left=(sx-300-480)+'px';card.style.top=(sy-70)+'px';card.style.opacity=lk;card.style.transform=`translateX(${(1-lk)*-30}px)`;
+  $('cardT').textContent=t<12?'Normal red blood cell':'Sickle cell';
+  $('cardP').textContent=t<12?'Soft, flexible disc. Bends to squeeze through tiny capillaries.':'Stiff crescent. Cannot bend, so it sticks and blocks the vessel.';
+ }else{$('ring').style.opacity=0;$('lead').style.opacity=0;$('card').style.opacity=0;}
+ // caption scene 3
+ $('cap').style.opacity=win(t,13.2,18.2,.6,.4)*ease((t-13.2)/.6);
+ // steps scene 4
+ const st=$('steps').children;for(let i=0;i<st.length;i++){rise(st[i],t,18.6+i*.9,.6,30);st[i].style.opacity=parseFloat(st[i].style.opacity)*cl((22.4-t)/.4);}
+ // exam tip
+ const tk=ease((t-22.6)/.5)*cl((25-t)/.4);$('pill').style.opacity=tk;$('tip').style.opacity=tk;$('tip').style.transform=`translateY(${(1-tk)*30}px)`;
+ $('scrim').style.opacity=t>18.3?1:0.8;
+};
+await document.fonts.load('700 40px Inter');await document.fonts.load('600 40px Inter');await document.fonts.load('400 40px Inter');
+window.ready=true;
+</script></body></html>
