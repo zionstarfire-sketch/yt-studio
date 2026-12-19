@@ -78,11 +78,14 @@ def main():
     cache = {}
     for k in tl["clips"]:
         if not k["n"]: continue
-        if k["n"] not in cache:
-            a = load(clipdir / f"shot{k['n']:02d}.mp4")
+        # kit.js timelines name each clip's file (None = placeholder card, no audio yet)
+        f = (ROOT / k["file"] if k["file"] else None) if "file" in k else clipdir / f"shot{k['n']:02d}.mp4"
+        if f is None: continue
+        if f not in cache:
+            a = load(f)
             rms = np.sqrt(np.mean(a ** 2)) + 1e-9
-            cache[k["n"]] = a / rms * db(-38)
-        a = cache[k["n"]]; L = int((k["t1"] - k["t0"]) * SR)
+            cache[f] = a / rms * db(-38)
+        a = cache[f]; L = int((k["t1"] - k["t0"]) * SR)
         if L <= 0: continue
         seg = np.tile(a, L // len(a) + 1)[:L]
         r = int(0.4 * SR); env = np.ones(L); env[:min(r, L)] = np.linspace(0, 1, min(r, L)); env[-min(r, L):] = np.minimum(env[-min(r, L):], np.linspace(1, 0, min(r, L)))

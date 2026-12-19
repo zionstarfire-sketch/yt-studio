@@ -37,4 +37,5 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 
 ## Tools
 - `npm install` at the repo root (three.js + fonts). Chromium and Playwright are preinstalled in the cloud container; ffmpeg is at /usr/bin/ffmpeg.
+- Long videos from Foundations on: `tools/kit.js` (diagram kit: part titles, tables, loops, chains, compare columns, ladder, stickies, mnemonics, MCQ checkpoints, Theo tip pages, end screen, clip cards with placeholders). A video's `edit/scenes.js` is data only; `node tools/check.js <scene.html>` lists missed cues and text overlaps without rendering; `bash tools/clipframes.sh <clips dir> renders/<id>` extracts clip frames.
 - `node tools/render.js <scene.html relative to repo root> <out_dir> [comma-separated times]` renders frames by calling `window.renderAt(t)`; env `DUR` sets seconds (default 25). Encode with `ffmpeg -framerate 30 -i out/%04d.jpg -c:v libx264 -crf 18 -pix_fmt yuv420p out.mp4`.
