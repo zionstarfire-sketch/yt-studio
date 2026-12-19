@@ -20,7 +20,7 @@ One line: *watch the lesson, drill the questions, sit timed mocks, and know you'
 - Shop (what students see): a fast, reliable app that serves the checked content. AI appears only where it really helps: explain this answer, mark my essay, build my study plan.
 
 ## 2. Who it's for
-Medicine (MBBS/MD, USMLE), nursing (NCLEX, university exams), pharmacy, physiotherapy, medical lab science, and A-level/MCAT biology. Built mobile-first: most students will use a phone, often on mobile data.
+Medicine (MBBS/MD, USMLE), nursing (NCLEX, university exams), pharmacy, physiotherapy, medical lab science, and A-level/MCAT biology. Global audience: US, UK, Canada, Australia, Europe, Asia and Africa. Built mobile-first and light, so it works on any phone and on slow connections.
 
 ## 3. Features
 ### Learn
@@ -52,7 +52,7 @@ Medicine (MBBS/MD, USMLE), nursing (NCLEX, university exams), pharmacy, physioth
 ## 4. Business model
 - **Free:** all videos and notes, topic quizzes, 1 mock exam per course, flashcards.
 - **Pro (monthly/yearly):** all mocks, custom exams, full analytics, the planner, AI tutor and essay marking.
-- Local pricing: Paystack in naira for Nigeria/Africa, Stripe for everyone else.
+- **Global pricing:** Stripe as the main checkout in USD/GBP/EUR, with lower purchasing-power prices for lower-income countries (set by country). Regional gateways only where cards are hard to use (e.g. Paystack/Flutterwave in Africa, Razorpay in India), added when demand shows up.
 - Later: group/class licences for universities and tutorial centres; an exam-season bundle.
 - Growth loop: YouTube video → "take the timed mock on the app" in the description, pinned comment and end screen → the app links back to the videos. Mock-exam Shorts tease 1 question: "the other 39 are on the app".
 
@@ -63,7 +63,7 @@ Medicine (MBBS/MD, USMLE), nursing (NCLEX, university exams), pharmacy, physioth
 | Database, login, storage | **Supabase** (Postgres + auth + row-level security) | free tier, Google/email login, no server to manage |
 | Hosting | Vercel or Cloudflare Pages | free to start, fast worldwide |
 | Content | the `questions/*.json` bank + notes in this repo | one source of truth; publishing = a git push |
-| Payments | Paystack + Stripe | local and international |
+| Payments | Stripe first, regional gateways later | global by default, prices adjusted per country |
 | AI | Claude API: a small, cheap model for explanations, a stronger one for essay marking | pay per use, capped per user |
 | Analytics | PostHog (free tier) | see where students drop off |
 
@@ -77,7 +77,7 @@ Rough running cost at the start: a domain (~$12/year), with everything else on f
 |---|---|---|
 | **0 · Now** | Question bank in JSON for every video; mock-exam videos on YouTube | starts with Foundations |
 | **1 · MVP** | Static PWA: course map, lesson pages, quizzes and timed mocks from the JSON; progress saved on the device; email sign-up for launch news | ~3–4 weeks |
-| **2 · Accounts** | Supabase login, progress sync, results analytics by Bloom's level, Paystack/Stripe Pro | ~3–4 weeks |
+| **2 · Accounts** | Supabase login, progress sync, results analytics by Bloom's level, Stripe Pro (country-adjusted prices) | ~3–4 weeks |
 | **3 · Smart** | Flashcards with spaced repetition, the exam planner, AI tutor and essay marking | ~4 weeks |
 | **4 · Scale** | Play Store / App Store wrappers, class licences, more courses (anatomy, biochemistry, pharmacology) | later |
 
@@ -87,5 +87,5 @@ Launch MVP once Physiology sub-course 1 (7 videos + 7 mocks) exists, so there's 
 - Exam-*style* original questions only; never "real NCLEX/USMLE/past questions".
 - Every question is checked by you before going live (`reviewed: true`).
 - "Educational content, not medical advice" on every page.
-- Privacy: collect the minimum, follow Nigeria's data protection law (NDPA) and GDPR; no selling data.
+- Privacy: collect the minimum, follow GDPR (EU/UK) and US state privacy laws as the baseline, which covers most other countries' rules too; no selling data.
 - Accessible: large tap targets, readable fonts, works on cheap Android phones.

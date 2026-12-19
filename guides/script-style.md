@@ -25,7 +25,7 @@ The voice of the channel is **a friend in your class who actually understands it
 5. **Make the body a character.** Cells "complain", sodium is "desperate to get in", the kidney is "the strict accountant". It makes mechanisms memorable.
 6. **Accuracy is non-negotiable.** Analogies are labelled as analogies ("think of it like…"), and the correct term always follows. Numbers match standard textbooks (Guyton, Ganong, Sherwood).
 7. **Never joke about** patients, diseases people live with, death, bodies, appearance, tribes, religions or nationalities. Laugh with students, not at anyone.
-8. **Global audience.** Examples should make sense to a student in Lagos, London, Manila or Toronto. Prefer universal things (phones, Wi-Fi, traffic, cooking, sleep, exams) over local slang. Theo is Nigerian, so the occasional warm Nigerian touch (jollof, a power cut, "small chops") is welcome when it's clear to everyone.
+8. **Global audience.** Examples should make sense to a student in Lagos, London, Manila or Toronto. Prefer universal things (phones, Wi-Fi, traffic, cooking, sleep, exams) over local slang. The channel is global: no country-specific references, currencies, exams or slang unless the topic needs it (e.g. both mmol/L and mg/dL for glucose). Theo has his own look and personality, but the content isn't aimed at any one country.
 
 ## It must not sound like AI
 Viewers (and YouTube) can smell generic AI narration. Write like a real student talking to a classmate.

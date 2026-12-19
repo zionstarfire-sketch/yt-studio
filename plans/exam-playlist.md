@@ -2,7 +2,7 @@
 
 A second YouTube playlist next to each course: **timed mock exams that feel like the real thing.** One mock per long video (Foundations → "Foundations Mock Exam"), plus a big mixed mock at the end of each sub-course.
 
-Questions are **exam-style and original**, written from our own scripts. We never copy or claim "real past questions" from NCLEX, USMLE, WAEC or a university (copyright, and trust).
+Questions are **exam-style and original**, written from our own scripts. We never copy or claim "real past questions" from NCLEX, USMLE, any exam board or a university (copyright, and trust).
 
 ## One question bank for everything
 Every question lives once in `questions/<course>/<video>.json` (schema: `questions/schema.md`). The same file feeds:
