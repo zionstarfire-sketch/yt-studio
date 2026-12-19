@@ -1,0 +1,91 @@
+# Web app blueprint: exam prep for health-sciences students
+
+Working name: **[CHANNEL NAME] Study** (picked with the channel name).
+One line: *watch the lesson, drill the questions, sit timed mocks, and know you're ready before the exam.*
+
+## 1. The decision: web app or AI agent?
+**Build a normal web app with AI features inside it, not a pure AI agent.** Use an agent behind the scenes to make the content.
+
+| | Web app + AI features (recommended) | Pure AI agent / chatbot |
+|---|---|---|
+| Timed mocks, same exam for everyone, scores | ✅ built for it | ❌ weak: chat can't run a fair timed exam |
+| Accuracy | ✅ every question checked once by you | ⚠️ makes up questions each time; errors reach students |
+| Cost per student | ✅ almost zero (questions are stored) | ❌ you pay for AI on every message |
+| Works on slow data / offline | ✅ installable, works offline | ❌ needs a connection every time |
+| Found on Google, easy to advertise | ✅ every topic page can rank | ❌ nothing to index |
+| Personal help | ✅ an AI tutor *button* where it helps | ✅ its only strength |
+
+**The operating model: the agent is the factory, the app is the shop.**
+- Factory (behind the scenes): Claude turns each script into notes, flashcards and a question bank, and you check them.
+- Shop (what students see): a fast, reliable app that serves the checked content. AI appears only where it really helps: explain this answer, mark my essay, build my study plan.
+
+## 2. Who it's for
+Medicine (MBBS/MD, USMLE), nursing (NCLEX, university exams), pharmacy, physiotherapy, medical lab science, and A-level/MCAT biology. Built mobile-first: most students will use a phone, often on mobile data.
+
+## 3. Features
+### Learn
+- **Course map:** Physiology → sub-course → topic, in the same order as the YouTube course.
+- **Lesson page per video:** the embedded YouTube video (adds watch time to the channel), one-page notes, the mnemonics, key diagrams and the "exam facts" box.
+- **Flashcards** with spaced repetition (the FSRS algorithm), made from each lesson's mnemonics and numbers.
+
+### Practise
+- **Topic quizzes:** 10 questions, instant feedback and explanation.
+- **Question formats:** MCQ, multiple true/false (any number true), select all that apply, fill in the gap, true/false, essay. All are tagged with a Bloom's level.
+- **Filters:** by topic, Bloom's level, format, difficulty, exam (NCLEX/USMLE/MBBS/A-level).
+
+### Exam simulator (the main selling point)
+- Real exam screen: countdown timer, question navigator, flag for review, review page before submitting, auto-submit at zero.
+- Modes: **Exam** (answers at the end), **Practice** (answer after each), **Custom** (pick topics, number of questions, time).
+- Optional negative marking for MTF, like many medical schools.
+- Results: score, time per question, **breakdown by topic and by Bloom's level** (e.g. "strong at Remember, weak at Apply"), and every explanation.
+
+### Plan and track
+- **Exam countdown planner:** enter your exam date and courses, and the app schedules topics, quizzes and mocks backwards from that date.
+- **Readiness score** per course from mock results and flashcard memory.
+- Streaks and weekly goals (light gamification, no leaderboard pressure at first).
+
+### AI tutor (Pro)
+- "Explain this answer more simply", "give me another question like this".
+- **Essay marking:** the student types an answer; the AI marks it against our marking points and shows which points were hit or missed.
+- AI is grounded: it answers from our notes and explanations for that question and says when something is outside them. Daily limits keep costs fixed.
+
+## 4. Business model
+- **Free:** all videos and notes, topic quizzes, 1 mock exam per course, flashcards.
+- **Pro (monthly/yearly):** all mocks, custom exams, full analytics, the planner, AI tutor and essay marking.
+- Local pricing: Paystack in naira for Nigeria/Africa, Stripe for everyone else.
+- Later: group/class licences for universities and tutorial centres; an exam-season bundle.
+- Growth loop: YouTube video → "take the timed mock on the app" in the description, pinned comment and end screen → the app links back to the videos. Mock-exam Shorts tease 1 question: "the other 39 are on the app".
+
+## 5. How it's built (efficient for a small team)
+| Part | Choice | Why |
+|---|---|---|
+| Front end | **Next.js PWA** (installable, offline cache) | one codebase for phone and laptop; no app store needed at first |
+| Database, login, storage | **Supabase** (Postgres + auth + row-level security) | free tier, Google/email login, no server to manage |
+| Hosting | Vercel or Cloudflare Pages | free to start, fast worldwide |
+| Content | the `questions/*.json` bank + notes in this repo | one source of truth; publishing = a git push |
+| Payments | Paystack + Stripe | local and international |
+| AI | Claude API: a small, cheap model for explanations, a stronger one for essay marking | pay per use, capped per user |
+| Analytics | PostHog (free tier) | see where students drop off |
+
+Rough running cost at the start: a domain (~$12/year), with everything else on free tiers until there are thousands of users. AI is the only cost that grows with use, which is why it sits behind Pro and limits.
+
+### Data model (main tables)
+`users` · `courses` / `topics` / `lessons` · `questions` (the JSON schema) · `exams` (a set of question ids + time + rules) · `attempts` (user, exam, answers, score, time per question) · `flashcards` / `reviews` (FSRS state) · `plans` (exam date, schedule) · `subscriptions`.
+
+## 6. Build phases
+| Phase | What | Time (Claude builds, you test) |
+|---|---|---|
+| **0 · Now** | Question bank in JSON for every video; mock-exam videos on YouTube | starts with Foundations |
+| **1 · MVP** | Static PWA: course map, lesson pages, quizzes and timed mocks from the JSON; progress saved on the device; email sign-up for launch news | ~3–4 weeks |
+| **2 · Accounts** | Supabase login, progress sync, results analytics by Bloom's level, Paystack/Stripe Pro | ~3–4 weeks |
+| **3 · Smart** | Flashcards with spaced repetition, the exam planner, AI tutor and essay marking | ~4 weeks |
+| **4 · Scale** | Play Store / App Store wrappers, class licences, more courses (anatomy, biochemistry, pharmacology) | later |
+
+Launch MVP once Physiology sub-course 1 (7 videos + 7 mocks) exists, so there's enough to practise on.
+
+## 7. Rules we follow
+- Exam-*style* original questions only; never "real NCLEX/USMLE/past questions".
+- Every question is checked by you before going live (`reviewed: true`).
+- "Educational content, not medical advice" on every page.
+- Privacy: collect the minimum, follow Nigeria's data protection law (NDPA) and GDPR; no selling data.
+- Accessible: large tap targets, readable fonts, works on cheap Android phones.

@@ -1,0 +1,63 @@
+{
+  "meta": {"course": "physiology", "subcourse": "01-general-and-cell", "video": "phys-01-01-03-foundations", "title": "Physiology Foundations", "status": "sample: one or more of each type; full 40-question mock to follow"},
+  "questions": [
+    {"id": "phys-0101-001", "type": "mcq", "bloom": 1, "topic": [1], "difficulty": 1, "marks": 1, "time_s": 60, "tags": ["A-level","NCLEX","MBBS"],
+     "stem": "Which of the following is a connective tissue?",
+     "options": ["Epidermis of the skin", "Blood", "Cardiac muscle", "Lining of the stomach"], "answer": 1,
+     "explanation": "Blood cells sit in a liquid extracellular matrix (plasma), so blood is a connective tissue.", "source_vo": "VO04", "reviewed": false},
+    {"id": "phys-0101-002", "type": "mcq", "bloom": 3, "topic": [2], "difficulty": 2, "marks": 1, "time_s": 60, "tags": ["USMLE","MBBS"],
+     "stem": "A healthy 60 kg woman is assumed to have total body water of 60% of body weight. Using the 60-40-20 rule, what is her approximate extracellular fluid volume?",
+     "options": ["6 L", "12 L", "24 L", "36 L"], "answer": 1,
+     "explanation": "ECF ≈ 20% of body weight: 0.2 × 60 = 12 L. (Real women usually have a little less water because of more body fat.)", "source_vo": "VO08", "reviewed": false},
+    {"id": "phys-0101-003", "type": "mtf", "bloom": 2, "topic": [2,3], "difficulty": 2, "marks": 5, "time_s": 90, "tags": ["MBBS","USMLE"],
+     "stem": "Concerning negative feedback:",
+     "statements": [
+       {"text": "It is the most common control mechanism in the body.", "answer": true, "why": "Most homeostatic loops are negative feedback."},
+       {"text": "The response amplifies the original change.", "answer": false, "why": "That is positive feedback; negative feedback opposes the change."},
+       {"text": "Release of oxytocin during labour is an example.", "answer": false, "why": "Oxytocin in labour is positive feedback."},
+       {"text": "Thyroid hormones inhibit TSH release from the anterior pituitary.", "answer": true, "why": "T3/T4 feed back on the hypothalamus and pituitary."},
+       {"text": "A gain of −2 means the system corrects completely, leaving no error.", "answer": false, "why": "Gain = correction ÷ remaining error; some error always remains."}
+     ],
+     "explanation": "True: a, d. False: b, c, e.", "source_vo": "VO16-VO17", "reviewed": false},
+    {"id": "phys-0101-004", "type": "mtf", "bloom": 4, "topic": [3], "difficulty": 3, "marks": 5, "time_s": 90, "tags": ["MBBS","USMLE"],
+     "stem": "A patient with a bacterial infection is shivering and says they feel cold. Their core temperature is 38.6 °C and rising. In this patient:",
+     "statements": [
+       {"text": "The hypothalamic set point is higher than the current core temperature.", "answer": true, "why": "Pyrogens raised the set point, so 38.6 °C still feels too cold."},
+       {"text": "Prostaglandin E2 is involved in raising the set point.", "answer": true, "why": "Pyrogens → PGE2 in the hypothalamus."},
+       {"text": "Skin blood vessels are dilated.", "answer": false, "why": "They constrict to conserve heat during the chill phase."},
+       {"text": "Paracetamol would be expected to lower the set point.", "answer": true, "why": "It reduces prostaglandin production."},
+       {"text": "This is the same mechanism as heat stroke.", "answer": false, "why": "In heat stroke the set point is normal; heat gain beats heat loss."}
+     ],
+     "explanation": "True: a, b, d. False: c, e.", "source_vo": "VO20", "reviewed": false},
+    {"id": "phys-0101-005", "type": "sata", "bloom": 2, "topic": [3], "difficulty": 2, "marks": 2, "time_s": 75, "tags": ["NCLEX","MBBS"],
+     "stem": "Which of the following are examples of positive feedback? Select all that apply.",
+     "options": ["Blood clotting", "Sweating when hot", "The LH surge before ovulation", "Insulin release after a meal", "The upstroke of the nerve action potential"], "answers": [0, 2, 4],
+     "explanation": "COLA: clotting, oxytocin, LH surge, action potential. Sweating and insulin release oppose the change (negative feedback).", "source_vo": "VO18", "reviewed": false},
+    {"id": "phys-0101-006", "type": "gap", "bloom": 1, "topic": [2], "difficulty": 1, "marks": 2, "time_s": 30, "tags": ["NCLEX","A-level"],
+     "stem": "The normal arterial blood pH is ___ to ___.",
+     "answers": [["7.35"], ["7.45"]],
+     "explanation": "Normal arterial pH is 7.35–7.45.", "source_vo": "VO12", "reviewed": false},
+    {"id": "phys-0101-007", "type": "gap", "bloom": 3, "topic": [3], "difficulty": 3, "marks": 1, "time_s": 45, "tags": ["USMLE","MBBS"],
+     "stem": "Without feedback, mean arterial pressure rises from 100 to 175 mmHg. With baroreceptors working, it rises only to 125 mmHg. The gain of the system is ___.",
+     "answers": [["-2", "−2"]],
+     "explanation": "Correction = −50, remaining error = +25, gain = −50 / 25 = −2.", "source_vo": "VO17", "reviewed": false},
+    {"id": "phys-0101-008", "type": "tf", "bloom": 1, "topic": [1], "difficulty": 1, "marks": 1, "time_s": 15, "tags": ["A-level"],
+     "stem": "The cell is the smallest unit of life.", "answer": true,
+     "explanation": "Cells are the smallest units that are alive.", "source_vo": "VO03", "reviewed": false},
+    {"id": "phys-0101-009", "type": "tf", "bloom": 1, "topic": [2], "difficulty": 1, "marks": 1, "time_s": 15, "tags": ["MBBS"],
+     "stem": "Claude Bernard coined the word 'homeostasis'.", "answer": false,
+     "explanation": "Walter Cannon named it (1926); Bernard described the milieu intérieur earlier. B before C.", "source_vo": "VO10", "reviewed": false},
+    {"id": "phys-0101-010", "type": "essay", "bloom": 5, "topic": [2,3], "difficulty": 3, "marks": 10, "time_s": 900, "tags": ["MBBS"],
+     "stem": "Using body temperature as an example, describe the components of a homeostatic control system. Explain why fever and heat stroke differ in mechanism and treatment.",
+     "model_answer": "A homeostatic loop has a stimulus, sensor, integrator, effector and response. For temperature, a rise in core temperature is detected by peripheral and central thermoreceptors, integrated by the hypothalamus against a set point of about 37 °C, and corrected by sweat glands and cutaneous vasodilation (or, in the cold, vasoconstriction and shivering). This is negative feedback. In fever, pyrogens raise the set point via PGE2, so the body actively heats itself; antipyretics lower the set point. In heat stroke the set point is normal but heat gain exceeds heat loss, so antipyretics do not work and physical cooling is required.",
+     "marking_points": [
+       {"point": "Names the five components (stimulus, sensor, integrator, effector, response)", "marks": 2},
+       {"point": "Thermoreceptors as sensors; hypothalamus as integrator; set point ~37 °C", "marks": 2},
+       {"point": "Effectors in heat (sweating, vasodilation) and cold (vasoconstriction, shivering)", "marks": 2},
+       {"point": "Identifies the loop as negative feedback", "marks": 1},
+       {"point": "Fever = raised set point via pyrogens/PGE2; antipyretics lower it", "marks": 2},
+       {"point": "Heat stroke = normal set point overwhelmed; needs physical cooling", "marks": 1}
+     ],
+     "explanation": "See the marking points.", "source_vo": "VO13-VO14, VO20", "reviewed": false}
+  ]
+}
