@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 15.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.728
+ },
+ {
+  "text": "a: true. Most homeostatic loops are negative feedback.",
+  "who": null,
+  "start": 2.178,
+  "end": 6.039
+ },
+ {
+  "text": "b: false. That is positive feedback; negative feedback opposes the change.",
+  "who": null,
+  "start": 6.489,
+  "end": 11.524
+ },
+ {
+  "text": "c: false. Oxytocin in labour is positive feedback.",
+  "who": null,
+  "start": 11.974,
+  "end": 15.899
+ },
+ {
+  "text": "d: true. T3 and T4 feed back on the hypothalamus and pituitary.",
+  "who": null,
+  "start": 16.349,
+  "end": 21.277
+ },
+ {
+  "text": "e: false. Gain equals correction divided by remaining error; some error always remains.",
+  "who": null,
+  "start": 21.727,
+  "end": 27.53
+ }
+]

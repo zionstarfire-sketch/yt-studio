@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 11.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.515
+ },
+ {
+  "text": "A patient's plasma potassium is 6.5 millimoles per litre. This value is:",
+  "who": null,
+  "start": 1.965,
+  "end": 7.383
+ },
+ {
+  "text": "A: Within the normal range.",
+  "who": null,
+  "start": 7.833,
+  "end": 10.052
+ },
+ {
+  "text": "B: Above the normal range.",
+  "who": null,
+  "start": 10.502,
+  "end": 12.806
+ },
+ {
+  "text": "C: Below the normal range.",
+  "who": null,
+  "start": 13.256,
+  "end": 15.496
+ },
+ {
+  "text": "D: The normal intracellular value.",
+  "who": null,
+  "start": 15.946,
+  "end": 18.719
+ }
+]

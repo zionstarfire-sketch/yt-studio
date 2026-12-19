@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 12.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.387
+ },
+ {
+  "text": "What is the main problem in type 2 diabetes mellitus?",
+  "who": null,
+  "start": 1.837,
+  "end": 5.634
+ },
+ {
+  "text": "A: The pancreas makes almost no insulin.",
+  "who": null,
+  "start": 6.084,
+  "end": 9.177
+ },
+ {
+  "text": "B: Body cells respond poorly to insulin.",
+  "who": null,
+  "start": 9.627,
+  "end": 12.955
+ },
+ {
+  "text": "C: Too much ADH is released.",
+  "who": null,
+  "start": 13.405,
+  "end": 16.072
+ },
+ {
+  "text": "D: Osmoreceptors stop working.",
+  "who": null,
+  "start": 16.522,
+  "end": 19.167
+ }
+]
