@@ -47,5 +47,24 @@ Your reply: **Up.** Pyrogens → PGE₂ raise the hypothalamic set point, so the
 | 4 | "Which of these is a connective tissue? Most people get this wrong." | 3-SECOND QUIZ | Blood is a… what?! 🩸 | #physiology #quiz #anatomy #medstudent |
 | 5 | "Afferent or efferent? Never mix them up again." | AFFERENT vs EFFERENT | Afferent arrives, efferent exits ➡️ | #physiology #neuro #medstudent #nursingstudent |
 | 6 | "Your temperature control is sixteen times better than your blood pressure control. Here's the maths." | THE GAIN QUESTION | The Guyton question nobody teaches 📐 | #physiology #guyton #USMLE #medstudent |
+| 7 | "Exam question. A patient with an infection is shivering and says they feel cold…" | EXAM QUESTION: FEVER CHILLS | Hot but shivering? Explain it in one line 🥶 | #physiology #NCLEX #nursingstudent #examprep |
+| 8 | "Which one is positive feedback?" | WHICH IS POSITIVE FEEDBACK? | 3 options, 3 seconds. Go ⏱️ | #physiology #quiz #USMLE #medstudent |
 
-**Posting order:** long video first, then 2, 3, 1, 4, 5, 6, one a day. The 4 Shorts from video 1 still work as standalone posts; slot them in after these.
+**Posting order:** long video first, then 2, 3, 1, 4, 5, 6, 7, 8, one a day (7 and 8 point to the mock exam). The 4 Shorts from video 1 still work as standalone posts; slot them in after these.
+
+## Mock exam videos (exam mode = main upload, practice mode = part 2)
+**Titles**
+- Physiology Foundations Mock Exam | 40 Timed Questions (MCQ, True/False, SATA, Essay) | Homeostasis & Feedback
+- Physiology Foundations Practice Exam | 40 Questions With Answers After Each | Homeostasis & Feedback
+
+**Description (first 2 lines searchable)**
+> Timed physiology mock exam: 40 original exam-style questions on levels of organisation, body fluids, homeostasis, negative and positive feedback, fever and gain. NCLEX, USMLE Step 1, MBBS and A-level Biology practice, each question tagged with its Bloom's level.
+> Get a pen and paper, answer before the timer runs out, then mark yourself (exam mode: answers at the end; practice mode: answer after each question).
+>
+> Full lecture: [link to the Foundations video]
+> Chapters: paste from renders/<id>/exam-chapters.txt and practice-chapters.txt (written by tools/exam/build.py).
+> Questions are original and written from our own lecture; they are not past papers from any exam board.
+
+**Hashtags:** #physiology #mockexam #NCLEX #USMLE #medstudent #nursingstudent
+
+**Pinned comment:** Drop your score out of 78 below 👇 70%+ means you're ready. Which question got you?
