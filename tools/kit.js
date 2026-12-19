@@ -76,7 +76,7 @@ function Kit(cfg) {
     if (o.align === 'center') d.style.transform = 'translateX(-50%)'; if (o.align === 'right') d.style.transform = 'translateX(-100%)';
     host().appendChild(d); const dur = o.dur ?? Math.min(1.6, 0.25 + s.length * 0.035);
     const it = own({ el: d, tin: o.t, dur, kind: o.pop ? 'pop' : 'write', tout: o.out, text: s });
-    if (!o.silent) K.sfx.push({ t: o.t, s: o.pop ? 'ui/pop-in' : (s.length > 14 ? 'ui/pen-write-long' : 'ui/pen-write-short'), v: o.pop ? 0.5 : 0.55 }); return it; };
+    if (!o.silent && o.pop) K.sfx.push({ t: o.t, s: 'ui/pop-in', v: 0.5 }); return it; };   // no pen-writing sounds (owner: annoying)
   K.svg = () => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('class', 'layer'); host().appendChild(s); return s; };
   K.path = (d, o = {}) => { const s = K.svg(); const p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); p.setAttribute('d', d);
     p.setAttribute('fill', 'none'); p.setAttribute('stroke', o.color || INK); p.setAttribute('stroke-width', o.width || 5);
@@ -84,7 +84,8 @@ function Kit(cfg) {
     if (o.hl) { s.classList.add('hl'); p.setAttribute('stroke-opacity', '.9'); }
     if (o.dash) p.setAttribute('stroke-dasharray', o.dash);
     s.appendChild(p); const it = own({ el: p, svg: s, tin: o.t, dur: o.dur || 0.6, kind: o.dash ? 'fadein' : 'draw', tout: o.out, fillAfter: o.fill, instantFill: o.instantFill });
-    if (o.sfx !== false) K.sfx.push({ t: o.t, s: o.sfx || (o.hl ? 'ui/marker-underline' : 'ui/pen-write-short'), v: 0.45 }); return it; };
+    const sf = o.sfx === false ? null : (o.sfx || (o.hl ? 'ui/marker-underline' : null));
+    if (sf && !/pen-write/.test(sf)) K.sfx.push({ t: o.t, s: sf, v: /marker/.test(sf) ? 0.3 : 0.45 }); return it; };
   K.underline = (x, y, len, t, o = {}) => K.path(`M${x} ${y} C ${x + len * .3} ${y + 4}, ${x + len * .7} ${y - 5}, ${x + len} ${y + 2}`, { t, dur: 0.45, hl: true, color: YEL, width: 16, ...o });
   K.highlight = (x, y, len, t, h = 46, o = {}) => K.path(`M${x} ${y} L ${x + len} ${y - 3}`, { t, dur: 0.5, hl: true, color: YEL, width: h, sfx: 'ui/marker-underline', ...o });
   K.circle = (cx, cy, rx, ry, t, o = {}) => { const d = `M${cx + rx} ${cy} C ${cx + rx} ${cy - ry * 1.1}, ${cx - rx * 1.05} ${cy - ry * 1.05}, ${cx - rx} ${cy} C ${cx - rx} ${cy + ry * 1.1}, ${cx + rx * 0.9} ${cy + ry * 1.15}, ${cx + rx * 1.08} ${cy - ry * 0.25}`;
@@ -101,8 +102,9 @@ function Kit(cfg) {
 
   // ---------- clips on the card ----------
   // ref 'v1:06' = shot06 of set v1. If that set has no frames yet the card shows a placeholder with o.label.
-  K.clip = (t0, t1, ref, o = {}) => { const [set, n] = ref.split(':'); const cs = cfg.sets[set];
-    const have = counts[set] && counts[set][n];
+  // o.fallback ('v1:17') stands in until the set's frames exist; with no fallback the card shows a placeholder.
+  K.clip = (t0, t1, ref, o = {}) => { let [set, n] = ref.split(':'); if (!(counts[set] && counts[set][n]) && o.fallback) { [set, n] = o.fallback.split(':'); o = { ...o, off: o.fbOff ?? o.off }; }
+    const cs = cfg.sets[set], have = counts[set] && counts[set][n];
     K.clips.push({ t0, t1, n: +n, set, speed: o.speed ?? 0.5, off: o.off || 0, frames: have || 96, ph: have ? null : (o.label || `shot ${n}`),
       file: `${cs.clips}/shot${n}.mp4`, base: cs.frames }); };
   // cuts([[t, ref, opts], ...], tEnd): each clip runs until the next one starts

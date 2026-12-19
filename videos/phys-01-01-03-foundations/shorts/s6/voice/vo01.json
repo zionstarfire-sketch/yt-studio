@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Your temperature control is sixteen times better than your blood pressure control. Here's the maths.",
+  "who": null,
+  "start": 0.0,
+  "end": 5.525
+ },
+ {
+  "text": "Gain equals the correction divided by the error that's left.",
+  "who": null,
+  "start": 5.975,
+  "end": 9.943
+ },
+ {
+  "text": "Give someone a big blood transfusion. Without feedback, pressure goes from one hundred to one hundred and seventy-five. With the baroreceptors working, it only reaches one hundred and twenty-five.",
+  "who": null,
+  "start": 10.393,
+  "end": 20.761
+ },
+ {
+  "text": "Correction: minus fifty. Error left: twenty-five. Gain: minus two.",
+  "who": null,
+  "start": 21.211,
+  "end": 25.926
+ },
+ {
+  "text": "Temperature control has a gain of about minus thirty-three.",
+  "who": null,
+  "start": 26.376,
+  "end": 30.173
+ },
+ {
+  "text": "And the minus sign? That just means negative feedback. Full lecture on the channel.",
+  "who": null,
+  "start": 30.623,
+  "end": 35.637
+ }
+]

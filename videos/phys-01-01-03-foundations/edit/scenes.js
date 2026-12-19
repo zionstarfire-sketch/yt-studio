@@ -11,7 +11,9 @@ Kit({
   const E = v => v < 24 ? K.S[v + 1] : K.END;        // clips run until the next section starts
   const next = v => K.next(v);                        // pages fade just before the next section
   const LAB = { 1: 'hot sun, sweating', 2: 'cold morning,\ngoosebumps', 3: 'hypothalamus', 4: 'blood clot forming', 5: 'fever chill', 6: 'insulin release' };
-  const F = n => ['new:0' + n, { label: 'shot 0' + n + '\n' + LAB[n] }];
+  // stand-ins from video 1 until the Flow clips arrive (they drop in by themselves once renders/p010103 exists)
+  const FB = { 1: ['v1:18', 0], 2: ['v1:17', 0], 3: ['v1:11', 100], 4: ['v1:13', 60], 5: ['v1:17', 40], 6: ['v1:16', 50] };
+  const F = n => ['new:0' + n, { label: 'shot 0' + n + '\n' + LAB[n], fallback: FB[n][0], fbOff: FB[n][1] }];
   const V1 = (n, o = {}) => ['v1:' + String(n).padStart(2, '0'), o];
   const cut = (v, list) => K.cuts(list.map(([t, r]) => [t, r[0], r[1]]), E(v));
 
@@ -296,6 +298,7 @@ Kit({
       { cells: ['plasma Na+', '135 - 145 mmol/L'], t: c(12, 5) },
       { cells: ['plasma K+', '3.5 - 5.0 mmol/L'], t: w(12, 5, 'Plasma potassium') },
     ], { cols: [400, 620], rowH: 92, size: 52 });
+    K.txt(X, 885, 'fasting = no food for 8+ hours (morning test)', { t: w(12, 3, 'eight hours'), size: 52, color: RED, out: c(12, 6) - 0.2 });
     K.txt(X, 880, 'learn these now', { t: c(12, 6), size: 70, font: 'k' });
     K.highlight(X, 970, 440, w(12, 6, 'learn them'), 16);
   });

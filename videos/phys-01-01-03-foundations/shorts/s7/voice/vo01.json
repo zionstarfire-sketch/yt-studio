@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Exam question. A patient with an infection is shivering and says they feel cold, but their temperature is thirty-eight point five and rising. Why? A: the set point fell. B: the set point rose above their temperature. C: their thermoreceptors failed.",
+  "who": null,
+  "start": 0.0,
+  "end": 13.44
+ },
+ {
+  "pause": true,
+  "start": 13.89,
+  "end": 16.89
+ },
+ {
+  "text": "It's B. Pyrogens raised the hypothalamic set point, so thirty-eight point five now feels cold. That's the chill phase of a fever.",
+  "who": null,
+  "start": 16.89,
+  "end": 24.655
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 25.105,
+  "end": 27.601
+ }
+]

@@ -108,12 +108,12 @@
 > Part three. Homeostasis and feedback.
 > Every controlled value has a set point, a target, and a normal range around it.
 > Core body temperature: about thirty-seven degrees Celsius, normally between thirty-six point five and thirty-seven point five.
-> Fasting blood glucose: about four to five and a half millimoles per litre, or seventy to a hundred milligrams per decilitre.
+> Fasting blood glucose means your blood sugar after at least eight hours with no food, so it's usually checked first thing in the morning. Normal is about four to five and a half millimoles per litre, or seventy to a hundred milligrams per decilitre.
 > Arterial blood pH: seven point three five to seven point four five.
 > Plasma sodium: one thirty-five to one forty-five. Plasma potassium: three point five to five.
 > You will see these numbers in every chapter and on every exam, so learn them now.
 
-**On screen:** a table of normal values in the hand-drawn style · "learn these now" highlighted.
+**On screen:** a table of normal values in the hand-drawn style · "fasting = no food for 8+ hours" note · "learn these now" highlighted.
 
 ## VO13 · The control loop
 > Your body defends each set point with a control loop. It has five parts, in this order.
