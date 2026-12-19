@@ -1,0 +1,50 @@
+[
+ {
+  "text": "Question 40. Here are the marking points.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.136
+ },
+ {
+  "text": "Stimulus: water loss raises ECF osmolality: one mark.",
+  "who": null,
+  "start": 3.586,
+  "end": 8.194
+ },
+ {
+  "text": "Sensor: hypothalamic osmoreceptors: one mark.",
+  "who": null,
+  "start": 8.644,
+  "end": 12.335
+ },
+ {
+  "text": "Integrator: hypothalamus: one mark.",
+  "who": null,
+  "start": 12.785,
+  "end": 15.963
+ },
+ {
+  "text": "Effector 1: ADH from the posterior pituitary, kidneys retain water: two marks.",
+  "who": null,
+  "start": 16.413,
+  "end": 22.131
+ },
+ {
+  "text": "Effector 2: thirst, drinking: one mark.",
+  "who": null,
+  "start": 22.581,
+  "end": 25.759
+ },
+ {
+  "text": "Response returns osmolality toward normal: negative feedback: one mark.",
+  "who": null,
+  "start": 26.209,
+  "end": 31.329
+ },
+ {
+  "text": "Too large or fast: BP falls, vicious cycle, positive feedback: one mark.",
+  "who": null,
+  "start": 31.779,
+  "end": 37.07
+ }
+]

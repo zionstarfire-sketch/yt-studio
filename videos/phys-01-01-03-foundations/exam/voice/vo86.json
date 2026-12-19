@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Question 39. Here are the marking points.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.435
+ },
+ {
+  "text": "Names the five components, stimulus, sensor, integrator, effector, response: two marks.",
+  "who": null,
+  "start": 3.885,
+  "end": 9.687
+ },
+ {
+  "text": "Thermoreceptors as sensors; hypothalamus as integrator; set point about 37 degrees Celsius: two marks.",
+  "who": null,
+  "start": 10.137,
+  "end": 17.455
+ },
+ {
+  "text": "Effectors in heat, sweating, vasodilation and cold, vasoconstriction, shivering: two marks.",
+  "who": null,
+  "start": 17.905,
+  "end": 23.857
+ },
+ {
+  "text": "Identifies the loop as negative feedback: one mark.",
+  "who": null,
+  "start": 24.307,
+  "end": 28.147
+ },
+ {
+  "text": "Fever equals raised set point via pyrogens or PGE2; antipyretics lower it: two marks.",
+  "who": null,
+  "start": 28.597,
+  "end": 34.933
+ },
+ {
+  "text": "Heat stroke equals normal set point overwhelmed; needs physical cooling: one mark.",
+  "who": null,
+  "start": 35.383,
+  "end": 40.695
+ }
+]

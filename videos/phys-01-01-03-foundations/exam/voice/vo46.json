@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Question 21.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.048
+ },
+ {
+  "text": "Which of the following help to raise body temperature on a cold morning? Select all that apply.",
+  "who": null,
+  "start": 2.498,
+  "end": 7.874
+ },
+ {
+  "text": "A: Shivering of skeletal muscle.",
+  "who": null,
+  "start": 8.324,
+  "end": 10.777
+ },
+ {
+  "text": "B: Constriction of skin blood vessels.",
+  "who": null,
+  "start": 11.227,
+  "end": 14.022
+ },
+ {
+  "text": "C: Sweating.",
+  "who": null,
+  "start": 14.472,
+  "end": 15.944
+ },
+ {
+  "text": "D: Dilation of skin blood vessels.",
+  "who": null,
+  "start": 16.394,
+  "end": 19.295
+ },
+ {
+  "text": "E: Hair standing up, goosebumps.",
+  "who": null,
+  "start": 19.745,
+  "end": 22.263
+ }
+]

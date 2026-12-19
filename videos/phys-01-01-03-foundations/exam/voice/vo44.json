@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Question 20.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.557
+ },
+ {
+  "text": "Which of the following are components of a homeostatic control loop? Select all that apply.",
+  "who": null,
+  "start": 2.007,
+  "end": 7.319
+ },
+ {
+  "text": "A: Sensor.",
+  "who": null,
+  "start": 7.769,
+  "end": 9.113
+ },
+ {
+  "text": "B: Integrator.",
+  "who": null,
+  "start": 9.563,
+  "end": 11.185
+ },
+ {
+  "text": "C: Effector.",
+  "who": null,
+  "start": 11.635,
+  "end": 13.064
+ },
+ {
+  "text": "D: Antipyretic.",
+  "who": null,
+  "start": 13.514,
+  "end": 15.391
+ },
+ {
+  "text": "E: Thrombin.",
+  "who": null,
+  "start": 15.841,
+  "end": 17.463
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 17.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.112
+ },
+ {
+  "text": "a: true. 60 percent of 70 kilogram.",
+  "who": null,
+  "start": 2.562,
+  "end": 5.911
+ },
+ {
+  "text": "b: false. ICF is about two-thirds; ECF is one-third.",
+  "who": null,
+  "start": 6.361,
+  "end": 10.777
+ },
+ {
+  "text": "c: true. Interstitial three-quarters, plasma one-quarter.",
+  "who": null,
+  "start": 11.227,
+  "end": 15.153
+ },
+ {
+  "text": "d: false. Interstitial fluid is outside cells: part of the ECF.",
+  "who": null,
+  "start": 15.603,
+  "end": 20.424
+ },
+ {
+  "text": "e: true. More body fat, and fat holds little water.",
+  "who": null,
+  "start": 20.874,
+  "end": 24.522
+ }
+]
