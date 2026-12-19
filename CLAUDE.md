@@ -13,7 +13,7 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 - Build: extract clip frames to `renders/<id>/cNN/` (540x960), `FROM/TO` chunks of `tools/render.js` in parallel (4 cores ≈ 7 min for 6 min of video), `python3 tools/mix.py <video> <timeline.json> mix.wav`, then ffmpeg encode.
 
 ## Script voice (owner's request)
-- Funny, relatable, real-life examples, and it must NOT sound like AI. Follow `guides/script-style.md` (banned phrases, real-life analogy then exam wording, one light joke every 30–45 s, never joke about patients or groups).
+- House style is **Test A, clear lecture** (user's pick): fast, one idea per sentence, a mnemonic for every list, real exam facts and numbers, a checkpoint quiz after each part. It must NOT sound like AI. Follow `guides/script-style.md`. Reference script: `videos/phys-01-01-03-foundations/script.md`.
 
 ## Hooks and captions (owner's request, 19 Dec 2026)
 - Claude writes them for every video: 3 opening-hook options (first 10 s), 3 title options, thumbnail text, the description (first 2 lines searchable, with NCLEX/USMLE/A-level terms for high-paying audiences), hashtags, pinned comment, and a hook + caption + hashtags for every Short. File: `hooks-and-captions.md` in the video folder.

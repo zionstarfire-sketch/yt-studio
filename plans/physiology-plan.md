@@ -50,6 +50,18 @@ Work in weekly batches instead of one video at a time:
 4. You schedule them on YouTube for the week.
 
 ## Release order: the course, from the beginning
+
+**Update (Dec 2026): ~20-minute videos, 2–4 topics each.** General & Cell Physiology becomes 7 videos:
+1. Foundations (topics 1–3) · `videos/phys-01-01-03-foundations/`
+2. Cell and membrane (4–5)
+3. Transport I (6–7)
+4. Transport II (8, 9, 11)
+5. Water (10, 18)
+6. Junctions and signalling (12–14)
+7. Membrane potentials (15–17)
+
+The 6-min `phys-01-01-what-is-physiology` is replaced by Foundations (its clips are reused); `phys-01-02-homeostasis` is folded into it.
+
 We follow the course exactly in the learning order (`courses/02-physiology/README.md`), topic 1 first, so the channel doubles as a complete physiology course and each video builds on the last. Every sub-course becomes a YouTube playlist.
 
 Video folders are named `videos/phys-<sub-course>-<topic>-<slug>/`, for example `phys-01-01-what-is-physiology`.

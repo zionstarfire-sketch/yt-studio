@@ -1,4 +1,19 @@
-# Script style: funny, relatable, real life
+# Script style: clear lecture (house style)
+
+**The user chose Test A (Dec 2026): "it teaches fast without wasting time and it gives idea on mnemonics and real exam facts".** This overrides the older "funny" rules below where they conflict. Reference: `videos/phys-01-01-03-foundations/script.md`.
+
+## House rules (Test A)
+1. **Fast and clear.** One idea per sentence. No warm-up, no filler. A 2-year-old should be able to follow the logic.
+2. **Simple picture, then exam wording.** One short everyday comparison (map/traffic/accident), then *"In your exam, write: …"*.
+3. **A mnemonic for every list** (Cool Cats Take Over Our Office, Every Cell Makes Noise, Silly Students Insist on Eating Rice, COLA). Invent memorable, clean ones.
+4. **Real numbers and exam facts:** normal ranges, classic examples, named textbook examples (Guyton), common trick questions ("blood is connective tissue").
+5. **Structure:** hook + roadmap → parts with a checkpoint MCQ after each (3-second pause) → recap with all mnemonics → final question → next video.
+6. **Humour is optional and dry**; never at the expense of clarity.
+7. ~20 min per video ≈ 2,700–3,000 spoken words.
+
+---
+
+## Older guidance (still applies for accuracy, global audience, banned AI phrases)
 
 The voice of the channel is **a friend in your class who actually understands it and makes you laugh while explaining it**. Not a lecturer, not a textbook.
 

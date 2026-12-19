@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.56
+ },
+ {
+  "text": "Which of these is a connective tissue? A: skin epidermis. B: blood. C: cardiac muscle. D: the gut lining.",
+  "who": null,
+  "start": 3.01,
+  "end": 9.794
+ },
+ {
+  "pause": true,
+  "start": 10.244,
+  "end": 13.244
+ },
+ {
+  "text": "It's B, blood. Its cells sit in a liquid matrix called plasma, which makes it a connective tissue. Skin epidermis and gut lining are epithelium, and cardiac muscle is muscle tissue.",
+  "who": null,
+  "start": 13.244,
+  "end": 23.527
+ }
+]
