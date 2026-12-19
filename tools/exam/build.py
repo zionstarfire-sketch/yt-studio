@@ -33,8 +33,8 @@ def render(i, video, out, fps, dur):
     env = {"FPS": str(fps), "DUR": str(dur), "TIMELINE": str(d / "tl.json")}
     import os; env = {**os.environ, **env}
     subprocess.run(["node", "tools/render.js", f"{video}/edit/exam.html?seg={i}", str(d / "f")], cwd=ROOT, env=env, check=True, capture_output=True)
-    subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-framerate", str(fps), "-i", str(d / "f" / "%05d.jpg"), "-r", "30",
-                    "-c:v", "libx264", "-crf", "22", "-preset", "medium", "-pix_fmt", "yuv420p", "-an", str(mp4.with_suffix(".tmp.mp4"))], check=True)
+    subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-framerate", str(fps), "-i", str(d / "f" / "%05d.jpg"), "-r", str(fps),
+                    "-c:v", "libx264", "-crf", "24", "-preset", "medium", "-tune", "stillimage", "-pix_fmt", "yuv420p", "-an", str(mp4.with_suffix(".tmp.mp4"))], check=True)
     mp4.with_suffix(".tmp.mp4").rename(mp4)
     subprocess.run(["rm", "-rf", str(d / "f")])
     print("segment", i, "done", flush=True)
