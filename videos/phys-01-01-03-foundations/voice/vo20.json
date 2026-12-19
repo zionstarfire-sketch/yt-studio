@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Here's a classic exam question that tests whether you really understand set points. What's the difference between fever and hyperthermia?",
+  "who": null,
+  "start": 0.0,
+  "end": 7.808
+ },
+ {
+  "text": "In fever, the set point itself goes up. An infection releases chemicals called pyrogens. These make the hypothalamus produce prostaglandin E two, and that raises the thermostat, say to thirty-nine degrees.",
+  "who": null,
+  "start": 8.258,
+  "end": 19.97
+ },
+ {
+  "text": "Now your real temperature of thirty-seven is below the new set point. So your body thinks it's cold. You shiver, your skin blood vessels constrict, and you feel cold and grab a blanket, even though your temperature is rising. That's the chill at the start of a fever.",
+  "who": null,
+  "start": 20.42,
+  "end": 33.903
+ },
+ {
+  "text": "When the infection settles, or you take paracetamol or ibuprofen, which block prostaglandin production, the set point drops back to thirty-seven. Now your body is too hot for the set point, so you sweat and flush. Doctors call that the crisis, or the fever breaking.",
+  "who": null,
+  "start": 34.353,
+  "end": 48.561
+ },
+ {
+  "text": "In hyperthermia, like heat stroke, the set point is still thirty-seven. The body is trying hard to cool down, but heat gain beats heat loss. That's why paracetamol doesn't help heat stroke. You have to cool the person physically.",
+  "who": null,
+  "start": 49.011,
+  "end": 61.235
+ },
+ {
+  "text": "Exam line: fever is a raised set point. Hyperthermia is a normal set point that the body can't defend.",
+  "who": null,
+  "start": 61.685,
+  "end": 68.234
+ }
+]

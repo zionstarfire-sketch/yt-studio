@@ -1,0 +1,26 @@
+[
+ {
+  "text": "A distinction that separates good answers from average ones.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.861
+ },
+ {
+  "text": "The regulated variable is the one kept near a set point, with sensors watching it. Blood pressure, body temperature, blood glucose.",
+  "who": null,
+  "start": 4.311,
+  "end": 12.055
+ },
+ {
+  "text": "Controlled variables are the ones the body changes to keep the regulated variable stable. For blood pressure, those are heart rate, the strength of each heartbeat, and the diameter of blood vessels.",
+  "who": null,
+  "start": 12.505,
+  "end": 23.215
+ },
+ {
+  "text": "So heart rate can swing a lot during exercise, precisely so that blood pressure doesn't have to.",
+  "who": null,
+  "start": 23.665,
+  "end": 29.446
+ }
+]

@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Quick recap.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.195
+ },
+ {
+  "text": "Physiology is how the normal body works. Levels go chemical, cell, tissue, organ, organ system, organism: Cool Cats Take Over Our Office. Four tissues: Every Cell Makes Noise. Structure fits function.",
+  "who": null,
+  "start": 1.645,
+  "end": 13.57
+ },
+ {
+  "text": "Body water follows the sixty, forty, twenty rule. Sodium rules outside the cell, potassium inside. Cells live in the extracellular fluid, the internal environment, and Bernard came before Cannon.",
+  "who": null,
+  "start": 14.02,
+  "end": 25.305
+ },
+ {
+  "text": "Homeostasis uses a loop: Silly Students Insist on Eating Rice. Negative feedback opposes change and is the most common. Positive feedback amplifies change: COLA. Feedforward acts in advance. And fever is a raised set point, not a broken thermostat.",
+  "who": null,
+  "start": 25.755,
+  "end": 40.646
+ },
+ {
+  "text": "Final question. Pause and answer. Which of these is an example of positive feedback? A: sweating when you're hot. B: insulin release after a meal. C: oxytocin release during labour. D: shivering in the cold.",
+  "who": null,
+  "start": 41.096,
+  "end": 52.872
+ },
+ {
+  "pause": true,
+  "start": 53.322,
+  "end": 56.322
+ },
+ {
+  "text": "It's C, oxytocin in labour. The others all oppose the change, so they're negative feedback.",
+  "who": null,
+  "start": 56.322,
+  "end": 61.805
+ }
+]

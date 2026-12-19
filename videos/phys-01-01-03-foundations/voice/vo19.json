@@ -1,0 +1,20 @@
+[
+ {
+  "text": "One more control type to know: feedforward. The body responds before the change happens, in anticipation.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.443
+ },
+ {
+  "text": "When you smell food or start eating, insulin starts to rise before your blood glucose does. That's called the cephalic phase. And your heart rate and breathing rise just before a race starts, before your muscles even need more oxygen.",
+  "who": null,
+  "start": 6.893,
+  "end": 19.053
+ },
+ {
+  "text": "Feedforward reduces how big the change gets. Negative feedback then cleans up whatever's left.",
+  "who": null,
+  "start": 19.503,
+  "end": 25.327
+ }
+]

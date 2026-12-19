@@ -1,0 +1,19 @@
+[
+ {
+  "text": "Checkpoint three. A patient with an infection is shivering and says they feel cold, but their temperature is thirty-eight point five and rising. What's happening? A: the set point has fallen. B: the set point has risen above their current temperature. C: their thermoreceptors have failed. D: this is heat stroke.",
+  "who": null,
+  "start": 0.0,
+  "end": 15.808
+ },
+ {
+  "pause": true,
+  "start": 16.258,
+  "end": 19.258
+ },
+ {
+  "text": "It's B. Pyrogens have raised the set point, so the body is heating itself up to reach it. That's the chill phase of a fever.",
+  "who": null,
+  "start": 19.258,
+  "end": 26.255
+ }
+]

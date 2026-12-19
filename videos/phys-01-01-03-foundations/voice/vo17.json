@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Here's an exam favourite that a lot of students have never heard of: the gain of a control system. It tells you how well a feedback system works.",
+  "who": null,
+  "start": 0.0,
+  "end": 8.064
+ },
+ {
+  "text": "Gain equals the correction divided by the error that remains.",
+  "who": null,
+  "start": 8.514,
+  "end": 12.546
+ },
+ {
+  "text": "Example from Guyton. Inject a large volume of blood into someone with no working baroreceptors, and mean blood pressure rises from one hundred to one hundred and seventy-five. With working baroreceptors, it only rises to one hundred and twenty-five. The correction is minus fifty. The remaining error is plus twenty-five. So the gain is minus fifty over twenty-five: minus two.",
+  "who": null,
+  "start": 12.996,
+  "end": 32.217
+ },
+ {
+  "text": "The temperature control system is much stronger, with a gain of about minus thirty-three.",
+  "who": null,
+  "start": 32.667,
+  "end": 37.851
+ },
+ {
+  "text": "Two things to remember. The minus sign means negative feedback. And no feedback system is perfect: there's always some error left, because the error is what drives the correction.",
+  "who": null,
+  "start": 38.301,
+  "end": 47.965
+ }
+]

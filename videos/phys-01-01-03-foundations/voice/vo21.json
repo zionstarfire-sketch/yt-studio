@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Disease is basically homeostasis that failed. Two examples you'll meet again and again.",
+  "who": null,
+  "start": 0.0,
+  "end": 5.504
+ },
+ {
+  "text": "Diabetes mellitus. In type one, the pancreas makes almost no insulin. In type two, the body's cells don't respond to insulin well. Either way, the negative feedback loop for glucose is broken, so glucose stays high. A fasting glucose of seven millimoles per litre or more, or one hundred and twenty-six milligrams per decilitre, on two occasions, is diagnostic.",
+  "who": null,
+  "start": 5.954,
+  "end": 25.175
+ },
+ {
+  "text": "Dehydration. You lose water from sweating, vomiting or diarrhoea, and the extracellular fluid becomes more concentrated. Osmoreceptors in the hypothalamus detect it. The posterior pituitary releases antidiuretic hormone, ADH, so the kidneys keep water, and you feel thirsty, so you drink. That's negative feedback using two effectors at once.",
+  "who": null,
+  "start": 25.625,
+  "end": 44.847
+ },
+ {
+  "text": "If the loss is too big or too fast, the system can't keep up. Blood pressure falls, and that's when the dangerous positive feedback cycle from earlier can start.",
+  "who": null,
+  "start": 45.297,
+  "end": 54.086
+ },
+ {
+  "text": "So when you study any disease, ask: which variable is out of range, and which part of the loop broke? Sensor, integrator or effector?",
+  "who": null,
+  "start": 54.536,
+  "end": 62.109
+ }
+]

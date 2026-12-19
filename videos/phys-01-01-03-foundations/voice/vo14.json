@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Let's run the loop with temperature.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.517
+ },
+ {
+  "text": "You're standing in hot afternoon sun. Your core temperature rises: that's the stimulus. Thermoreceptors in the skin and in the hypothalamus detect it: the sensors. The hypothalamus compares it with thirty-seven degrees: the integrator. Sweat glands secrete sweat, and blood vessels in the skin dilate to release heat: the effectors. Sweat evaporates, heat is lost, and temperature falls back toward thirty-seven: the response.",
+  "who": null,
+  "start": 2.967,
+  "end": 24.493
+ },
+ {
+  "text": "Now a cold morning. Temperature falls. Same sensors, same integrator, opposite effectors. Skin blood vessels constrict to keep heat in. Skeletal muscles shiver to make heat. Hair stands up, which gives you goosebumps.",
+  "who": null,
+  "start": 24.943,
+  "end": 37.273
+ },
+ {
+  "text": "Exam tip: name every part. \"The body cools down\" gets almost no marks. \"Thermoreceptors detect the rise, the hypothalamus integrates, and sweat glands and skin blood vessels respond\" gets full marks.",
+  "who": null,
+  "start": 37.723,
+  "end": 49.457
+ }
+]

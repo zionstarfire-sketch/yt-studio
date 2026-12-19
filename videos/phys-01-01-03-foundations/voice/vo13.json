@@ -1,0 +1,50 @@
+[
+ {
+  "text": "Your body defends each set point with a control loop. It has five parts, in this order.",
+  "who": null,
+  "start": 0.0,
+  "end": 5.12
+ },
+ {
+  "text": "The stimulus: a change in the variable, like body temperature rising.",
+  "who": null,
+  "start": 5.57,
+  "end": 10.093
+ },
+ {
+  "text": "The sensor, or receptor: detects the change.",
+  "who": null,
+  "start": 10.543,
+  "end": 13.764
+ },
+ {
+  "text": "The integrator, or control centre: compares the value with the set point and decides what to do. Often this is in the brain.",
+  "who": null,
+  "start": 14.214,
+  "end": 21.339
+ },
+ {
+  "text": "The effector: the muscle or gland that carries out the response.",
+  "who": null,
+  "start": 21.789,
+  "end": 25.565
+ },
+ {
+  "text": "And the response: the change that brings the value back.",
+  "who": null,
+  "start": 26.015,
+  "end": 29.493
+ },
+ {
+  "text": "Mnemonic: Silly Students Insist on Eating Rice. Stimulus, sensor, integrator, effector, response.",
+  "who": null,
+  "start": 29.943,
+  "end": 36.748
+ },
+ {
+  "text": "Two more exam words. The afferent pathway carries the signal from the sensor to the integrator. The efferent pathway carries the command from the integrator to the effector. Afferent arrives, efferent exits.",
+  "who": null,
+  "start": 37.198,
+  "end": 48.27
+ }
+]
