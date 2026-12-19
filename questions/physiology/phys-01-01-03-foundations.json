@@ -1,63 +1,1192 @@
 {
-  "meta": {"course": "physiology", "subcourse": "01-general-and-cell", "video": "phys-01-01-03-foundations", "title": "Physiology Foundations", "status": "sample: one or more of each type; full 40-question mock to follow"},
-  "questions": [
-    {"id": "phys-0101-001", "type": "mcq", "bloom": 1, "topic": [1], "difficulty": 1, "marks": 1, "time_s": 60, "tags": ["A-level","NCLEX","MBBS"],
-     "stem": "Which of the following is a connective tissue?",
-     "options": ["Epidermis of the skin", "Blood", "Cardiac muscle", "Lining of the stomach"], "answer": 1,
-     "explanation": "Blood cells sit in a liquid extracellular matrix (plasma), so blood is a connective tissue.", "source_vo": "VO04", "reviewed": false},
-    {"id": "phys-0101-002", "type": "mcq", "bloom": 3, "topic": [2], "difficulty": 2, "marks": 1, "time_s": 60, "tags": ["USMLE","MBBS"],
-     "stem": "A healthy 60 kg woman is assumed to have total body water of 60% of body weight. Using the 60-40-20 rule, what is her approximate extracellular fluid volume?",
-     "options": ["6 L", "12 L", "24 L", "36 L"], "answer": 1,
-     "explanation": "ECF ≈ 20% of body weight: 0.2 × 60 = 12 L. (Real women usually have a little less water because of more body fat.)", "source_vo": "VO08", "reviewed": false},
-    {"id": "phys-0101-003", "type": "mtf", "bloom": 2, "topic": [2,3], "difficulty": 2, "marks": 5, "time_s": 90, "tags": ["MBBS","USMLE"],
-     "stem": "Concerning negative feedback:",
-     "statements": [
-       {"text": "It is the most common control mechanism in the body.", "answer": true, "why": "Most homeostatic loops are negative feedback."},
-       {"text": "The response amplifies the original change.", "answer": false, "why": "That is positive feedback; negative feedback opposes the change."},
-       {"text": "Release of oxytocin during labour is an example.", "answer": false, "why": "Oxytocin in labour is positive feedback."},
-       {"text": "Thyroid hormones inhibit TSH release from the anterior pituitary.", "answer": true, "why": "T3/T4 feed back on the hypothalamus and pituitary."},
-       {"text": "A gain of −2 means the system corrects completely, leaving no error.", "answer": false, "why": "Gain = correction ÷ remaining error; some error always remains."}
-     ],
-     "explanation": "True: a, d. False: b, c, e.", "source_vo": "VO16-VO17", "reviewed": false},
-    {"id": "phys-0101-004", "type": "mtf", "bloom": 4, "topic": [3], "difficulty": 3, "marks": 5, "time_s": 90, "tags": ["MBBS","USMLE"],
-     "stem": "A patient with a bacterial infection is shivering and says they feel cold. Their core temperature is 38.6 °C and rising. In this patient:",
-     "statements": [
-       {"text": "The hypothalamic set point is higher than the current core temperature.", "answer": true, "why": "Pyrogens raised the set point, so 38.6 °C still feels too cold."},
-       {"text": "Prostaglandin E2 is involved in raising the set point.", "answer": true, "why": "Pyrogens → PGE2 in the hypothalamus."},
-       {"text": "Skin blood vessels are dilated.", "answer": false, "why": "They constrict to conserve heat during the chill phase."},
-       {"text": "Paracetamol would be expected to lower the set point.", "answer": true, "why": "It reduces prostaglandin production."},
-       {"text": "This is the same mechanism as heat stroke.", "answer": false, "why": "In heat stroke the set point is normal; heat gain beats heat loss."}
-     ],
-     "explanation": "True: a, b, d. False: c, e.", "source_vo": "VO20", "reviewed": false},
-    {"id": "phys-0101-005", "type": "sata", "bloom": 2, "topic": [3], "difficulty": 2, "marks": 2, "time_s": 75, "tags": ["NCLEX","MBBS"],
-     "stem": "Which of the following are examples of positive feedback? Select all that apply.",
-     "options": ["Blood clotting", "Sweating when hot", "The LH surge before ovulation", "Insulin release after a meal", "The upstroke of the nerve action potential"], "answers": [0, 2, 4],
-     "explanation": "COLA: clotting, oxytocin, LH surge, action potential. Sweating and insulin release oppose the change (negative feedback).", "source_vo": "VO18", "reviewed": false},
-    {"id": "phys-0101-006", "type": "gap", "bloom": 1, "topic": [2], "difficulty": 1, "marks": 2, "time_s": 30, "tags": ["NCLEX","A-level"],
-     "stem": "The normal arterial blood pH is ___ to ___.",
-     "answers": [["7.35"], ["7.45"]],
-     "explanation": "Normal arterial pH is 7.35–7.45.", "source_vo": "VO12", "reviewed": false},
-    {"id": "phys-0101-007", "type": "gap", "bloom": 3, "topic": [3], "difficulty": 3, "marks": 1, "time_s": 45, "tags": ["USMLE","MBBS"],
-     "stem": "Without feedback, mean arterial pressure rises from 100 to 175 mmHg. With baroreceptors working, it rises only to 125 mmHg. The gain of the system is ___.",
-     "answers": [["-2", "−2"]],
-     "explanation": "Correction = −50, remaining error = +25, gain = −50 / 25 = −2.", "source_vo": "VO17", "reviewed": false},
-    {"id": "phys-0101-008", "type": "tf", "bloom": 1, "topic": [1], "difficulty": 1, "marks": 1, "time_s": 15, "tags": ["A-level"],
-     "stem": "The cell is the smallest unit of life.", "answer": true,
-     "explanation": "Cells are the smallest units that are alive.", "source_vo": "VO03", "reviewed": false},
-    {"id": "phys-0101-009", "type": "tf", "bloom": 1, "topic": [2], "difficulty": 1, "marks": 1, "time_s": 15, "tags": ["MBBS"],
-     "stem": "Claude Bernard coined the word 'homeostasis'.", "answer": false,
-     "explanation": "Walter Cannon named it (1926); Bernard described the milieu intérieur earlier. B before C.", "source_vo": "VO10", "reviewed": false},
-    {"id": "phys-0101-010", "type": "essay", "bloom": 5, "topic": [2,3], "difficulty": 3, "marks": 10, "time_s": 900, "tags": ["MBBS"],
-     "stem": "Using body temperature as an example, describe the components of a homeostatic control system. Explain why fever and heat stroke differ in mechanism and treatment.",
-     "model_answer": "A homeostatic loop has a stimulus, sensor, integrator, effector and response. For temperature, a rise in core temperature is detected by peripheral and central thermoreceptors, integrated by the hypothalamus against a set point of about 37 °C, and corrected by sweat glands and cutaneous vasodilation (or, in the cold, vasoconstriction and shivering). This is negative feedback. In fever, pyrogens raise the set point via PGE2, so the body actively heats itself; antipyretics lower the set point. In heat stroke the set point is normal but heat gain exceeds heat loss, so antipyretics do not work and physical cooling is required.",
-     "marking_points": [
-       {"point": "Names the five components (stimulus, sensor, integrator, effector, response)", "marks": 2},
-       {"point": "Thermoreceptors as sensors; hypothalamus as integrator; set point ~37 °C", "marks": 2},
-       {"point": "Effectors in heat (sweating, vasodilation) and cold (vasoconstriction, shivering)", "marks": 2},
-       {"point": "Identifies the loop as negative feedback", "marks": 1},
-       {"point": "Fever = raised set point via pyrogens/PGE2; antipyretics lower it", "marks": 2},
-       {"point": "Heat stroke = normal set point overwhelmed; needs physical cooling", "marks": 1}
-     ],
-     "explanation": "See the marking points.", "source_vo": "VO13-VO14, VO20", "reviewed": false}
-  ]
+ "meta": {
+  "course": "physiology",
+  "subcourse": "01-general-and-cell",
+  "video": "phys-01-01-03-foundations",
+  "title": "Physiology Foundations",
+  "status": "full 40-question mock: 14 MCQ, 4 MTF, 4 SATA, 6 gap, 10 TF, 2 essays; answers need the owner's review"
+ },
+ "questions": [
+  {
+   "id": "phys-0101-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "Which of the following is a connective tissue?",
+   "options": [
+    "Epidermis of the skin",
+    "Blood",
+    "Cardiac muscle",
+    "Lining of the stomach"
+   ],
+   "answer": 1,
+   "explanation": "Blood cells sit in a liquid extracellular matrix (plasma), so blood is a connective tissue.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-002",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "A healthy 60 kg woman is assumed to have total body water of 60% of body weight. Using the 60-40-20 rule, what is her approximate extracellular fluid volume?",
+   "options": [
+    "6 L",
+    "12 L",
+    "24 L",
+    "36 L"
+   ],
+   "answer": 1,
+   "explanation": "ECF ≈ 20% of body weight: 0.2 × 60 = 12 L. (Real women usually have a little less water because of more body fat.)",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-003",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning negative feedback:",
+   "statements": [
+    {
+     "text": "It is the most common control mechanism in the body.",
+     "answer": true,
+     "why": "Most homeostatic loops are negative feedback."
+    },
+    {
+     "text": "The response amplifies the original change.",
+     "answer": false,
+     "why": "That is positive feedback; negative feedback opposes the change."
+    },
+    {
+     "text": "Release of oxytocin during labour is an example.",
+     "answer": false,
+     "why": "Oxytocin in labour is positive feedback."
+    },
+    {
+     "text": "Thyroid hormones inhibit TSH release from the anterior pituitary.",
+     "answer": true,
+     "why": "T3/T4 feed back on the hypothalamus and pituitary."
+    },
+    {
+     "text": "A gain of −2 means the system corrects completely, leaving no error.",
+     "answer": false,
+     "why": "Gain = correction ÷ remaining error; some error always remains."
+    }
+   ],
+   "explanation": "True: a, d. False: b, c, e.",
+   "source_vo": "VO16-VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-004",
+   "type": "mtf",
+   "bloom": 4,
+   "topic": [
+    3
+   ],
+   "difficulty": 3,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "A patient with a bacterial infection is shivering and says they feel cold. Their core temperature is 38.6 °C and rising. In this patient:",
+   "statements": [
+    {
+     "text": "The hypothalamic set point is higher than the current core temperature.",
+     "answer": true,
+     "why": "Pyrogens raised the set point, so 38.6 °C still feels too cold."
+    },
+    {
+     "text": "Prostaglandin E2 is involved in raising the set point.",
+     "answer": true,
+     "why": "Pyrogens → PGE2 in the hypothalamus."
+    },
+    {
+     "text": "Skin blood vessels are dilated.",
+     "answer": false,
+     "why": "They constrict to conserve heat during the chill phase."
+    },
+    {
+     "text": "Paracetamol would be expected to lower the set point.",
+     "answer": true,
+     "why": "It reduces prostaglandin production."
+    },
+    {
+     "text": "This is the same mechanism as heat stroke.",
+     "answer": false,
+     "why": "In heat stroke the set point is normal; heat gain beats heat loss."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-005",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "Which of the following are examples of positive feedback? Select all that apply.",
+   "options": [
+    "Blood clotting",
+    "Sweating when hot",
+    "The LH surge before ovulation",
+    "Insulin release after a meal",
+    "The upstroke of the nerve action potential"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "COLA: clotting, oxytocin, LH surge, action potential. Sweating and insulin release oppose the change (negative feedback).",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-006",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 30,
+   "tags": [
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "The normal arterial blood pH is ___ to ___.",
+   "answers": [
+    [
+     "7.35"
+    ],
+    [
+     "7.45"
+    ]
+   ],
+   "explanation": "Normal arterial pH is 7.35–7.45.",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-007",
+   "type": "gap",
+   "bloom": 3,
+   "topic": [
+    3
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "Without feedback, mean arterial pressure rises from 100 to 175 mmHg. With baroreceptors working, it rises only to 125 mmHg. The gain of the system is ___.",
+   "answers": [
+    [
+     "-2",
+     "−2"
+    ]
+   ],
+   "explanation": "Correction = −50, remaining error = +25, gain = −50 / 25 = −2.",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-008",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "A-level"
+   ],
+   "stem": "The cell is the smallest unit of life.",
+   "answer": true,
+   "explanation": "Cells are the smallest units that are alive.",
+   "source_vo": "VO03",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-009",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Claude Bernard coined the word 'homeostasis'.",
+   "answer": false,
+   "explanation": "Walter Cannon named it (1926); Bernard described the milieu intérieur earlier. B before C.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-010",
+   "type": "essay",
+   "bloom": 5,
+   "topic": [
+    2,
+    3
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Using body temperature as an example, describe the components of a homeostatic control system. Explain why fever and heat stroke differ in mechanism and treatment.",
+   "model_answer": "A homeostatic loop has a stimulus, sensor, integrator, effector and response. For temperature, a rise in core temperature is detected by peripheral and central thermoreceptors, integrated by the hypothalamus against a set point of about 37 °C, and corrected by sweat glands and cutaneous vasodilation (or, in the cold, vasoconstriction and shivering). This is negative feedback. In fever, pyrogens raise the set point via PGE2, so the body actively heats itself; antipyretics lower the set point. In heat stroke the set point is normal but heat gain exceeds heat loss, so antipyretics do not work and physical cooling is required.",
+   "marking_points": [
+    {
+     "point": "Names the five components (stimulus, sensor, integrator, effector, response)",
+     "marks": 2
+    },
+    {
+     "point": "Thermoreceptors as sensors; hypothalamus as integrator; set point ~37 °C",
+     "marks": 2
+    },
+    {
+     "point": "Effectors in heat (sweating, vasodilation) and cold (vasoconstriction, shivering)",
+     "marks": 2
+    },
+    {
+     "point": "Identifies the loop as negative feedback",
+     "marks": 1
+    },
+    {
+     "point": "Fever = raised set point via pyrogens/PGE2; antipyretics lower it",
+     "marks": 2
+    },
+    {
+     "point": "Heat stroke = normal set point overwhelmed; needs physical cooling",
+     "marks": 1
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO13-VO14, VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-011",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which sequence lists the levels of organisation from smallest to largest?",
+   "options": [
+    "Cell, chemical, tissue, organ, organ system, organism",
+    "Chemical, cell, tissue, organ, organ system, organism",
+    "Chemical, tissue, cell, organ, organism, organ system",
+    "Cell, tissue, chemical, organ, organ system, organism"
+   ],
+   "answer": 1,
+   "explanation": "Cool Cats Take Over Our Office: chemical, cell, tissue, organ, organ system, organism.",
+   "source_vo": "VO03",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-012",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "What is the main positive ion inside cells?",
+   "options": [
+    "Sodium",
+    "Potassium",
+    "Calcium",
+    "Hydrogen"
+   ],
+   "answer": 1,
+   "explanation": "Potassium (~140 mmol/L) dominates the ICF; sodium dominates the ECF.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-013",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which statement describes physiology rather than anatomy?",
+   "options": [
+    "The heart has four chambers",
+    "The left ventricle ejects blood into the aorta during systole",
+    "The femur is the longest bone in the body",
+    "The liver lies in the right upper quadrant"
+   ],
+   "answer": 1,
+   "explanation": "Physiology is how a part works; the other options describe structure or position (anatomy).",
+   "source_vo": "VO02",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-014",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    1
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Why is a red blood cell biconcave and without a nucleus?",
+   "options": [
+    "To store glycogen for energy",
+    "To give a large surface area for gas exchange, flexibility in capillaries and more room for haemoglobin",
+    "To allow it to divide quickly in the blood",
+    "To make it heavier so it settles in capillaries"
+   ],
+   "answer": 1,
+   "explanation": "Structure fits function: big surface area, it bends through narrow capillaries, and no nucleus leaves room for haemoglobin.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-015",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    3
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "In the control of body temperature, the hypothalamus acts as the:",
+   "options": [
+    "Stimulus",
+    "Sensor only",
+    "Integrator (control centre)",
+    "Effector"
+   ],
+   "answer": 2,
+   "explanation": "The hypothalamus compares temperature with the set point and sends commands: it is the integrator (it also contains some thermoreceptors).",
+   "source_vo": "VO13-VO14",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-016",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Who named the process of keeping the internal environment stable 'homeostasis'?",
+   "options": [
+    "Claude Bernard",
+    "Walter Cannon",
+    "Arthur Guyton",
+    "William Harvey"
+   ],
+   "answer": 1,
+   "explanation": "Walter Cannon, 1926. Bernard described the milieu intérieur earlier: B before C.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-017",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "During a run, a student's heart rate rises from 70 to 160 beats per minute while mean arterial pressure changes only slightly. Heart rate here is best described as a:",
+   "options": [
+    "Regulated variable",
+    "Controlled variable",
+    "Set point",
+    "Sensor"
+   ],
+   "answer": 1,
+   "explanation": "Heart rate is changed (controlled) so that blood pressure (the regulated variable) stays stable.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-018",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    3
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Insulin starts to rise when you smell food, before blood glucose rises. This is an example of:",
+   "options": [
+    "Negative feedback",
+    "Positive feedback",
+    "Feedforward control",
+    "Failed homeostasis"
+   ],
+   "answer": 2,
+   "explanation": "Feedforward acts in anticipation, before the change (cephalic phase of insulin release).",
+   "source_vo": "VO19",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-019",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "A patient's plasma potassium is 6.5 mmol/L. This value is:",
+   "options": [
+    "Within the normal range",
+    "Above the normal range",
+    "Below the normal range",
+    "The normal intracellular value"
+   ],
+   "answer": 1,
+   "explanation": "Normal plasma K+ is 3.5–5.0 mmol/L, so 6.5 is high (hyperkalaemia).",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-020",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "What is the main problem in type 2 diabetes mellitus?",
+   "options": [
+    "The pancreas makes almost no insulin",
+    "Body cells respond poorly to insulin",
+    "Too much ADH is released",
+    "Osmoreceptors stop working"
+   ],
+   "answer": 1,
+   "explanation": "Type 2: insulin resistance. Type 1: almost no insulin is made.",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-021",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "After losing a lot of water through sweating, which hormone is released from the posterior pituitary so that the kidneys keep water?",
+   "options": [
+    "Aldosterone",
+    "Antidiuretic hormone (ADH)",
+    "Insulin",
+    "Oxytocin"
+   ],
+   "answer": 1,
+   "explanation": "Osmoreceptors in the hypothalamus detect the rise in osmolality and ADH is released; thirst is the second effector.",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-022",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    3
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "After a severe haemorrhage, low blood pressure reduces coronary blood flow, the heart weakens and pressure falls further. This sequence is best described as:",
+   "options": [
+    "Negative feedback restoring blood pressure",
+    "Positive feedback (a vicious cycle)",
+    "Feedforward control",
+    "A normal change in set point"
+   ],
+   "answer": 1,
+   "explanation": "Each change makes the next one worse: harmful positive feedback.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-023",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning body fluid compartments in a healthy 70 kg man:",
+   "statements": [
+    {
+     "text": "Total body water is about 42 L.",
+     "answer": true,
+     "why": "60% of 70 kg."
+    },
+    {
+     "text": "Intracellular fluid is about one-third of total body water.",
+     "answer": false,
+     "why": "ICF is about two-thirds; ECF is one-third."
+    },
+    {
+     "text": "Plasma is about one-quarter of the extracellular fluid.",
+     "answer": true,
+     "why": "Interstitial ¾, plasma ¼."
+    },
+    {
+     "text": "Interstitial fluid is part of the intracellular fluid.",
+     "answer": false,
+     "why": "Interstitial fluid is outside cells: part of the ECF."
+    },
+    {
+     "text": "Women usually have a lower percentage of body water than men.",
+     "answer": true,
+     "why": "More body fat, and fat holds little water."
+    }
+   ],
+   "explanation": "True: a, c, e. False: b, d.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-024",
+   "type": "mtf",
+   "bloom": 1,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning tissues:",
+   "statements": [
+    {
+     "text": "There are four basic tissue types.",
+     "answer": true,
+     "why": "Epithelial, connective, muscle, nervous (Every Cell Makes Noise)."
+    },
+    {
+     "text": "Blood is a connective tissue.",
+     "answer": true,
+     "why": "Its cells sit in a liquid matrix, plasma."
+    },
+    {
+     "text": "Cardiac muscle is a type of nervous tissue.",
+     "answer": false,
+     "why": "It is muscle tissue."
+    },
+    {
+     "text": "Epithelium lines the inside of the gut.",
+     "answer": true,
+     "why": "Epithelium covers surfaces and lines tubes."
+    },
+    {
+     "text": "Bone is an epithelial tissue.",
+     "answer": false,
+     "why": "Bone is connective tissue."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-025",
+   "type": "sata",
+   "bloom": 1,
+   "topic": [
+    3
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which of the following are components of a homeostatic control loop? Select all that apply.",
+   "options": [
+    "Sensor",
+    "Integrator",
+    "Effector",
+    "Antipyretic",
+    "Thrombin"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Stimulus, sensor, integrator, effector, response (Silly Students Insist on Eating Rice).",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-026",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which of the following help to raise body temperature on a cold morning? Select all that apply.",
+   "options": [
+    "Shivering of skeletal muscle",
+    "Constriction of skin blood vessels",
+    "Sweating",
+    "Dilation of skin blood vessels",
+    "Hair standing up (goosebumps)"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "explanation": "Cold: vasoconstriction, shivering, hair standing up. Sweating and vasodilation lose heat.",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-027",
+   "type": "sata",
+   "bloom": 3,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which of the following adult values are within the normal range? Select all that apply.",
+   "options": [
+    "Plasma sodium 140 mmol/L",
+    "Arterial pH 7.30",
+    "Fasting glucose 5.0 mmol/L",
+    "Core temperature 37.0 °C",
+    "Plasma potassium 2.8 mmol/L"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "explanation": "Normal: Na+ 135–145, fasting glucose 4–5.5 mmol/L, core temp 36.5–37.5 °C. pH 7.30 and K+ 2.8 are low.",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-028",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 30,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "In a young adult man, total body water is about ___ % of body weight.",
+   "answers": [
+    [
+     "60"
+    ]
+   ],
+   "explanation": "The 60-40-20 rule: 60% total body water.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-029",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 30,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The normal plasma sodium range is ___ to ___ mmol/L.",
+   "answers": [
+    [
+     "135"
+    ],
+    [
+     "145"
+    ]
+   ],
+   "explanation": "Plasma Na+ is 135–145 mmol/L.",
+   "source_vo": "VO09, VO12",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-030",
+   "type": "gap",
+   "bloom": 3,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Using the 60-40-20 rule, a 50 kg adult has an intracellular fluid volume of about ___ L.",
+   "answers": [
+    [
+     "20"
+    ]
+   ],
+   "tolerance": 1,
+   "explanation": "ICF = 40% of body weight: 0.4 × 50 = 20 L.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-031",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 30,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "A fasting plasma glucose of ___ mmol/L or more, on two occasions, is diagnostic of diabetes mellitus.",
+   "answers": [
+    [
+     "7.0",
+     "7"
+    ]
+   ],
+   "explanation": "Fasting glucose ≥ 7.0 mmol/L (126 mg/dL) on two occasions.",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-032",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    3
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Afferent pathways carry signals from the integrator to the effector.",
+   "answer": false,
+   "explanation": "Afferent arrives (sensor to integrator); efferent exits (integrator to effector).",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-033",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Homeostasis means internal variables are held perfectly constant.",
+   "answer": false,
+   "explanation": "Relatively constant: values move within a normal range.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-034",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The internal environment of the body is the extracellular fluid.",
+   "answer": true,
+   "explanation": "Cells live in the ECF: Bernard's milieu intérieur.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-035",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    3
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "In fever, the hypothalamic set point is raised.",
+   "answer": true,
+   "explanation": "Pyrogens → PGE2 → higher set point.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-036",
+   "type": "tf",
+   "bloom": 3,
+   "topic": [
+    3
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Paracetamol is an effective treatment for heat stroke.",
+   "answer": false,
+   "explanation": "In heat stroke the set point is normal; cool the person physically.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-037",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Sickle cell disease is caused by valine replacing glutamic acid in beta-globin.",
+   "answer": true,
+   "explanation": "One amino acid swap at the chemical level shows up at every level above it.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-038",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Plasma potassium is normally higher than intracellular potassium.",
+   "answer": false,
+   "explanation": "Plasma K+ 3.5–5.0 mmol/L; inside cells about 140.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-039",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    3
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Useful positive feedback loops in the body keep going indefinitely.",
+   "answer": false,
+   "explanation": "Each has an off switch: the clot seals, the baby is born, the egg is released, Na+ channels inactivate.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0101-040",
+   "type": "essay",
+   "bloom": 6,
+   "topic": [
+    3
+   ],
+   "difficulty": 3,
+   "marks": 8,
+   "time_s": 600,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Design a negative feedback loop that corrects plasma osmolality after heavy sweating. Name each component, and explain what happens if the water loss is too large or too fast.",
+   "model_answer": "Water loss raises ECF osmolality (stimulus). Osmoreceptors in the hypothalamus detect it (sensor), and the hypothalamus acts as the integrator. Two effectors respond: ADH is released from the posterior pituitary so the kidneys retain water, and thirst makes the person drink. Osmolality falls back toward normal, so this is negative feedback. If the loss is too large or too fast, blood volume and pressure fall, coronary flow falls and the heart weakens: a positive feedback vicious cycle that can lead to shock.",
+   "marking_points": [
+    {
+     "point": "Stimulus: water loss raises ECF osmolality",
+     "marks": 1
+    },
+    {
+     "point": "Sensor: hypothalamic osmoreceptors",
+     "marks": 1
+    },
+    {
+     "point": "Integrator: hypothalamus",
+     "marks": 1
+    },
+    {
+     "point": "Effector 1: ADH from the posterior pituitary, kidneys retain water",
+     "marks": 2
+    },
+    {
+     "point": "Effector 2: thirst, drinking",
+     "marks": 1
+    },
+    {
+     "point": "Response returns osmolality toward normal: negative feedback",
+     "marks": 1
+    },
+    {
+     "point": "Too large/fast: BP falls, vicious cycle (positive feedback)",
+     "marks": 1
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO21, VO18",
+   "reviewed": false
+  }
+ ]
 }

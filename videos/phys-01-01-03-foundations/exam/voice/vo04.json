@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 1.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.387
+ },
+ {
+  "text": "Which of the following is a connective tissue?",
+  "who": null,
+  "start": 1.837,
+  "end": 4.674
+ },
+ {
+  "text": "A: Epidermis of the skin.",
+  "who": null,
+  "start": 5.124,
+  "end": 7.535
+ },
+ {
+  "text": "B: Blood.",
+  "who": null,
+  "start": 7.985,
+  "end": 9.286
+ },
+ {
+  "text": "C: Cardiac muscle.",
+  "who": null,
+  "start": 9.736,
+  "end": 11.741
+ },
+ {
+  "text": "D: Lining of the stomach.",
+  "who": null,
+  "start": 12.191,
+  "end": 14.474
+ }
+]

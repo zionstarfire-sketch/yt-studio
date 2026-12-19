@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 5.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.365
+ },
+ {
+  "text": "Which statement describes physiology rather than anatomy?",
+  "who": null,
+  "start": 1.815,
+  "end": 5.57
+ },
+ {
+  "text": "A: The heart has four chambers.",
+  "who": null,
+  "start": 6.02,
+  "end": 8.537
+ },
+ {
+  "text": "B: The left ventricle ejects blood into the aorta during systole.",
+  "who": null,
+  "start": 8.987,
+  "end": 13.382
+ },
+ {
+  "text": "C: The femur is the longest bone in the body.",
+  "who": null,
+  "start": 13.832,
+  "end": 16.989
+ },
+ {
+  "text": "D: The liver lies in the right upper quadrant.",
+  "who": null,
+  "start": 17.439,
+  "end": 20.575
+ }
+]

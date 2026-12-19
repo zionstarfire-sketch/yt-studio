@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 2.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.344
+ },
+ {
+  "text": "A healthy 60 kilogram woman is assumed to have total body water of 60 percent of body weight. Using the sixty forty twenty rule, what is her approximate extracellular fluid volume?",
+  "who": null,
+  "start": 1.794,
+  "end": 12.567
+ },
+ {
+  "text": "A: 6 litres.",
+  "who": null,
+  "start": 13.017,
+  "end": 14.788
+ },
+ {
+  "text": "B: 12 litres.",
+  "who": null,
+  "start": 15.238,
+  "end": 17.073
+ },
+ {
+  "text": "C: 24 litres.",
+  "who": null,
+  "start": 17.523,
+  "end": 19.571
+ },
+ {
+  "text": "D: 36 litres.",
+  "who": null,
+  "start": 20.021,
+  "end": 22.239
+ }
+]
