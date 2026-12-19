@@ -5,6 +5,11 @@
 Reads script.md, takes every "## VO.." section, speaks its "> " lines (skipping *(italic directions)*),
 and writes voice/vo01.mp3, voice/vo02.mp3, ... A direction like *(pause 3 seconds ...)* becomes silence.
 Fix mispronunciations in tools/tts/pronounce.txt.
+
+Several voices: put a cast line anywhere in script.md, e.g.
+    <!-- cast: HYPO=am_onyx, SWEAT=am_eric@1.15 -->
+then start a line with the name in brackets:  > [HYPO] Hypothalamus speaking.
+Lines without a tag use the narrator (--voice). *(beat)* inserts a 0.8 s comic pause.
 """
 import argparse, json, re, subprocess, sys, tempfile
 from pathlib import Path
@@ -49,8 +54,16 @@ def main():
     k = Kokoro(str(HERE / "models/kokoro-v1.0.onnx"), str(HERE / "models/voices-v1.0.bin"))
     lang = "en-gb" if a.voice.startswith("b") else "en-us"
     rules = load_pronounce()
+    script = (video / "script.md").read_text()
+    cast = {}
+    m = re.search(r"<!--\s*cast:(.*?)-->", script)
+    if m:
+        for item in m.group(1).split(","):
+            name, v = item.strip().split("=")
+            voice, _, sp = v.partition("@")
+            cast[name.strip()] = (voice.strip(), float(sp) if sp else a.speed)
     (video / "voice").mkdir(exist_ok=True)
-    for name, lines in sections((video / "script.md").read_text()):
+    for name, lines in sections(script):
         if a.only and int(name[2:]) != a.only:
             continue
         parts, sr, t, timing = [], 24000, 0.0, []
@@ -60,11 +73,18 @@ def main():
                 parts.append(np.zeros(int(sr * int(pause.group(1))), dtype=np.float32))
                 timing.append({"pause": True, "start": round(t, 3), "end": round(t + int(pause.group(1)), 3)})
                 t += int(pause.group(1)); continue
+            if line.startswith("*(beat"):
+                parts.append(np.zeros(int(sr * 0.8), dtype=np.float32)); t += 0.8; continue
             if line.startswith("*("):
                 continue
-            audio, sr = k.create(clean(line, rules), voice=a.voice, speed=a.speed, lang=lang)
+            voice, speed, who = a.voice, a.speed, None
+            tag = re.match(r"\[(\w+)\]\s*(.*)", line)
+            if tag and tag.group(1) in cast:
+                who = tag.group(1); voice, speed = cast[who]; line = tag.group(2)
+            vlang = "en-gb" if voice.startswith("b") else "en-us"
+            audio, sr = k.create(clean(line, rules), voice=voice, speed=speed, lang=vlang)
             parts += [audio.astype(np.float32), np.zeros(int(sr * 0.45), dtype=np.float32)]
-            timing.append({"text": line, "start": round(t, 3), "end": round(t + len(audio) / sr, 3)})
+            timing.append({"text": line, "who": who, "start": round(t, 3), "end": round(t + len(audio) / sr, 3)})
             t += len(audio) / sr + 0.45
         with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
             sf.write(tmp.name, np.concatenate(parts), sr)

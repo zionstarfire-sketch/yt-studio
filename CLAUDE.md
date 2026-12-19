@@ -15,6 +15,11 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 ## Script voice (owner's request)
 - Funny, relatable, real-life examples, and it must NOT sound like AI. Follow `guides/script-style.md` (banned phrases, real-life analogy then exam wording, one light joke every 30–45 s, never joke about patients or groups).
 
+## Hooks and captions (owner's request, 19 Dec 2026)
+- Claude writes them for every video: 3 opening-hook options (first 10 s), 3 title options, thumbnail text, the description (first 2 lines searchable, with NCLEX/USMLE/A-level terms for high-paying audiences), hashtags, pinned comment, and a hook + caption + hashtags for every Short. File: `hooks-and-captions.md` in the video folder.
+- Videos are now ~20 min and cover 2–4 topics (plan in chat: General & Cell Physiology = 7 videos). Footage: Claude's 3D + 2D first, free stock for real-world shots, about 5 Flow hero clips per video. No Wan/Colab.
+- Scripts: multi-voice skits are supported in voice.py (`<!-- cast: NAME=voice@speed -->`, lines `> [NAME] ...`, `> *(beat)*`). Follow `plans/monetization-checklist.md`.
+
 ## Google Flow is inconsistent: design around it
 - Follow `guides/flow.md`: every shot self-contained, no recurring people, precision only in Claude's hand-drawn layer, one look line per video pasted into every prompt, clips on screen 3–6 s, colour-grade everything the same. Write every prompt in full (never "same as before").
 
