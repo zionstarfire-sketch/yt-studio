@@ -6,3 +6,4 @@ renders/
 *.wav
 .DS_Store
 tools/tts/models/
+tools/tts/ref/

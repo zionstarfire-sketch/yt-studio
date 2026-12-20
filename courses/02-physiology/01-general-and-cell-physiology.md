@@ -9,8 +9,8 @@ The foundation of physiology: how the body keeps its internal environment stable
 | 1 | What is physiology? Levels of organisation | Cell to tissue to organ to system; structure-function relationship; internal environment (milieu interieur); Claude Bernard and Walter Cannon | scripted |
 | 2 | Homeostasis explained | Set point, sensor, integrator, effector; regulated vs controlled variables; examples (blood glucose, body temperature, blood pressure) | scripted |
 | 3 | Negative and positive feedback | Negative feedback restores set point; gain of a control system; positive feedback amplifies (oxytocin in labour, LH surge, clotting); feedforward control | scripted |
-| 4 | The cell and its organelles: a physiologist's tour | Nucleus, ER, Golgi, mitochondria, lysosomes, peroxisomes; cytoskeleton; functional role of each organelle | idea |
-| 5 | The cell membrane: structure and fluid mosaic model | Phospholipid bilayer; cholesterol; integral and peripheral proteins; glycocalyx; selective permeability | idea |
+| 4 | The cell and its organelles: a physiologist's tour | Nucleus, ER, Golgi, mitochondria, lysosomes, peroxisomes; cytoskeleton; functional role of each organelle | scripted |
+| 5 | The cell membrane: structure and fluid mosaic model | Phospholipid bilayer; cholesterol; integral and peripheral proteins; glycocalyx; selective permeability | scripted |
 | 6 | Simple diffusion and Fick's law | Movement down concentration gradient; factors: area, thickness, gradient, lipid solubility, molecular size; permeability coefficient | idea |
 | 7 | Facilitated diffusion: channels and carriers | Ion channels (voltage-, ligand-, mechanically-gated); carrier proteins (GLUT); saturation, specificity, competition; Vmax and Km | idea |
 | 8 | Primary active transport: the Na+/K+ ATPase | 3 Na+ out, 2 K+ in per ATP; electrogenic; maintains gradients and cell volume; inhibited by digoxin/ouabain; Ca2+ ATPase and H+/K+ ATPase | idea |

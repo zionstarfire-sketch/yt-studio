@@ -6,6 +6,12 @@ House voice (owner's pick, Dec 2026) = "voice B": bm_fable at 0.9, --style calm.
 after each line (longer after numbers and questions) and gives the voice a warm "real microphone" sound
 (1.4 semitones lower, warm EQ, light compression, small room). --style lecture is the old fast sound (1.05, flat gaps).
 
+House voice from video 2 (owner's pick, 20 Dec 2026) = "voice E", the owner's own cloned voice:
+    python3 tools/tts/voice.py videos/<folder> --engine clone
+Narrator lines go to tools/tts/clone_worker.py (Chatterbox, in /home/user/.venvs/clone; set up with
+tools/tts/clone_setup.sh). Lines are cached in voice/.clone/<hash>.wav, so editing one line and re-running only
+re-makes that line. Cast lines ([NAME]) still use Kokoro. No pitch shift on the clone: it's the owner's real voice.
+
 Reads script.md, takes every "## VO.." section, speaks its "> " lines (skipping *(italic directions)*),
 and writes voice/vo01.mp3, voice/vo02.mp3, ... A direction like *(pause 3 seconds ...)* becomes silence.
 Fix mispronunciations in tools/tts/pronounce.txt.
@@ -15,7 +21,7 @@ Several voices: put a cast line anywhere in script.md, e.g.
 then start a line with the name in brackets:  > [HYPO] Hypothalamus speaking.
 Lines without a tag use the narrator (--voice). *(beat)* inserts a 0.8 s comic pause.
 """
-import argparse, json, re, subprocess, sys, tempfile
+import argparse, hashlib, json, os, re, subprocess, sys, tempfile
 from pathlib import Path
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
@@ -24,6 +30,23 @@ HERE = Path(__file__).resolve().parent
 WARM = ("rubberband=pitch=0.92:formant=preserved,highpass=f=70,bass=g=3:f=160,"
         "equalizer=f=3500:t=q:w=1:g=-2.5,treble=g=-2:f=7000,"
         "acompressor=threshold=-20dB:ratio=2.5:attack=10:release=160,aecho=0.85:0.5:23|37:0.10|0.06,")
+
+CLONE_FX = ("highpass=f=70,equalizer=f=3500:t=q:w=1:g=-1.5,"
+            "acompressor=threshold=-20dB:ratio=2.5:attack=10:release=160,aecho=0.85:0.5:23|37:0.08|0.05,")
+CLONE_PY = "/home/user/.venvs/clone/bin/python"
+
+def clone_lines(texts, cache):
+    """Make (or reuse) a cloned-voice wav for every text; returns {text: wav path}."""
+    cache.mkdir(parents=True, exist_ok=True)
+    paths = {t: cache / (hashlib.sha1(t.encode()).hexdigest()[:16] + ".wav") for t in texts}
+    todo = [{"text": t, "out": str(p)} for t, p in paths.items() if not p.exists()]
+    if todo:
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+            json.dump({"ref": str(HERE / "ref/owner.wav"), "jobs": todo}, f)
+        print(f"cloning {len(todo)} lines (about 5 s of work per second of speech)...", flush=True)
+        subprocess.run([CLONE_PY, str(HERE / "clone_worker.py"), f.name], check=True,
+                       env={**os.environ, "HF_HUB_DISABLE_XET": "1"})
+    return paths
 
 def gap_after(line, calm):
     """Seconds of silence after a spoken line. Calm style breathes like a person: a beat after facts and questions."""
@@ -69,6 +92,7 @@ def main():
     ap.add_argument("--voice", default="bm_fable")
     ap.add_argument("--speed", type=float, default=0.9)
     ap.add_argument("--style", choices=["calm", "lecture"], default="calm")
+    ap.add_argument("--engine", choices=["kokoro", "clone"], default="kokoro")
     ap.add_argument("--only", type=int, help="make just this section number")
     a = ap.parse_args()
     video = Path(a.video)
@@ -84,6 +108,11 @@ def main():
             voice, _, sp = v.partition("@")
             cast[name.strip()] = (voice.strip(), float(sp) if sp else a.speed)
     (video / "voice").mkdir(exist_ok=True)
+    cloned = {}
+    if a.engine == "clone":
+        narr = [clean(l, rules) for name, lines in sections(script) if not a.only or int(name[2:]) == a.only
+                for l in lines if not l.startswith("*(") and not (re.match(r"\[(\w+)\]", l) and re.match(r"\[(\w+)\]", l).group(1) in cast)]
+        cloned = clone_lines(list(dict.fromkeys(narr)), video / "voice" / ".clone")
     for name, lines in sections(script):
         if a.only and int(name[2:]) != a.only:
             continue
@@ -103,7 +132,10 @@ def main():
             if tag and tag.group(1) in cast:
                 who = tag.group(1); voice, speed = cast[who]; line = tag.group(2)
             vlang = "en-gb" if voice.startswith("b") else "en-us"
-            audio, sr = k.create(clean(line, rules), voice=voice, speed=speed, lang=vlang)
+            if who is None and cloned:
+                audio, sr = sf.read(cloned[clean(line, rules)], dtype="float32")
+            else:
+                audio, sr = k.create(clean(line, rules), voice=voice, speed=speed, lang=vlang)
             g = gap_after(line, a.style == "calm")
             parts += [audio.astype(np.float32), np.zeros(int(sr * g), dtype=np.float32)]
             timing.append({"text": line, "who": who, "start": round(t, 3), "end": round(t + len(audio) / sr, 3)})
@@ -112,7 +144,7 @@ def main():
             sf.write(tmp.name, np.concatenate(parts), sr)
             out = video / "voice" / f"{name}.mp3"
             subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", tmp.name,
-                            "-af", (WARM if a.style == "calm" else "") + "loudnorm=I=-16:TP=-1.5", "-c:a", "libmp3lame", "-b:a", "160k", str(out)], check=True)
+                            "-af", (CLONE_FX if cloned else WARM if a.style == "calm" else "") + "loudnorm=I=-16:TP=-1.5", "-c:a", "libmp3lame", "-b:a", "160k", str(out)], check=True)
         (video / "voice" / f"{name}.json").write_text(json.dumps(timing, indent=1, ensure_ascii=False))
         print("made", out)
 
