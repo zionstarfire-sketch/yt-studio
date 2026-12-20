@@ -29,7 +29,7 @@ Written by Claude in the house style (Test A, clear lecture). **Picks are in bol
 > [chapters, filled in after the edit]
 >
 > Next: the cell and its membrane.
-> Written & reviewed by a health sciences student. Educational content for students, not medical advice.
+> Written & reviewed by an MBBS medical student. Educational content for students, not medical advice.
 > Sources: Guyton & Hall, Textbook of Medical Physiology, 14th ed. (homeostasis, body fluids, gain); American Diabetes Association, Standards of Care (fasting glucose).
 > Music and sound effects: original / CC0.
 
@@ -65,7 +65,7 @@ Your reply: **Up.** Pyrogens → PGE₂ raise the hypothalamic set point, so the
 > Full lecture: [link to the Foundations video]
 > Chapters: paste from exam/practice-chapters.txt (written by tools/exam/build.py).
 > Questions are original and written from our own lecture; they are not past papers from any exam board.
-> Written & reviewed by a health sciences student. Sources: Guyton & Hall, Textbook of Medical Physiology, 14th ed.
+> Written & reviewed by an MBBS medical student. Sources: Guyton & Hall, Textbook of Medical Physiology, 14th ed.
 
 **Hashtags:** #physiology #mockexam #NCLEX #USMLE #medstudent #nursingstudent
 

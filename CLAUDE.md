@@ -1,6 +1,6 @@
 # Notes for Claude
 
-This repo is the production pipeline for a faceless educational YouTube channel for university health sciences students. The owner is a health sciences student who records the voiceover, generates realistic clips in Google Flow, and makes thumbnails in ChatGPT. Claude writes scripts and shot lists, then edits and renders the videos.
+This repo is the production pipeline for a faceless educational YouTube channel for university health sciences students. The owner is an MBBS medical student (health sciences) who generates realistic clips in Google Flow, and makes thumbnails in ChatGPT. Claude writes scripts and shot lists, then edits and renders the videos.
 
 ## Look (agreed with the owner)
 - Realistic footage fills the frame (Google Flow clips; Claude's three.js 3D only where precision matters, see `tools/examples/sickle-3d.html`).
@@ -13,7 +13,7 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 - Build: extract clip frames to `renders/<id>/cNN/` (540x960), `FROM/TO` chunks of `tools/render.js` in parallel (4 cores ≈ 7 min for 6 min of video), `python3 tools/mix.py <video> <timeline.json> mix.wav`, then ffmpeg encode.
 
 ## Trust and AI policy (owner's request, 20 Dec 2026)
-- Every video carries the credit line "Written & reviewed by a health sciences student" (end screen via `CREDIT` in `tools/kit.js`, and the description). Keep it literally true; never present Theo or the voice as a doctor or expert.
+- Every video carries the credit line "Written & reviewed by an MBBS medical student" (end screen via `CREDIT` in `tools/kit.js`, and the description). Keep it literally true; never present Theo or the voice as a doctor or expert.
 - Every video cites sources: `## Sources` in script.md → end screen `sources` + description footer.
 - Teach mechanisms, never personal medical advice.
 

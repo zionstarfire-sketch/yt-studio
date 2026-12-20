@@ -11,7 +11,7 @@
 (function () {
 // Credit line on every end screen (YouTube "inauthentic content" policy: a real, accountable human behind the channel).
 // It must stay literally true. Change it here only.
-const CREDIT = 'Written & reviewed by a health sciences student';
+const CREDIT = 'Written & reviewed by an MBBS medical student';
 const INK = '#1F1F23', YEL = '#FFD45C', SOFT = '#6b6660', RED = '#C8524A', PAPER = '#FAF6EE', BLUE = '#A9DCE2', PEACH = '#F3C9A8';
 const FONTS = `
 @font-face{font-family:Kalam;font-weight:700;src:url(/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}

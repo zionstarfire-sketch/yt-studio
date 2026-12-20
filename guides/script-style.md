@@ -3,7 +3,7 @@
 **The user chose Test A (Dec 2026): "it teaches fast without wasting time and it gives idea on mnemonics and real exam facts".** This overrides the older "funny" rules below where they conflict. Reference: `videos/phys-01-01-03-foundations/script.md`.
 
 ## House rules (Test A)
-1. **Fast and clear.** One idea per sentence. No warm-up, no filler. A 2-year-old should be able to follow the logic.
+1. **Fast and clear** = no wasted words, not fast speech. Since 20 Dec 2026 the delivery is calm and low (voice B): conversational tutor lines, mixed sentence lengths, a beat before key facts. One idea per sentence. No warm-up, no filler. A 2-year-old should be able to follow the logic.
 2. **Simple picture, then exam wording.** One short everyday comparison (map/traffic/accident), then *"In your exam, write: …"*.
 3. **A mnemonic for every list** (Cool Cats Take Over Our Office, Every Cell Makes Noise, Silly Students Insist on Eating Rice, COLA). Invent memorable, clean ones.
 4. **Real numbers and exam facts:** normal ranges, classic examples, named textbook examples (Guyton), common trick questions ("blood is connective tissue").
