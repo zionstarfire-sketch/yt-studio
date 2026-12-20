@@ -12,6 +12,11 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 - Flow exports vertical 720x1280 clips. Long videos use an off-white paper page (#FAF6EE) with the clip as a rounded card on the left and dark-ink hand-drawn notes on the right (matches the thumbnails). Template: `videos/phys-01-01-what-is-physiology/edit/scene.html`; notes are cued to words via voice/voNN.json; Theo uses `characters/theo/poses/theo_*_cut.png`.
 - Build: extract clip frames to `renders/<id>/cNN/` (540x960), `FROM/TO` chunks of `tools/render.js` in parallel (4 cores ≈ 7 min for 6 min of video), `python3 tools/mix.py <video> <timeline.json> mix.wav`, then ffmpeg encode.
 
+## Trust and AI policy (owner's request, 20 Dec 2026)
+- Every video carries the credit line "Written & reviewed by a health sciences student" (end screen via `CREDIT` in `tools/kit.js`, and the description). Keep it literally true; never present Theo or the voice as a doctor or expert.
+- Every video cites sources: `## Sources` in script.md → end screen `sources` + description footer.
+- Teach mechanisms, never personal medical advice.
+
 ## Script voice (owner's request)
 - House style is **Test A, clear lecture** (user's pick): fast, one idea per sentence, a mnemonic for every list, real exam facts and numbers, a checkpoint quiz after each part. It must NOT sound like AI. Follow `guides/script-style.md`. Reference script: `videos/phys-01-01-03-foundations/script.md`.
 
@@ -25,7 +30,7 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 
 ## Workflow
 1. Videos follow the course order (`plans/physiology-plan.md`). Copy `videos/_template` to `videos/<course>-<subcourse>-<topic>-<slug>/` (e.g. `phys-01-01-what-is-physiology`). Write `script.md` (sections VO01, VO02…, one voice file each), `shotlist.md`, `thumbnail.md` (ChatGPT prompts), `questions.md`, `shorts.md`, `upload.md`. Mark the course topic `scripted`.
-2. Voiceover: the owner doesn't record. Claude generates it with the free Kokoro voice: `bash tools/tts/setup.sh` once per container, then `python3 tools/tts/voice.py videos/<folder> --voice bm_fable (owner chose voice 6, British, younger)` → `voice/voNN.mp3`. Fix mispronunciations in `tools/tts/pronounce.txt`. The owner shares a Google Drive folder link (anyone with the link) with `shotNN.mp4` and `thumbnail.png`; download it with `pip install gdown && gdown --folder <link> -O <dir>` (drive.google.com is allowed in the environment), or they upload to GitHub.
+2. Voiceover: the owner doesn't record. Claude generates it with the free Kokoro voice: `bash tools/tts/setup.sh` once per container, then `python3 tools/tts/voice.py videos/<folder>` (default = owner's "voice B", 20 Dec 2026: bm_fable at 0.9, calm style with varied pauses and a warm mic sound; write calm, conversational lines) → `voice/voNN.mp3`. Fix mispronunciations in `tools/tts/pronounce.txt`. The owner shares a Google Drive folder link (anyone with the link) with `shotNN.mp4` and `thumbnail.png`; download it with `pip install gdown && gdown --folder <link> -O <dir>` (drive.google.com is allowed in the environment), or they upload to GitHub.
 3. Edit: cut voice pauses and retakes, time annotations to the words, composite with ffmpeg / headless Chromium (`tools/render.js`), add sound. Copy good clips into `broll/` and update `broll/catalogue.md`. Deliver the final MP4 to the owner in chat; don't commit rendered videos.
 4. Medical accuracy matters: check facts (PubMed connector when available) and flag anything the owner should verify.
 

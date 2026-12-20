@@ -546,5 +546,5 @@ Kit({
     why: [['the others oppose the change = negative feedback', w(23, 6, 'The others')]] });
 
   // ===== VO24 end screen =====
-  K.endScreen(K.S[24], { title: 'The cell\n& its membrane', titleT: w(24, 0, 'the cell'), sub: 'what makes it all possible', bye: 'See you there.', byeT: w(24, 0, 'See you') });
+  K.endScreen(K.S[24], { title: 'The cell\n& its membrane', titleT: w(24, 0, 'the cell'), sub: 'what makes it all possible', bye: 'See you there.', byeT: w(24, 0, 'See you'), sources: 'Guyton & Hall, Textbook of Medical Physiology, 14th ed. · ADA Standards of Care (glucose)' });
 });

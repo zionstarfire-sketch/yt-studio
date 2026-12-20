@@ -1,6 +1,10 @@
 """Make the voiceover for a video with the free Kokoro AI voice.
 
-    python3 tools/tts/voice.py videos/<video-folder> [--voice am_michael] [--speed 1.05] [--only 3]
+    python3 tools/tts/voice.py videos/<video-folder> [--voice am_michael] [--speed 0.9] [--style calm|lecture] [--only 3]
+
+House voice (owner's pick, Dec 2026) = "voice B": bm_fable at 0.9, --style calm. Calm style varies the pause
+after each line (longer after numbers and questions) and gives the voice a warm "real microphone" sound
+(1.4 semitones lower, warm EQ, light compression, small room). --style lecture is the old fast sound (1.05, flat gaps).
 
 Reads script.md, takes every "## VO.." section, speaks its "> " lines (skipping *(italic directions)*),
 and writes voice/vo01.mp3, voice/vo02.mp3, ... A direction like *(pause 3 seconds ...)* becomes silence.
@@ -17,6 +21,22 @@ import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 
 HERE = Path(__file__).resolve().parent
+WARM = ("rubberband=pitch=0.92:formant=preserved,highpass=f=70,bass=g=3:f=160,"
+        "equalizer=f=3500:t=q:w=1:g=-2.5,treble=g=-2:f=7000,"
+        "acompressor=threshold=-20dB:ratio=2.5:attack=10:release=160,aecho=0.85:0.5:23|37:0.10|0.06,")
+
+def gap_after(line, calm):
+    """Seconds of silence after a spoken line. Calm style breathes like a person: a beat after facts and questions."""
+    if not calm:
+        return 0.45
+    s = line.rstrip()
+    if s.endswith("?"):
+        return 0.8
+    if re.search(r"\d", s):
+        return 0.9
+    if s.endswith((":", "...", "…", ",")):
+        return 0.45
+    return 0.6
 
 def load_pronounce():
     rules = []
@@ -47,7 +67,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video")
     ap.add_argument("--voice", default="bm_fable")
-    ap.add_argument("--speed", type=float, default=1.05)
+    ap.add_argument("--speed", type=float, default=0.9)
+    ap.add_argument("--style", choices=["calm", "lecture"], default="calm")
     ap.add_argument("--only", type=int, help="make just this section number")
     a = ap.parse_args()
     video = Path(a.video)
@@ -83,14 +104,15 @@ def main():
                 who = tag.group(1); voice, speed = cast[who]; line = tag.group(2)
             vlang = "en-gb" if voice.startswith("b") else "en-us"
             audio, sr = k.create(clean(line, rules), voice=voice, speed=speed, lang=vlang)
-            parts += [audio.astype(np.float32), np.zeros(int(sr * 0.45), dtype=np.float32)]
+            g = gap_after(line, a.style == "calm")
+            parts += [audio.astype(np.float32), np.zeros(int(sr * g), dtype=np.float32)]
             timing.append({"text": line, "who": who, "start": round(t, 3), "end": round(t + len(audio) / sr, 3)})
-            t += len(audio) / sr + 0.45
+            t += len(audio) / sr + g
         with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
             sf.write(tmp.name, np.concatenate(parts), sr)
             out = video / "voice" / f"{name}.mp3"
             subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", tmp.name,
-                            "-af", "loudnorm=I=-16:TP=-1.5", "-c:a", "libmp3lame", "-b:a", "160k", str(out)], check=True)
+                            "-af", (WARM if a.style == "calm" else "") + "loudnorm=I=-16:TP=-1.5", "-c:a", "libmp3lame", "-b:a", "160k", str(out)], check=True)
         (video / "voice" / f"{name}.json").write_text(json.dumps(timing, indent=1, ensure_ascii=False))
         print("made", out)
 

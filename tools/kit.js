@@ -9,6 +9,9 @@
 // Components: partTitle heading bullets boxes table compare loop chain ladder sticky mnemonic mcq tipPage endScreen doodle.*
 // Checks: window.layoutCheck() lists text off the page or overlapping; window.checkTimes = one time per page.
 (function () {
+// Credit line on every end screen (YouTube "inauthentic content" policy: a real, accountable human behind the channel).
+// It must stay literally true. Change it here only.
+const CREDIT = 'Written & reviewed by a health sciences student';
 const INK = '#1F1F23', YEL = '#FFD45C', SOFT = '#6b6660', RED = '#C8524A', PAPER = '#FAF6EE', BLUE = '#A9DCE2', PEACH = '#F3C9A8';
 const FONTS = `
 @font-face{font-family:Kalam;font-weight:700;src:url(/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
@@ -216,6 +219,8 @@ function Kit(cfg) {
     K.txt(1260, 400, 'subscribe', { t: t0 + 1.0, size: 56, font: 'k', align: 'center' });
     K.theo('wave', 1450, 560, 520, { t: t0 + 0.4 });
     if (o.bye) K.txt(960, 800, o.bye, { t: o.byeT, size: 64, font: 'k', align: 'center' });
+    K.txt(960, 935, CREDIT, { t: t0 + 1.4, size: 40, color: SOFT, align: 'center', silent: true });
+    if (o.sources) K.txt(960, 985, 'Sources: ' + o.sources, { t: t0 + 1.6, size: 34, color: SOFT, align: 'center', silent: true });
   }); };
 
   // ---------- doodles ----------
