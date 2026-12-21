@@ -1,7 +1,7 @@
 # Voiceover
 
 **From video 4 on (owner's decision, 21 Dec 2026): the main videos use the owner's real recorded voice.**
-Shorts and the mock exams keep the cloned voice ("voice E", `--engine clone`) unless the owner records those too.
+Mock exams use the standard AI voice "voice B" (Kokoro bm_fable 0.9, calm): about 6 minutes per exam instead of ~110 with the clone, same 25 questions (owner's decision, 21 Dec 2026). Shorts keep the cloned voice ("voice E", `--engine clone`).
 Videos 1–3 stay as they are.
 
 ## What you do (about 25 minutes per video)
@@ -31,7 +31,8 @@ If you change a word while reading, that's fine: the match is fuzzy. If you add 
 
 ## Description wording
 With your real voice on the main video, the description no longer needs the voice-cloning line for that video.
-If any part still uses the cloned voice (e.g. a Short or the mock exam), keep "the creator's own voice, generated with AI voice cloning" on **that** upload and tick YouTube's altered-content box for it.
+- Shorts (cloned voice): keep "the creator's own voice, generated with AI voice cloning" and tick YouTube's altered-content box.
+- Mock exams (standard AI voice): say "Narrated with an AI text-to-speech voice. Questions written and reviewed by an MBBS medical student." It is not a real person's voice, so it is not the realistic-likeness case the altered-content box is for, but we say it openly anyway.
 
 ## AI voice (still used for Shorts and exams)
 - `python3 tools/tts/voice.py videos/<folder> --engine clone` (owner's cloned voice), or the Kokoro fallback "voice B".
