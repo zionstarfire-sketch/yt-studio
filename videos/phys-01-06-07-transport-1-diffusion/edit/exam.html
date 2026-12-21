@@ -86,11 +86,11 @@ const build={
    el('Membrane Transport I','k',vt(0),ink,'left:140px;top:170px;font-size:110px');
    el(ex?'Mock exam':'Practice mode','k',vt(0)+0.6,ink,'left:140px;top:320px;font-size:90px').innerHTML=`<span class="mk">${ex?'Mock exam':'Practice mode'}</span>`;
    el(`${seg.n} questions · ${seg.marks} marks · 6 sections`,'c',vt(1),ink,'left:140px;top:470px;font-size:60px');
-   ['A  Multiple choice','B  Multiple true / false','C  Select all that apply','D  Fill in the gap','E  True or false','F  Essays'].forEach((s,i)=>
+   ['A  Multiple choice','B  Multiple true / false','C  Select all that apply','D  Fill in the gap','E  True or false','F  Essay'].forEach((s,i)=>
      el(s,'c soft',vt(1)+0.4+i*0.25,ink,`left:${i<3?160:660}px;top:${570+(i%3)*62}px;font-size:48px`));
    const n=el('<div class="h">Get a pen and paper</div><div class="c">answer before the timer runs out</div>','',vt(2),ink,'left:140px;top:810px;width:760px;background:#FFD45C;padding:20px 30px;box-sizing:border-box;font-size:44px;transform:rotate(-1deg)');n.querySelector('.h').style.cssText='font-family:Kalam;font-size:54px';
    sfx.push({t:vt(2),s:'ui/sticky-note-slap',v:0.4});
-   el(ex?'answers at the end':'answer after each question','k',vt(3),ink,'left:960px;top:840px;font-size:54px');
+   el(ex?'answers at the end':'answer after each question','k',vt(3),ink,'left:140px;top:975px;font-size:54px');
    theo('wave',1150,340,700,vt(0)+0.3);},
  section(seg){el(`Section ${seg.letter}`,'k',vt(0),ink,'left:160px;top:250px;font-size:150px');
    el(`<span class="mk">${esc(seg.name)}</span>`,'k',vt(0)+0.7,ink,'left:160px;top:450px;font-size:80px');
