@@ -267,7 +267,7 @@ Kit({
     K.txt(ox + gw + 10, oy - 410, 'Vmax', { t: w(16, 2, 'Vmax') + 0.2, size: 54, font: 'k' });
     K.path(`M${ox} ${oy - 190} L ${ox + 170} ${oy - 190} L ${ox + 170} ${oy}`, { t: w(16, 3, 'half'), dur: 0.6, width: 4, dash: '10 10', sfx: false });
     K.txt(ox + 140, oy + 20, 'Km', { t: w(16, 3, 'Km'), size: 54, font: 'k' });
-    K.txt(ox - 170, oy - 220, '½ Vmax', { t: w(16, 3, 'half') + 0.3, size: 42 });
+    K.txt(ox + 20, oy - 250, '½ Vmax', { t: w(16, 3, 'half') + 0.3, size: 42 });
     stk(1430, 160, 400, 230, w(16, 4, 'Memory trick'), 'low Km\n= keen', { size: 62, ding: true, gap: 80 });
     K.txt(1440, 430, '(grabs tightly)', { t: w(16, 4, 'keen') + 0.3, size: 42, color: SOFT });
   });
