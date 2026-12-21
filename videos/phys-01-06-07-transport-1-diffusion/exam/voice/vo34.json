@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 15.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.32
+ },
+ {
+  "text": "a: true. Facilitated diffusion is passive.",
+  "who": null,
+  "start": 2.22,
+  "end": 6.22
+ },
+ {
+  "text": "b: false. Carriers about a hundred to ten thousand per second; channels up to about ten million per second.",
+  "who": null,
+  "start": 6.82,
+  "end": 13.3
+ },
+ {
+  "text": "c: true. Low Km equals keen, high affinity.",
+  "who": null,
+  "start": 13.9,
+  "end": 17.82
+ },
+ {
+  "text": "d: false. Carriers are specific: D-glucose only.",
+  "who": null,
+  "start": 18.42,
+  "end": 23.14
+ },
+ {
+  "text": "e: true. Competition slows transport of each.",
+  "who": null,
+  "start": 23.74,
+  "end": 27.54
+ }
+]

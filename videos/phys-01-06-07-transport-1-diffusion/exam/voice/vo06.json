@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 2.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.08
+ },
+ {
+  "text": "If the diffusion distance is multiplied by 10, the time taken to diffuse is multiplied by about:",
+  "who": null,
+  "start": 1.98,
+  "end": 8.66
+ },
+ {
+  "text": "A: 10.",
+  "who": null,
+  "start": 9.56,
+  "end": 10.76
+ },
+ {
+  "text": "B: 20.",
+  "who": null,
+  "start": 11.66,
+  "end": 13.38
+ },
+ {
+  "text": "C: 100.",
+  "who": null,
+  "start": 14.28,
+  "end": 15.84
+ },
+ {
+  "text": "D: 1000.",
+  "who": null,
+  "start": 16.74,
+  "end": 18.66
+ }
+]

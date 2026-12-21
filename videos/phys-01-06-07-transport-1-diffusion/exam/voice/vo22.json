@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 10.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.24
+ },
+ {
+  "text": "A 2-year-old has recurrent chest infections, poor weight gain, greasy stools and salty skin. What is the faulty protein?",
+  "who": null,
+  "start": 2.14,
+  "end": 9.94
+ },
+ {
+  "text": "A: A voltage-gated sodium channel.",
+  "who": null,
+  "start": 10.74,
+  "end": 13.58
+ },
+ {
+  "text": "B: The CFTR chloride channel.",
+  "who": null,
+  "start": 14.18,
+  "end": 17.98
+ },
+ {
+  "text": "C: GLUT4.",
+  "who": null,
+  "start": 18.58,
+  "end": 20.18
+ },
+ {
+  "text": "D: Spectrin.",
+  "who": null,
+  "start": 21.08,
+  "end": 22.56
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Question 18.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.28
+ },
+ {
+  "text": "In cystic fibrosis, which findings are expected? Select all that apply.",
+  "who": null,
+  "start": 2.18,
+  "end": 7.62
+ },
+ {
+  "text": "A: Thick, sticky airway mucus.",
+  "who": null,
+  "start": 8.22,
+  "end": 11.1
+ },
+ {
+  "text": "B: Sweat chloride at least 60 millimoles per litre.",
+  "who": null,
+  "start": 11.7,
+  "end": 15.7
+ },
+ {
+  "text": "C: Fat malabsorption, greasy stools.",
+  "who": null,
+  "start": 16.6,
+  "end": 20.24
+ },
+ {
+  "text": "D: Autosomal dominant inheritance.",
+  "who": null,
+  "start": 20.84,
+  "end": 24.12
+ },
+ {
+  "text": "E: Recurrent chest infections.",
+  "who": null,
+  "start": 24.72,
+  "end": 26.96
+ }
+]

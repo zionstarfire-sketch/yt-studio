@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 7.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.64
+ },
+ {
+  "text": "Which test measures how well gas diffuses from the alveoli into the blood?",
+  "who": null,
+  "start": 2.54,
+  "end": 6.82
+ },
+ {
+  "text": "A: FEV1.",
+  "who": null,
+  "start": 7.62,
+  "end": 9.62
+ },
+ {
+  "text": "B: DLCO.",
+  "who": null,
+  "start": 10.52,
+  "end": 13.24
+ },
+ {
+  "text": "C: Sweat chloride.",
+  "who": null,
+  "start": 13.84,
+  "end": 15.76
+ },
+ {
+  "text": "D: Coombs test.",
+  "who": null,
+  "start": 16.36,
+  "end": 18.48
+ }
+]

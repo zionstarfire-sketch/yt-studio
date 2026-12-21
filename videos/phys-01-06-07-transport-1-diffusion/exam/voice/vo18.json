@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 8.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.28
+ },
+ {
+  "text": "The potassium channel lets potassium through but blocks sodium, even though sodium is smaller. Why?",
+  "who": null,
+  "start": 2.18,
+  "end": 8.06
+ },
+ {
+  "text": "A: sodium is too heavy.",
+  "who": null,
+  "start": 8.86,
+  "end": 10.78
+ },
+ {
+  "text": "B: The pore is shaped to hold a dehydrated potassium ion exactly.",
+  "who": null,
+  "start": 11.38,
+  "end": 16.82
+ },
+ {
+  "text": "C: sodium needs ATP to cross.",
+  "who": null,
+  "start": 17.42,
+  "end": 20.66
+ },
+ {
+  "text": "D: potassium is uncharged.",
+  "who": null,
+  "start": 21.26,
+  "end": 23.58
+ }
+]
