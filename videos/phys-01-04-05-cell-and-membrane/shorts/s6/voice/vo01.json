@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Exam question. A tumour stains strongly for keratin. Where did it most likely come from? A: epithelium, a carcinoma. B: connective tissue, a sarcoma. C: glial cells in the brain.",
+  "who": null,
+  "start": 0.0,
+  "end": 12.64
+ },
+ {
+  "pause": true,
+  "start": 13.24,
+  "end": 16.24
+ },
+ {
+  "text": "It's A. Keratin is the intermediate filament of epithelial cells, so it points to a carcinoma. Vimentin points to a sarcoma, desmin to muscle, and GFAP to glial cells.",
+  "who": null,
+  "start": 16.24,
+  "end": 27.16
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 27.76,
+  "end": 29.96
+ }
+]

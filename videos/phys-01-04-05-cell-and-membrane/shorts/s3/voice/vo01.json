@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Exam question. A baby has a cherry-red spot on the retina, but no enlarged liver or spleen. Which disease? A: Tay-Sachs. B: I-cell disease. C: Zellweger syndrome.",
+  "who": null,
+  "start": 0.0,
+  "end": 12.8
+ },
+ {
+  "pause": true,
+  "start": 13.4,
+  "end": 16.4
+ },
+ {
+  "text": "It's A, Tay-Sachs. Hexosaminidase A is missing, so GM2 ganglioside builds up in neurons. Cherry-red spot, and no big liver or spleen.",
+  "who": null,
+  "start": 16.4,
+  "end": 26.88
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 27.78,
+  "end": 29.98
+ }
+]
