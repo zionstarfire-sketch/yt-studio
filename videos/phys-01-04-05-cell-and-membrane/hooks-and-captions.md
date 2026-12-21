@@ -1,4 +1,4 @@
-# Hooks, titles and captions: The Cell and Its Membrane (~19 min)
+# Hooks, titles and captions: The Cell and Its Membrane (17:29)
 
 Written by Claude in the house style. **Picks are in bold.**
 
@@ -26,7 +26,28 @@ Written by Claude in the house style. **Picks are in bold.**
 > Motors: Kinesin kicks it out, Dynein drags it in
 > Membrane: Small and greasy gets through
 >
-> [chapters, filled in after the edit]
+> 0:00 Hook: the missing tag
+> 0:37 Part 1: the cell is a factory
+> 1:15 Ribosomes and the rough ER
+> 2:02 The Golgi and the shipping route
+> 2:53 Smooth ER
+> 3:32 Case: I-cell disease
+> 4:21 Checkpoint 1
+> 4:53 Part 2: mitochondria
+> 5:48 Lysosomes and Tay-Sachs
+> 6:52 Peroxisomes and the proteasome
+> 7:30 Organelle-disease table
+> 7:59 Part 3: the cytoskeleton
+> 8:54 Kinesin, dynein and cilia
+> 10:04 Tumour markers and microtubule drugs
+> 10:54 Checkpoint 2
+> 11:25 Part 4: the cell membrane
+> 12:18 What the membrane is made of
+> 13:05 Glycocalyx and the eat-me signal
+> 13:53 What can cross
+> 14:33 Case: hereditary spherocytosis
+> 15:38 Checkpoint 3
+> 16:09 Recap and final question
 >
 > Previous: Physiology Foundations [link] · Next: Transport I, diffusion and Fick's law.
 > Written & reviewed by an MBBS medical student. Educational content for students, not medical advice.

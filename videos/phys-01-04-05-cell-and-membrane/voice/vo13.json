@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Microtubules have a direction. One end is called plus, the other minus. Motor proteins walk along them carrying cargo, like trains on a track.",
+  "who": null,
+  "start": 0.0,
+  "end": 9.32
+ },
+ {
+  "text": "Kinesin walks towards the plus end, out towards the edge of the cell, or down the axon away from the cell body.",
+  "who": null,
+  "start": 9.92,
+  "end": 16.48
+ },
+ {
+  "text": "Dynein walks towards the minus end, back towards the centre.",
+  "who": null,
+  "start": 17.08,
+  "end": 21.52
+ },
+ {
+  "text": "Memory trick: kinesin kicks it out, dynein drags it in.",
+  "who": null,
+  "start": 22.12,
+  "end": 27.2
+ },
+ {
+  "text": "Here's why it matters clinically. Some viruses and toxins use dynein to ride up nerves to the brain. Rabies does it. Tetanus toxin does it. Herpes viruses do it too.",
+  "who": null,
+  "start": 27.8,
+  "end": 38.52
+ },
+ {
+  "text": "Microtubules also build cilia. A cilium has nine pairs of microtubules around two in the middle, the nine plus two pattern, and dynein arms make it beat.",
+  "who": null,
+  "start": 39.12,
+  "end": 49.76
+ },
+ {
+  "text": "If those dynein arms are faulty, cilia can't beat. That's primary ciliary dyskinesia. Mucus isn't cleared, so there are repeated chest infections, and sperm can't swim, so men are infertile. When the heart and organs are also flipped to the wrong side, it's called Kartagener syndrome.",
+  "who": null,
+  "start": 50.36,
+  "end": 69.11
+ }
+]

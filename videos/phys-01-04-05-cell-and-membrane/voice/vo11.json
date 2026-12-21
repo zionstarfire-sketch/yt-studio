@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Let's put this on one page, because exam questions mix them up.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.24
+ },
+ {
+  "text": "Golgi: missing tag, I-cell disease.",
+  "who": null,
+  "start": 4.84,
+  "end": 7.92
+ },
+ {
+  "text": "Lysosome: missing enzyme, storage diseases like Tay-Sachs.",
+  "who": null,
+  "start": 8.52,
+  "end": 12.8
+ },
+ {
+  "text": "Peroxisome: very-long-chain fatty acids build up, Zellweger syndrome.",
+  "who": null,
+  "start": 13.4,
+  "end": 18.96
+ },
+ {
+  "text": "Mitochondria: passed only from the mother, like MELAS.",
+  "who": null,
+  "start": 19.56,
+  "end": 23.36
+ },
+ {
+  "text": "If you can match the organelle to the disease, you'll pick up easy marks.",
+  "who": null,
+  "start": 23.96,
+  "end": 28.12
+ }
+]

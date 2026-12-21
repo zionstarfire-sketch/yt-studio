@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.8
+ },
+ {
+  "text": "Which organelle adds the mannose-six-phosphate tag to lysosomal enzymes? A: rough ER. B: smooth ER. C: Golgi apparatus. D: lysosome.",
+  "who": null,
+  "start": 3.4,
+  "end": 16.6
+ },
+ {
+  "pause": true,
+  "start": 17.2,
+  "end": 20.2
+ },
+ {
+  "text": "It's C, the Golgi. The rough ER builds the enzymes, but the Golgi labels and sorts them. No tag, and the enzymes are shipped out of the cell. That's I-cell disease.",
+  "who": null,
+  "start": 20.2,
+  "end": 30.8
+ }
+]

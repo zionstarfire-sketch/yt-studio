@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Two smaller clean-up crews.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.16
+ },
+ {
+  "text": "Peroxisomes break down very-long-chain fatty acids, the ones too long for mitochondria to handle. This produces hydrogen peroxide, which is toxic, so peroxisomes also carry an enzyme called catalase that turns it into water and oxygen.",
+  "who": null,
+  "start": 2.76,
+  "end": 18.72
+ },
+ {
+  "text": "If peroxisomes don't form properly, very-long-chain fatty acids pile up. That's Zellweger syndrome.",
+  "who": null,
+  "start": 19.32,
+  "end": 26.28
+ },
+ {
+  "text": "And for single proteins that are faulty or no longer needed, the cell tags them with a small protein called ubiquitin, and feeds them into a barrel-shaped shredder called the proteasome.",
+  "who": null,
+  "start": 26.88,
+  "end": 37.44
+ }
+]

@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.68
+ },
+ {
+  "text": "Rabies virus travels from a bite wound up the nerve to the brain. Which motor protein carries it? A: kinesin. B: dynein. C: myosin. D: actin.",
+  "who": null,
+  "start": 3.28,
+  "end": 14.64
+ },
+ {
+  "pause": true,
+  "start": 15.24,
+  "end": 18.24
+ },
+ {
+  "text": "It's B, dynein. The virus travels from the nerve ending back towards the cell body, towards the minus end of the microtubules. That's dynein's direction. Kinesin goes the other way.",
+  "who": null,
+  "start": 18.24,
+  "end": 30.08
+ }
+]

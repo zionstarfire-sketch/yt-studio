@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Let's finish the membrane with one more patient.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.64
+ },
+ {
+  "text": "A young adult has been tired for years. Their eyes look slightly yellow. Their spleen is enlarged. And their dad had his spleen removed as a teenager.",
+  "who": null,
+  "start": 3.24,
+  "end": 13.56
+ },
+ {
+  "text": "On the blood film, the red cells aren't biconcave discs. They're small spheres.",
+  "who": null,
+  "start": 14.16,
+  "end": 19.92
+ },
+ {
+  "text": "Here's the mechanism. Red cells keep their shape with a protein skeleton under the membrane: spectrin, held on by ankyrin. In hereditary spherocytosis, one of these proteins is faulty. The membrane loses its anchor, bits of it are shed, and the cell rounds up.",
+  "who": null,
+  "start": 20.52,
+  "end": 39.47
+ },
+ {
+  "text": "A sphere can't bend. So the spleen traps and destroys these cells. That gives anaemia, jaundice from the broken-down haemoglobin, and a big spleen.",
+  "who": null,
+  "start": 40.07,
+  "end": 50.75
+ },
+ {
+  "text": "Exam clues: spherocytes on the film, a raised MCHC, a positive family history, and a negative Coombs test, which tells you the problem is in the cell, not the immune system.",
+  "who": null,
+  "start": 51.35,
+  "end": 63.63
+ }
+]

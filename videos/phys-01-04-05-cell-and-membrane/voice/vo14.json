@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Back to intermediate filaments for one exam favourite. Each cell type has its own kind, so pathologists use them as markers to work out where a tumour came from.",
+  "who": null,
+  "start": 0.0,
+  "end": 11.04
+ },
+ {
+  "text": "Keratin, in epithelial cells. So keratin points to a carcinoma.",
+  "who": null,
+  "start": 11.64,
+  "end": 16.6
+ },
+ {
+  "text": "Vimentin, in connective tissue cells. So vimentin points to a sarcoma.",
+  "who": null,
+  "start": 17.2,
+  "end": 22.52
+ },
+ {
+  "text": "Desmin, in muscle.",
+  "who": null,
+  "start": 23.12,
+  "end": 25.2
+ },
+ {
+  "text": "And GFAP, in glial cells of the brain.",
+  "who": null,
+  "start": 25.8,
+  "end": 29.0
+ },
+ {
+  "text": "One more link to pharmacology. Several drugs work by attacking microtubules. Colchicine, used in gout, stops them forming. Vincristine, a cancer drug, does the same. Paclitaxel does the opposite: it freezes them so they can't break down. Either way, a dividing cell can't build its spindle, and division stops.",
+  "who": null,
+  "start": 29.6,
+  "end": 49.39
+ }
+]

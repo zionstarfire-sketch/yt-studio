@@ -1,0 +1,38 @@
+[
+ {
+  "text": "So, back to our child.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.92
+ },
+ {
+  "text": "In this disease, an enzyme in the Golgi is missing. It's the enzyme that adds the mannose-six-phosphate tag.",
+  "who": null,
+  "start": 2.52,
+  "end": 8.88
+ },
+ {
+  "text": "Without the tag, the lysosomal enzymes have no address. So the Golgi does the default thing. It ships them out of the cell.",
+  "who": null,
+  "start": 9.48,
+  "end": 18.6
+ },
+ {
+  "text": "The enzymes end up in the blood, where they're useless. Blood levels of lysosomal enzymes are high. Meanwhile the lysosomes inside the cells sit empty, and undigested material builds up as inclusion bodies.",
+  "who": null,
+  "start": 19.2,
+  "end": 34.24
+ },
+ {
+  "text": "That's I-cell disease. The I stands for inclusion. It's rare and severe, but examiners love it, because it tests whether you understand the Golgi's job.",
+  "who": null,
+  "start": 34.84,
+  "end": 45.24
+ },
+ {
+  "text": "The room that made the mistake was the post office.",
+  "who": null,
+  "start": 45.84,
+  "end": 48.72
+ }
+]

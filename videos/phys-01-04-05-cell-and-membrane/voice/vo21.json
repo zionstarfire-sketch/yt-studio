@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint three. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.76
+ },
+ {
+  "text": "Why can oxygen cross the cell membrane on its own, but sodium can't? A: oxygen is bigger. B: sodium is charged. C: oxygen uses aquaporins. D: sodium is fat-soluble.",
+  "who": null,
+  "start": 3.36,
+  "end": 16.4
+ },
+ {
+  "pause": true,
+  "start": 17.0,
+  "end": 20.0
+ },
+ {
+  "text": "It's B. Sodium is charged, so it can't pass through the oily middle of the bilayer. Oxygen is small and uncharged, so it slips straight through. Small and greasy gets through.",
+  "who": null,
+  "start": 20.0,
+  "end": 30.0
+ }
+]

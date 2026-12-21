@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Ribosomes are the machines that read messenger RNA and build proteins.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.92
+ },
+ {
+  "text": "Some ribosomes float free in the cytoplasm. They make proteins the cell keeps for itself.",
+  "who": null,
+  "start": 5.52,
+  "end": 10.92
+ },
+ {
+  "text": "Others sit on the outside of a folded membrane called the endoplasmic reticulum. Those ribosomes make it look rough, so we call it the rough ER.",
+  "who": null,
+  "start": 11.52,
+  "end": 21.8
+ },
+ {
+  "text": "Proteins made on the rough ER are the ones going somewhere: out of the cell, into the membrane, or into lysosomes.",
+  "who": null,
+  "start": 22.4,
+  "end": 30.64
+ },
+ {
+  "text": "So cells that export a lot of protein are packed with rough ER. Plasma cells making antibodies. Pancreatic acinar cells making digestive enzymes. And neurons, where clumps of rough ER show up as Nissl bodies.",
+  "who": null,
+  "start": 31.24,
+  "end": 45.92
+ }
+]

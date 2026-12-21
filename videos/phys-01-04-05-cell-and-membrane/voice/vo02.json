@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Part one. The production line.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.2
+ },
+ {
+  "text": "Think of a cell as a small factory. It takes in raw materials, builds products, ships some of them out, and cleans up after itself.",
+  "who": null,
+  "start": 2.8,
+  "end": 10.32
+ },
+ {
+  "text": "The control room is the nucleus. It holds your DNA, the instructions for every protein you'll ever make.",
+  "who": null,
+  "start": 10.92,
+  "end": 17.44
+ },
+ {
+  "text": "But DNA never leaves the nucleus. Instead, the instructions are copied into messenger RNA, which slips out through pores in the nuclear envelope.",
+  "who": null,
+  "start": 18.04,
+  "end": 28.04
+ },
+ {
+  "text": "Inside the nucleus there's a darker spot called the nucleolus. That's where ribosomal RNA is made, the raw material for ribosomes.",
+  "who": null,
+  "start": 28.64,
+  "end": 37.32
+ }
+]
