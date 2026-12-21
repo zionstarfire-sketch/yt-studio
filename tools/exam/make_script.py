@@ -62,11 +62,11 @@ def main():
             elif typ == "tf": lines = [head, "True or false? " + say(q["stem"])]
             else: lines = [head, f"Essay, {q['marks']} marks.", say(q["stem"]), f"Pause the video now. You have {q['time_s'] // 60} minutes."]
             add("question", lines, q=q["id"], num=num, letter=letter)
-            if typ == "mcq": a = [f"Question {num}. The answer is {'ABCDE'[q['answer']]}: {say(q['options'][q['answer']])}.", say(q["explanation"])]
+            if typ == "mcq": a = [f"Question {num}: {'ABCDE'[q['answer']]}.", say(q["explanation"])]   # option is circled on screen: don't re-read it
             elif typ == "mtf": a = [f"Question {num}."] + [f"{L[i]}: {'true' if s['answer'] else 'false'}. {say(s['why'])}" for i, s in enumerate(q["statements"])]
             elif typ == "sata":
                 ks = ["ABCDE"[i] for i in q["answers"]]
-                a = [f"Question {num}. The answers are {', '.join(ks[:-1])} and {ks[-1]}.", say(q["explanation"])]
+                a = [f"Question {num}: {', '.join(ks[:-1])} and {ks[-1]}.", say(q["explanation"])]
             elif typ == "gap":
                 a = [f"Question {num}. " + (" and ".join(say(x[0]) for x in q["answers"])) + ".", say(q["explanation"])]
             elif typ == "tf": a = [f"Question {num}. {'True' if q['answer'] else 'False'}.", say(q["explanation"])]

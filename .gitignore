@@ -8,3 +8,4 @@ renders/
 tools/tts/models/
 tools/tts/ref/
 __pycache__/
+videos/*/voice/raw/

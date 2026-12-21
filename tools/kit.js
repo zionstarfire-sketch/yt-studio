@@ -249,6 +249,50 @@ function Kit(cfg) {
     if (o.why) o.why.forEach(([s, t], i) => K.txt(x, top + 150 + qh + o.opts.length * (o.optGap || 95) + i * 60, s, { t, size: 44, color: SOFT }));
     if (o.extra) o.extra(top + 150 + qh + o.opts.length * (o.optGap || 95));
   });
+  // ---------- teaching formats (lecture v2, 21 Dec 2026) ----------
+  // recall({v, t0, t1, title, items:[[question, qT, answer, aT], ...], x}) - quick recall opener: questions from earlier
+  // videos, a 3-2-1 over the section's pause, then each answer written in under its question with a tick.
+  K.recall = o => K.page(o.t0, o.t1, () => { const x = o.x ?? K.X, p = K.pause(o.v), gap = o.gap || 230;
+    K.heading(o.title || 'Quick recall', o.t0 + 0.1, { x });
+    K.txt(x, 215, o.sub || 'from the last videos: answer before I do', { t: o.t0 + 0.6, size: 44, color: SOFT });
+    o.items.forEach(([q, qT, a, aT], i) => { const y = 320 + i * gap;
+      const fit = (str, sz, f) => Math.min(sz, sz * (o.maxW || 860) / K.measure(str, sz, f)), qs = fit((i + 1) + '.  ' + q, o.size || 52, 'k'), as = fit(a, 50, 'c');
+      K.txt(x, y, (i + 1) + '.  ' + q, { t: qT, size: qs, font: 'k' });
+      const at = aT ?? (p ? p.t1 + 0.2 + i * 0.6 : qT + 3);
+      K.tick(x + 10, y + 108, at); K.txt(x + 70, y + 80, a, { t: at + 0.15, size: as, color: SOFT });
+      K.highlight(x + 66, y + 118, K.measure(a, as), at + 0.3, 30); });
+    if (p) ['3', '2', '1'].forEach((n, i) => { K.txt(1790, 300, n, { t: p.t0 + i, size: 200, font: 'k', pop: true, out: p.t0 + i + 0.72, silent: true, align: 'center' }); K.sfx.push({ t: p.t0 + i, s: 'ui/soft-tick', v: 0.6 }); });
+  });
+  // trap({t0, t1, wrong, wrongT, right, rightT, why:[[text, t]], x, title}) - EXAM TRAP: the tempting wrong answer is
+  // written then crossed out, the correct statement goes on a yellow sticky, then the one-line reason.
+  K.trap = o => K.page(o.t0, o.t1, () => { const x = o.x ?? K.X, w = o.w || 1000;
+    K.heading(o.title || 'Exam trap', o.t0 + 0.1, { x });
+    const wl = [].concat(o.wrong), rl = [].concat(o.right);
+    K.txt(x, 230, 'Tempting:', { t: o.wrongT - 0.3, size: 46, color: SOFT });
+    wl.forEach((s, i) => K.txt(x, 300 + i * 66, s, { t: o.wrongT + i * 0.4, size: 54, silent: i > 0 }));
+    const ww = Math.max(...wl.map(s => K.measure(s, 54)));
+    wl.forEach((s, i) => K.path(`M${x - 10} ${300 + i * 66 + 36} L${x + K.measure(s, 54) + 10} ${300 + i * 66 + 30}`, { t: o.rightT - 0.6 + i * 0.15, dur: 0.35, width: 7, color: RED, sfx: i ? false : undefined }));
+    K.cross(x + ww + 60, 330, o.rightT - 0.5);
+    const sy = 330 + wl.length * 66 + 60, s = K.sticky(x - 20, sy, w, 50 + rl.length * 72, o.rightT - 0.15, { title: null, ding: false });
+    rl.forEach((r, i) => K.txt(s.x, s.y + i * 72, r, { t: o.rightT + i * 0.5, size: 58, font: 'k', silent: i > 0 }));
+    K.tick(x + w - 60, sy + 60, o.rightT + 0.3);
+    (o.why || []).forEach(([str, t], i) => K.txt(x, sy + 110 + rl.length * 72 + i * 62, str, { t, size: 48, color: SOFT }));
+  });
+  // worked({t0, t1, title, given:[[text, t]], steps:[[text, t, {note}]], answer:[text, t], x}) - a worked calculation:
+  // the given values in a box, then numbered steps written one by one, the answer boxed and highlighted.
+  K.worked = o => K.page(o.t0, o.t1, () => { const x = o.x ?? K.X, size = o.size || 50, gap = o.gap || 82;
+    K.heading(o.title || 'Worked example', o.t0 + 0.1, { x });
+    let y = 250; const g = o.given || [];
+    if (g.length) { K.box(x - 20, y - 20, o.w || 1000, 40 + g.length * 64, g[0][1] - 0.3, { width: 3, color: SOFT, sfx: false });
+      g.forEach(([s, t], i) => K.txt(x + 10, y + i * 64, s, { t, size: 46, color: SOFT })); y += 70 + g.length * 64; }
+    o.steps.forEach(([s, t, lo = {}], i) => { K.txt(x, y, (i + 1) + '.', { t, size, font: 'k', color: SOFT });
+      K.txt(x + 60, y, s, { t, size, ...lo }); if (lo.note) K.txt(x + 80 + K.measure(s, size), y + 6, lo.note, { t: lo.noteT ?? t + 0.6, size: 40, color: SOFT });
+      y += gap; });
+    if (o.answer) { const [s, t] = o.answer, aw = K.measure(s, 64, 'k');
+      K.txt(x + 60, y + 20, s, { t, size: 64, font: 'k' }); K.highlight(x + 50, y + 70, aw + 20, t + 0.3, 50);
+      K.box(x + 30, y, aw + 60, 110, t + 0.5, { sfx: false }); }
+  });
+
   // tipPage(t0, t1, {pose, title, lines:[[text, t, {opts}]]}) - card slides out, Theo + big yellow sticky (exam tips).
   K.tipPage = (t0, t1, o) => { K.theoOut(t0 - 0.2, t1); return K.page(t0 - 0.2, t1, () => {
     K.theo(o.pose || 'tip', 90, 1060 - 520 * 1.45 - 20, 520 * 1.45, { t: t0 - 0.1 });

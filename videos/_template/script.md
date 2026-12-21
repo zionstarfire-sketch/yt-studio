@@ -1,8 +1,11 @@
 # Script: [TOPIC]
 
-Target length: [8–12 min] · Pace: 140–160 words per minute
+Target length: [12–18 min] · Pace: 140–160 words per minute · Voice: the owner records it (read from voice/RECORD.md)
 
-Structure: hook question → picture it → name it → why it happens → exam tip → practice question → next video
+Structure (Lecture v2, guides/script-style.md): hook (a problem/case) → "by the end you'll be able to…" (3 lines) →
+quick recall (3 questions from earlier videos) → each part: every concept as WHY → PICTURE → HOW → NAME → USE,
+one exam trap, one checkpoint → recap screen → final case question → next video.
+One worked calculation per video if the topic has a formula.
 
 | Time | Shot | You say (voiceover) | On screen (hand-drawn) |
 |---|---|---|---|

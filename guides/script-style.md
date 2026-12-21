@@ -1,5 +1,46 @@
 # Script style: clear lecture (house style)
 
+## Lecture v2: understand it, don't memorise it (owner's request, 21 Dec 2026, from video 4)
+The owner, as a student: *"a lecture that is easy to understand, saves me time and explains it very clearly, or uses
+illustrations that make me understand, not just reading from the textbook."* These rules come first; the Test A rules
+below still apply where they don't conflict. The owner now records the main videos in their own voice, so write lines
+a real student can say comfortably: short, spoken, no tongue-twisters, numbers written the way they're said.
+
+### Every concept goes through the same 5 steps (WHY → PICTURE → HOW → NAME → USE)
+1. **Why should I care?** One line: the clinical case, the symptom or the exam question this explains. Start from a problem, not a definition.
+2. **Picture it.** A concrete everyday picture *and* a moving illustration on screen (3D, animated diagram or a clip). If it moves in the body, it moves on screen. Label the analogy as an analogy.
+3. **How it works.** The mechanism as a short chain of cause → effect (K.chain / arrows drawing on). Max 3–4 links before a recap line. Explain the *why* of each link so it can be reasoned out in the exam, not recited.
+4. **Name it.** Only now the textbook term and the exam wording: *"In your exam, write: …"* (one sentence, on screen).
+5. **Use it.** Apply it straight away: a worked number (K.worked) for anything with a formula, or a "what happens if…" (block it, double it, lose it) that a student can answer from the mechanism alone.
+
+### Save the viewer time
+- **Open with the 3 things they'll be able to do** by the end (one line each), not a list of topics.
+- **Quick recall** (K.recall) right after the hook: 3 questions from earlier videos, 3-second pause, answers. Spaced repetition: re-test video N−1 and one older video.
+- **One idea per screen, one idea per sentence.** If a sentence needs "and" twice, split it.
+- **Cut** history, trivia and anything not examinable or not needed to understand the next step. A fact earns its place by being tested or by making the mechanism make sense.
+- **Signpost** in one breath: "Two things decide this. First… Second…". Never summarise what you're about to say.
+- **Exam trap** (K.trap) once per part: the tempting wrong answer, crossed out, the right one on a sticky, the one-line reason.
+- **Recap = one screen** the student can screenshot: the mnemonic(s), the key numbers, the one-line mechanisms.
+- **Target length:** as short as the content allows; 12–18 min per main video. Don't pad to reach 20.
+
+### Illustrations do the teaching
+- For every part, write the **picture first** in the shot list: what the student SEES while hearing the line (3D, diagram building up, graph being drawn, clip). Text on screen is only the key term, number or exam sentence.
+- Prefer: diagrams that build up step by step in sync with the words; before/after comparisons; a graph drawn while explained; zoom from organ → tissue → cell → molecule so the student knows where they are.
+- Every number gets a comparison that makes it feel real ("70 m², about half a tennis court").
+
+### Exam-ready
+- Real exam wording, normal values and units, classic examples and the classic trick questions.
+- Checkpoint MCQ after each part (written like a real exam item, one clearly best answer), answer explained from the mechanism.
+- One worked calculation per video where the topic has a formula (Fick, Nernst, clearance, cardiac output…).
+
+### Skeleton (main video)
+hook (a problem/case, ≤ 20 s) → "by the end you'll be able to…" (3 lines) → quick recall → part 1 (5 steps per concept → exam trap → checkpoint) → part 2 … → recap screen → final case question → next video.
+
+### Kit builders for these formats
+`K.recall`, `K.trap`, `K.worked` (in `tools/kit.js`, next to `K.mcq`), plus `K.chain`, `K.compare`, `K.mnemonic`, `K.sticky`, `K.tipPage`.
+
+---
+
 **The user chose Test A (Dec 2026): "it teaches fast without wasting time and it gives idea on mnemonics and real exam facts".** This overrides the older "funny" rules below where they conflict. Reference: `videos/phys-01-01-03-foundations/script.md`.
 
 ## House rules (Test A)

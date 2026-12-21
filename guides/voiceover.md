@@ -1,14 +1,38 @@
 # Voiceover
 
-**Default: Claude makes it with a free AI voice** (Kokoro, open source, Apache-2.0 licence, so it's fine on a monetised channel). You don't record anything. Claude runs `tools/tts/voice.py` on the script and the files land in the video's `voice/` folder.
-- If a word is said wrong, tell Claude; it goes into `tools/tts/pronounce.txt` and stays fixed for every future video.
-- Plan B: CapCut Pro's text-to-speech (you already pay for it). Paste each VO section, export as MP3, upload as `vo01.mp3`, `vo02.mp3` …
+**From video 4 on (owner's decision, 21 Dec 2026): the main videos use the owner's real recorded voice.**
+Shorts and the mock exams keep the cloned voice ("voice E", `--engine clone`) unless the owner records those too.
+Videos 1–3 stay as they are.
 
-## If you ever record it yourself
-1. **Phone is fine.** Use the voice recorder app. Record in a small room with soft things (clothes, curtains, bed); a wardrobe full of clothes is the best free studio. Fans and AC off.
-2. **Hold the phone about a hand-span (15–20 cm) from your mouth**, slightly to the side so your breath doesn't hit it.
-3. **One file per section:** `vo01`, `vo02`, … matching the headings in `script.md`. If you mess up a sentence, pause for two seconds and say the sentence again; Claude cuts the bad take, no need to restart.
-4. **Smile while you talk.** It sounds friendlier, and the scripts are meant to be fun. Read the jokes like you'd tell them to a friend, not like an announcer.
-5. **Pace:** natural and relaxed. Leave a breath between paragraphs.
-6. **Lines in *(italic brackets)* are directions**, don't read them.
-7. **Export as MP3** (or M4A, Claude converts it) and upload to the video's `voice/` folder.
+## What you do (about 25 minutes per video)
+1. Claude sends you the **reading sheet**: `voice/RECORD.md` in the video folder (only the words to say, numbered, one line per breath; made by `python3 tools/tts/readout.py videos/<folder>`). Open it on your laptop or print it.
+2. Record on your phone's voice recorder. Upload the files to the video's Google Drive folder (or GitHub) as:
+   - `vo01.m4a`, `vo02.m4a` … one file per section (best), **or**
+   - `take1.m4a`, `take2.m4a` … long takes straight through the sheet, in order.
+3. That's it. Claude cuts the pauses and mistakes, matches every line to the script and builds the edit.
+
+## How to sound good on a phone
+1. **Room:** small and soft. A wardrobe full of clothes, or sitting on your bed with a duvet over your head and the phone, is the best free studio. Fans and AC off, door shut.
+2. **Phone:** 15–20 cm from your mouth (a hand-span), a little to the side so your breath doesn't pop. Same distance every day so the videos match.
+3. **Mistakes:** don't stop the recording. Pause, then say the **whole line** again from its start. The edit keeps the last take.
+4. **Delivery:** explain it the way you'd explain it to a friend the night before an exam. Not reading, telling. Slow down on numbers and key terms; it's fine to smile.
+5. **Warm up:** read one paragraph out loud before you start, and keep water nearby.
+6. **Directions in [brackets]** are not read. For checkpoint pauses just carry on: the silence is added in the edit.
+7. **Record a whole video in one sitting** if you can, so your voice sounds the same all the way through.
+
+## What Claude does with it
+`python3 tools/tts/align.py videos/<folder>` (Whisper word timing, needs `pip install faster-whisper`):
+- finds every script line in your recording, keeps the last take of anything you repeated, drops stumbles and long pauses;
+- joins the lines with natural breathing gaps and polishes the sound (rumble filter, light noise reduction, de-ess, gentle compression, YouTube loudness);
+- writes `voice/vo01.mp3`… plus the timing files the edit uses, so all on-screen notes still land on your words;
+- lists anything it couldn't find in `voice/align-report.md`. Re-record only those lines as `fix-vo05.m4a` (section number) and Claude re-runs it.
+
+If you change a word while reading, that's fine: the match is fuzzy. If you add whole new sentences, tell Claude so the script (and the on-screen notes) can be updated.
+
+## Description wording
+With your real voice on the main video, the description no longer needs the voice-cloning line for that video.
+If any part still uses the cloned voice (e.g. a Short or the mock exam), keep "the creator's own voice, generated with AI voice cloning" on **that** upload and tick YouTube's altered-content box for it.
+
+## AI voice (still used for Shorts and exams)
+- `python3 tools/tts/voice.py videos/<folder> --engine clone` (owner's cloned voice), or the Kokoro fallback "voice B".
+- If a word is said wrong, it goes into `tools/tts/pronounce.txt` and stays fixed for every future video.
