@@ -89,9 +89,9 @@ window.renderAt=async function(t){
   $('bg').style.transform=`scale(${1.04+0.02*Math.sin(t*0.3)})`;
   const hk=back((t-0.05)/0.5);$('hook').style.transform=`translateY(${(1-hk)*-300}px)`;
   let cur=null;for(const ch of chunks){if(ch.t<=t)cur=ch;else break}
-  const cap=$('cap');if(cur&&cur.s){cap.style.display='block';cap.textContent=cur.s;const p=(t-cur.t)/0.18;cap.style.transform=`translateX(-50%) scale(${0.9+0.1*back(p)})`;}else cap.style.display='none';
+  const cap=$('cap');if(cur&&cur.s){cap.style.display='block';cap.textContent=cur.s;cap.style.fontSize='70px';if(cap.offsetWidth>1010)cap.style.fontSize=(70*1010/cap.offsetWidth)+'px';const p=(t-cur.t)/0.18;cap.style.transform=`translateX(-50%) scale(${0.9+0.1*back(p)})`;}else cap.style.display='none';
   const st=$('sticky');let sTxt=null,sT=0;Object.entries(cfg.sticky||{}).forEach(([li,s])=>{if(t>=lt(+li)+0.3){sTxt=s;sT=lt(+li)+0.3}});
-  if(sTxt&&t<le(T.length-2)+0.2){st.style.display='block';st.textContent=sTxt;st.style.transform=`translateX(-50%) rotate(-2deg) scale(${0.6+0.4*back((t-sT)/0.35)})`;}else st.style.display='none';
+  if(sTxt&&t<le(T.length-2)+0.2){st.style.display='block';st.textContent=sTxt;st.style.fontSize='58px';if(st.offsetWidth>990)st.style.fontSize=(58*990/st.offsetWidth)+'px';st.style.transform=`translateX(-50%) rotate(-2deg) scale(${0.6+0.4*back((t-sT)/0.35)})`;}else st.style.display='none';
   if(cfg.quiz){const q=$('quiz'),Q=cfg.quiz,p=T.findIndex(x=>x.pause),tA=lt(p+1);
     if(t>=Q.t[0]-0.2&&t<le(T.length-2)+0.2){q.style.display='block';
       q.innerHTML=Q.opts.map((s,k)=>{if(t<Q.t[k])return `<div style="opacity:0">${s}</div>`;if(t<tA)return `<div>${s}</div>`;
