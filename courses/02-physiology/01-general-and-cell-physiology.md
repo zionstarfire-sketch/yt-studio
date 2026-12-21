@@ -6,13 +6,13 @@ The foundation of physiology: how the body keeps its internal environment stable
 ## Topics
 | # | Topic | Key points a video must cover | Status |
 |---|---|---|---|
-| 1 | What is physiology? Levels of organisation | Cell to tissue to organ to system; structure-function relationship; internal environment (milieu interieur); Claude Bernard and Walter Cannon | scripted |
-| 2 | Homeostasis explained | Set point, sensor, integrator, effector; regulated vs controlled variables; examples (blood glucose, body temperature, blood pressure) | scripted |
-| 3 | Negative and positive feedback | Negative feedback restores set point; gain of a control system; positive feedback amplifies (oxytocin in labour, LH surge, clotting); feedforward control | scripted |
-| 4 | The cell and its organelles: a physiologist's tour | Nucleus, ER, Golgi, mitochondria, lysosomes, peroxisomes; cytoskeleton; functional role of each organelle | scripted |
-| 5 | The cell membrane: structure and fluid mosaic model | Phospholipid bilayer; cholesterol; integral and peripheral proteins; glycocalyx; selective permeability | scripted |
-| 6 | Simple diffusion and Fick's law | Movement down concentration gradient; factors: area, thickness, gradient, lipid solubility, molecular size; permeability coefficient | scripted |
-| 7 | Facilitated diffusion: channels and carriers | Ion channels (voltage-, ligand-, mechanically-gated); carrier proteins (GLUT); saturation, specificity, competition; Vmax and Km | scripted |
+| 1 | What is physiology? Levels of organisation | Cell to tissue to organ to system; structure-function relationship; internal environment (milieu interieur); Claude Bernard and Walter Cannon | recorded |
+| 2 | Homeostasis explained | Set point, sensor, integrator, effector; regulated vs controlled variables; examples (blood glucose, body temperature, blood pressure) | recorded |
+| 3 | Negative and positive feedback | Negative feedback restores set point; gain of a control system; positive feedback amplifies (oxytocin in labour, LH surge, clotting); feedforward control | recorded |
+| 4 | The cell and its organelles: a physiologist's tour | Nucleus, ER, Golgi, mitochondria, lysosomes, peroxisomes; cytoskeleton; functional role of each organelle | recorded |
+| 5 | The cell membrane: structure and fluid mosaic model | Phospholipid bilayer; cholesterol; integral and peripheral proteins; glycocalyx; selective permeability | recorded |
+| 6 | Simple diffusion and Fick's law | Movement down concentration gradient; factors: area, thickness, gradient, lipid solubility, molecular size; permeability coefficient | recorded |
+| 7 | Facilitated diffusion: channels and carriers | Ion channels (voltage-, ligand-, mechanically-gated); carrier proteins (GLUT); saturation, specificity, competition; Vmax and Km | recorded |
 | 8 | Primary active transport: the Na+/K+ ATPase | 3 Na+ out, 2 K+ in per ATP; electrogenic; maintains gradients and cell volume; inhibited by digoxin/ouabain; Ca2+ ATPase and H+/K+ ATPase | idea |
 | 9 | Secondary active transport: symport and antiport | Uses Na+ gradient; SGLT (Na+-glucose cotransport); Na+/Ca2+ exchanger; Na+/H+ exchanger; examples in gut and kidney | idea |
 | 10 | Osmosis, osmolarity and tonicity | Osmotic pressure (van 't Hoff); osmolarity vs osmolality; reflection coefficient; isotonic, hypotonic, hypertonic solutions and red cell behaviour | idea |

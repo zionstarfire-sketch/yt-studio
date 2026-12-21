@@ -29,8 +29,8 @@ viewers and the stock stays above 3 weeks.
 | # | Video | Topics | Script | Flow clips | Voice | Edit |
 |---|---|---|---|---|---|---|
 | 1 | Foundations | 1–3 | done | done | done | delivered |
-| 2 | Cell & membrane | 4–5 | done (owner fact-check pending) | done | done | main delivered · Shorts + mock exam in the queue |
-| 3 | Transport I: diffusion, Fick, channels & carriers | 6–7 | done (owner fact-check pending) | done | in the queue | 3D + edit + Shorts + exam written; renders queued |
+| 2 | Cell & membrane | 4–5 | done (owner fact-check pending) | done | done | main, 6 Shorts, practice exam delivered (exam reviewed) |
+| 3 | Transport I: diffusion, Fick, channels & carriers | 6–7 | done (owner fact-check pending) | done | done | main delivered (15:38) · Shorts + exam in the queue |
 | 4 | Transport II: pumps, secondary active, vesicles | 8, 9, 11 | — | done | — | — |
 | 5 | Water: osmosis, tonicity, cell volume | 10, 18 | — | done | — | — |
 | 6 | Junctions and signalling | 12–14 | — | — | — | — |
