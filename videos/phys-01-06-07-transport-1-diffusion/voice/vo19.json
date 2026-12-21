@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Let's put all three on one page.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.4
+ },
+ {
+  "text": "Simple diffusion. No protein, no energy, no saturation. Oxygen and carbon dioxide.",
+  "who": null,
+  "start": 3.0,
+  "end": 9.64
+ },
+ {
+  "text": "Channels. A protein tunnel, no energy, very fast, usually gated. Ions.",
+  "who": null,
+  "start": 10.24,
+  "end": 16.28
+ },
+ {
+  "text": "Carriers. A protein revolving door, no energy for facilitated diffusion, slower, and they saturate. Glucose through GLUTs.",
+  "who": null,
+  "start": 16.88,
+  "end": 26.28
+ },
+ {
+  "text": "If the question mentions Vmax, Km or saturation, it's talking about a carrier.",
+  "who": null,
+  "start": 26.88,
+  "end": 33.16
+ }
+]

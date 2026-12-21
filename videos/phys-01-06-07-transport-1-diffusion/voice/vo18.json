@@ -1,0 +1,44 @@
+[
+ {
+  "text": "The carriers that move glucose by facilitated diffusion are called GLUTs. Learn four.",
+  "who": null,
+  "start": 0.0,
+  "end": 5.76
+ },
+ {
+  "text": "GLUT1 is in red cells and the blood-brain barrier. It brings in glucose all the time.",
+  "who": null,
+  "start": 6.36,
+  "end": 13.12
+ },
+ {
+  "text": "GLUT2 is in the liver and the beta cells of the pancreas. It has a high Km, so it only works hard when glucose is high, which is exactly what a glucose sensor needs.",
+  "who": null,
+  "start": 14.02,
+  "end": 25.9
+ },
+ {
+  "text": "GLUT3 is in neurons. It has a low Km, so the brain keeps getting glucose even when blood levels dip.",
+  "who": null,
+  "start": 26.8,
+  "end": 34.44
+ },
+ {
+  "text": "GLUT4 is in muscle and fat, and it's the one that needs insulin. At rest, GLUT4 sits inside the cell in little vesicles. When insulin binds, those vesicles move to the membrane and fuse, and glucose rushes in.",
+  "who": null,
+  "start": 35.34,
+  "end": 49.54
+ },
+ {
+  "text": "Here's the exam fact. Exercise also moves GLUT4 to the membrane, without insulin. That's one reason exercise lowers blood glucose in type 2 diabetes.",
+  "who": null,
+  "start": 50.44,
+  "end": 60.48
+ },
+ {
+  "text": "Memory trick: one for blood, two for the liver, three for the brain, four for insulin.",
+  "who": null,
+  "start": 61.38,
+  "end": 67.38
+ }
+]

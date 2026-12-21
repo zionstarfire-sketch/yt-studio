@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Back to the question from the start.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.2
+ },
+ {
+  "text": "A sixty-year-old who smoked for forty years feels fine sitting down. Climbing one flight of stairs, he's breathless, and his oxygen level drops.",
+  "who": null,
+  "start": 2.8,
+  "end": 12.24
+ },
+ {
+  "text": "He has emphysema. Smoking destroyed the walls between his alveoli, so many small air sacs merged into a few big ones. That means far less surface area.",
+  "who": null,
+  "start": 12.84,
+  "end": 23.52
+ },
+ {
+  "text": "A different patient has pulmonary fibrosis. Scar tissue makes the barrier thicker. Same result, slower diffusion. Fluid in the lungs, pulmonary oedema, does the same thing.",
+  "who": null,
+  "start": 24.12,
+  "end": 35.72
+ },
+ {
+  "text": "At rest, blood spends about three quarters of a second in a lung capillary, and oxygen normally finishes loading in the first third of that. So there's time to spare, even with a damaged barrier.",
+  "who": null,
+  "start": 36.32,
+  "end": 48.36
+ },
+ {
+  "text": "During exercise, blood rushes through in about a quarter of a second. That spare time disappears. Oxygen can't keep up, and the level falls.",
+  "who": null,
+  "start": 48.96,
+  "end": 57.8
+ },
+ {
+  "text": "The test that measures this is called the diffusing capacity, or DLCO. It's low in both emphysema and fibrosis.",
+  "who": null,
+  "start": 58.4,
+  "end": 66.96
+ }
+]

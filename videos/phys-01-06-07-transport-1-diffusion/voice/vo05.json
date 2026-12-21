@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Five factors. One word to remember them: STAGS.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.6
+ },
+ {
+  "text": "S, size. Smaller molecules diffuse faster.",
+  "who": null,
+  "start": 5.2,
+  "end": 9.36
+ },
+ {
+  "text": "T, thickness. A thinner membrane is faster.",
+  "who": null,
+  "start": 9.96,
+  "end": 13.68
+ },
+ {
+  "text": "A, area. More surface, faster.",
+  "who": null,
+  "start": 14.28,
+  "end": 17.08
+ },
+ {
+  "text": "G, gradient. A steeper concentration difference, faster.",
+  "who": null,
+  "start": 17.68,
+  "end": 22.0
+ },
+ {
+  "text": "S, solubility. The more fat-soluble the molecule, the faster it gets through the lipid bilayer.",
+  "who": null,
+  "start": 22.6,
+  "end": 30.08
+ },
+ {
+  "text": "Temperature speeds things up too, but in your body it barely changes, so examiners rarely ask.",
+  "who": null,
+  "start": 30.68,
+  "end": 36.72
+ }
+]

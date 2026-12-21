@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.68
+ },
+ {
+  "text": "Acetylcholine binds to its receptor at the nerve–muscle junction and the channel opens. What type of channel is this? A: voltage-gated. B: ligand-gated. C: mechanically gated. D: a leak channel.",
+  "who": null,
+  "start": 3.28,
+  "end": 16.12
+ },
+ {
+  "pause": true,
+  "start": 16.72,
+  "end": 19.72
+ },
+ {
+  "text": "It's B, ligand-gated. A chemical, acetylcholine, is the key that opens it. Volts, keys and pokes.",
+  "who": null,
+  "start": 19.72,
+  "end": 27.96
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Let's recap.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.04
+ },
+ {
+  "text": "Diffusion is random movement from high to low concentration. It's fast over micrometres and useless over centimetres, which is why you have a circulation.",
+  "who": null,
+  "start": 1.64,
+  "end": 11.92
+ },
+ {
+  "text": "Fick's law: rate equals permeability, times area, times gradient, over thickness. Remember STAGS. Size, thickness, area, gradient, solubility.",
+  "who": null,
+  "start": 12.52,
+  "end": 24.4
+ },
+ {
+  "text": "Emphysema cuts the area. Fibrosis thickens the barrier. Exercise exposes both.",
+  "who": null,
+  "start": 25.0,
+  "end": 31.68
+ },
+ {
+  "text": "Channels are fast tunnels with gates. Volts, keys and pokes. A faulty chloride channel gives cystic fibrosis.",
+  "who": null,
+  "start": 32.28,
+  "end": 41.56
+ },
+ {
+  "text": "Carriers are revolving doors. They saturate, with a Vmax and a Km. GLUT4 needs insulin, or exercise.",
+  "who": null,
+  "start": 42.16,
+  "end": 50.48
+ },
+ {
+  "text": "Final question for the comments. Why can a patient with mild lung fibrosis have a normal oxygen level at rest, but not during exercise? Write your answer below.",
+  "who": null,
+  "start": 51.38,
+  "end": 61.82
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "text": "So why doesn't a healthy runner run out of oxygen?",
+  "who": null,
+  "start": 0.0,
+  "end": 3.0
+ },
+ {
+  "text": "Because exercise changes the numbers in Fick's law in their favour. Capillaries at the top of the lungs that were closed at rest open up, so the surface area goes up.",
+  "who": null,
+  "start": 3.8,
+  "end": 14.16
+ },
+ {
+  "text": "And working muscle uses more oxygen, so the blood coming back to the lungs carries less. That makes the gradient steeper.",
+  "who": null,
+  "start": 14.76,
+  "end": 22.36
+ },
+ {
+  "text": "More area, steeper gradient. Same equation, faster diffusion.",
+  "who": null,
+  "start": 22.96,
+  "end": 27.68
+ }
+]

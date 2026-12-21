@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Part three. Carriers.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.12
+ },
+ {
+  "text": "A carrier works like a revolving door. The molecule binds to a site on one side. The protein changes shape, so the site now faces the other side. The molecule lets go.",
+  "who": null,
+  "start": 2.72,
+  "end": 14.24
+ },
+ {
+  "text": "When the molecule moves down its gradient this way, with no energy used, it's called facilitated diffusion. Glucose gets into most of your cells like this.",
+  "who": null,
+  "start": 14.84,
+  "end": 24.6
+ },
+ {
+  "text": "Because the protein has to change shape for every single molecule, carriers are much slower than channels. Hundreds to a few thousand molecules per second, compared with millions.",
+  "who": null,
+  "start": 25.2,
+  "end": 36.12
+ }
+]

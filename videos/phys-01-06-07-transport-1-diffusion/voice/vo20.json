@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint three. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.76
+ },
+ {
+  "text": "On a graph, the rate of glucose uptake rises and then levels off as glucose concentration increases. Why? A: the membrane gets thicker. B: the carriers are saturated. C: glucose becomes less soluble. D: the channels close.",
+  "who": null,
+  "start": 3.36,
+  "end": 21.92
+ },
+ {
+  "pause": true,
+  "start": 22.52,
+  "end": 25.52
+ },
+ {
+  "text": "It's B. Every carrier is busy, so the rate can't go any higher. That plateau is Vmax. Simple diffusion would keep rising in a straight line.",
+  "who": null,
+  "start": 25.52,
+  "end": 34.84
+ }
+]

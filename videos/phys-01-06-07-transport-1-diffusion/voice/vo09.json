@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.8
+ },
+ {
+  "text": "In pulmonary fibrosis, which part of Fick's law is changed? A: the surface area falls. B: the membrane gets thicker. C: oxygen becomes less soluble. D: the gradient disappears.",
+  "who": null,
+  "start": 3.4,
+  "end": 17.36
+ },
+ {
+  "pause": true,
+  "start": 17.96,
+  "end": 20.96
+ },
+ {
+  "text": "It's B. Scar tissue thickens the barrier between air and blood, and diffusion rate is divided by thickness. In emphysema, it's the area that falls.",
+  "who": null,
+  "start": 20.96,
+  "end": 29.88
+ }
+]

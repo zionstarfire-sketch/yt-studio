@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Here's what happens when one channel is faulty.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.72
+ },
+ {
+  "text": "A two-year-old keeps getting chest infections. He's not gaining weight, his stools are greasy, and his parents say he tastes salty when they kiss him.",
+  "who": null,
+  "start": 3.32,
+  "end": 12.04
+ },
+ {
+  "text": "He has cystic fibrosis. The faulty protein is called CFTR, and it's a chloride channel.",
+  "who": null,
+  "start": 12.64,
+  "end": 18.8
+ },
+ {
+  "text": "In the airways, CFTR normally lets chloride out onto the surface, and water follows. When it fails, the mucus stays thick and sticky. Bacteria get trapped, so the infections keep coming. The same thick secretions block the pancreas, so fat isn't digested.",
+  "who": null,
+  "start": 19.4,
+  "end": 38.19
+ },
+ {
+  "text": "In the sweat duct, the problem runs the other way. CFTR normally takes chloride back from sweat. Without it, salt stays in the sweat. That's the salty taste.",
+  "who": null,
+  "start": 38.79,
+  "end": 50.19
+ },
+ {
+  "text": "And that gives you the diagnostic test. A sweat chloride of sixty millimoles per litre or more points to cystic fibrosis.",
+  "who": null,
+  "start": 50.79,
+  "end": 59.47
+ },
+ {
+  "text": "It's autosomal recessive, and the most common mutation is called F508del.",
+  "who": null,
+  "start": 60.07,
+  "end": 65.75
+ }
+]

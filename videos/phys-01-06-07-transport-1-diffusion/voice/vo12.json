@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Most channels have a gate, so they open only when they get the right signal. There are three main kinds of signal.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.28
+ },
+ {
+  "text": "Voltage-gated channels open when the voltage across the membrane changes. The sodium channels that fire a nerve impulse are voltage-gated.",
+  "who": null,
+  "start": 6.88,
+  "end": 16.56
+ },
+ {
+  "text": "Ligand-gated channels open when a chemical binds to them. At the junction between nerve and muscle, acetylcholine binds to its receptor, which is itself a channel, and it opens.",
+  "who": null,
+  "start": 17.16,
+  "end": 29.0
+ },
+ {
+  "text": "Mechanically gated channels open when the membrane is stretched or bent. That's how the hair cells in your inner ear turn sound into signals, and how touch receptors in your skin work.",
+  "who": null,
+  "start": 29.6,
+  "end": 40.8
+ },
+ {
+  "text": "And some channels have no gate at all. Potassium leak channels are open all the time. They set the resting membrane potential, which we'll meet in a later video.",
+  "who": null,
+  "start": 41.4,
+  "end": 50.8
+ },
+ {
+  "text": "Memory trick: volts, keys and pokes. Voltage, ligand, mechanical.",
+  "who": null,
+  "start": 51.4,
+  "end": 56.84
+ }
+]

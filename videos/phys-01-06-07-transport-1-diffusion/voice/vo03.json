@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Here's the catch. Diffusion is fast over tiny distances and hopeless over long ones.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.4
+ },
+ {
+  "text": "The time it takes goes up with the square of the distance. Twice as far takes four times as long. Ten times as far takes a hundred times as long.",
+  "who": null,
+  "start": 7.0,
+  "end": 16.68
+ },
+ {
+  "text": "For oxygen in water, crossing ten micrometres, about the width of a cell, takes a few hundredths of a second.",
+  "who": null,
+  "start": 17.28,
+  "end": 24.64
+ },
+ {
+  "text": "Crossing one centimetre takes around seven hours.",
+  "who": null,
+  "start": 25.24,
+  "end": 28.6
+ },
+ {
+  "text": "That's why you need a heart and blood vessels. Diffusion handles the last few micrometres. Blood flow handles everything else.",
+  "who": null,
+  "start": 29.2,
+  "end": 36.96
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Carriers have one big difference from simple diffusion, and it's a favourite in exams. They saturate.",
+  "who": null,
+  "start": 0.0,
+  "end": 5.88
+ },
+ {
+  "text": "With simple diffusion, double the concentration and you double the rate. On a graph, that's a straight line.",
+  "who": null,
+  "start": 6.48,
+  "end": 13.8
+ },
+ {
+  "text": "With a carrier, the rate rises at first, then levels off. Once every carrier is busy, adding more glucose doesn't help. That ceiling is called the maximum rate, or Vmax.",
+  "who": null,
+  "start": 14.4,
+  "end": 26.24
+ },
+ {
+  "text": "The concentration that gives half of Vmax is called Km. It tells you how tightly the carrier grabs its molecule. A low Km means it grabs tightly, even when there's very little around.",
+  "who": null,
+  "start": 26.84,
+  "end": 39.76
+ },
+ {
+  "text": "Memory trick: low Km, keen. High Km, can't be bothered until there's plenty.",
+  "who": null,
+  "start": 40.36,
+  "end": 45.68
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "text": "So what decides how fast something diffuses across a membrane? Adolf Fick worked it out in eighteen fifty-five.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.36
+ },
+ {
+  "text": "The rate goes up with the surface area, and with the concentration difference across the membrane.",
+  "who": null,
+  "start": 6.96,
+  "end": 12.48
+ },
+ {
+  "text": "It goes down with the thickness of the membrane.",
+  "who": null,
+  "start": 13.08,
+  "end": 15.6
+ },
+ {
+  "text": "And it depends on how easily the molecule gets through, which is its permeability. Small molecules and fat-soluble molecules have a high permeability.",
+  "who": null,
+  "start": 16.2,
+  "end": 26.08
+ },
+ {
+  "text": "In your exam, write it like this. Rate of diffusion equals permeability, times area, times the concentration difference, divided by thickness.",
+  "who": null,
+  "start": 26.68,
+  "end": 35.68
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "text": "A channel is a protein with a water-filled pore running through it.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.32
+ },
+ {
+  "text": "It's selective. The size of the pore and the charges lining it decide which ion fits. The classic example is the potassium channel. It lets potassium through and blocks sodium, even though sodium is the smaller ion. The pore is shaped to hold a potassium ion exactly once its water is stripped off. Sodium doesn't fit that shape.",
+  "who": null,
+  "start": 4.92,
+  "end": 26.03
+ },
+ {
+  "text": "Channels are also fast. One open channel can pass up to about ten million ions per second.",
+  "who": null,
+  "start": 26.63,
+  "end": 32.71
+ }
+]
