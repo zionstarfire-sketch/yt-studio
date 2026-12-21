@@ -74,4 +74,20 @@ Your reply: **Transit time.** At rest, blood spends ~0.75 s in a lung capillary 
 
 ## Mock exam video (one video only: practice mode)
 **Title:** Membrane Transport Practice Exam | 25 Questions With Answers | Diffusion, Fick's Law, Channels, Carriers
-**Description:** written when the exam is built (same format as Foundations, with the credit line and sources).
+**Description:**
+> 25 exam-style questions on membrane transport: diffusion, Fick's law, ion channels, carriers, Vmax and Km, GLUT transporters, emphysema, fibrosis and cystic fibrosis, with the answer and a one-line explanation straight after each one. Multiple choice, multiple true/false, select-all-that-apply, fill-in-the-gap, true/false and an essay with marking points. For USMLE Step 1, MBBS, PLAB, NCLEX, MCAT and A-level biology. Watch the full lesson first: [link to Membrane Transport I]
+>
+> 0:00 Intro
+> 0:19 Section A: Multiple choice
+> 20:00 Section B: Multiple true or false
+> 27:48 Section C: Select all that apply
+> 33:40 Section D: Fill in the gap
+> 36:37 Section E: True or false
+> 38:28 Section F: Essay
+> 39:53 Score guide
+>
+> Written & reviewed by an MBBS medical student. Educational content, not medical advice.
+> Voice: the creator's own voice, generated with AI voice cloning.
+> Sources: Guyton & Hall 14th ed. · Boron & Boulpaep 3rd ed. · Farrell et al., J Pediatr 2017 (CF sweat test)
+>
+> #physiology #medstudent #USMLE #NCLEX #ficklaw
