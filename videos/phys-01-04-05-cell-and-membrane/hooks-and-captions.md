@@ -9,7 +9,7 @@ Written by Claude in the house style. **Picks are in bold.**
 
 ## Title options
 1. **The Cell & Cell Membrane Explained: Organelles, Cytoskeleton, Fluid Mosaic (Physiology Lecture 2)**
-2. Cell Organelles and Their Diseases in 19 Minutes | I-Cell, Tay-Sachs, Kartagener, Spherocytosis
+2. Cell Organelles and Their Diseases in 17 Minutes | I-Cell, Tay-Sachs, Kartagener, Spherocytosis
 3. Your Cell Is a Factory: Organelles & Membrane for Medicine, Nursing and A-Level
 
 ## Thumbnail text
