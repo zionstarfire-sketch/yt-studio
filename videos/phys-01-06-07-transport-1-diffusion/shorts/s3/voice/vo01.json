@@ -1,0 +1,38 @@
+[
+ {
+  "text": "He's fine sitting down, but breathless on the stairs. Here's the physics.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.88
+ },
+ {
+  "text": "Fick's law: diffusion goes up with area, and down with thickness.",
+  "who": null,
+  "start": 5.48,
+  "end": 10.04
+ },
+ {
+  "text": "Emphysema destroys alveolar walls, so the area falls. Fibrosis thickens the barrier.",
+  "who": null,
+  "start": 10.64,
+  "end": 17.96
+ },
+ {
+  "text": "At rest, blood spends about three quarters of a second in a lung capillary. Oxygen loads in a third of that, so there's time to spare.",
+  "who": null,
+  "start": 18.56,
+  "end": 26.68
+ },
+ {
+  "text": "On the stairs, blood rushes through in a quarter of a second. The spare time is gone, and oxygen falls.",
+  "who": null,
+  "start": 27.28,
+  "end": 34.4
+ },
+ {
+  "text": "Follow for more physiology.",
+  "who": null,
+  "start": 35.0,
+  "end": 36.92
+ }
+]

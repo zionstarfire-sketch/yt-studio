@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Exam question. A toddler has repeated chest infections, and tastes salty when his parents kiss him. Which channel is faulty? A: a sodium channel. B: the CFTR chloride channel. C: a potassium channel.",
+  "who": null,
+  "start": 0.0,
+  "end": 14.84
+ },
+ {
+  "pause": true,
+  "start": 15.44,
+  "end": 18.44
+ },
+ {
+  "text": "It's B, CFTR, in cystic fibrosis. Without it, chloride stays in the sweat, and airway mucus turns thick. A sweat chloride of sixty millimoles per litre or more points to the diagnosis.",
+  "who": null,
+  "start": 18.44,
+  "end": 32.4
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 33.0,
+  "end": 35.2
+ }
+]

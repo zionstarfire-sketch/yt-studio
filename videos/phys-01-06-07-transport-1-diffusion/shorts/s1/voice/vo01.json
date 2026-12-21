@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Five things decide how fast anything diffuses. One word: STAGS.",
+  "who": null,
+  "start": 0.0,
+  "end": 5.12
+ },
+ {
+  "text": "S, size. Smaller molecules are faster.",
+  "who": null,
+  "start": 5.72,
+  "end": 8.84
+ },
+ {
+  "text": "T, thickness. A thinner membrane is faster.",
+  "who": null,
+  "start": 9.44,
+  "end": 13.16
+ },
+ {
+  "text": "A, area. More surface, faster.",
+  "who": null,
+  "start": 13.76,
+  "end": 16.56
+ },
+ {
+  "text": "G, gradient. A steeper concentration difference, faster.",
+  "who": null,
+  "start": 17.16,
+  "end": 21.48
+ },
+ {
+  "text": "S, solubility. Fat-soluble molecules slip through the membrane fastest.",
+  "who": null,
+  "start": 22.08,
+  "end": 27.8
+ },
+ {
+  "text": "That's Fick's law in one word. Follow for more physiology.",
+  "who": null,
+  "start": 28.4,
+  "end": 32.4
+ }
+]

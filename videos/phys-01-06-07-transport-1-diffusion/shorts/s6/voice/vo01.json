@@ -1,0 +1,38 @@
+[
+ {
+  "text": "GLUT one to GLUT four in ten seconds.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.04
+ },
+ {
+  "text": "GLUT1: red cells and the blood-brain barrier, always on.",
+  "who": null,
+  "start": 4.64,
+  "end": 9.28
+ },
+ {
+  "text": "GLUT2: liver and pancreas, a high Km glucose sensor.",
+  "who": null,
+  "start": 10.18,
+  "end": 15.3
+ },
+ {
+  "text": "GLUT3: neurons, a low Km, so the brain keeps getting glucose.",
+  "who": null,
+  "start": 16.2,
+  "end": 21.24
+ },
+ {
+  "text": "GLUT4: muscle and fat, moved to the membrane by insulin, and by exercise.",
+  "who": null,
+  "start": 22.14,
+  "end": 27.82
+ },
+ {
+  "text": "One for blood, two for the liver, three for the brain, four for insulin. Follow for more.",
+  "who": null,
+  "start": 28.72,
+  "end": 35.44
+ }
+]
