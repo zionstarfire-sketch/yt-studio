@@ -1,12 +1,14 @@
-# Shorts / TikTok cuts: [TOPIC]
+# Shorts: The Cell and Its Membrane
 
-Cut from the finished main video by Claude: vertical 9:16, burned-in captions, a hook in the first second, under 60 seconds. Rendered files are sent to you in chat (not stored here).
+Six vertical Shorts (1080×1920, under 60 s), voiced in the owner's cloned voice and built from this video's Flow clips and 3D: `bash tools/build-shorts.sh videos/phys-01-04-05-cell-and-membrane renders/<id>-shorts 1 2 3 4 5 6` (page `edit/short.html?s=N`, scripts in `shorts/sN/script.md`). Hooks, captions and hashtags: `hooks-and-captions.md`.
 
-| # | Title / hook | From (main video timestamps) | Length | Ending |
-|---|---|---|---|---|
-| 1 | | 0:00–0:00 | | "Full video on the channel" |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | Quiz Short (from questions.md) | – | ~15s | answer reveal |
+| # | Short | Type | Ending |
+|---|---|---|---|
+| 1 | Rough vs smooth ER | explainer | "Follow for more" |
+| 2 | Kinesin vs dynein (and rabies) | explainer | "Follow for more" |
+| 3 | Cherry-red spot: Tay-Sachs | 3-second quiz | "Follow for more" |
+| 4 | Small and greasy gets through | explainer | "Follow for more" |
+| 5 | The "eat me" signal | explainer | "Follow for more" |
+| 6 | Keratin → carcinoma | 3-second quiz | "Follow for more" |
 
-**Posting notes:** caption, hashtags and the best one to post first.
+**Posting order:** 2, 4, 1, 5, 3, 6, one a day after the main video and its mock exam.

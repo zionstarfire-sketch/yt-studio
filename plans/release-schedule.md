@@ -7,8 +7,9 @@ each video's early audience.
 ## Production (as fast as the pipeline allows)
 - Finish all 7 General & Cell Physiology videos before steady posting starts; then keep a **3–4 week stock**.
 - Claude scripts ahead; the owner batches Flow clips (one session per 3 videos), thumbnails and fact-checks.
-- One voice build at a time (`tools/tts/voice_bg.sh`), renders when the CPU is free; Shorts and the mock exam
-  are built straight after each main video.
+- Every heavy step runs through the production queue (`tools/queue/jobs.txt`, `bash tools/queue/run.sh`): one job at a
+  time, resumable, voice pushed to GitHub as it finishes, restarted hourly by a scheduled task. Shorts and the mock
+  exam are built straight after each main video.
 
 ## Posting (YouTube scheduled publishing, same time every day)
 | Day | Post |
@@ -28,8 +29,8 @@ viewers and the stock stays above 3 weeks.
 | # | Video | Topics | Script | Flow clips | Voice | Edit |
 |---|---|---|---|---|---|---|
 | 1 | Foundations | 1–3 | done | done | done | delivered |
-| 2 | Cell & membrane | 4–5 | done (owner fact-check pending) | done | building | 3D + templates in progress |
-| 3 | Transport I: diffusion, Fick, channels & carriers | 6–7 | next | done | — | — |
+| 2 | Cell & membrane | 4–5 | done (owner fact-check pending) | done | done | main delivered · Shorts + mock exam in the queue |
+| 3 | Transport I: diffusion, Fick, channels & carriers | 6–7 | done (owner fact-check pending) | done | in the queue | 3D + edit + Shorts + exam written; renders queued |
 | 4 | Transport II: pumps, secondary active, vesicles | 8, 9, 11 | — | done | — | — |
 | 5 | Water: osmosis, tonicity, cell volume | 10, 18 | — | done | — | — |
 | 6 | Junctions and signalling | 12–14 | — | — | — | — |
