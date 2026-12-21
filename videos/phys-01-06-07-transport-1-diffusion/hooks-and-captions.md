@@ -26,7 +26,27 @@ Written by Claude in the house style. **Picks are in bold.**
 > Km: low Km = keen (high affinity)
 > GLUTs: 1 blood · 2 liver · 3 brain · 4 insulin
 >
-> [chapters, filled in after the edit]
+> 0:00 Hook: nobody pushes the ink
+> 0:41 Part 1: what diffusion is
+> 1:23 Distance is everything
+> 2:01 Fick's law
+> 2:38 The five factors: STAGS
+> 3:15 The lungs are built for Fick
+> 3:50 Case: breathless on the stairs (emphysema, fibrosis, DLCO)
+> 4:57 Why healthy people cope with exercise
+> 5:26 Checkpoint 1
+> 5:56 Part 2: channels and carriers
+> 6:37 How channels work
+> 7:10 Gates: volts, keys and pokes
+> 8:08 Case: the salty kiss (cystic fibrosis)
+> 9:14 Checkpoint 2
+> 9:43 Part 3: carriers
+> 10:20 Saturation, Vmax and Km
+> 11:07 Specificity, competition and the kidney
+> 12:00 The GLUT family and insulin
+> 13:08 One table for the whole video
+> 13:42 Checkpoint 3
+> 14:17 Recap and final question
 >
 > Previous: The Cell and Its Membrane [link] · Next: Transport II, pumps, cotransport and vesicles.
 > Written & reviewed by an MBBS medical student. Educational content for students, not medical advice. The patients in this video are invented teaching cases.
