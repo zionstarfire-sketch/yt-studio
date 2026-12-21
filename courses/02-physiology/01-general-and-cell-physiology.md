@@ -11,8 +11,8 @@ The foundation of physiology: how the body keeps its internal environment stable
 | 3 | Negative and positive feedback | Negative feedback restores set point; gain of a control system; positive feedback amplifies (oxytocin in labour, LH surge, clotting); feedforward control | scripted |
 | 4 | The cell and its organelles: a physiologist's tour | Nucleus, ER, Golgi, mitochondria, lysosomes, peroxisomes; cytoskeleton; functional role of each organelle | scripted |
 | 5 | The cell membrane: structure and fluid mosaic model | Phospholipid bilayer; cholesterol; integral and peripheral proteins; glycocalyx; selective permeability | scripted |
-| 6 | Simple diffusion and Fick's law | Movement down concentration gradient; factors: area, thickness, gradient, lipid solubility, molecular size; permeability coefficient | idea |
-| 7 | Facilitated diffusion: channels and carriers | Ion channels (voltage-, ligand-, mechanically-gated); carrier proteins (GLUT); saturation, specificity, competition; Vmax and Km | idea |
+| 6 | Simple diffusion and Fick's law | Movement down concentration gradient; factors: area, thickness, gradient, lipid solubility, molecular size; permeability coefficient | scripted |
+| 7 | Facilitated diffusion: channels and carriers | Ion channels (voltage-, ligand-, mechanically-gated); carrier proteins (GLUT); saturation, specificity, competition; Vmax and Km | scripted |
 | 8 | Primary active transport: the Na+/K+ ATPase | 3 Na+ out, 2 K+ in per ATP; electrogenic; maintains gradients and cell volume; inhibited by digoxin/ouabain; Ca2+ ATPase and H+/K+ ATPase | idea |
 | 9 | Secondary active transport: symport and antiport | Uses Na+ gradient; SGLT (Na+-glucose cotransport); Na+/Ca2+ exchanger; Na+/H+ exchanger; examples in gut and kidney | idea |
 | 10 | Osmosis, osmolarity and tonicity | Osmotic pressure (van 't Hoff); osmolarity vs osmolality; reflection coefficient; isotonic, hypotonic, hypertonic solutions and red cell behaviour | idea |
