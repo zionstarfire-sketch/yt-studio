@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 13.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.36
+ },
+ {
+  "text": "a: true. Heads face water on both sides; tails hide in the middle.",
+  "who": null,
+  "start": 2.26,
+  "end": 7.22
+ },
+ {
+  "text": "b: true. Singer and Nicolson, Science, 1972.",
+  "who": null,
+  "start": 7.82,
+  "end": 12.94
+ },
+ {
+  "text": "c: false. Protein is about 55 percent, phospholipid about 25 percent.",
+  "who": null,
+  "start": 13.84,
+  "end": 19.64
+ },
+ {
+  "text": "d: false. It buffers fluidity: less runny when warm, less stiff when cold.",
+  "who": null,
+  "start": 20.54,
+  "end": 26.62
+ },
+ {
+  "text": "e: true. Channels, carriers and many receptors are integral.",
+  "who": null,
+  "start": 27.22,
+  "end": 32.22
+ }
+]

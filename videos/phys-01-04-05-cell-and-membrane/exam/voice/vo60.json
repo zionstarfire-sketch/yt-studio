@@ -1,0 +1,32 @@
+[
+ {
+  "text": "That's the end. Add up your marks out of 50.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.4
+ },
+ {
+  "text": "Seventy percent or more: you're ready for the exam.",
+  "who": null,
+  "start": 4.3,
+  "end": 7.7
+ },
+ {
+  "text": "Fifty to seventy: rewatch the parts you missed.",
+  "who": null,
+  "start": 8.3,
+  "end": 11.54
+ },
+ {
+  "text": "Under fifty: watch the full lecture again, then try practice mode.",
+  "who": null,
+  "start": 12.14,
+  "end": 16.9
+ },
+ {
+  "text": "See you in the next video.",
+  "who": null,
+  "start": 17.5,
+  "end": 19.1
+ }
+]

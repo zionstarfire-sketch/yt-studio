@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Question 18.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.28
+ },
+ {
+  "text": "Which are functions of the glycocalyx? Select all that apply.",
+  "who": null,
+  "start": 2.18,
+  "end": 6.46
+ },
+ {
+  "text": "A: Gives the cell surface a negative charge.",
+  "who": null,
+  "start": 7.06,
+  "end": 10.78
+ },
+ {
+  "text": "B: Helps cells stick to each other.",
+  "who": null,
+  "start": 11.38,
+  "end": 14.18
+ },
+ {
+  "text": "C: Carries ABO blood group antigens.",
+  "who": null,
+  "start": 14.78,
+  "end": 18.06
+ },
+ {
+  "text": "D: Makes ATP.",
+  "who": null,
+  "start": 18.66,
+  "end": 20.82
+ },
+ {
+  "text": "E: Pumps sodium out of the cell.",
+  "who": null,
+  "start": 21.42,
+  "end": 24.02
+ }
+]

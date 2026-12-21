@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Question 6.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.92
+ },
+ {
+  "text": "A disease affects the mother and all her children, but none of the children of affected men. Which organelle's DNA is most likely involved?",
+  "who": null,
+  "start": 2.82,
+  "end": 11.14
+ },
+ {
+  "text": "A: Nucleus.",
+  "who": null,
+  "start": 11.94,
+  "end": 13.02
+ },
+ {
+  "text": "B: Ribosome.",
+  "who": null,
+  "start": 13.62,
+  "end": 15.42
+ },
+ {
+  "text": "C: Mitochondrion.",
+  "who": null,
+  "start": 16.02,
+  "end": 17.94
+ },
+ {
+  "text": "D: Peroxisome.",
+  "who": null,
+  "start": 18.54,
+  "end": 20.18
+ }
+]
