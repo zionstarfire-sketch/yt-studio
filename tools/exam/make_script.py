@@ -18,7 +18,8 @@ L = "abcde"
 
 def say(s):
     """Spoken form of on-screen text."""
-    r = [("60-40-20", "sixty forty twenty"), ("≈", " is about "), (" = ", " equals "), ("mmol/L", "millimoles per litre"), ("mg/dL", "milligrams per decilitre"), ("°C", " degrees Celsius"), ("mmHg", " millimetres of mercury"),
+    r = [("10²–10⁴/s", "a hundred to ten thousand per second"), ("10⁷/s", "ten million per second"), ("10²", "10 squared"), (" m²", " square metres"), (" µm", " micrometres"),
+         ("ΔC", "the concentration difference"), ("∝", "is proportional to"), ("↑", " up"), ("↓", " down"), ("β-cells", "beta cells"), ("air–blood", "air-blood"), ("Cl⁻", "chloride"), ("60-40-20", "sixty forty twenty"), ("≈", " is about "), (" = ", " equals "), ("mmol/L", "millimoles per litre"), ("mg/dL", "milligrams per decilitre"), ("°C", " degrees Celsius"), ("mmHg", " millimetres of mercury"),
          ("K+", "potassium"), ("Ca²⁺", "calcium"), ("H⁺", "hydrogen"), ("H₂O₂", "hydrogen peroxide"), ("O₂", "oxygen"), ("CO₂", "carbon dioxide"), ("Na⁺", "sodium"), ("K⁺", "potassium"), ("rRNA", "ribosomal RNA"), ("Na+", "sodium"), ("≥", "at least "), ("×", " times "), ("÷", " divided by "), ("→", " to "), ("~", "about "),
          ("%", " percent"), ("___", "blank"), ("T3/T4", "T3 and T4"), ("(", ", "), (")", ""), ("¾", "three-quarters"), ("¼", "one-quarter"), (" / ", " divided by "), ("/", " or "), ("+", "plus ")]
     s = re.sub(r"'(\w[^']*)'", r"\1", s)

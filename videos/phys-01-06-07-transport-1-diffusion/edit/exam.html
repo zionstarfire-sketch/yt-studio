@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Mock-exam video, one segment per page load: exam.html?seg=N (index into ../exam/segments.json).
+     tools/exam/build.py renders every segment once and joins them in two orders: exam mode and practice mode.
+     Segment length rule (kept in step with build.py): LEAD + voice + TAIL[kind] (question: + time on screen). -->
+<style>
+@font-face{font-family:Kalam;font-weight:700;src:url(/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
+@font-face{font-family:Caveat;font-weight:700;src:url(/node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#FAF6EE;color:#1F1F23}
+#paper{position:absolute;inset:0}
+#ink{position:absolute;inset:0}
+.k{font-family:Kalam;font-weight:700}.c{font-family:Caveat;font-weight:700}
+.soft{color:#6b6660}.red{color:#C8524A}
+.el{position:absolute;opacity:0}
+.mk{background:linear-gradient(transparent 15%,#FFD45C 15%,#FFD45C 88%,transparent 88%);border-radius:6px;padding:0 4px}
+#top{left:110px;top:34px;font-size:38px}
+#sec{right:110px;top:34px;font-size:38px;text-align:right}
+#qh{left:110px;top:92px;font-size:84px}
+#badge{left:300px;top:120px;font-size:34px;background:#FFD45C;border-radius:30px;padding:4px 22px 6px}
+#marks{left:300px;top:172px;font-size:38px}
+#box{position:absolute;left:110px;top:250px;width:1260px;height:790px;overflow:hidden}
+#box .el{position:relative;opacity:0}
+.stem{font-size:54px;line-height:1.18;margin-bottom:26px}
+.opt{font-size:52px;line-height:1.15;margin:0 0 18px 0;display:flex;gap:22px;align-items:flex-start}
+.opt .L{font-family:Kalam;min-width:46px}
+.cb{display:inline-block;width:38px;height:38px;border:4px solid #1F1F23;border-radius:6px;margin-top:10px;flex:none;position:relative}
+.tfb{display:flex;gap:14px;flex:none;margin-left:auto;font-family:Kalam;font-size:44px}
+.tfb span{border:3px solid #1F1F23;border-radius:10px;padding:0 14px}
+.why{font-size:38px;line-height:1.1;margin:-10px 0 14px 68px}
+.big2{display:flex;gap:60px;margin-top:40px}.big2 div{font-size:80px;border:5px solid #1F1F23;border-radius:20px;padding:10px 50px}
+.blank{display:inline-block;min-width:160px;border-bottom:5px solid #1F1F23;text-align:center}
+#timer{position:absolute;left:1480px;top:330px;width:340px;height:340px}
+#tnum{position:absolute;left:1480px;top:425px;width:340px;text-align:center;font-size:130px;line-height:1}
+#tlab{position:absolute;left:1480px;top:552px;width:340px;text-align:center;font-size:40px}
+#note{left:1440px;top:250px;width:420px;background:#FFD45C;padding:26px 30px 30px;box-sizing:border-box;font-size:44px;line-height:1.12;transform:rotate(1.2deg);box-shadow:0 10px 18px rgba(90,60,20,.18)}
+#note .h{font-family:Kalam;font-size:44px;margin-bottom:8px}
+.theo{position:absolute;filter:drop-shadow(0 6px 10px rgba(60,40,20,.12))}
+.tick{color:#1F1F23;font-family:Kalam}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="b0" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3.5" xChannelSelector="R" yChannelSelector="G"/></filter>
+ <filter id="b1" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="14"/><feDisplacementMap in="SourceGraphic" scale="3.5" xChannelSelector="R" yChannelSelector="G"/></filter>
+ <filter id="b2" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="27"/><feDisplacementMap in="SourceGraphic" scale="3.5" xChannelSelector="R" yChannelSelector="G"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.28  0 0 0 0.07 0"/></filter>
+</defs></svg>
+<svg id="paper" width="1920" height="1080"><rect width="1920" height="1080" fill="#FAF6EE"/><rect width="1920" height="1080" filter="url(#grain)"/>
+ <radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#5a4020" stop-opacity=".10"/></radialGradient>
+ <rect width="1920" height="1080" fill="url(#vig)"/></svg>
+<div id="ink"></div>
+<script>
+const SEG=+(new URLSearchParams(location.search).get('seg')||0);
+const DIR='/videos/phys-01-06-07-transport-1-diffusion/exam';
+const LEAD=0.4, TAIL={intro:1.2,section:1.2,answers:1.2,question:1.0,answer:1.5,outro:3}, ESSAY_HOLD=10;
+const BLOOM=['','Remember','Understand','Apply','Analyse','Evaluate','Create'];
+const LET='ABCDE', let5='abcde';
+const ink=document.getElementById('ink'); const els=[]; const sfx=[]; let V, END, timer=null;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const vt=i=>LEAD+V[Math.min(i,V.length-1)].start;            // when voice line i starts
+function el(html,cls,t,parent=ink,style=''){const d=document.createElement('div');d.className='el '+cls;d.innerHTML=html;if(style)d.style.cssText+=style;parent.appendChild(d);els.push({d,t});return d;}
+function theo(pose,x,y,h,t,flip){const d=el(`<img src="/characters/theo/poses/theo_${pose}_cut.png" style="height:${h}px">`,'theo',t,ink,`left:${x}px;top:${y}px`);d.dataset.theo=1;if(flip)d.dataset.flip=1;sfx.push({t,s:'ui/pop-in',v:0.35});}
+function header(seg,q,answer){
+  el('Membrane Transport I · Mock exam','c soft',0.1).id='top';
+  const s=el(`Section ${seg.letter}`+(answer?' · answer':''),'c soft',0.1);s.id='sec';
+  const h=el('Q'+seg.num,'k',answer?0:vt(0));h.id='qh';
+  const b=el(`Level ${q.bloom} · ${BLOOM[q.bloom]}`,'k',answer?0:vt(0)+0.2);b.id='badge';
+  const m=el(`${q.marks} mark${q.marks>1?'s':''}`,'c soft',answer?0:vt(0)+0.3);m.id='marks';
+  if(seg.num>=10)b.style.left=m.style.left='360px';
+}
+function body(q,answer){ // stem + options in #box; returns option elements
+  const box=document.createElement('div');box.id='box';ink.appendChild(box);const opts=[];
+  const at=i=>answer?0:vt(i);
+  if(q.type==='essay'){el(esc(q.stem),'k stem',answer?0:vt(2),box);return {box,opts};}
+  let stem=esc(q.stem);if(q.type==='gap'){let k=0;stem=stem.replace(/___/g,()=>`<span class="blank" data-k="${k++}">&nbsp;</span>`);}
+  el((q.type==='tf'?'True or false?  ':'')+stem,'k stem',at(1),box);
+  if(q.type==='mcq'||q.type==='sata')q.options.forEach((o,i)=>opts.push(el(`${q.type==='sata'?'<span class="cb"></span>':''}<span class="L">${LET[i]}</span><span class="c">${esc(o)}</span>`,'opt',at(2+i),box)));
+  if(q.type==='mtf')q.statements.forEach((s,i)=>opts.push(el(`<span class="L">${let5[i]}</span><span class="c" style="flex:1">${esc(s.text)}</span><span class="tfb"><span>T</span><span>F</span></span>`,'opt',at(2+i),box)));
+  if(q.type==='tf'){const b=el('<div class="k">TRUE</div><div class="k">FALSE</div>','big2',at(1)+0.6,box);opts.push(b);}
+  return {box,opts};
+}
+function fit(box){let s=1;const kids=[...box.querySelectorAll('.stem,.opt,.why')];const base=kids.map(k=>parseFloat(getComputedStyle(k).fontSize));
+  while(box.scrollHeight>box.clientHeight+2&&s>0.55){s-=0.04;kids.forEach((k,i)=>k.style.fontSize=(base[i]*s)+'px');}}
+function note(title,text,t){const n=el(`<div class="h">${title}</div><div class="c">${esc(text)}</div>`,'',t);n.id='note';sfx.push({t,s:'ui/sticky-note-slap',v:0.4});}
+const build={
+ intro(seg){const ex=seg.mode==='exam';
+   el('Membrane Transport I','k',vt(0),ink,'left:140px;top:170px;font-size:110px');
+   el(ex?'Mock exam':'Practice mode','k',vt(0)+0.6,ink,'left:140px;top:320px;font-size:90px').innerHTML=`<span class="mk">${ex?'Mock exam':'Practice mode'}</span>`;
+   el(`${seg.n} questions · ${seg.marks} marks · 6 sections`,'c',vt(1),ink,'left:140px;top:470px;font-size:60px');
+   ['A  Multiple choice','B  Multiple true / false','C  Select all that apply','D  Fill in the gap','E  True or false','F  Essays'].forEach((s,i)=>
+     el(s,'c soft',vt(1)+0.4+i*0.25,ink,`left:${i<3?160:660}px;top:${570+(i%3)*62}px;font-size:48px`));
+   const n=el('<div class="h">Get a pen and paper</div><div class="c">answer before the timer runs out</div>','',vt(2),ink,'left:140px;top:810px;width:760px;background:#FFD45C;padding:20px 30px;box-sizing:border-box;font-size:44px;transform:rotate(-1deg)');n.querySelector('.h').style.cssText='font-family:Kalam;font-size:54px';
+   sfx.push({t:vt(2),s:'ui/sticky-note-slap',v:0.4});
+   el(ex?'answers at the end':'answer after each question','k',vt(3),ink,'left:960px;top:840px;font-size:54px');
+   theo('wave',1150,340,700,vt(0)+0.3);},
+ section(seg){el(`Section ${seg.letter}`,'k',vt(0),ink,'left:160px;top:250px;font-size:150px');
+   el(`<span class="mk">${esc(seg.name)}</span>`,'k',vt(0)+0.7,ink,'left:160px;top:450px;font-size:80px');
+   el(esc(seg.sub),'c soft',vt(0)+1.2,ink,'left:160px;top:580px;font-size:56px');
+   el(`${seg.count} question${seg.count>1?'s':''} · ${seg.letter==='F'?'about 10 min each':seg.time+' s each'}`,'c',vt(1),ink,'left:160px;top:680px;font-size:60px');
+   sfx.push({t:vt(0),s:'ui/whoosh-transition',v:0.3});theo('point',1180,400,660,vt(0)+0.3,true);},
+ answers(){el('Answers','k',vt(0),ink,'left:160px;top:300px;font-size:170px');el('<span class="mk">mark your own paper</span>','k',vt(1),ink,'left:160px;top:540px;font-size:80px');
+   sfx.push({t:vt(0),s:'ui/whoosh-transition',v:0.3});theo('explain',1180,400,660,vt(0)+0.3);},
+ outro(seg){el(`Your score out of ${seg.marks}`,'k',vt(0),ink,'left:140px;top:140px;font-size:90px');
+   [['70%+','ready for the exam'],['50-70%','rewatch the parts you missed'],['under 50%','watch the lecture, then practice mode']].forEach(([a,b],i)=>{
+     el(`<span class="mk">${a}</span>`,'k',vt(1+i),ink,`left:160px;top:${330+i*130}px;font-size:76px`);el(b,'c',vt(1+i)+0.3,ink,`left:520px;top:${345+i*130}px;font-size:62px`);});
+   el('See you in the next video.','k',vt(4),ink,'left:160px;top:820px;font-size:70px');theo('wave',1250,340,700,vt(0)+0.3);},
+ question(seg,q){header(seg,q,false);const {box,opts}=body(q,false);
+   if(q.type==='essay'){el('Pause the video now.','k red',vt(3),box,'font-size:70px;margin-top:20px');el(`You have ${q.time_s/60} minutes.`,'k',vt(3)+0.5,box,'font-size:70px');}
+   fit(box);const t0=LEAD+V[V.length-1].end+0.5,dur=q.type==='essay'?ESSAY_HOLD:q.time_s;timer={t0,dur};
+   for(let s=1;s<=dur;s++){const tt=t0+s;sfx.push({t:tt,s:'ui/soft-tick',v:dur-s<5?0.35:0.12});}
+   if(dur>6)sfx.push({t:t0+dur-5,s:'ui/exam-tip-ding',v:0.45});sfx.push({t:t0+dur,s:'ui/whoosh-transition',v:0.3});},
+ answer(seg,q){header(seg,q,true);const {box,opts}=body(q,true);const a0=vt(0)+1.0;
+   if(q.type==='mcq'){opts.forEach((o,i)=>{if(i===q.answer){const c=o.querySelector('.c');o.dataset.mark=a0;c.dataset.orig=c.innerHTML;}else o.dataset.dim=a0;});note('Why',q.explanation,vt(1));}
+   if(q.type==='sata'){opts.forEach((o,i)=>{if(q.answers.includes(i))o.dataset.cbtick=a0+0.3*q.answers.indexOf(i);else o.dataset.dim=a0;});note('Why',q.explanation,vt(1));}
+   if(q.type==='mtf')q.statements.forEach((s,i)=>{const o=opts[i];o.dataset.tf=s.answer?0:1;o.dataset.tfT=vt(1+i);
+     const w=el(esc(s.why),'c soft why',vt(1+i)+0.3,box);o.after(w);});
+   if(q.type==='gap'){box.querySelectorAll('.blank').forEach((b,k)=>{b.dataset.fill=q.answers[k][0];b.dataset.fillT=a0+k*0.6;});note('Why',q.explanation,vt(1));}
+   if(q.type==='tf'){opts[0].dataset.tfbig=q.answer?0:1;opts[0].dataset.tfT=a0;note('Why',q.explanation,vt(1));}
+   if(q.type==='essay'){box.querySelector('.stem').style.fontSize='40px';el('Marking points','k',vt(0),box,'font-size:56px;margin:6px 0 10px');
+     q.marking_points.forEach((m,i)=>el(`<span class="tick">✔</span> <span class="c">${esc(m.point)}</span> <span class="k soft">(${m.marks})</span>`,'opt',vt(1+i),box,'font-size:46px;display:block'));
+     el(`Total: ${q.marks} marks`,'k',vt(V.length-1)+1,box,'font-size:56px;margin-top:10px');}
+   fit(box);sfx.push({t:a0,s:'ui/correct-answer-chime',v:0.45});},
+};
+function back(x){x=Math.min(1,Math.max(0,x));const s=1.7;return 1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2)}
+function ease(x){x=Math.min(1,Math.max(0,x));return 1-Math.pow(1-x,3)}
+let ring,num,lab;
+window.renderAt=async function(t){
+  ink.style.filter='url(#b'+(Math.floor(t*8)%3)+')';
+  for(const {d,t:t0} of els){const p=(t-t0)/0.5;d.style.opacity=t>=t0?Math.min(1,p*2):0;
+    if(d.dataset.theo)d.style.transform=`translateY(${(1-back(p))*240+Math.sin((t-t0)*2.1)*4}px)`+(d.dataset.flip?' scaleX(-1)':'');
+    else d.style.clipPath=t>=t0&&p<1?`inset(-20% ${100-115*ease(p)}% -20% -4%)`:'none';
+    if(d.dataset.dim)d.style.opacity=t>=+d.dataset.dim?0.32:d.style.opacity;
+    if(d.dataset.mark){const c=d.querySelector('.c');c.innerHTML=t>=+d.dataset.mark?`<span class="mk">${c.dataset.orig}  ✔</span>`:c.dataset.orig;}
+    if(d.dataset.cbtick){const cb=d.querySelector('.cb');cb.innerHTML=t>=+d.dataset.cbtick?'<span class="k" style="position:absolute;left:2px;top:-30px;font-size:58px">✔</span>':'';cb.style.background=t>=+d.dataset.cbtick?'#FFD45C':'';}
+    if(d.dataset.tf!==undefined){const b=d.querySelectorAll('.tfb span');b.forEach((s,i)=>{const on=t>=+d.dataset.tfT&&i==+d.dataset.tf;s.style.background=on?'#FFD45C':'';s.style.opacity=t>=+d.dataset.tfT&&!on?0.3:1;});}
+    if(d.dataset.tfbig!==undefined){const b=d.querySelectorAll('div');b.forEach((s,i)=>{const on=t>=+d.dataset.tfT&&i==+d.dataset.tfbig;s.style.background=on?'#FFD45C':'';s.style.opacity=t>=+d.dataset.tfT&&!on?0.3:1;});}}
+  document.querySelectorAll('.blank').forEach(b=>{b.innerHTML=b.dataset.fill&&t>=+b.dataset.fillT?`<span class="mk k">${esc(b.dataset.fill)}</span>`:'&nbsp;';});
+  if(timer){const left=Math.max(0,timer.dur-Math.max(0,t-timer.t0)),frac=left/timer.dur,hot=left<=5&&t>=timer.t0;
+    const show=t>=vt(0);ring.parentNode.style.opacity=show?1:0;num.style.opacity=lab.style.opacity=show?1:0;
+    const C=2*Math.PI*150;ring.setAttribute('stroke-dasharray',`${C*frac} ${C}`);ring.setAttribute('stroke',hot?'#C8524A':'#1F1F23');
+    num.textContent=Math.ceil(left);num.style.color=hot?'#C8524A':'#1F1F23';lab.textContent=t<timer.t0?'seconds':(left>0?'seconds left':'time!');}
+};
+(async()=>{const S=await (await fetch(DIR+'/segments.json')).json();const seg=S.segments[SEG];
+  const bank=await (await fetch(S.bank)).json();const q=seg.q?bank.questions.find(x=>x.id===seg.q):null;
+  V=await (await fetch(`${DIR}/voice/vo${String(seg.vo).padStart(2,'0')}.json`)).json();
+  if(seg.kind==='question'){ink.insertAdjacentHTML('beforeend',`<svg id="timer" viewBox="0 0 340 340"><circle cx="170" cy="170" r="150" fill="none" stroke="#E6DED0" stroke-width="18"/><circle id="ring" cx="170" cy="170" r="150" fill="none" stroke="#1F1F23" stroke-width="18" stroke-linecap="round" transform="rotate(-90 170 170)"/></svg><div id="tnum" class="k"></div><div id="tlab" class="c soft"></div>`);
+    ring=document.getElementById('ring');num=document.getElementById('tnum');lab=document.getElementById('tlab');}
+  await document.fonts.load('700 50px Kalam');await document.fonts.load('700 50px Caveat');
+  build[seg.kind](seg,q);
+  const vEnd=LEAD+V[V.length-1].end;
+  END=vEnd+TAIL[seg.kind]+(seg.kind==='question'?0.5+(q.type==='essay'?ESSAY_HOLD:q.time_s):0);
+  await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));
+  window.timeline={S:{1:LEAD},END,sfx:sfx.sort((a,b)=>a.t-b.t)};
+  window.ready=true;})();
+</script></body></html>

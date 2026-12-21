@@ -1,0 +1,743 @@
+{
+ "meta": {
+  "course": "physiology",
+  "subcourse": "01-general-and-cell",
+  "video": "phys-01-06-07-transport-1-diffusion",
+  "title": "Membrane Transport I",
+  "status": "25-question practice mock: 12 MCQ, 3 MTF, 3 SATA, 3 gap, 3 TF, 1 essay; answers need the owner's review"
+ },
+ "questions": [
+  {
+   "id": "phys-0106-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    6
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "What is simple diffusion?",
+   "options": [
+    "Movement of molecules against their gradient using ATP",
+    "Net movement of molecules down their concentration gradient by random thermal motion",
+    "Movement of water only, through aquaporins",
+    "Movement of molecules by a carrier protein"
+   ],
+   "answer": 1,
+   "explanation": "Diffusion = net movement down the concentration gradient by random thermal motion; no energy, no protein.",
+   "source_vo": "VO02",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-002",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "If the diffusion distance is multiplied by 10, the time taken to diffuse is multiplied by about:",
+   "options": [
+    "10",
+    "20",
+    "100",
+    "1000"
+   ],
+   "answer": 2,
+   "explanation": "Diffusion time rises with the square of the distance: 10² = 100.",
+   "source_vo": "VO03",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-003",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "According to Fick's law, which change would SLOW diffusion across a membrane?",
+   "options": [
+    "A larger surface area",
+    "A steeper concentration gradient",
+    "A thicker membrane",
+    "A more lipid-soluble molecule"
+   ],
+   "answer": 2,
+   "explanation": "Rate = P × A × ΔC ÷ thickness, so a thicker membrane slows diffusion.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-004",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "CO₂ is a larger molecule than O₂, yet it diffuses about 20 times faster across the respiratory membrane. Why?",
+   "options": [
+    "CO₂ has a steeper gradient",
+    "CO₂ is far more soluble",
+    "CO₂ uses a carrier",
+    "The membrane is thinner for CO₂"
+   ],
+   "answer": 1,
+   "explanation": "Solubility wins: CO₂ is much more soluble than O₂.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-005",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "A 60-year-old smoker is comfortable at rest but becomes breathless and hypoxic climbing stairs. Destruction of alveolar walls has mainly changed which Fick factor?",
+   "options": [
+    "Membrane thickness",
+    "Surface area",
+    "Solubility of O₂",
+    "Size of O₂"
+   ],
+   "answer": 1,
+   "explanation": "Emphysema merges alveoli into fewer large sacs, so the surface area falls.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-006",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "At rest, how long does a red cell spend in a pulmonary capillary, and when is O₂ loading normally complete?",
+   "options": [
+    "0.25 s; at the end",
+    "0.75 s; in the first third (about 0.25 s)",
+    "2 s; after 1 s",
+    "0.75 s; only at the very end"
+   ],
+   "answer": 1,
+   "explanation": "Transit ≈ 0.75 s at rest; O₂ equilibrates in the first third, leaving time to spare.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-007",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    6
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "Which test measures how well gas diffuses from the alveoli into the blood?",
+   "options": [
+    "FEV1",
+    "DLCO",
+    "Sweat chloride",
+    "Coombs test"
+   ],
+   "answer": 1,
+   "explanation": "DLCO (diffusing capacity) is low in both emphysema and fibrosis.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-008",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The K⁺ channel lets K⁺ through but blocks Na⁺, even though Na⁺ is smaller. Why?",
+   "options": [
+    "Na⁺ is too heavy",
+    "The pore is shaped to hold a dehydrated K⁺ ion exactly",
+    "Na⁺ needs ATP to cross",
+    "K⁺ is uncharged"
+   ],
+   "answer": 1,
+   "explanation": "The selectivity filter fits K⁺ once its water shell is stripped; Na⁺ doesn't fit that shape.",
+   "source_vo": "VO11",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-009",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "Acetylcholine binds its receptor at the neuromuscular junction and the channel opens. What type of channel is this?",
+   "options": [
+    "Voltage-gated",
+    "Ligand-gated",
+    "Mechanically gated",
+    "Leak channel"
+   ],
+   "answer": 1,
+   "explanation": "A chemical (the key) opens it: ligand-gated. Volts, keys and pokes.",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-010",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB",
+    "NCLEX"
+   ],
+   "stem": "A 2-year-old has recurrent chest infections, poor weight gain, greasy stools and salty skin. What is the faulty protein?",
+   "options": [
+    "A voltage-gated Na⁺ channel",
+    "The CFTR chloride channel",
+    "GLUT4",
+    "Spectrin"
+   ],
+   "answer": 1,
+   "explanation": "Cystic fibrosis: CFTR, a Cl⁻ channel. Autosomal recessive; commonest mutation F508del.",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-011",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "On a graph of uptake rate against glucose concentration, the rate levels off. Why?",
+   "options": [
+    "The membrane thickens",
+    "The carriers are saturated",
+    "Glucose becomes less soluble",
+    "The channels close"
+   ],
+   "answer": 1,
+   "explanation": "Every carrier is busy: the plateau is Vmax.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-012",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    6
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "A-level"
+   ],
+   "stem": "Which glucose transporter is moved to the membrane by insulin in muscle and fat?",
+   "options": [
+    "GLUT1",
+    "GLUT2",
+    "GLUT3",
+    "GLUT4"
+   ],
+   "answer": 3,
+   "explanation": "GLUT4 sits in vesicles until insulin (or exercise) moves it to the membrane.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-013",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning Fick's law and the lungs:",
+   "statements": [
+    {
+     "text": "The alveolar surface area is about 70 m².",
+     "answer": true,
+     "why": "Roughly the floor of a small flat."
+    },
+    {
+     "text": "The average air–blood barrier is about 0.5 µm thick.",
+     "answer": true,
+     "why": "Very thin, to speed diffusion."
+    },
+    {
+     "text": "Pulmonary fibrosis reduces diffusion mainly by reducing surface area.",
+     "answer": false,
+     "why": "Fibrosis thickens the barrier; emphysema reduces area."
+    },
+    {
+     "text": "During exercise, opening of closed apical capillaries increases surface area.",
+     "answer": true,
+     "why": "Recruitment raises A."
+    },
+    {
+     "text": "DLCO is raised in emphysema.",
+     "answer": false,
+     "why": "DLCO is low in emphysema and fibrosis."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO06-VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-014",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning ion channels:",
+   "statements": [
+    {
+     "text": "One open channel can pass up to about 10 million ions per second.",
+     "answer": true,
+     "why": "Channels are very fast."
+    },
+    {
+     "text": "Nerve Na⁺ channels that fire an action potential are voltage-gated.",
+     "answer": true,
+     "why": "They open when membrane voltage changes."
+    },
+    {
+     "text": "Inner-ear hair cells use mechanically gated channels.",
+     "answer": true,
+     "why": "Bending the hair bundle opens them."
+    },
+    {
+     "text": "K⁺ leak channels are closed at rest.",
+     "answer": false,
+     "why": "They are open all the time and set the resting potential."
+    },
+    {
+     "text": "Channels need ATP to move ions down their gradient.",
+     "answer": false,
+     "why": "Channels are passive."
+    }
+   ],
+   "explanation": "True: a, b, c. False: d, e.",
+   "source_vo": "VO11-VO12",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-015",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning carrier-mediated (facilitated) diffusion:",
+   "statements": [
+    {
+     "text": "It moves molecules down their gradient without using energy.",
+     "answer": true,
+     "why": "Facilitated diffusion is passive."
+    },
+    {
+     "text": "Carriers are faster than channels.",
+     "answer": false,
+     "why": "Carriers ~10²–10⁴/s; channels up to ~10⁷/s."
+    },
+    {
+     "text": "A low Km means the carrier binds its molecule tightly.",
+     "answer": true,
+     "why": "Low Km = keen (high affinity)."
+    },
+    {
+     "text": "The glucose carrier transports L-glucose as well as D-glucose.",
+     "answer": false,
+     "why": "Carriers are specific: D-glucose only."
+    },
+    {
+     "text": "Similar-shaped molecules can compete for the same carrier.",
+     "answer": true,
+     "why": "Competition slows transport of each."
+    }
+   ],
+   "explanation": "True: a, c, e. False: b, d.",
+   "source_vo": "VO15-VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-016",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which features are shown by carrier-mediated transport but NOT by simple diffusion? Select all that apply.",
+   "options": [
+    "Saturation (Vmax)",
+    "Specificity",
+    "Competition",
+    "Movement down a gradient",
+    "No energy needed"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Saturation, specificity and competition are carrier properties. Both move downhill without energy.",
+   "source_vo": "VO16-VO19",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-017",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "Which of the STAGS factors INCREASE the rate of diffusion when they increase? Select all that apply.",
+   "options": [
+    "Size of the molecule",
+    "Thickness of the membrane",
+    "Surface area",
+    "Concentration gradient",
+    "Lipid solubility"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "explanation": "Area, gradient and solubility speed diffusion; larger size and greater thickness slow it.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-018",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "In cystic fibrosis, which findings are expected? Select all that apply.",
+   "options": [
+    "Thick, sticky airway mucus",
+    "Sweat chloride ≥ 60 mmol/L",
+    "Fat malabsorption (greasy stools)",
+    "Autosomal dominant inheritance",
+    "Recurrent chest infections"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "explanation": "CF is autosomal recessive (commonest mutation F508del).",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-019",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    6
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 40,
+   "tags": [
+    "A-level",
+    "MBBS"
+   ],
+   "stem": "Fick's law: rate of diffusion = permeability × ___ × concentration difference ÷ ___.",
+   "answers": [
+    [
+     "area",
+     "surface area"
+    ],
+    [
+     "thickness",
+     "membrane thickness"
+    ]
+   ],
+   "explanation": "Rate = P × A × ΔC ÷ thickness.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-020",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 30,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The glucose concentration that gives half the maximum transport rate is called the ___.",
+   "answers": [
+    [
+     "Km"
+    ]
+   ],
+   "explanation": "Km = concentration at ½ Vmax.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-021",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 30,
+   "tags": [
+    "USMLE",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "Blood glucose above about ___ mmol/L saturates the kidney's glucose carriers, so glucose appears in the urine.",
+   "answers": [
+    [
+     "10"
+    ]
+   ],
+   "explanation": "Renal threshold ≈ 10 mmol/L (≈ 180 mg/dL).",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-022",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "GLUT2 has a high Km, which suits its role as a glucose sensor in the liver and pancreatic β-cells.",
+   "answer": true,
+   "explanation": "High Km: works hard only when glucose is high.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-023",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Exercise can move GLUT4 to the muscle cell membrane without insulin.",
+   "answer": true,
+   "explanation": "One reason exercise lowers blood glucose in type 2 diabetes.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-024",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "For oxygen in water, diffusing 1 cm takes only a few seconds.",
+   "answer": false,
+   "explanation": "About 7 hours; that is why we need a circulation.",
+   "source_vo": "VO03",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0106-025",
+   "type": "essay",
+   "bloom": 5,
+   "topic": [
+    6
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Using Fick's law, explain why a patient with pulmonary fibrosis may have a normal arterial O₂ at rest but become hypoxic on exercise, and why a healthy person does not.",
+   "model_answer": "Fick's law states that the rate of diffusion is proportional to permeability, surface area and the concentration difference, and inversely proportional to membrane thickness. In fibrosis, scar tissue thickens the alveolar–capillary barrier, so O₂ diffuses more slowly. At rest a red cell spends about 0.75 s in the pulmonary capillary and normally equilibrates with alveolar O₂ in about the first third (0.25 s), so even slowed diffusion usually completes in time. On exercise, cardiac output rises and transit time falls to about 0.25 s; the reserve disappears and O₂ fails to equilibrate, so arterial O₂ falls. DLCO is reduced. In a healthy person exercise improves the Fick terms: previously closed apical capillaries are recruited (area rises) and venous blood returns with less O₂ (gradient steeper), so diffusion keeps pace.",
+   "marking_points": [
+    {
+     "point": "States Fick's law: rate ∝ P × A × ΔC ÷ thickness",
+     "marks": 2
+    },
+    {
+     "point": "Fibrosis thickens the barrier → slower diffusion",
+     "marks": 2
+    },
+    {
+     "point": "Rest: transit ~0.75 s, equilibration by ~0.25 s → reserve time",
+     "marks": 2
+    },
+    {
+     "point": "Exercise: transit ~0.25 s → reserve lost → hypoxaemia",
+     "marks": 2
+    },
+    {
+     "point": "Healthy: capillary recruitment (A ↑) and lower venous O₂ (ΔC ↑)",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO04-VO08",
+   "reviewed": false
+  }
+ ]
+}
