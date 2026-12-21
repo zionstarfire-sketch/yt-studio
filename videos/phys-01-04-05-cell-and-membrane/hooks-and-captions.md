@@ -75,4 +75,18 @@ Your reply: **No microtubules, no mitotic spindle.** The chromosomes can't be pu
 
 ## Mock exam video (one video only: practice mode)
 **Title:** Cell & Membrane Practice Exam | 25 Questions With Answers | Organelles, Cytoskeleton, Fluid Mosaic
-**Description:** written when the exam is built (same format as Foundations, with the credit line and sources).
+**Description:**
+> 25 exam-style questions on cell organelles, the cytoskeleton and the cell membrane, with the answer and a one-line explanation straight after each one. Multiple choice, multiple true/false, select-all-that-apply, fill-in-the-gap, true/false and an essay with marking points. For USMLE Step 1, MBBS, PLAB, NCLEX, MCAT and A-level biology. Watch the full lesson first: [link to The Cell and Its Membrane]
+>
+> 0:00 Intro
+> 0:19 Section A: Multiple choice
+> 19:43 Section B: Multiple true or false
+> 27:44 Section C: Select all that apply
+> 33:34 Section D: Fill in the gap
+> 36:11 Section E: True or false
+> 38:10 Section F: Essay
+> 39:24 Score guide
+>
+> Written & reviewed by an MBBS medical student. Educational content, not medical advice.
+> Voice: the creator's own voice, generated with AI voice cloning.
+> Sources: Guyton & Hall 14th ed. · Alberts, Molecular Biology of the Cell 6th ed. · Robbins & Cotran 10th ed.
