@@ -34,7 +34,16 @@ html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:${PAPER
 .mk{background:linear-gradient(transparent 18%,${YEL} 18%,${YEL} 88%,transparent 88%);border-radius:6px;padding:0 2px}
 .theo{position:absolute;transform-origin:50% 100%;filter:drop-shadow(0 6px 10px rgba(60,40,20,.12))}
 svg.layer{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:visible}
-.hl{mix-blend-mode:multiply}`;
+.hl{mix-blend-mode:multiply}
+#full{position:absolute;inset:0;display:none;background:#000}
+#full img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.04)}
+#full .grade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,10,6,.62) 0%,rgba(20,10,6,.22) 45%,rgba(0,0,0,0) 70%),linear-gradient(0deg,rgba(15,8,5,.55) 0%,rgba(0,0,0,0) 38%),radial-gradient(ellipse at 60% 45%,transparent 55%,rgba(0,0,0,.4))}
+#fph{position:absolute;inset:0;display:none;background:#3a2f2a;color:#d9c9b0;font-family:Caveat;font-weight:700;font-size:70px;text-align:center;padding-top:470px;box-sizing:border-box}
+.cine .t{text-shadow:0 2px 18px rgba(0,0,0,.5)} .cine .mk{background:none;color:${YEL}} .cine .hl{mix-blend-mode:normal}
+.case{background:#F6F2E8;background-image:linear-gradient(rgba(120,150,170,.16) 2px,transparent 2px),linear-gradient(90deg,rgba(120,150,170,.16) 2px,transparent 2px);background-size:48px 48px}
+.ccard{position:absolute;background:#FFFEFA;box-shadow:0 14px 30px rgba(60,40,20,.18),0 2px 6px rgba(60,40,20,.12)}
+.tape{position:absolute;width:170px;height:46px;background:rgba(255,212,92,.75)}
+.pol{position:absolute;background:#fff;padding:20px 20px 86px;box-shadow:0 16px 34px rgba(60,40,20,.25)} .pol img{display:block;object-fit:cover}`;
 const DEFS = `<svg width="0" height="0" style="position:absolute"><defs>
  ${[3, 14, 27].map((s, i) => `<filter id="b${i}" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="${s}"/><feDisplacementMap in="SourceGraphic" scale="4.5" xChannelSelector="R" yChannelSelector="G"/></filter>`).join('')}
  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.28  0 0 0 0.07 0"/></filter>
@@ -43,6 +52,7 @@ const DEFS = `<svg width="0" height="0" style="position:absolute"><defs>
  <svg id="paper" width="1920" height="1080"><rect width="1920" height="1080" fill="${PAPER}"/><rect width="1920" height="1080" filter="url(#grain)"/>
   <radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#5a4020" stop-opacity=".10"/></radialGradient>
   <rect width="1920" height="1080" fill="url(#vig)"/></svg>
+ <div id="full"><img id="fimg"><div class="grade"></div><div id="fph"></div></div>
  <div id="card"><img id="imgB"><img id="imgA"><div id="ph"></div></div>
  <div id="ink"></div>
 </div>`;
@@ -52,7 +62,7 @@ function ease(x) { x = Math.min(1, Math.max(0, x)); return 1 - Math.pow(1 - x, 3
 function back(x) { x = Math.min(1, Math.max(0, x)); const s = 1.7; return 1 + (s + 1) * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); }
 
 function Kit(cfg) {
-  const K = { INK, YEL, SOFT, RED, PAPER, BLUE, PEACH, X: 800, R: 1840, T: {}, S: {}, END: 0, items: [], sfx: [], clips: [], pages: [] };
+  const K = { INK, YEL, SOFT, RED, PAPER, BLUE, PEACH, X: 800, R: 1840, T: {}, S: {}, END: 0, items: [], sfx: [], clips: [], pages: [], fulls: [], pols: [], ink: INK };
   const GAP = cfg.gap ?? 0.8, LEAD = cfg.lead ?? 0.6, OUTRO = cfg.outro ?? 6;
   let ink, curPage = null; const counts = {};
   const mctx = document.createElement('canvas').getContext('2d');
@@ -68,21 +78,21 @@ function Kit(cfg) {
   K.measure = (s, size = 52, font = 'c') => { mctx.font = `700 ${size}px ${font === 'k' ? 'Kalam' : 'Caveat'}`; return mctx.measureText(s.replace(/[\[\]]/g, '')).width; };
 
   // ---------- low-level builders ----------
-  K.page = (tin, tout, fn) => { const g = document.createElement('div'); g.style.cssText = 'position:absolute;inset:0'; ink.appendChild(g);
+  K.page = (tin, tout, fn, cls) => { const g = document.createElement('div'); g.style.cssText = 'position:absolute;inset:0'; if (cls) g.className = cls; ink.appendChild(g);
     const p = { el: g, tin, tout, kind: 'page', kids: [] }; K.items.push(p); K.pages.push(p); const prev = curPage; curPage = p; fn && fn(); curPage = prev; return p; };
   const host = () => curPage ? curPage.el : ink;
   const own = it => { if (curPage) { curPage.kids.push(it); it.page = curPage; } K.items.push(it); return it; };
   // txt: "[C]ool" puts a yellow marker behind C. o: t size font('c'|'k') color align('center'|'right') pop out silent dur
   K.txt = (x, y, s, o = {}) => { const d = document.createElement('div'); d.className = 't ' + (o.font || 'c');
     d.innerHTML = esc(s).replace(/\[([^\]]*)\]/g, '<span class="mk">$1</span>');
-    d.style.left = x + 'px'; d.style.top = y + 'px'; d.style.fontSize = (o.size || 52) + 'px'; if (o.color) d.style.color = o.color;
+    d.style.left = x + 'px'; d.style.top = y + 'px'; d.style.fontSize = (o.size || 52) + 'px'; if (o.color || K.ink !== INK) d.style.color = o.color || K.ink;
     if (o.align === 'center') d.style.transform = 'translateX(-50%)'; if (o.align === 'right') d.style.transform = 'translateX(-100%)';
     host().appendChild(d); const dur = o.dur ?? Math.min(1.6, 0.25 + s.length * 0.035);
     const it = own({ el: d, tin: o.t, dur, kind: o.pop ? 'pop' : 'write', tout: o.out, text: s });
     if (!o.silent && o.pop) K.sfx.push({ t: o.t, s: 'ui/pop-in', v: 0.5 }); return it; };   // no pen-writing sounds (owner: annoying)
   K.svg = () => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('class', 'layer'); host().appendChild(s); return s; };
   K.path = (d, o = {}) => { const s = K.svg(); const p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); p.setAttribute('d', d);
-    p.setAttribute('fill', 'none'); p.setAttribute('stroke', o.color || INK); p.setAttribute('stroke-width', o.width || 5);
+    p.setAttribute('fill', 'none'); p.setAttribute('stroke', o.color || K.ink); p.setAttribute('stroke-width', o.width || 5);
     p.setAttribute('stroke-linecap', 'round'); p.setAttribute('stroke-linejoin', 'round'); p.setAttribute('pathLength', '1');
     if (o.hl) { s.classList.add('hl'); p.setAttribute('stroke-opacity', '.9'); }
     if (o.dash) p.setAttribute('stroke-dasharray', o.dash);
@@ -113,6 +123,41 @@ function Kit(cfg) {
   // cuts([[t, ref, opts], ...], tEnd): each clip runs until the next one starts
   K.cuts = (list, tEnd) => list.forEach(([t, ref, o], i) => K.clip(t, i + 1 < list.length ? list[i + 1][0] : tEnd, ref, o));
   K.theoOut = (t0, t1) => K.clips.push({ t0, t1, n: 0 });   // card slides away (Theo sections)
+
+  // ---------- Cinema template: full-frame footage or 3D (16:9 frame sets) with white ink ----------
+  // full(t0, t1, 'new:02' | '3d:01', {speed, off, label}): fills the frame; the card slides away meanwhile.
+  K.full = (t0, t1, ref, o = {}) => { const [set, n] = ref.split(':'); const cs = cfg.sets[set], have = counts[set] && counts[set][n];
+    K.fulls.push({ t0, t1, n: +n, set, speed: o.speed ?? (set === '3d' ? 1 : 0.5), off: o.off || 0, frames: have || 96, base: cs.frames,
+      ph: have ? null : (o.label || ref), file: cs.clips ? `${cs.clips}/shot${n}.mp4` : null });
+    K.theoOut(t0 - 0.3, t1 + 0.1); };
+  // cine(t0, t1, fn): a page drawn in white ink over the full-frame layer (yellow stays yellow).
+  K.cine = (t0, t1, fn) => { const prev = K.ink; K.ink = '#FFFFFF'; const p = K.page(t0, t1, fn, 'cine'); K.ink = prev; return p; };
+  // cineTitle: small yellow part label top-left + big Kalam title bottom-left ("[word]" = yellow word).
+  K.cineTitle = (t, s, o = {}) => { if (o.part) K.txt(120, 70, o.part, { t, size: 46, color: YEL, silent: true });
+    return K.txt(120, o.y ?? 860, s, { t: t + 0.3, size: o.size || 92, font: 'k' }); };
+  // label: Caveat note with an arrow to a point on the footage.
+  K.label = (x, y, s, tx, ty, t, o = {}) => { K.txt(x, y, s, { t, size: o.size || 60, ...o });
+    const w = K.measure(s.split('\n')[0], o.size || 60), sy = y + (o.size || 60) * 0.6;
+    return K.arrow(tx < x ? x - 20 : x + w + 20, sy, tx, ty, t + 0.4, { width: 5, sfx: false }); };
+
+  // ---------- Case-file template: grid paper, taped case card, polaroid of a clip ----------
+  K.casePage = (t0, t1, fn) => { K.theoOut(t0 - 0.3, t1 + 0.1); return K.page(t0, t1, fn, 'case'); };
+  // caseCard(x, y, w, h, {title, t, rot, lines: [[text, t, {color,size}], ...]})
+  K.caseCard = (x, y, w, h, o) => { const d = document.createElement('div'); d.className = 'ccard';
+    d.style.cssText += `left:${x}px;top:${y}px;width:${w}px;height:${h}px;transform:rotate(${o.rot ?? -1.5}deg)`;
+    d.innerHTML = `<div style="position:absolute;left:0;right:0;top:108px;height:3px;background:${RED};opacity:.7"></div><div class="tape" style="left:${w / 2 - 85}px;top:-22px;transform:rotate(-4deg)"></div>`;
+    host().appendChild(d); own({ el: d, tin: o.t, tout: o.out, kind: 'pop', dur: 0.45 }); K.sfx.push({ t: o.t, s: 'ui/pop-in', v: 0.4 });
+    const prev = curPage, holder = { el: d, kids: [] }; curPage = holder;
+    K.txt(44, 30, o.title, { t: o.t + 0.3, size: 60, font: 'k', color: INK, silent: true });
+    (o.lines || []).forEach(([s, t, lo = {}], i) => K.txt(44, 140 + i * 70, s, { t, size: 56, color: INK, silent: true, ...lo }));
+    curPage = prev; holder.kids.forEach(k => { if (prev) { prev.kids.push(k); k.page = prev; } }); return d; };
+  // polaroid(x, y, w, h, ref, t, {caption, rot, speed}): a live clip in a white photo frame.
+  K.polaroid = (x, y, w, h, ref, t, o = {}) => { const [set, n] = ref.split(':'); const cs = cfg.sets[set], have = counts[set] && counts[set][n];
+    const d = document.createElement('div'); d.className = 'pol'; d.style.cssText += `left:${x}px;top:${y}px;transform:rotate(${o.rot ?? 3}deg)`;
+    const im = document.createElement('img'); im.style.width = w + 'px'; im.style.height = h + 'px'; d.appendChild(im); host().appendChild(d);
+    if (o.caption) { const c = document.createElement('div'); c.className = 't c'; c.style.cssText = `left:26px;top:${h + 34}px;font-size:48px;color:${INK}`; c.textContent = o.caption; d.appendChild(c); }
+    own({ el: d, tin: t, tout: o.out, kind: 'pop', dur: 0.5 });
+    K.pols.push({ img: im, t0: t, n: +n, speed: o.speed ?? 0.5, off: o.off || 0, frames: have || 96, base: cs.frames, ph: !have }); };
 
   // ---------- components ----------
   // Big part title: "Part 2" + title + yellow highlight.
@@ -257,6 +302,13 @@ function Kit(cfg) {
     if (!visible) { const o = k ? ease((t - k.t0) / 0.5) : 1; cx = -900 * (prev && !prev.n ? 1 : o); }
     else if (prev && prev.n === 0) cx = -900 * (1 - ease((t - k.t0) / 0.5));
     card.style.transform = `translateX(${cx - 900 * (1 - cardIn)}px) rotate(-1.2deg)`;
+    { const full = document.getElementById('full'), fimg = document.getElementById('fimg'), fph = document.getElementById('fph');
+      const fl = K.fulls.find(f => t >= f.t0 && t < f.t1 + 0.4);
+      full.style.display = fl ? 'block' : 'none';
+      if (fl) { full.style.opacity = Math.min(1, (t - fl.t0) / 0.4) * (t > fl.t1 ? Math.max(0, 1 - (t - fl.t1) / 0.4) : 1);
+        fph.style.display = fl.ph ? 'block' : 'none'; if (fl.ph) fph.textContent = fl.ph + ' (placeholder)';
+        await load(fimg, frameSrc(fl, t)); fimg.style.opacity = fl.ph ? 0 : 1; } }
+    await Promise.all(K.pols.map(pl => load(pl.img, t >= pl.t0 && !pl.ph ? frameSrc(pl, t) : null)));
     const fade = prev && prev.n && !prev.ph && visible && !k.ph ? Math.min(1, (t - k.t0) / 0.35) : 1;
     ph.style.display = visible && k.ph ? 'block' : 'none'; if (visible && k.ph) ph.textContent = k.ph + '\n(placeholder)';
     await Promise.all([load(imgA, frameSrc(k, t)), load(imgB, fade < 1 ? frameSrc(prev, t) : null)]);
@@ -304,7 +356,7 @@ function Kit(cfg) {
     K.clips.sort((a, b) => a.t0 - b.t0);
     K.clips.forEach((k, i) => { if (i && k.n) K.sfx.push({ t: k.t0, s: 'ui/whoosh-transition', v: 0.22 }); });
     window.timeline = { S: K.S, END: K.END, sfx: K.sfx.filter(e => e.t !== undefined).sort((a, b) => a.t - b.t),
-      clips: K.clips.map(k => ({ t0: k.t0, t1: k.t1, n: k.n, file: k.n && !k.ph ? k.file : null })) };
+      clips: K.clips.concat(K.fulls).sort((a, b) => a.t0 - b.t0).map(k => ({ t0: k.t0, t1: k.t1, n: k.n, file: k.n && !k.ph ? k.file : null })) };
     window.checkTimes = K.pages.map(p => +Math.max(p.tin + 0.5, (p.tout ?? K.END) - 0.5).toFixed(2));
     window.K = K; window.ready = true;
   };
