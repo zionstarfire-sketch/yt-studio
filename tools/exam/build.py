@@ -73,6 +73,7 @@ def main():
         dur = len(voice) / mix.SR; mus = mix.music(dur)[:len(voice)]
         env = mix.movavg(np.abs(voice), int(0.3 * mix.SR))
         duck = mix.movavg(np.where(env > 0.01, mix.db(-9), 1.0).astype(np.float32), int(0.4 * mix.SR))
+        n = min(len(voice), len(fx), len(mus), len(duck)); voice, fx, mus, duck = voice[:n], fx[:n], mus[:n], duck[:n]
         m = voice + fx + mus * mix.db(-14) * duck; m = m / max(1, np.max(np.abs(m)) / 0.95)
         wav = out / f"{name}.wav"
         subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-f", "f32le", "-ar", str(mix.SR), "-ac", "1", "-i", "-",
