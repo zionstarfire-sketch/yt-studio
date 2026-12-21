@@ -4,7 +4,7 @@
   "subcourse": "01-general-and-cell",
   "video": "phys-01-04-05-cell-and-membrane",
   "title": "The Cell and Its Membrane",
-  "status": "25-question practice mock: 12 MCQ, 3 MTF, 3 SATA, 3 gap, 3 TF, 1 essay; answers need the owner's review"
+  "status": "25-question practice mock: 12 MCQ, 3 MTF, 3 SATA, 3 gap, 3 TF, 1 essay; reviewed by the owner (MBBS), 21 Dec 2026"
  },
  "questions": [
   {
@@ -32,7 +32,7 @@
    "answer": 2,
    "explanation": "The rough ER builds lysosomal enzymes; the Golgi tags them with mannose-6-phosphate so they are sent to lysosomes.",
    "source_vo": "VO04",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-002",
@@ -58,7 +58,7 @@
    "answer": 1,
    "explanation": "I-cell disease: without the M6P tag the Golgi secretes lysosomal enzymes by default, so they are high in blood and lysosomes are empty.",
    "source_vo": "VO05",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-003",
@@ -84,7 +84,7 @@
    "answer": 1,
    "explanation": "Plasma cells export antibodies (proteins), so they are full of rough ER. Adrenal cortex cells are full of smooth ER (steroids).",
    "source_vo": "VO03",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-004",
@@ -110,7 +110,7 @@
    "answer": 1,
    "explanation": "The sarcoplasmic reticulum stores and releases Ca²⁺ for contraction.",
    "source_vo": "VO04",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-005",
@@ -136,7 +136,7 @@
    "answer": 0,
    "explanation": "Detoxification of drugs is a smooth ER job; P450 enzymes sit in its membrane.",
    "source_vo": "VO04",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-006",
@@ -162,7 +162,7 @@
    "answer": 2,
    "explanation": "Mitochondrial DNA is inherited only from the mother (e.g. MELAS).",
    "source_vo": "VO07",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-007",
@@ -188,7 +188,7 @@
    "answer": 0,
    "explanation": "Tay-Sachs: hexosaminidase A deficiency, GM2 ganglioside accumulates in neurons; no organomegaly.",
    "source_vo": "VO08",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-008",
@@ -214,7 +214,7 @@
    "answer": 1,
    "explanation": "Peroxisomes oxidise very-long-chain fatty acids; failure to form them is Zellweger syndrome.",
    "source_vo": "VO09",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-009",
@@ -240,7 +240,7 @@
    "answer": 2,
    "explanation": "Seven, ten, twenty-five: actin 7 nm, intermediate filaments 10 nm, microtubules 25 nm.",
    "source_vo": "VO12",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-010",
@@ -266,7 +266,7 @@
    "answer": 1,
    "explanation": "Retrograde transport (toward the cell body, minus end) is done by dynein.",
    "source_vo": "VO14",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-011",
@@ -292,7 +292,7 @@
    "answer": 1,
    "explanation": "Kartagener syndrome (primary ciliary dyskinesia with situs inversus): defective dynein arms, so cilia and flagella can't beat.",
    "source_vo": "VO15",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-012",
@@ -319,7 +319,7 @@
    "answer": 0,
    "explanation": "Hereditary spherocytosis: a defect in the spectrin and ankyrin skeleton under the red cell membrane; Coombs negative because it is not immune.",
    "source_vo": "VO21",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-013",
@@ -365,7 +365,7 @@
    ],
    "explanation": "True: a, b, e. False: c, d.",
    "source_vo": "VO17-VO18",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-014",
@@ -411,7 +411,7 @@
    ],
    "explanation": "True: a, b, d. False: c, e.",
    "source_vo": "VO08-VO09",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-015",
@@ -457,7 +457,7 @@
    ],
    "explanation": "True: a, b, d. False: c, e.",
    "source_vo": "VO12-VO16",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-016",
@@ -489,7 +489,7 @@
    ],
    "explanation": "Small and greasy gets through: O₂, CO₂, steroids. Ions and glucose need a protein.",
    "source_vo": "VO20",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-017",
@@ -520,7 +520,7 @@
    ],
    "explanation": "Smooth ER: lipids/steroids, detoxification, Ca²⁺ storage. Proteins for export = rough ER; rRNA = nucleolus.",
    "source_vo": "VO04",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-018",
@@ -551,7 +551,7 @@
    ],
    "explanation": "Sugar coat: negative charge, adhesion, ID badge (ABO antigens).",
    "source_vo": "VO19",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-019",
@@ -575,7 +575,7 @@
    ],
    "explanation": "The nucleolus makes rRNA.",
    "source_vo": "VO02",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-020",
@@ -602,7 +602,7 @@
    ],
    "explanation": "Cis = in (from the ER), trans = out (to vesicles).",
    "source_vo": "VO03",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-021",
@@ -626,7 +626,7 @@
    ],
    "explanation": "Catalase breaks down H₂O₂.",
    "source_vo": "VO09",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-022",
@@ -646,7 +646,7 @@
    "answer": true,
    "explanation": "Cytochrome c release triggers the intrinsic apoptosis pathway.",
    "source_vo": "VO07",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-023",
@@ -666,7 +666,7 @@
    "answer": false,
    "explanation": "A little crosses the lipid; most moves through aquaporins.",
    "source_vo": "VO20",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-024",
@@ -686,7 +686,7 @@
    "answer": true,
    "explanation": "Macrophages recognise outer-leaflet PS and remove the cell without inflammation.",
    "source_vo": "VO19",
-   "reviewed": false
+   "reviewed": true
   },
   {
    "id": "phys-0104-025",
@@ -731,7 +731,7 @@
    ],
    "explanation": "See the marking points.",
    "source_vo": "VO02-VO05",
-   "reviewed": false
+   "reviewed": true
   }
  ]
 }
