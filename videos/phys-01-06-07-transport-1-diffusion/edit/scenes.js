@@ -26,7 +26,7 @@ Kit({
   // ===== VO01 hook: nobody pushes the ink [Cinema → roadmap] =====
   K.full(K.S[1], c(1, 3), 'new:01', { speed: 0.5, label: 'shot 01 ink drop' });
   K.cine(K.S[1], c(1, 3) - 0.1, () => {
-    K.cineTitle(K.S[1] + 0.3, 'Nobody pushes the [ink]', {});
+    K.cineTitle(K.S[1] + 0.3, 'Nobody pushes the [ink]', { y: 160 });
     K.txt(120, 560, 'nobody stirs it · nobody pushes it', { t: w(1, 0, 'Nobody stirs'), size: 54 });
     K.txt(120, 680, 'lungs: ≈ [250 mL O₂ / min] at rest', { t: w(1, 1, 'two hundred'), size: 58 });
     K.txt(120, 770, 'no pump · no energy', { t: w(1, 1, 'No pump'), size: 54 });
@@ -105,7 +105,7 @@ Kit({
   // ===== VO06 the lungs are built for Fick [Cinema] =====
   K.full(K.S[6], next(6), 'new:03', { speed: 0.55, label: 'shot 03 alveolus' });
   K.cine(K.S[6], next(6), () => {
-    K.cineTitle(K.S[6] + 0.2, 'Lungs: built for [Fick]', { part: 'Fick in real life' });
+    K.cineTitle(K.S[6] + 0.2, 'Lungs: built for [Fick]', { part: 'Fick in real life', y: 160 });
     K.txt(120, 420, 'area ≈ [70 m²]', { t: w(6, 1, 'seventy'), size: 64 });
     K.txt(120, 510, '(the floor of a small flat)', { t: w(6, 1, 'small flat'), size: 48 });
     K.txt(120, 630, 'barrier ≈ [0.5 µm]', { t: w(6, 2, 'half a'), size: 64 });
@@ -334,7 +334,7 @@ Kit({
 
   // ===== VO20 checkpoint 3 =====
   card3(K.S[20], next(20), 2, 15.5);
-  K.mcq({ v: 20, t0: K.S[20], t1: next(20), title: 'Checkpoint 3', q: ['Glucose uptake rises, then levels off', 'as glucose concentration increases. Why?'], qT: c(20, 1),
+  K.mcq({ v: 20, t0: K.S[20], t1: next(20), title: 'Checkpoint 3', q: ['Glucose uptake rises, then levels off', 'as concentration rises. Why?'], qT: c(20, 1),
     opts: [['A', 'the membrane gets thicker'], ['B', 'the carriers are saturated'], ['C', 'glucose becomes less soluble'], ['D', 'the channels close']], optT: ['A:', 'B:', 'C:', 'D:'].map(s => w(20, 1, s)), answer: 1,
     why: [['every carrier busy → plateau = Vmax', w(20, 3, 'Every carrier')], ['simple diffusion keeps rising', w(20, 3, 'Simple diffusion')]] });
 
