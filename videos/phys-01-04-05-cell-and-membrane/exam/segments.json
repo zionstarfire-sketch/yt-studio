@@ -1,0 +1,432 @@
+{
+ "bank": "/questions/physiology/phys-01-04-05-cell-and-membrane.json",
+ "segments": [
+  {
+   "kind": "intro",
+   "vo": 1,
+   "mode": "exam",
+   "n": 25,
+   "marks": 50
+  },
+  {
+   "kind": "intro",
+   "vo": 2,
+   "mode": "practice",
+   "n": 25,
+   "marks": 50
+  },
+  {
+   "kind": "section",
+   "vo": 3,
+   "letter": "A",
+   "name": "Multiple choice",
+   "sub": "single best answer",
+   "count": 12,
+   "time": 60
+  },
+  {
+   "kind": "question",
+   "vo": 4,
+   "q": "phys-0104-001",
+   "num": 1,
+   "letter": "A"
+  },
+  {
+   "kind": "answer",
+   "vo": 5,
+   "q": "phys-0104-001",
+   "num": 1,
+   "letter": "A"
+  },
+  {
+   "kind": "question",
+   "vo": 6,
+   "q": "phys-0104-002",
+   "num": 2,
+   "letter": "A"
+  },
+  {
+   "kind": "answer",
+   "vo": 7,
+   "q": "phys-0104-002",
+   "num": 2,
+   "letter": "A"
+  },
+  {
+   "kind": "question",
+   "vo": 8,
+   "q": "phys-0104-003",
+   "num": 3,
+   "letter": "A"
+  },
+  {
+   "kind": "answer",
+   "vo": 9,
+   "q": "phys-0104-003",
+   "num": 3,
+   "letter": "A"
+  },
+  {
+   "kind": "question",
+   "vo": 10,
+   "q": "phys-0104-004",
+   "num": 4,
+   "letter": "A"
+  },
+  {
+   "kind": "answer",
+   "vo": 11,
+   "q": "phys-0104-004",
+   "num": 4,
+   "letter": "A"
+  },
+  {
+   "kind": "question",
+   "vo": 12,
+   "q": "phys-0104-005",
+   "num": 5,
+   "letter": "A"
+  },
+  {
+   "kind": "answer",
+   "vo": 13,
+   "q": "phys-0104-005",
+   "num": 5,
+   "letter": "A"
+  },
+  {
+   "kind": "question",
+   "vo": 14,
+   "q": "phys-0104-006",
+   "num": 6,
+   "letter": "A"
+  },
+  {
+   "kind": "answer",
+   "vo": 15,
+   "q": "phys-0104-006",
+   "num": 6,
+   "letter": "A"
+  },
+  {
+   "kind": "question",
+   "vo": 16,
+   "q": "phys-0104-007",
+   "num": 7,
+   "letter": "A"
+  },
+  {
+   "kind": "answer",
+   "vo": 17,
+   "q": "phys-0104-007",
+   "num": 7,
+   "letter": "A"
+  },
+  {
+   "kind": "question",
+   "vo": 18,
+   "q": "phys-0104-008",
+   "num": 8,
+   "letter": "A"
+  },
+  {
+   "kind": "answer",
+   "vo": 19,
+   "q": "phys-0104-008",
+   "num": 8,
+   "letter": "A"
+  },
+  {
+   "kind": "question",
+   "vo": 20,
+   "q": "phys-0104-009",
+   "num": 9,
+   "letter": "A"
+  },
+  {
+   "kind": "answer",
+   "vo": 21,
+   "q": "phys-0104-009",
+   "num": 9,
+   "letter": "A"
+  },
+  {
+   "kind": "question",
+   "vo": 22,
+   "q": "phys-0104-010",
+   "num": 10,
+   "letter": "A"
+  },
+  {
+   "kind": "answer",
+   "vo": 23,
+   "q": "phys-0104-010",
+   "num": 10,
+   "letter": "A"
+  },
+  {
+   "kind": "question",
+   "vo": 24,
+   "q": "phys-0104-011",
+   "num": 11,
+   "letter": "A"
+  },
+  {
+   "kind": "answer",
+   "vo": 25,
+   "q": "phys-0104-011",
+   "num": 11,
+   "letter": "A"
+  },
+  {
+   "kind": "question",
+   "vo": 26,
+   "q": "phys-0104-012",
+   "num": 12,
+   "letter": "A"
+  },
+  {
+   "kind": "answer",
+   "vo": 27,
+   "q": "phys-0104-012",
+   "num": 12,
+   "letter": "A"
+  },
+  {
+   "kind": "section",
+   "vo": 28,
+   "letter": "B",
+   "name": "Multiple true or false",
+   "sub": "any number can be true",
+   "count": 3,
+   "time": 90
+  },
+  {
+   "kind": "question",
+   "vo": 29,
+   "q": "phys-0104-013",
+   "num": 13,
+   "letter": "B"
+  },
+  {
+   "kind": "answer",
+   "vo": 30,
+   "q": "phys-0104-013",
+   "num": 13,
+   "letter": "B"
+  },
+  {
+   "kind": "question",
+   "vo": 31,
+   "q": "phys-0104-014",
+   "num": 14,
+   "letter": "B"
+  },
+  {
+   "kind": "answer",
+   "vo": 32,
+   "q": "phys-0104-014",
+   "num": 14,
+   "letter": "B"
+  },
+  {
+   "kind": "question",
+   "vo": 33,
+   "q": "phys-0104-015",
+   "num": 15,
+   "letter": "B"
+  },
+  {
+   "kind": "answer",
+   "vo": 34,
+   "q": "phys-0104-015",
+   "num": 15,
+   "letter": "B"
+  },
+  {
+   "kind": "section",
+   "vo": 35,
+   "letter": "C",
+   "name": "Select all that apply",
+   "sub": "two or more are right",
+   "count": 3,
+   "time": 75
+  },
+  {
+   "kind": "question",
+   "vo": 36,
+   "q": "phys-0104-016",
+   "num": 16,
+   "letter": "C"
+  },
+  {
+   "kind": "answer",
+   "vo": 37,
+   "q": "phys-0104-016",
+   "num": 16,
+   "letter": "C"
+  },
+  {
+   "kind": "question",
+   "vo": 38,
+   "q": "phys-0104-017",
+   "num": 17,
+   "letter": "C"
+  },
+  {
+   "kind": "answer",
+   "vo": 39,
+   "q": "phys-0104-017",
+   "num": 17,
+   "letter": "C"
+  },
+  {
+   "kind": "question",
+   "vo": 40,
+   "q": "phys-0104-018",
+   "num": 18,
+   "letter": "C"
+  },
+  {
+   "kind": "answer",
+   "vo": 41,
+   "q": "phys-0104-018",
+   "num": 18,
+   "letter": "C"
+  },
+  {
+   "kind": "section",
+   "vo": 42,
+   "letter": "D",
+   "name": "Fill in the gap",
+   "sub": "numbers or terms",
+   "count": 3,
+   "time": 30
+  },
+  {
+   "kind": "question",
+   "vo": 43,
+   "q": "phys-0104-019",
+   "num": 19,
+   "letter": "D"
+  },
+  {
+   "kind": "answer",
+   "vo": 44,
+   "q": "phys-0104-019",
+   "num": 19,
+   "letter": "D"
+  },
+  {
+   "kind": "question",
+   "vo": 45,
+   "q": "phys-0104-020",
+   "num": 20,
+   "letter": "D"
+  },
+  {
+   "kind": "answer",
+   "vo": 46,
+   "q": "phys-0104-020",
+   "num": 20,
+   "letter": "D"
+  },
+  {
+   "kind": "question",
+   "vo": 47,
+   "q": "phys-0104-021",
+   "num": 21,
+   "letter": "D"
+  },
+  {
+   "kind": "answer",
+   "vo": 48,
+   "q": "phys-0104-021",
+   "num": 21,
+   "letter": "D"
+  },
+  {
+   "kind": "section",
+   "vo": 49,
+   "letter": "E",
+   "name": "True or false",
+   "sub": "quick fire",
+   "count": 3,
+   "time": 15
+  },
+  {
+   "kind": "question",
+   "vo": 50,
+   "q": "phys-0104-022",
+   "num": 22,
+   "letter": "E"
+  },
+  {
+   "kind": "answer",
+   "vo": 51,
+   "q": "phys-0104-022",
+   "num": 22,
+   "letter": "E"
+  },
+  {
+   "kind": "question",
+   "vo": 52,
+   "q": "phys-0104-023",
+   "num": 23,
+   "letter": "E"
+  },
+  {
+   "kind": "answer",
+   "vo": 53,
+   "q": "phys-0104-023",
+   "num": 23,
+   "letter": "E"
+  },
+  {
+   "kind": "question",
+   "vo": 54,
+   "q": "phys-0104-024",
+   "num": 24,
+   "letter": "E"
+  },
+  {
+   "kind": "answer",
+   "vo": 55,
+   "q": "phys-0104-024",
+   "num": 24,
+   "letter": "E"
+  },
+  {
+   "kind": "section",
+   "vo": 56,
+   "letter": "F",
+   "name": "Essay",
+   "sub": "pause, write, then mark it yourself",
+   "count": 1,
+   "time": 900
+  },
+  {
+   "kind": "question",
+   "vo": 57,
+   "q": "phys-0104-025",
+   "num": 25,
+   "letter": "F"
+  },
+  {
+   "kind": "answer",
+   "vo": 58,
+   "q": "phys-0104-025",
+   "num": 25,
+   "letter": "F"
+  },
+  {
+   "kind": "answers",
+   "vo": 59
+  },
+  {
+   "kind": "outro",
+   "vo": 60,
+   "marks": 50
+  }
+ ]
+}

@@ -1,0 +1,737 @@
+{
+ "meta": {
+  "course": "physiology",
+  "subcourse": "01-general-and-cell",
+  "video": "phys-01-04-05-cell-and-membrane",
+  "title": "The Cell and Its Membrane",
+  "status": "25-question practice mock: 12 MCQ, 3 MTF, 3 SATA, 3 gap, 3 TF, 1 essay; answers need the owner's review"
+ },
+ "questions": [
+  {
+   "id": "phys-0104-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "A-level"
+   ],
+   "stem": "Which organelle adds the mannose-6-phosphate tag to lysosomal enzymes?",
+   "options": [
+    "Rough ER",
+    "Smooth ER",
+    "Golgi apparatus",
+    "Lysosome"
+   ],
+   "answer": 2,
+   "explanation": "The rough ER builds lysosomal enzymes; the Golgi tags them with mannose-6-phosphate so they are sent to lysosomes.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-002",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    4
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "A child has coarse features, inclusion bodies in fibroblasts and very high levels of lysosomal enzymes in the blood. What is the defect?",
+   "options": [
+    "Missing hexosaminidase A",
+    "Failure to add mannose-6-phosphate in the Golgi",
+    "Faulty dynein arms",
+    "Absent peroxisomes"
+   ],
+   "answer": 1,
+   "explanation": "I-cell disease: without the M6P tag the Golgi secretes lysosomal enzymes by default, so they are high in blood and lysosomes are empty.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-003",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS"
+   ],
+   "stem": "Which cell is most packed with rough ER?",
+   "options": [
+    "Adrenal cortex cell",
+    "Plasma cell",
+    "Red blood cell",
+    "Skeletal muscle cell"
+   ],
+   "answer": 1,
+   "explanation": "Plasma cells export antibodies (proteins), so they are full of rough ER. Adrenal cortex cells are full of smooth ER (steroids).",
+   "source_vo": "VO03",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-004",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX"
+   ],
+   "stem": "In skeletal muscle the smooth ER is called the sarcoplasmic reticulum. What is its main job there?",
+   "options": [
+    "Making antibodies",
+    "Storing calcium",
+    "Making ATP",
+    "Digesting old organelles"
+   ],
+   "answer": 1,
+   "explanation": "The sarcoplasmic reticulum stores and releases Ca²⁺ for contraction.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-005",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Where are the cytochrome P450 drug-metabolising enzymes found in a liver cell?",
+   "options": [
+    "Smooth ER",
+    "Nucleolus",
+    "Lysosome",
+    "Golgi apparatus"
+   ],
+   "answer": 0,
+   "explanation": "Detoxification of drugs is a smooth ER job; P450 enzymes sit in its membrane.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-006",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "A disease affects the mother and all her children, but none of the children of affected men. Which organelle's DNA is most likely involved?",
+   "options": [
+    "Nucleus",
+    "Ribosome",
+    "Mitochondrion",
+    "Peroxisome"
+   ],
+   "answer": 2,
+   "explanation": "Mitochondrial DNA is inherited only from the mother (e.g. MELAS).",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-007",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "An infant has a cherry-red spot on the retina, progressive neurological decline and no hepatosplenomegaly. Which enzyme is missing?",
+   "options": [
+    "Hexosaminidase A",
+    "Catalase",
+    "Glucocerebrosidase",
+    "Tubulin"
+   ],
+   "answer": 0,
+   "explanation": "Tay-Sachs: hexosaminidase A deficiency, GM2 ganglioside accumulates in neurons; no organomegaly.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-008",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Very-long-chain fatty acids build up in the blood of a floppy newborn. Which organelle has failed to form?",
+   "options": [
+    "Lysosome",
+    "Peroxisome",
+    "Golgi apparatus",
+    "Proteasome"
+   ],
+   "answer": 1,
+   "explanation": "Peroxisomes oxidise very-long-chain fatty acids; failure to form them is Zellweger syndrome.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-009",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS"
+   ],
+   "stem": "Which cytoskeletal fibre is about 25 nm wide, hollow and made of tubulin?",
+   "options": [
+    "Microfilament",
+    "Intermediate filament",
+    "Microtubule",
+    "Spectrin"
+   ],
+   "answer": 2,
+   "explanation": "Seven, ten, twenty-five: actin 7 nm, intermediate filaments 10 nm, microtubules 25 nm.",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-010",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Rabies virus travels from a bite wound up the nerve to the brain. Which motor protein carries it?",
+   "options": [
+    "Kinesin",
+    "Dynein",
+    "Myosin",
+    "Actin"
+   ],
+   "answer": 1,
+   "explanation": "Retrograde transport (toward the cell body, minus end) is done by dynein.",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-011",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "A man has recurrent chest infections, infertility with immotile sperm and his heart on the right side. What is faulty?",
+   "options": [
+    "Keratin",
+    "Dynein arms of cilia",
+    "Spectrin",
+    "Mannose-6-phosphate"
+   ],
+   "answer": 1,
+   "explanation": "Kartagener syndrome (primary ciliary dyskinesia with situs inversus): defective dynein arms, so cilia and flagella can't beat.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-012",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    4
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "A young adult has anaemia, jaundice, splenomegaly, spherocytes on the film, raised MCHC and a negative Coombs test. Which protein is most likely faulty?",
+   "options": [
+    "Spectrin or ankyrin",
+    "Hexosaminidase A",
+    "Tubulin",
+    "Aquaporin"
+   ],
+   "answer": 0,
+   "explanation": "Hereditary spherocytosis: a defect in the spectrin and ankyrin skeleton under the red cell membrane; Coombs negative because it is not immune.",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-013",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning the cell membrane:",
+   "statements": [
+    {
+     "text": "It is a phospholipid bilayer with the hydrophobic tails in the middle.",
+     "answer": true,
+     "why": "Heads face water on both sides; tails hide in the middle."
+    },
+    {
+     "text": "The fluid mosaic model was described by Singer and Nicolson in 1972.",
+     "answer": true,
+     "why": "Singer and Nicolson, Science, 1972."
+    },
+    {
+     "text": "By weight, phospholipid is the largest single component.",
+     "answer": false,
+     "why": "Protein is about 55%, phospholipid about 25%."
+    },
+    {
+     "text": "Cholesterol makes the membrane more fluid at all temperatures.",
+     "answer": false,
+     "why": "It buffers fluidity: less runny when warm, less stiff when cold."
+    },
+    {
+     "text": "Integral proteins span the whole bilayer.",
+     "answer": true,
+     "why": "Channels, carriers and many receptors are integral."
+    }
+   ],
+   "explanation": "True: a, b, e. False: c, d.",
+   "source_vo": "VO17-VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-014",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning lysosomes:",
+   "statements": [
+    {
+     "text": "Their enzymes work best at a pH of about 4.5–5.",
+     "answer": true,
+     "why": "Acid hydrolases need an acidic pH."
+    },
+    {
+     "text": "They keep their acidity by pumping in H⁺ ions.",
+     "answer": true,
+     "why": "A proton pump in the lysosomal membrane."
+    },
+    {
+     "text": "Leaked lysosomal enzymes work strongly in the cytoplasm.",
+     "answer": false,
+     "why": "At pH ~7.2 they barely work, which protects the cell."
+    },
+    {
+     "text": "They digest worn-out organelles by autophagy.",
+     "answer": true,
+     "why": "Autophagy = self-eating of old organelles."
+    },
+    {
+     "text": "Faulty single proteins are mainly destroyed in lysosomes after ubiquitin tagging.",
+     "answer": false,
+     "why": "Ubiquitin-tagged proteins go to the proteasome."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO08-VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-015",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning the cytoskeleton:",
+   "statements": [
+    {
+     "text": "Kinesin moves cargo toward the plus end of microtubules.",
+     "answer": true,
+     "why": "Kinesin kicks it out."
+    },
+    {
+     "text": "Cilia have a 9 + 2 arrangement of microtubules.",
+     "answer": true,
+     "why": "Nine pairs around two central microtubules."
+    },
+    {
+     "text": "Vimentin is the intermediate filament of epithelial cells.",
+     "answer": false,
+     "why": "Keratin is epithelial; vimentin is connective tissue."
+    },
+    {
+     "text": "Colchicine stops microtubules from forming.",
+     "answer": true,
+     "why": "Used in gout; vincristine also blocks polymerisation."
+    },
+    {
+     "text": "Paclitaxel works by preventing microtubules from forming.",
+     "answer": false,
+     "why": "Paclitaxel stabilises (freezes) microtubules so they can't break down."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO12-VO16",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-016",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "NCLEX",
+    "MBBS",
+    "A-level"
+   ],
+   "stem": "Which of these cross the lipid bilayer easily on their own? Select all that apply.",
+   "options": [
+    "Oxygen",
+    "Sodium ions",
+    "Carbon dioxide",
+    "Glucose",
+    "Steroid hormones"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "Small and greasy gets through: O₂, CO₂, steroids. Ions and glucose need a protein.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-017",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which are jobs of the smooth ER? Select all that apply.",
+   "options": [
+    "Making steroid hormones",
+    "Making secreted proteins",
+    "Detoxifying drugs",
+    "Storing calcium in muscle",
+    "Making ribosomal RNA"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "explanation": "Smooth ER: lipids/steroids, detoxification, Ca²⁺ storage. Proteins for export = rough ER; rRNA = nucleolus.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-018",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which are functions of the glycocalyx? Select all that apply.",
+   "options": [
+    "Gives the cell surface a negative charge",
+    "Helps cells stick to each other",
+    "Carries ABO blood group antigens",
+    "Makes ATP",
+    "Pumps sodium out of the cell"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Sugar coat: negative charge, adhesion, ID badge (ABO antigens).",
+   "source_vo": "VO19",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-019",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 30,
+   "tags": [
+    "A-level",
+    "NCLEX"
+   ],
+   "stem": "Ribosomal RNA is made in the ___ inside the nucleus.",
+   "answers": [
+    [
+     "nucleolus"
+    ]
+   ],
+   "explanation": "The nucleolus makes rRNA.",
+   "source_vo": "VO02",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-020",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 30,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Proteins enter the Golgi at the ___ face and leave from the ___ face.",
+   "answers": [
+    [
+     "cis"
+    ],
+    [
+     "trans"
+    ]
+   ],
+   "explanation": "Cis = in (from the ER), trans = out (to vesicles).",
+   "source_vo": "VO03",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-021",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 30,
+   "tags": [
+    "A-level",
+    "MBBS"
+   ],
+   "stem": "Peroxisomes contain the enzyme ___, which turns hydrogen peroxide into water and oxygen.",
+   "answers": [
+    [
+     "catalase"
+    ]
+   ],
+   "explanation": "Catalase breaks down H₂O₂.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-022",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Damaged mitochondria release cytochrome c, which switches on apoptosis.",
+   "answer": true,
+   "explanation": "Cytochrome c release triggers the intrinsic apoptosis pathway.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-023",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Most water crosses the cell membrane through the lipid bilayer itself rather than through aquaporins.",
+   "answer": false,
+   "explanation": "A little crosses the lipid; most moves through aquaporins.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-024",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "In apoptosis, phosphatidylserine flips to the outer layer of the membrane and acts as an 'eat me' signal.",
+   "answer": true,
+   "explanation": "Macrophages recognise outer-leaflet PS and remove the cell without inflammation.",
+   "source_vo": "VO19",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0104-025",
+   "type": "essay",
+   "bloom": 5,
+   "topic": [
+    4
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Trace the route of a secreted protein from gene to outside the cell. Explain how a defect in this pathway causes I-cell disease.",
+   "model_answer": "DNA in the nucleus is transcribed into mRNA, which leaves through nuclear pores. Ribosomes on the rough ER translate it, and the protein enters the ER lumen. Vesicles carry it to the cis face of the Golgi, where it is modified, sorted and labelled, and it leaves from the trans face in a secretory vesicle that fuses with the membrane (exocytosis). Lysosomal enzymes take the same route but the Golgi adds mannose-6-phosphate, which directs them to lysosomes. In I-cell disease the Golgi phosphotransferase that adds the tag is missing, so the enzymes follow the default secretory route: blood levels are high, lysosomes are empty, and undigested material forms inclusion bodies.",
+   "marking_points": [
+    {
+     "point": "Transcription in nucleus; mRNA leaves via nuclear pores",
+     "marks": 2
+    },
+    {
+     "point": "Translation on rough ER ribosomes",
+     "marks": 1
+    },
+    {
+     "point": "Golgi cis → trans: modification, sorting, packaging",
+     "marks": 2
+    },
+    {
+     "point": "Secretory vesicle and exocytosis",
+     "marks": 1
+    },
+    {
+     "point": "Mannose-6-phosphate tag targets lysosomal enzymes",
+     "marks": 2
+    },
+    {
+     "point": "I-cell: tag missing → enzymes secreted, high in blood, inclusion bodies",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO02-VO05",
+   "reviewed": false
+  }
+ ]
+}

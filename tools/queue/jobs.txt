@@ -1,3 +1,4 @@
 # id | command   (run from the repo root; each must be safe to re-run after a restart)
 v2-shorts-voice | for s in 1 2 3 4 5 6; do python3 tools/tts/voice.py videos/phys-01-04-05-cell-and-membrane/shorts/s$s --engine clone || exit 1; done
 v3-voice | python3 tools/tts/voice.py videos/phys-01-06-07-transport-1-diffusion --engine clone
+v2-exam-voice | python3 tools/tts/voice.py videos/phys-01-04-05-cell-and-membrane/exam --engine clone

@@ -44,3 +44,7 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 - `npm install` at the repo root (three.js + fonts). Chromium and Playwright are preinstalled in the cloud container; ffmpeg is at /usr/bin/ffmpeg.
 - Long videos from Foundations on: `tools/kit.js` (diagram kit: part titles, tables, loops, chains, compare columns, ladder, stickies, mnemonics, MCQ checkpoints, Theo tip pages, end screen, clip cards with placeholders). A video's `edit/scenes.js` is data only; `node tools/check.js <scene.html>` lists missed cues and text overlaps without rendering; `bash tools/clipframes.sh <clips dir> renders/<id>` extracts clip frames.
 - `node tools/render.js <scene.html relative to repo root> <out_dir> [comma-separated times]` renders frames by calling `window.renderAt(t)`; env `DUR` sets seconds (default 25). Encode with `ffmpeg -framerate 30 -i out/%04d.jpg -c:v libx264 -crf 18 -pix_fmt yuv420p out.mp4`.
+
+## Production queue (survives session cuts, 21 Dec 2026)
+- The cloud container is reclaimed when the session idles, which kills background jobs. Heavy steps (voice clones, 3D and main renders, exams, Shorts) go in `tools/queue/jobs.txt` as `id | command`; `bash tools/queue/run.sh` runs them in order, detached, resuming from `renders/state/<id>.done` (and voice from its line cache). `bash tools/queue/run.sh status` shows progress; log in `renders/logs/queue.log`.
+- An hourly scheduled task ("Production blitz: hourly resume") wakes this session to restart the queue and carry on. Work only advances while the container is awake.
