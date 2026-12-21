@@ -119,7 +119,7 @@ function Kit(cfg) {
   K.clip = (t0, t1, ref, o = {}) => { let [set, n] = ref.split(':'); if (!(counts[set] && counts[set][n]) && o.fallback) { [set, n] = o.fallback.split(':'); o = { ...o, off: o.fbOff ?? o.off }; }
     const cs = cfg.sets[set], have = counts[set] && counts[set][n];
     K.clips.push({ t0, t1, n: +n, set, speed: o.speed ?? 0.5, off: o.off || 0, frames: have || 96, ph: have ? null : (o.label || `shot ${n}`),
-      file: `${cs.clips}/shot${n}.mp4`, base: cs.frames }); };
+      file: cs.clips ? `${cs.clips}/shot${n}.mp4` : null, base: cs.frames }); };
   // cuts([[t, ref, opts], ...], tEnd): each clip runs until the next one starts
   K.cuts = (list, tEnd) => list.forEach(([t, ref, o], i) => K.clip(t, i + 1 < list.length ? list[i + 1][0] : tEnd, ref, o));
   K.theoOut = (t0, t1) => K.clips.push({ t0, t1, n: 0 });   // card slides away (Theo sections)
@@ -303,9 +303,9 @@ function Kit(cfg) {
     else if (prev && prev.n === 0) cx = -900 * (1 - ease((t - k.t0) / 0.5));
     card.style.transform = `translateX(${cx - 900 * (1 - cardIn)}px) rotate(-1.2deg)`;
     { const full = document.getElementById('full'), fimg = document.getElementById('fimg'), fph = document.getElementById('fph');
-      const fl = K.fulls.find(f => t >= f.t0 && t < f.t1 + 0.4);
+      const fl = K.fulls.find(f => t >= f.t0 && t < f.t1) || K.fulls.find(f => t >= f.t1 && t < f.t1 + 0.4);   // back-to-back fulls cut, no dip
       full.style.display = fl ? 'block' : 'none';
-      if (fl) { full.style.opacity = Math.min(1, (t - fl.t0) / 0.4) * (t > fl.t1 ? Math.max(0, 1 - (t - fl.t1) / 0.4) : 1);
+      if (fl) { const joined = K.fulls.some(g => g !== fl && Math.abs(g.t1 - fl.t0) < 0.3); full.style.opacity = (joined ? 1 : Math.min(1, (t - fl.t0) / 0.4)) * (t > fl.t1 ? Math.max(0, 1 - (t - fl.t1) / 0.4) : 1);
         fph.style.display = fl.ph ? 'block' : 'none'; if (fl.ph) fph.textContent = fl.ph + ' (placeholder)';
         await load(fimg, frameSrc(fl, t)); fimg.style.opacity = fl.ph ? 0 : 1; } }
     await Promise.all(K.pols.map(pl => load(pl.img, t >= pl.t0 && !pl.ph ? frameSrc(pl, t) : null)));
@@ -334,7 +334,7 @@ function Kit(cfg) {
 
   // Lists text that leaves the safe area or overlaps other text on screen at the same time.
   window.layoutCheck = function () {
-    const out = [], txts = K.items.filter(it => it.kind === 'write' || it.kind === 'pop');
+    const out = [], txts = K.items.filter(it => (it.kind === 'write' || it.kind === 'pop') && it.text !== undefined);
     const life = it => [it.tin, Math.min(it.tout ?? 1e9, it.page ? (it.page.tout ?? 1e9) : 1e9)];
     K.pages.forEach(p => p.el.style.display = 'block');
     txts.forEach(it => { it.el.style.visibility = 'visible'; it.el.style.clipPath = 'none'; it.r = it.el.getBoundingClientRect(); });

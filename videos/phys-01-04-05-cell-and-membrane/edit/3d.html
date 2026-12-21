@@ -190,8 +190,8 @@ if (S === 'C') {
   const psList = psHeads.filter(h => h !== psFlip); inst(new THREE.SphereGeometry(1, 14, 10), mat('#3fa89b'), psList);
   inst(new THREE.CylinderGeometry(1, 1, 1, 6), mat('#f8dcc0', { roughness: .7 }), tails);
   // cholesterol: small rigid wedges among the tails, both leaflets
-  const chol = []; for (let i = 0; i < 160; i++) { const x = (rnd() - .5) * NX * D, z = (rnd() - .5) * NZ * D * .9; if (holes(x, z)) continue; const s = rnd() < .5 ? 1 : -1; chol.push({ p: V3(x + .25, s * .75, z + .2), sv: V3(.08, .32, .08) }); }
-  inst(new THREE.CylinderGeometry(1.2, .6, 1, 6), mat('#d8b27c', { roughness: .4 }), chol);
+  const chol = []; for (let i = 0; i < 160; i++) { const x = (rnd() - .5) * NX * D, z = (rnd() - .5) * NZ * D * .9; if (holes(x, z)) continue; const s = rnd() < .5 ? 1 : -1; chol.push({ p: V3(x + .25, s * .72, z + .2), sv: V3(.12, .42, .12) }); }
+  inst(new THREE.CylinderGeometry(1.2, .6, 1, 6), mat('#c98a3a', { roughness: .4 }), chol);
   // integral channel protein spanning the bilayer (barrel of helices with a pore)
   const chan = new THREE.Group(); chan.position.set(1, 0, 5.6); scene.add(chan);
   for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; const h = new THREE.Mesh(new THREE.CapsuleGeometry(.32, 2.6, 8, 16), mat('#8f7fd0', { roughness: .35 })); h.position.set(Math.cos(a) * .95, 0, Math.sin(a) * .95); h.rotation.z = .12 * Math.cos(a); h.rotation.x = .12 * Math.sin(a); chan.add(h); }
@@ -231,8 +231,8 @@ if (S === 'D') {
   const rbc = new THREE.Mesh(rbcGeo, red); rbc.scale.setScalar(3.9); rbc.position.set(-4.4, 0, 0); scene.add(rbc); // 7.8 µm wide
   const sph = new THREE.Mesh(new THREE.SphereGeometry(1, 96, 64), red); sph.scale.setScalar(2.9); sph.position.set(4.2, 0, 0); scene.add(sph); // smaller, no pallor
   Object.assign(anchors, { rbc: () => rbc.position.clone(), sph: () => sph.position.clone() });
-  const keys = [[0, [-2.4, 2, 15.5], [-2.6, 0, 0]], [10, [-2, 1, 13.5], [-2.6, 0, 0]]];
-  update = t => { camPath(keys, t); rbc.rotation.set(.9 + Math.sin(t * .4) * .5, t * .35, 0); sph.rotation.set(t * .2, t * .3, 0); };
+  const keys = [[0, [-3.2, 2.5, 22], [-3.6, 0, 0]], [10, [-2.8, 1.5, 19.5], [-3.6, 0, 0]]];
+  update = t => { camPath(keys, t); rbc.rotation.set(.6 + Math.sin(t * .4) * .35, t * .35, 0); sph.rotation.set(t * .2, t * .3, 0); };
 }
 
 window.renderAt = t => { update(t); renderer.render(scene, cam); };
