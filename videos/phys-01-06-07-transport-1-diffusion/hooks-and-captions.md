@@ -8,7 +8,8 @@ Written by Claude in the house style. **Picks are in bold.**
 3. "A two-year-old tastes salty when his parents kiss him. The cause is one broken channel in his cell membranes."
 
 ## Title options
-1. **Diffusion, Fick's Law, Channels & Carriers Explained (Membrane Transport, Physiology Lecture 3)**
+1. **Simple vs Facilitated Diffusion & Fick's Law | Membrane Transport Physiology** (chosen 22 Dec 2026: the exact phrases students search)
+1b. Diffusion, Fick's Law, Channels & Carriers Explained (Membrane Transport, Physiology Lecture 3)
 2. Fick's Law in 16 Minutes: Diffusion, Ion Channels, GLUT Transporters, Vmax & Km
 3. How Things Cross the Cell Membrane: Diffusion to GLUT4 | Medicine, Nursing, A-Level
 
@@ -18,7 +19,7 @@ Written by Claude in the house style. **Picks are in bold.**
 - THE SALTY KISS
 
 ## Description
-> Membrane transport explained: simple diffusion, Fick's law of diffusion (area, thickness, concentration gradient, permeability), ion channels (voltage-gated, ligand-gated, mechanically gated, leak channels), carrier proteins and facilitated diffusion, saturation kinetics (Vmax and Km) and the GLUT family (GLUT1–4, insulin and GLUT4), with emphysema, pulmonary fibrosis, DLCO and cystic fibrosis (CFTR, sweat chloride). For USMLE Step 1, MBBS, PLAB, NCLEX, MCAT and A-level biology.
+> Simple diffusion vs facilitated diffusion and Fick's law, explained clearly for physiology exams. Membrane transport: simple diffusion, Fick's law of diffusion (area, thickness, concentration gradient, permeability), ion channels (voltage-gated, ligand-gated, mechanically gated, leak channels), carrier proteins and facilitated diffusion, saturation kinetics (Vmax and Km) and the GLUT family (GLUT1–4, insulin and GLUT4), with emphysema, pulmonary fibrosis, DLCO and cystic fibrosis (CFTR, sweat chloride). For USMLE Step 1, MBBS, PLAB, NCLEX, MCAT and A-level biology.
 >
 > 📌 Mnemonics in this video
 > Fick's law factors: STAGS (size, thickness, area, gradient, solubility)
