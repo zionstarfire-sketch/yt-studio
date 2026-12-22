@@ -1,7 +1,7 @@
 # Voiceover
 
 **From video 4 on (owner's decision, 21 Dec 2026): the main videos use the owner's real recorded voice.**
-Mock exams use the standard AI voice "voice B" (Kokoro bm_fable 0.9, calm): about 6 minutes per exam instead of ~110 with the clone, same 25 questions (owner's decision, 21 Dec 2026). Shorts keep the cloned voice ("voice E", `--engine clone`).
+Mock exams and the 6 Shorts use the standard AI voice "voice B" (Kokoro bm_fable 0.9, calm): about 6 minutes per exam instead of ~110 with the clone, same 25 questions (21 Dec 2026), and about 2 minutes for all 6 Shorts instead of ~47 (22 Dec 2026). The cloned voice is no longer used for new videos.
 Videos 1–3 stay as they are.
 
 ## What you do (about 25 minutes per video)
@@ -31,9 +31,8 @@ If you change a word while reading, that's fine: the match is fuzzy. If you add 
 
 ## Description wording
 With your real voice on the main video, the description no longer needs the voice-cloning line for that video.
-- Shorts (cloned voice): keep "the creator's own voice, generated with AI voice cloning" and tick YouTube's altered-content box.
-- Mock exams (standard AI voice): say "Narrated with an AI text-to-speech voice. Questions written and reviewed by an MBBS medical student." It is not a real person's voice, so it is not the realistic-likeness case the altered-content box is for, but we say it openly anyway.
+- Shorts and mock exams (standard AI voice): say "Narrated with an AI text-to-speech voice. Questions written and reviewed by an MBBS medical student." It is not a real person's voice, so it is not the realistic-likeness case the altered-content box is for, but we say it openly anyway.
 
-## AI voice (still used for Shorts and exams)
-- `python3 tools/tts/voice.py videos/<folder> --engine clone` (owner's cloned voice), or the Kokoro fallback "voice B".
+## AI voice (Shorts and exams)
+- `python3 tools/tts/voice.py videos/<folder>/shorts/sN` and `videos/<folder>/exam` (Kokoro "voice B", the default). `--engine clone` (owner's cloned voice) still works for videos 1–3 re-edits.
 - If a word is said wrong, it goes into `tools/tts/pronounce.txt` and stays fixed for every future video.
