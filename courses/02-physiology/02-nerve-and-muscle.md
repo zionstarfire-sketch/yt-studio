@@ -7,9 +7,9 @@ How excitable cells generate and conduct signals, how neurons communicate at syn
 | # | Topic | Key points a video must cover | Status |
 |---|---|---|---|
 | 1 | Neurons and glia: structure and function | Dendrites, soma, axon hillock, axon, terminals; classification of neurons; astrocytes, oligodendrocytes, Schwann cells, microglia, ependymal cells | idea |
-| 2 | Graded potentials vs action potentials | Local, decremental, summate; all-or-none action potential; threshold; electrotonic spread | idea |
+| 2 | Graded potentials vs action potentials | Local, decremental, summate; all-or-none action potential; threshold; electrotonic spread | scripted |
 | 3 | The action potential step by step | Voltage-gated Na+ channel activation and inactivation; K+ efflux and repolarisation; afterhyperpolarisation; ionic basis of each phase | scripted |
-| 4 | Refractory periods and the strength-duration curve | Absolute vs relative refractory period; Na+ channel inactivation gate; rheobase and chronaxie; accommodation | idea |
+| 4 | Refractory periods and the strength-duration curve | Absolute vs relative refractory period; Na+ channel inactivation gate; rheobase and chronaxie; accommodation | scripted |
 | 5 | Conduction of the nerve impulse | Local circuit currents; length and time constants; effect of axon diameter; unidirectional conduction | idea |
 | 6 | Myelination and saltatory conduction | Nodes of Ranvier; reduced capacitance, increased membrane resistance; speed and energy efficiency; demyelination (multiple sclerosis, Guillain-Barre) | idea |
 | 7 | Classification of nerve fibres | Erlanger-Gasser (A alpha, beta, gamma, delta, B, C); Lloyd-Hunt (Ia, Ib, II, III, IV); diameter vs conduction velocity; susceptibility to pressure, hypoxia and local anaesthetics | idea |

@@ -35,7 +35,12 @@ Videos 2–3's per-video practice exams are already made: hold them back, or pos
 | 1 | Foundations | 1–3 | done | done | done | delivered |
 | 2 | Cell & membrane | 4–5 | done (owner fact-check pending) | done | done | main, 6 Shorts, practice exam delivered (exam reviewed) |
 | 3 | Transport I: diffusion, Fick, channels & carriers | 6–7 | done (owner fact-check pending) | done | done | main delivered (15:38) · Shorts + exam in the queue |
-| 4 | Transport II: pumps, secondary active, vesicles | 8, 9, 11 | — | done | — | — |
-| 5 | Water: osmosis, tonicity, cell volume | 10, 18 | — | done | — | — |
-| 6 | Junctions and signalling | 12–14 | — | — | — | — |
-| 7 | Membrane potentials | 15–17 | — | — | — | — |
+| 4 | Transport II: pumps, secondary active, vesicles | 8, 9, 11 | done (Lecture v2; owner fact-check pending) | done | owner to record | — |
+| 5 | Water: osmosis, tonicity, cell volume | 10, 18 | done (Lecture v2; owner fact-check pending) | done | owner to record | — |
+| 6 | Junctions and signalling | 12–14 | done (Lecture v2; owner fact-check pending) | prompts ready | owner to record | — |
+| 7 | Membrane potentials | 15–17 | done (Lecture v2; owner fact-check pending) | prompts ready | owner to record | — |
+| 8 | Nerve & Muscle 1: the action potential | N&M 2–4 | done (Lecture v2; owner fact-check pending) | prompts ready | owner to record | — |
+| 9 | Nerve & Muscle 2: nerve conduction, myelin, fibre types | N&M 1, 5–7 | — | prompts ready | — | — |
+| 10 | Biochemistry · Bioenergetics I: free energy, ATP, redox | BCM 4: 1–3 | — | prompts ready | — | — |
+
+Flow prompts for videos 6–10: `plans/flow-prompts-videos-6-10.md`.
