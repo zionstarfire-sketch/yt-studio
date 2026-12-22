@@ -85,6 +85,48 @@ Medicine (MBBS/MD, USMLE), nursing (NCLEX, university exams), pharmacy, physioth
 - Study calendar heatmap, streaks, weekly goal; readiness score counting down to the exam date.
 - Weekly email or push summary.
 
+### Study groups (owner's request, 22 Dec 2026)
+- Groups of 2–20 (class, friends, a hostel room). Invite by link or code.
+- **Study together:** one shared session timer; everyone's status (focusing / on break / away) and today's progress, shared only if each person turns it on.
+- **Chat that doesn't kill focus:** muted during focus blocks (messages queue), open in breaks; quick reactions.
+- **Tips wall:** pin mnemonics, notes, "this came up in our exam".
+- **Group drills:** head-to-head quiz, group mock with a group result, "viva each other" (one student asks from the bank, the app marks).
+- Weekly group challenge (hours, questions) with a friendly in-group leaderboard (optional, off by default).
+- Safety: report and block, admins can remove people, no direct messages from strangers; some users may be under 18 (A-level), so age rules and default privacy apply.
+- Built on Supabase Realtime (live presence and chat). Phase 3–4.
+
+### A legal textbook library (owner's request, 22 Dec 2026)
+We can't host Guyton, Gray's, Robbins etc. without a licence. What we can do, best first:
+1. **Page mapping, not pages.** Every lesson, question and flashcard is tagged with the matching chapter and page range in the standard books (Guyton & Hall, Ganong, Gray's, Snell, Lippincott, Harper, Robbins). Students open their own copy at the right page. Facts and references aren't copyrightable; this is the most useful thing for a med student and fully legal.
+2. **Your own book, privately.** A student uploads the PDF of a book they own to their own **private** shelf: never shared, never visible to others. The app reads it with them: search, highlight, "make flashcards from this chapter", "quiz me on pages 210–230". Terms: you must own it; private use only.
+3. **Your university's access.** Many schools give students free access to ClinicalKey Student, AccessMedicine, Thieme MedOne or their own library. The app links "open this chapter through your university library" (library login).
+4. **Free and open books, hosted in the app:** OpenStax *Anatomy & Physiology 2e* (CC BY), LibreTexts, open NCBI Bookshelf titles, public-domain classics (e.g. the 1918 *Gray's Anatomy*, historical, labelled as outdated).
+5. **Buy or rent through us:** affiliate links to the publisher stores / VitalSource / Kortext / Amazon: students get the real book, the app earns a commission.
+6. **Our own book:** "[Channel] Physiology Notes", written from our scripts and diagrams. We own it: free chapters, full book in Pro or sold as a PDF/print.
+7. **Later, when the app is big:** licence deals with publishers (Elsevier, Wolters Kluwer, Thieme) to show textbook content inside the app.
+
+### Full student report (owner's request, 22 Dec 2026)
+A one-page report (in the app + shareable PDF), refreshed weekly, written in plain words by AI **from the student's own data** (it can't invent scores):
+- **Strengths** and **weaknesses** by course → topic, with the evidence ("Renal: 82% over 140 questions").
+- **Top 3 things to improve this week**, each with a ready-made session.
+- **Readiness forecast:** predicted score band for the exam date if the student keeps this pace.
+- **How you think** (skill profile): Remember / Understand / Apply / Analyse radar. "You memorise well but lose marks applying it."
+- **Why you lose marks:** knowledge gaps vs careless slips (fast wrong answers on easy questions) vs running out of time.
+- **Confidence check:** the student rates confidence per answer; the report shows overconfident topics (sure but wrong: the dangerous ones) and underconfident ones.
+- **Memory:** what's being forgotten (spaced-repetition data) and when to review it.
+- **Habits:** best time of day, average focus length, consistency, study hours vs goal.
+- **Viva/essay profile:** points usually missed, structure, fluency, filler words.
+- **Compared with others (anonymous):** percentile among students on the same course, only if the student opts in.
+- **Next 7 days plan**, generated from all of the above.
+
+### Uploads to grow the library (owner's request, 22 Dec 2026): yes, but in three tiers
+| Tier | What | Who sees it | Verdict |
+|---|---|---|---|
+| Private | anything the student owns (their book, lecture slides, notes) | only them | **Best feature.** The app turns it into flashcards, quizzes and viva questions just for them. Low legal risk because nothing is shared. |
+| Community | notes, summaries, mnemonics, diagrams **the student made themselves** | everyone | Good, with rules: uploader confirms they made it and gives us a licence to show it; "Community, not reviewed" badge; report button; the owner can mark items "Reviewed" |
+| Lecturer slides / textbooks / past papers | material made by others | — | **Not public.** Lecturer slides belong to the lecturer or university, textbooks to publishers. Only private use, or public with written permission (a lecturer who wants to share is welcome: they get credit). |
+Needed before public uploads open: a copyright takedown process (registered agent, notice and counter-notice, repeat-offender ban; this keeps the app protected under DMCA-type "safe harbour" rules), automatic duplicate/known-book detection, a medical-accuracy flag button, and terms of use. Check the final terms with a lawyer before launch.
+
 ## 4. Business model
 - **Free:** all videos and notes, topic quizzes, 1 mock exam per course, flashcards.
 - **Pro (monthly/yearly):** all mocks, custom exams, full analytics, the planner, AI tutor and essay marking.
