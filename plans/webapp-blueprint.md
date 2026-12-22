@@ -161,6 +161,31 @@ Rough running cost at the start: a domain (~$12/year), with everything else on f
 
 Launch MVP once Physiology sub-course 1 (7 videos + 7 mocks) exists, so there's enough to practise on.
 
+## 6b. Release by version (owner's decision, 22 Dec 2026): unlock features one version at a time
+Each version ships, gets used by real students for 2–4 weeks, and only then does the next one start. "Gate" = what must be true first.
+
+| Version | Unlocks | Build time | Gate before starting |
+|---|---|---|---|
+| **v0 Waitlist** | one page: what's coming, email sign-up, free sample mock (10 questions) | 2–3 days | General & Cell Physiology finished (video 7) |
+| **v1 Practise** | course map, lesson pages (videos + summary/mnemonic PDFs), topic quizzes, timed mock simulator, page mapping to textbooks, free open books, progress saved on the device. Free. | 3–4 weeks | ~15–20 videos with reviewed question banks; 300+ on the waitlist |
+| **v2 Accounts + Pro** | login and sync, progress tracker dashboard, Pro subscription (country prices), basic study timer | 3 weeks | v1 used weekly by real students; no serious bugs open |
+| **v3 Smart study** | flashcards with spaced repetition, full study mode (focus sessions, breaks, away tracking), exam planner, weekly student report v1 | 3–4 weeks | first paying users |
+| **v4 Oral drill** | viva and essay mode: spoken answers, marking against marking points, corrections, follow-up questions; AI tutor | 4 weeks | marking points written and reviewed for every essay/viva question in the banks |
+| **v5 My library** | private uploads (own books, slides, notes) → personal flashcards, quizzes and vivas; full student report (confidence, careless vs gaps, forecast) | 3–4 weeks | storage/AI costs covered by Pro income |
+| **v6 Study groups** | groups, shared live timer, progress sharing, tips wall, focus-aware chat, group drills | 4 weeks | enough active users that groups fill up; moderation plan ready |
+| **v7 Community** | public community library (student-made notes), reviewed badges, copyright takedown process | 3 weeks | lawyer-checked terms; owner or moderators have time to review reports |
+| **v8 Phone apps** | Play Store / App Store versions with real focus lock (screen pinning / Guided Access), push notifications | 3–4 weeks | steady paying base (store fees and reviews) |
+
+Roughly 9–12 months from v0 to v8, built alongside the channel (videos keep priority).
+
+## 6c. Feasibility (honest)
+- **Easy to build:** v0–v3 (web pages, quizzes, mock simulator, accounts, subscriptions, flashcards, timers, dashboards). Standard, well-proven tools.
+- **Medium:** v4 viva (speech-to-text + AI marking: works well *because* answers are marked against our checked marking points), v5 private uploads (PDF processing, search, storage costs), v6 live groups (realtime presence and chat).
+- **Hard, mostly not code:** v7 community (moderation, copyright notices, medical-error reports need a person) and v8 store apps (store reviews, policies).
+- **Claude can write and test all the code** in this cloud setup. What needs the owner: accounts in their name (domain, hosting, database, Stripe, AI API, app stores), money for paid tiers, testing with classmates, deciding on reports and support, legal terms checked by a lawyer.
+- **Running it is the real work:** a live service needs someone to see when it breaks, answer students, handle refunds and reports. Claude only works while a session is open, so monitoring alerts go to the owner's email. Plan for a part-time helper (or a co-founder) from v5–v6 on.
+- **Costs:** near zero up to v3 (free tiers + domain). From v4: AI and transcription per use (kept inside Pro limits); v5: file storage; v8: store fees (Apple $99/year, Google $25 once).
+
 ## 7. Rules we follow
 - Exam-*style* original questions only; never "real NCLEX/USMLE/past questions".
 - Every question is checked by you before going live (`reviewed: true`).
