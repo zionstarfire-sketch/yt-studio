@@ -39,7 +39,7 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 - `courses/NN-course/NN-subcourse.md` hold the curriculum. Each topic row has a Status column: idea → scripted → recorded → published. Update it when a video moves forward.
 - `sfx/` holds the synthesized sound library; regenerate with `python3 tools/sfx/make_sfx.py` (needs numpy, scipy). Ambiences sit about 20–25 dB under the voice.
 - `sfx/library/sfx-kit` is CC0. `sfx/library/oculus-pack` is CC BY 4.0: any video using it MUST carry the credit line from `sfx/library/README.md` in its description draft.
-- Each video also gets `questions.md` (exam questions generated from that video's script) and `shorts.md` (vertical cuts from the finished video). No separate question bank or shorts folders: both live with their video.
+- Each video also gets `questions.md` (exam questions generated from that video's script) and `shorts.md` (vertical cuts from the finished video). **From 22 Dec 2026: 3 Shorts per video (at least one cut from the owner's recorded main video), and ONE mock-exam video per sub-course (~50 questions from all its videos' banks), not per video; post 5 main videos a week.** See `plans/release-schedule.md`. No separate question bank or shorts folders: both live with their video.
 
 ## Tools
 - `npm install` at the repo root (three.js + fonts). Chromium and Playwright are preinstalled in the cloud container; ffmpeg is at /usr/bin/ffmpeg.

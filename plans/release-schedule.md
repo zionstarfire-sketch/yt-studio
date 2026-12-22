@@ -4,26 +4,30 @@
 mass-produced" pattern the monetisation review looks for, it squeezes the owner's MBBS fact-check, and it splits
 each video's early audience.
 
+## Update 22 Dec 2026 (owner's decision): fast production, measured posting, so it never reads as a content farm
+YouTube sees only what is posted, not how fast it's made. The risk is the *mix*: too many templated, AI-voiced uploads.
+- **Production:** up to 3 main videos a day (owner's real voice; Shorts and exams in AI voice B). Keeps a buffer for the owner's own exam periods.
+- **Mock exams: one per sub-course, not per video.** E.g. "General & Cell Physiology: Full Mock Exam", about 50 questions drawn from all the sub-course's videos, posted after its last video. Per-video question banks are still written and checked: they feed the sub-course exam and the web app.
+- **Shorts: 3 per main video (was 6)**, at least one cut straight from the owner's recorded main video (real voice), the others AI voice B.
+- **Posting: 5 main videos a week** (50 videos ≈ 10 weeks), about 3 Shorts a day, plus each sub-course mock exam when that sub-course is complete.
+- **Human signals:** reply to comments in the first hours, pinned comment in the owner's words, community posts, occasional real hands/textbook shots.
+- **Variety:** rotate the three templates (Notebook, Cinema, Case file), vary hook styles and title patterns, every thumbnail its own design.
+- **Watch:** if retention or impressions fall sharply or YouTube sends a monetisation review notice, slow down and change formats.
+
 ## Production (as fast as the pipeline allows)
-- Finish all 7 General & Cell Physiology videos before steady posting starts; then keep a **3–4 week stock**.
-- Claude scripts ahead; the owner batches Flow clips (one session per 3 videos), thumbnails and fact-checks.
+- Claude scripts 2–3 videos ahead so the owner can record several in one sitting; the owner batches Flow clips, thumbnails and fact-checks.
 - Every heavy step runs through the production queue (`tools/queue/jobs.txt`, `bash tools/queue/run.sh`): one job at a
-  time, resumable, voice pushed to GitHub as it finishes, restarted hourly by a scheduled task. Shorts and the mock
-  exam are built straight after each main video.
+  time, resumable, pushed to GitHub as it finishes, restarted hourly by a scheduled task.
 
 ## Posting (YouTube scheduled publishing, same time every day)
 | Day | Post |
 |---|---|
-| Mon | Main video |
-| Tue | Its mock exam (practice mode) |
-| Wed | Main video |
-| Thu | Its mock exam |
-| Fri | Main video |
-| Sat | Its mock exam |
-| Daily | 2–3 Shorts (6 per main video) |
+| Mon–Fri | Main video |
+| Sat | Sub-course mock exam when one is ready (otherwise a community post) |
+| Sun | Rest; schedule next week's uploads |
+| Daily | About 3 Shorts |
 
-Upload the week on Sunday, all scheduled. Raise to 4–5 main videos a week only once the channel has real
-viewers and the stock stays above 3 weeks.
+Videos 2–3's per-video practice exams are already made: hold them back, or post them as bonus practice later. They are not part of the weekly rhythm.
 
 ## Production queue
 | # | Video | Topics | Script | Flow clips | Voice | Edit |
