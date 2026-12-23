@@ -3,30 +3,30 @@
   "text": "Now the reverse. Exocytosis. A vesicle inside the cell fuses with the membrane and empties its contents outside.",
   "who": null,
   "start": 0.0,
-  "end": 7.347
+  "end": 8.32
  },
  {
   "text": "Some cells do it all the time, to deliver new membrane proteins. Others store their vesicles and wait for a signal. That signal is almost always calcium.",
   "who": null,
-  "start": 7.947,
-  "end": 18.967
+  "start": 8.92,
+  "end": 21.06
  },
  {
   "text": "At a nerve ending, an impulse arrives and opens voltage-gated calcium channels. Calcium rushes in.",
   "who": null,
-  "start": 19.567,
-  "end": 25.69
+  "start": 21.66,
+  "end": 32.75
  },
  {
   "text": "Calcium acts on proteins that zip the vesicle and the cell membrane together. These zipper proteins are called SNAREs. The membranes fuse, and the transmitter spills into the gap.",
   "who": null,
-  "start": 26.29,
-  "end": 38.127
+  "start": 33.35,
+  "end": 51.38
  },
  {
   "text": "Here's where it matters. Botulinum toxin cuts the SNAREs. At the junction between nerve and muscle, acetylcholine can't be released, so the muscle stays limp. That's the paralysis of botulism. The same toxin, in tiny doses, is used to relax overactive muscles.",
   "who": null,
-  "start": 38.727,
-  "end": 55.869
+  "start": 51.98,
+  "end": 71.86
  }
 ]

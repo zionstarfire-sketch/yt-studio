@@ -15,6 +15,9 @@ so scenes.js cues (K.c / K.w) work unchanged. *(pause N seconds)* and *(beat)* d
 
 voice/align-report.md lists lines it could not find (re-record just those, as voice/raw/fix-voNN.m4a: it is
 searched before everything else) and lines that only partly matched (check them by ear).
+A file named fix-voNN-L.m4a (L = the line's number among that section's spoken lines, from 1) is used whole for
+that one line, with no matching: for a line Whisper keeps mishearing. A line that is still not found keeps a short
+silence in its place (marked "missing" in the json), so the edit's cues stay on the right lines.
 """
 import argparse, json, re, subprocess, sys, tempfile
 from difflib import SequenceMatcher
@@ -165,7 +168,11 @@ def main():
         return cache[f]
     per_sec = {f.stem.lower(): f for f in files if re.fullmatch(r"vo\d+", f.stem.lower())}
     fixes = {f.stem.lower()[4:]: f for f in files if re.fullmatch(r"fix-vo\d+", f.stem.lower())}
-    takes = [f for f in files if f not in per_sec.values() and f not in fixes.values()]
+    exact = {}
+    for f in files:
+        m = re.fullmatch(r"fix-(vo\d+)-(\d+)", f.stem.lower())
+        if m: exact[(m.group(1), int(m.group(2)))] = f
+    takes = [f for f in files if f not in per_sec.values() and f not in fixes.values() and f not in exact.values()]
     long_words, long_audio, offs = [], [], 0
     for f in takes:                                         # stitch long takes into one stream
         au, ws = source(f)
@@ -192,7 +199,7 @@ def main():
         ptr = {k: 0 for k, *_ in srcs}; ptr["long"] = lp
         ends = {k: 0.0 for k, *_ in srcs}; ends["long"] = lend; isl = {}
         if "long" in dict((k, 1) for k, *_ in srcs): isl["long"] = long_isl
-        parts, t, timing = [], 0.0, []
+        parts, t, timing, k = [], 0.0, [], 0
         for line in lines:
             pause = re.match(r"\*\(pause (\d+) seconds?", line)
             if pause:
@@ -202,6 +209,17 @@ def main():
                 parts.append(np.zeros(int(SR * 0.8), np.float32)); t += 0.8; continue
             if line.startswith("*("): continue
             spoken = re.sub(r"^\[\w+\]\s*", "", line)
+            k += 1
+            if (name, k) in exact:                          # whole file = this line
+                au = decode(exact[(name, k)]); isx = islands(au)
+                a0, a1 = (max(0, isx[0][0] - 0.08), min(len(au) / SR, isx[-1][1] + 0.12)) if isx else (0, len(au) / SR)
+                clip = au[int(a0 * SR):int(a1 * SR)].copy()
+                fade = min(len(clip) // 4, int(0.012 * SR))
+                if fade: clip[:fade] *= np.linspace(0, 1, fade); clip[-fade:] *= np.linspace(1, 0, fade)
+                g = gap_after(spoken, True)
+                parts += [clip, np.zeros(int(SR * g), np.float32)]
+                timing.append({"text": line, "who": None, "start": round(t, 3), "end": round(t + len(clip) / SR, 3)})
+                t += len(clip) / SR + g; continue
             want = tokens(clean(spoken, rules))
             best = None
             for kind, audio, words in srcs:                 # fix files win if they contain the line at all
@@ -212,7 +230,10 @@ def main():
                 if kind == "fix" and sc >= 0.75: break
             if best is None or best[0] < 0.5:
                 report.append(f"- **{name}: NOT FOUND**: {spoken}")
-                continue
+                d = max(1.0, len(want) / 3.0)               # keep the line's slot (silent) so cues stay in place
+                parts.append(np.zeros(int(SR * (d + 0.3)), np.float32))
+                timing.append({"text": line, "who": None, "start": round(t, 3), "end": round(t + d, 3), "missing": True})
+                t += d + 0.3; continue
             sc, i0, i1, audio, kind, words = best
             if kind != "fix": ptr[kind] = i1
             if kind == "long": lp = i1

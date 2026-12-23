@@ -3,42 +3,42 @@
   "text": "Now the case. Cholera.",
   "who": null,
   "start": 0.0,
-  "end": 1.633
+  "end": 2.54
  },
  {
   "text": "Cholera toxin switches on a messenger called cyclic AMP inside gut cells. That forces the CFTR chloride channel open, the one from cystic fibrosis in the last video.",
   "who": null,
-  "start": 2.233,
-  "end": 13.661
+  "start": 3.14,
+  "end": 18.02
  },
  {
   "text": "Chloride pours into the gut. Sodium and water follow. An adult with severe cholera can lose many litres of watery stool in a day.",
   "who": null,
-  "start": 14.261,
-  "end": 24.057
+  "start": 18.62,
+  "end": 27.86
  },
  {
   "text": "But the toxin doesn't touch SGLT1. So if you give glucose and sodium together by mouth, they're absorbed together, and water follows them back in.",
   "who": null,
-  "start": 24.657,
-  "end": 34.861
+  "start": 28.46,
+  "end": 37.91
  },
  {
   "text": "That's oral rehydration solution. The current standard mix has about seventy-five millimoles per litre of sodium and seventy-five of glucose. It's one of the most important treatments in medicine, and it's been credited with saving tens of millions of lives.",
   "who": null,
-  "start": 35.761,
-  "end": 52.088
+  "start": 38.81,
+  "end": 57.02
  },
  {
   "text": "Sugar is the key. Salt water alone is absorbed far less.",
   "who": null,
-  "start": 52.688,
-  "end": 57.178
+  "start": 57.62,
+  "end": 62.19
  },
  {
   "text": "The kidney version is a drug class. SGLT2 inhibitors, the gliflozins, block glucose reabsorption, so glucose goes out in the urine. They're used in type 2 diabetes.",
   "who": null,
-  "start": 57.778,
-  "end": 68.798
+  "start": 62.79,
+  "end": 82.54
  }
 ]

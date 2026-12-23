@@ -3,42 +3,42 @@
   "text": "Let's recap.",
   "who": null,
   "start": 0.0,
-  "end": 0.816
+  "end": 2.78
  },
  {
   "text": "The sodium–potassium pump moves three sodium out and two potassium in, for one ATP. Three salts out, two bananas in. It keeps the gradients, adds a little negative charge, and protects cell volume.",
   "who": null,
-  "start": 1.416,
-  "end": 14.886
+  "start": 3.38,
+  "end": 17.5
  },
  {
   "text": "Digoxin blocks it, calcium builds up in heart cells, and the beat gets stronger. Low potassium makes toxicity more likely.",
   "who": null,
-  "start": 15.486,
-  "end": 23.649
+  "start": 18.1,
+  "end": 25.75
  },
  {
   "text": "Salt, calm, acid for the pump family.",
   "who": null,
-  "start": 24.249,
-  "end": 27.106
+  "start": 26.35,
+  "end": 29.85
  },
  {
   "text": "Secondary active transport runs on the sodium gradient. Sym is same, anti is away. Glucose enters the gut by SGLT1 and leaves by GLUT2. That's why oral rehydration solution needs sugar.",
   "who": null,
-  "start": 27.706,
-  "end": 40.359
+  "start": 30.45,
+  "end": 45.22
  },
  {
   "text": "Vesicles: eat, drink, order. Clathrin pits take in LDL. Calcium triggers exocytosis, and botulinum toxin stops it.",
   "who": null,
-  "start": 41.259,
-  "end": 48.198
+  "start": 46.12,
+  "end": 58.94
  },
  {
   "text": "Final question for the comments. If every sodium–potassium pump in a cell stopped, why would the cell slowly swell? Write your answer below.",
   "who": null,
-  "start": 48.798,
-  "end": 58.186
+  "start": 59.54,
+  "end": 66.77
  }
 ]
