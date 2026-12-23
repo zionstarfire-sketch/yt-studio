@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Under a microscope, skeletal muscle is striped. That's why it's called striated. The stripes are just filaments lining up.",
+  "who": null,
+  "start": 0.0,
+  "end": 7.755
+ },
+ {
+  "text": "A sarcomere runs from one Z line to the next. At rest it's about two to two and a half micrometres long.",
+  "who": null,
+  "start": 8.355,
+  "end": 17.335
+ },
+ {
+  "text": "Thin filaments are anchored to the Z lines. Thick filaments sit in the middle, held together at the M line.",
+  "who": null,
+  "start": 17.935,
+  "end": 26.098
+ },
+ {
+  "text": "The dark band is the A band. It's exactly the length of the thick filaments. A for dArk.",
+  "who": null,
+  "start": 26.698,
+  "end": 34.045
+ },
+ {
+  "text": "The light band either side is the I band. Thin filaments only, cut in half by the Z line. I for lIght.",
+  "who": null,
+  "start": 34.645,
+  "end": 43.624
+ },
+ {
+  "text": "In the middle of the A band is a paler area with thick filaments only. That's the H zone.",
+  "who": null,
+  "start": 44.224,
+  "end": 51.98
+ },
+ {
+  "text": "Name origins help here. A is anisotropic, I is isotropic, from how they bend polarised light. Z is from the German for \"between\". H is from the German for \"brighter\". M is the middle.",
+  "who": null,
+  "start": 52.58,
+  "end": 66.457
+ }
+]

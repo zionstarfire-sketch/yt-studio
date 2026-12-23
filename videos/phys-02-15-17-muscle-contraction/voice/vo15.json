@@ -1,0 +1,20 @@
+[
+ {
+  "text": "Exam trap. In skeletal muscle, calcium entering through the DHP receptor triggers calcium release from the sarcoplasmic reticulum. Sounds sensible. It's wrong for skeletal muscle.",
+  "who": null,
+  "start": 0.0,
+  "end": 10.204
+ },
+ {
+  "text": "That's how the heart does it. In cardiac muscle, a little calcium enters through the DHP receptor and triggers the ryanodine receptor. Calcium-induced calcium release.",
+  "who": null,
+  "start": 10.804,
+  "end": 21.008
+ },
+ {
+  "text": "In skeletal muscle the link is mechanical. A skeletal fibre keeps contracting for a while even with no calcium outside it.",
+  "who": null,
+  "start": 21.608,
+  "end": 30.18
+ }
+]

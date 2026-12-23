@@ -1,0 +1,55 @@
+[
+ {
+  "text": "Quick recall first. Three questions. Pause if you need to.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.082
+ },
+ {
+  "text": "One. At the nerve terminal, what makes the vesicles release acetylcholine?",
+  "who": null,
+  "start": 4.682,
+  "end": 9.171
+ },
+ {
+  "text": "Two. In myasthenia gravis, what do the antibodies attack?",
+  "who": null,
+  "start": 9.971,
+  "end": 13.645
+ },
+ {
+  "text": "Three. From the action potential video: which ion causes the upstroke?",
+  "who": null,
+  "start": 14.445,
+  "end": 18.935
+ },
+ {
+  "pause": true,
+  "start": 19.735,
+  "end": 22.735
+ },
+ {
+  "text": "One. Calcium, entering through voltage-gated calcium channels.",
+  "who": null,
+  "start": 22.735,
+  "end": 25.592
+ },
+ {
+  "text": "Two. The nicotinic acetylcholine receptors on the muscle side.",
+  "who": null,
+  "start": 26.192,
+  "end": 29.865
+ },
+ {
+  "text": "Three. Sodium, rushing in through voltage-gated sodium channels.",
+  "who": null,
+  "start": 30.465,
+  "end": 33.731
+ },
+ {
+  "text": "So the end plate fires, and an action potential runs along the muscle fibre. Today we follow it inside.",
+  "who": null,
+  "start": 34.331,
+  "end": 42.086
+ }
+]

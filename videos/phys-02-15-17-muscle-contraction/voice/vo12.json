@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Now the key step. Two proteins, facing each other across a tiny gap.",
+  "who": null,
+  "start": 0.0,
+  "end": 5.306
+ },
+ {
+  "text": "In the T tubule membrane is the dihydropyridine receptor, the DHP receptor. It's a voltage sensor.",
+  "who": null,
+  "start": 5.906,
+  "end": 12.437
+ },
+ {
+  "text": "In the sarcoplasmic reticulum membrane is the ryanodine receptor. It's a calcium release channel.",
+  "who": null,
+  "start": 13.037,
+  "end": 18.751
+ },
+ {
+  "text": "When the action potential reaches the T tubule, the DHP receptor changes shape. In skeletal muscle it's physically linked to the ryanodine receptor, so it pulls it open. Like a plug yanked out of a bath. That's an analogy.",
+  "who": null,
+  "start": 19.351,
+  "end": 35.269
+ },
+ {
+  "text": "Calcium floods out of the sarcoplasmic reticulum into the cytosol. Its concentration rises roughly a hundred times.",
+  "who": null,
+  "start": 35.869,
+  "end": 42.808
+ },
+ {
+  "text": "Memory trick for the order: Tiny Dancers Release Calcium. T tubule, DHP receptor, Ryanodine receptor, Calcium.",
+  "who": null,
+  "start": 43.408,
+  "end": 49.939
+ }
+]

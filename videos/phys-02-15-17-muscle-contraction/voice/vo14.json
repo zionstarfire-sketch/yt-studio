@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Calcium has two jobs in this story, in two places.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.082
+ },
+ {
+  "text": "Job one was in the last video. At the nerve terminal, calcium from outside the cell releases acetylcholine.",
+  "who": null,
+  "start": 4.682,
+  "end": 12.029
+ },
+ {
+  "text": "Job two is inside the muscle. Calcium from the sarcoplasmic reticulum binds troponin C and frees up actin.",
+  "who": null,
+  "start": 12.629,
+  "end": 19.976
+ },
+ {
+  "text": "So, remember. The nerve needs outside calcium. Skeletal muscle uses its own store.",
+  "who": null,
+  "start": 20.576,
+  "end": 25.882
+ },
+ {
+  "text": "Now relaxation. The nerve stops firing. A pump in the sarcoplasmic reticulum, called SERCA, pulls calcium back into the store. It uses ATP. Inside the store, a protein called calsequestrin holds on to the calcium.",
+  "who": null,
+  "start": 26.482,
+  "end": 40.767
+ },
+ {
+  "text": "Calcium falls. It leaves troponin. Tropomyosin slides back over the binding sites. The muscle relaxes.",
+  "who": null,
+  "start": 41.367,
+  "end": 47.49
+ },
+ {
+  "text": "So relaxing isn't passive. It costs ATP too.",
+  "who": null,
+  "start": 48.09,
+  "end": 51.355
+ }
+]

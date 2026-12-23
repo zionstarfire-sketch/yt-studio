@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Viva question. Answer out loud before I do.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.265
+ },
+ {
+  "text": "An action potential arrives at a skeletal muscle fibre. Walk me from there to the power stroke.",
+  "who": null,
+  "start": 3.865,
+  "end": 10.804
+ },
+ {
+  "pause": true,
+  "start": 11.404,
+  "end": 16.404
+ },
+ {
+  "text": "Here's a model answer, in three marking points.",
+  "who": null,
+  "start": 16.404,
+  "end": 19.669
+ },
+ {
+  "text": "One. The action potential spreads along the sarcolemma and down the T tubules.",
+  "who": null,
+  "start": 20.269,
+  "end": 25.576
+ },
+ {
+  "text": "Two. The DHP receptor senses the voltage and mechanically opens the ryanodine receptor. Calcium is released from the sarcoplasmic reticulum.",
+  "who": null,
+  "start": 26.176,
+  "end": 34.339
+ },
+ {
+  "text": "Three. Calcium binds troponin C, tropomyosin moves, and myosin heads bind actin and cycle. ATP lets them detach, and SERCA pumps calcium back to relax.",
+  "who": null,
+  "start": 34.939,
+  "end": 45.143
+ }
+]

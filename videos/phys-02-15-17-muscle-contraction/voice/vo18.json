@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "In skeletal muscle, which event directly links the T tubule action potential to calcium release? A: calcium entry through the DHP receptor. B: a conformational change in the DHP receptor that opens the ryanodine receptor. C: calcium binding to troponin C. D: SERCA pumping calcium out of the store.",
+  "who": null,
+  "start": 2.641,
+  "end": 22.641
+ },
+ {
+  "pause": true,
+  "start": 23.241,
+  "end": 26.241
+ },
+ {
+  "text": "It's B. In skeletal muscle the DHP receptor is a voltage sensor, mechanically linked to the ryanodine receptor. A is the cardiac mechanism. C comes after release. And SERCA pumps calcium into the store, not out.",
+  "who": null,
+  "start": 26.241,
+  "end": 40.935
+ }
+]

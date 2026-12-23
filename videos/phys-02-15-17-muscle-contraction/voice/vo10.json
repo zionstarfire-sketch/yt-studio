@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A muscle fibre contracts. Which of these stays the same length? A: the sarcomere. B: the I band. C: the H zone. D: the A band.",
+  "who": null,
+  "start": 2.641,
+  "end": 13.253
+ },
+ {
+  "pause": true,
+  "start": 13.853,
+  "end": 16.853
+ },
+ {
+  "text": "It's D. The A band is the length of the thick filaments, and they don't change length. The sarcomere, the I band and the H zone all shorten. HI, I'm shortening.",
+  "who": null,
+  "start": 16.853,
+  "end": 29.506
+ }
+]

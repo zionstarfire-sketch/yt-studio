@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Now the proteins.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.224
+ },
+ {
+  "text": "The thick filament is myosin. Each myosin molecule has a long tail and two heads. The heads stick out and do the pulling. Each head has a site that binds actin, and a site that splits ATP.",
+  "who": null,
+  "start": 1.824,
+  "end": 16.927
+ },
+ {
+  "text": "The thin filament is actin, with two helpers. Tropomyosin is a long strand lying along the actin. At rest it covers the spots where myosin wants to bind.",
+  "who": null,
+  "start": 17.527,
+  "end": 28.955
+ },
+ {
+  "text": "Troponin is a small complex sitting on the tropomyosin, with three parts. Troponin C binds Calcium. Troponin I Inhibits the binding. Troponin T holds on to Tropomyosin.",
+  "who": null,
+  "start": 29.555,
+  "end": 40.576
+ },
+ {
+  "text": "And one giant you can't forget. Titin. It runs from the Z line to the M line, like a spring. It keeps the thick filaments centred, and it gives the muscle its passive stretchiness.",
+  "who": null,
+  "start": 41.176,
+  "end": 55.053
+ },
+ {
+  "text": "In cross-section, each thick filament is surrounded by six thin filaments.",
+  "who": null,
+  "start": 55.653,
+  "end": 60.143
+ }
+]
