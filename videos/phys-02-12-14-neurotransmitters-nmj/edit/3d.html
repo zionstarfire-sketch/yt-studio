@@ -1,0 +1,471 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Video: Neurotransmitters & the neuromuscular junction (topics 12-14). 3D scenes. No text here: every label (and the "not to scale" tag) is drawn by the kit on top.
+     Orientation everywhere: nerve terminal (inside of the terminal) is UP, synaptic cleft in the middle, muscle / postsynaptic cell DOWN.
+     Colours (same in every scene): ACh = coral choline bead + plum acetate bead (dumbbell) · Ca²⁺ = bright sky-blue beads · Na⁺ = amber beads · K⁺ = green beads
+              · AP / EPP / depolarisation glow = amber · vesicles = glassy lilac shells · Ca²⁺ channel = slate blue · Na⁺ channel = lavender barrel + blue paddles + coral ball-and-chain
+              · nicotinic receptor = α violet (×2), ε mint, δ apricot, β powder blue (rosettes in A are violet) · AChE = teal scissors · antibodies = deep blue Y · botulinum toxin = magenta scissors
+              · curare = brown cluster · succinylcholine = two ACh dumbbells joined by a dark grey bar · SNARE rope = leaf green · complement (MAC) = gold ring · muscle = salmon · terminal = glassy peach.
+     ?s=A the NMJ in cross-section, full chain (22 s, loops: frame 22 = frame 0):
+          0-2.4 AP glow hops node to node down the myelinated axon · 2.4-3 runs the bare end into the terminal · 2.8-3.6 terminal flashes
+          · 3-5 Ca²⁺ beads enter ONLY through the Ca²⁺ channels at the 3 active zones (24 beads, 2 per channel)
+          · 5.2-7.6 the 6 docked vesicles: SNARE rope shortens, vesicle fuses flat, 5 ACh each spill into the cleft (30 ACh)
+          · 7.6-10.6 ACh crosses; each of the 12 receptors on the fold CRESTS opens only when its 2nd ACh lands (opens 8.9-10.7) · 9.2-12.6 Na⁺ in (3/receptor), K⁺ out (1/receptor)
+          · 10.6-12.2 EPP amber glow spreads over the end plate and down into the fold TROUGHS · 12.0-12.4 trough Na⁺ channels light up · 12.3-14.6 muscle AP ripples away left AND right
+          · 14-14.6 ACh lets go, receptors shut · 14.3-17.6 AChE scissors snip each ACh (choline + acetate) · 15.4-18.8 choline (coral) goes back up into the terminal via 4 transporters, acetate (plum) drifts away; ACh itself never re-enters
+          · 19-21.2 6 new vesicles bud and dock at the active zones · 21.2-22 settle (= frame 0).
+          Camera: 0-3 wide incl. axon · 4-7.6 on the terminal · 8.5-10.8 close on cleft · 12-14 pulled back (whole fibre) · 15-18.6 close on cleft · 21.5 back to wide.
+     ?s=B the nicotinic receptor close-up (30 s, 4 sections, hard cuts at 10, 15, 20):
+          0-10 two-ACh rule: 1.0-3.0 ACh #1 docks at the α1/ε site · 3-4.8 hold, pore SHUT · 4.8-6.6 ACh #2 docks at the α2/δ site · 6.7-7.2 pore twists open
+               · 7.2-9.2 Na⁺ streams in (14), K⁺ out (3) · 9.2-10 both ACh leave, pore shuts.
+          10-15 curare: 10-11.4 curare sits in the α1 site · 11.6-13 ACh bumps it and bounces off (2nd site bound, pore stays shut)
+               · 13-13.8 8 ACh crowd in (neostigmine) · 13.6-14.4 curare displaced, ACh takes the site · 14.2-15 pore opens, a few Na⁺ in.
+          15-20 succinylcholine: 15.2-16.3 two sux (one per α site) dock · 16.4 pore opens and STAYS open, Na⁺ keeps flowing · 16.4-18.3 AChE scissors snap at sux and fail
+               · 16.6-17 the 2 neighbouring Na⁺ channels open, 16.9-17.8 brief Na⁺ trickle · 17.0-18.0 camera pans right onto them · 17.7-18.6 their balls swing into the pores and STAY (inactivated) · 18.6-20 hold.
+          20-30 myasthenia (3 receptors): 20-22.3 deep-blue Y antibodies arrive: one cross-links receptors 1+2, one binds receptor 3 · 22.6-25 receptors 1+2 pulled down into the cell (holes close 23.5-25)
+               · 25.8-27 gold complement ring assembles beside receptor 3 · 27-28.5 receptor 3 crumbles and sinks · 28-30 ACh drift above, nothing to land on.
+     ?s=C presynaptic sabotage (24 s, hard cut at 8):
+          0-8 botulinum: docked vesicle held by a 3-strand SNARE rope · 0.4-3 toxin (magenta scissors) arrives from the cytoplasm · 3.0-3.4 snip, rope cut
+               · 3.6-6 vesicle drifts back unfused, ACh still inside · 6.0-6.8 AP flash, 3 Ca²⁺ come in through the Ca²⁺ channel (in by 7.5) · still NO fusion · 7-8 hold.
+          8-24 Lambert-Eaton (wide, 4 active zones, 8 Ca²⁺ channels): 8.2-10.6 Y antibodies rise from the CLEFT side and sit on 6 of the 8 Ca²⁺ channels (2 front channels stay free)
+               · 11.0 AP: 2 Ca²⁺ trickle in, 11.3 ONE vesicle fuses · 12.5-16 hold · repeated APs at 16.5, 19.0, 21.5: 2 more Ca²⁺ each time stay inside (2→4→6→8 beads),
+               residual Ca²⁺ glow builds, and 2 → 4 → 6 vesicles fuse · fused spots refill 0.8-2 s later · 23-24 hold.
+     Render: bash videos/phys-02-12-14-neurotransmitters-nmj/edit/render3d.sh (W=1280 H=720 FPS=24; A 22 s → c01, B 30 s → c02, C 24 s → c03) -->
+<style>html,body{margin:0;overflow:hidden;background:#ecf3ee}canvas{display:block}</style>
+</head><body><canvas id="c"></canvas>
+<script type="module">
+import * as THREE from '/node_modules/three/build/three.module.min.js';
+const S = new URLSearchParams(location.search).get('s') || 'A';
+const W = innerWidth, H = innerHeight;
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H, false); renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+const scene = new THREE.Scene();
+const BG = new THREE.Color('#e9f1eb'); scene.background = BG; scene.fog = new THREE.FogExp2(BG, 0.018);
+const cam = new THREE.PerspectiveCamera(42, W / H, 0.05, 400);
+scene.add(new THREE.HemisphereLight('#fff8f0', '#a6dccf', 1.6));
+const key = new THREE.DirectionalLight('#fff3e6', 2.2); key.position.set(6, 10, 8); scene.add(key);
+const rim = new THREE.DirectionalLight('#c4f0e6', 1.2); rim.position.set(-8, 3, -6); scene.add(rim);
+let seed = 1214; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+const cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const ease = x => { x = cl(x); return x * x * (3 - 2 * x); };
+const lerp = (a, b, k) => a + (b - a) * k;
+const pulse = (t, t0, d = .6) => cl(Math.sin(Math.PI * cl((t - t0) / d)));
+const mat = (color, o = {}) => new THREE.MeshPhysicalMaterial({ color, roughness: .45, clearcoat: .3, clearcoatRoughness: .4, sheen: .4, sheenColor: new THREE.Color('#ffffff'), ...o });
+const glass = (color, op = .28, o = {}) => mat(color, { transparent: true, opacity: op, depthWrite: false, side: THREE.DoubleSide, ...o });
+const M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), P = new THREE.Vector3(), SC = new THREE.Vector3();
+const UPV = V3(0, 1, 0);
+function inst(geo, m, list, parent = scene) { // list of {p, r?, s?, sv?}
+  const im = new THREE.InstancedMesh(geo, m, list.length);
+  list.forEach((d, i) => { E.set(...(d.r || [0, 0, 0])); Q.setFromEuler(E); SC.setScalar(d.s || 1); if (d.sv) SC.copy(d.sv); M4.compose(d.p, Q, SC); im.setMatrixAt(i, M4); });
+  parent.add(im); return im; }
+function camPath(keys, t) { let i = 0; while (i < keys.length - 2 && t > keys[i + 1][0]) i++;
+  const [t0, p0, l0] = keys[i], [t1, p1, l1] = keys[i + 1], k = ease((t - t0) / (t1 - t0));
+  cam.position.set(lerp(p0[0], p1[0], k), lerp(p0[1], p1[1], k), lerp(p0[2], p1[2], k));
+  cam.lookAt(lerp(l0[0], l1[0], k), lerp(l0[1], l1[1], k), lerp(l0[2], l1[2], k)); }
+let update = () => {}; const anchors = {}; // name -> () => world position (for label arrows)
+
+// ---------------------------------------------------------------- shared pieces
+const C_ACH = '#e8735f', C_ACE = '#a8608f', C_CA = '#3fa2f0', C_NA = '#f2b84b', C_K = '#5fb56a', C_AB = '#34508f', C_ACHE = '#2f8f86', C_CACH = '#6f86b8';
+const achM = mat(C_ACH, { roughness: .3, emissive: '#5a1a10', emissiveIntensity: .25 }), aceM = mat(C_ACE, { roughness: .3 });
+const caM = mat(C_CA, { roughness: .25, emissive: '#0d5aa0', emissiveIntensity: .7 }), naM = mat(C_NA, { roughness: .3, emissive: '#5a3a00', emissiveIntensity: .5 }), kM = mat(C_K, { roughness: .3, emissive: '#11401a', emissiveIntensity: .4 });
+const abM = mat(C_AB, { roughness: .35 });
+const YM = 1.25; // bilayer head plane (±)
+function bilayer(X, Z, cx, cz, skip = () => false, D = .5, Y = YM) { const ho = [], tl = [];
+  for (let i = 0; i < X / D; i++) for (let k = 0; k < Z / D; k++) { const x = cx - X / 2 + i * D + (k % 2) * D / 2, z = cz - Z / 2 + k * D * .9; if (skip(x, z)) continue;
+    for (const s of [1, -1]) { ho.push({ p: V3(x, s * Y, z), s: .23 }); for (const dx of [-.07, .07]) tl.push({ p: V3(x + dx, s * Y * .52, z), sv: V3(.05, .95, .05) }); } }
+  const hm = mat('#f3a37e', { emissive: '#ffae2a', emissiveIntensity: 0 });
+  inst(new THREE.SphereGeometry(1, 10, 7), hm, ho); inst(new THREE.CylinderGeometry(1, 1, 1, 6), mat('#f8dcc0', { roughness: .7 }), tl); return hm; }
+// membrane plug: heads + tails filling a hole (scaled in when a receptor leaves)
+function plug(cx, cz, R, D = .5) { const L = []; for (let x = cx - R; x <= cx + R; x += D) for (let z = cz - R; z <= cz + R; z += D * .9) if (Math.hypot(x - cx, z - cz) < R) L.push([x, z]);
+  const hm = mat('#f3a37e'), tm = mat('#f8dcc0', { roughness: .7 });
+  const h = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 10, 7), hm, L.length * 2), tt = new THREE.InstancedMesh(new THREE.CylinderGeometry(1, 1, 1, 6), tm, L.length * 4); scene.add(h, tt);
+  return { set(k) { let a = 0, b = 0; L.forEach(([x, z]) => { for (const s of [1, -1]) { M4.makeScale(.23 * k, .23 * k, .23 * k).setPosition(x, s * YM, z); h.setMatrixAt(a++, M4);
+    for (const dx of [-.07, .07]) { M4.makeScale(.05 * k, .95 * k, .05 * k).setPosition(x + dx, s * YM * .52, z); tt.setMatrixAt(b++, M4); } } });
+    h.instanceMatrix.needsUpdate = tt.instanceMatrix.needsUpdate = true; h.visible = tt.visible = k > .01; } }; }
+// a cylinder stretched between two points
+const cylGeo = new THREE.CylinderGeometry(1, 1, 1, 10);
+function stick(m, a, b, r) { const d = P.copy(b).sub(a), L = d.length(); m.position.copy(a).addScaledVector(d, .5); m.scale.set(r, Math.max(L, 1e-4), r); m.quaternion.setFromUnitVectors(UPV, d.normalize()); }
+// ACh dumbbell (choline + acetate) as a Group; split(k) pulls the acetate off
+function achMesh(s = 1) { const g = new THREE.Group(); const c = new THREE.Mesh(new THREE.SphereGeometry(.2 * s, 14, 10), achM), a = new THREE.Mesh(new THREE.SphereGeometry(.14 * s, 12, 8), aceM);
+  a.position.x = .27 * s; g.add(c, a); g.userData.c = c; g.userData.a = a; scene.add(g); return g; }
+// antibody: inverted or upright Y whose arm tips are set each frame
+function antibody(s = 1) { const g = new THREE.Group(); scene.add(g);
+  const stem = new THREE.Mesh(cylGeo, abM), a1 = new THREE.Mesh(cylGeo, abM), a2 = new THREE.Mesh(cylGeo, abM);
+  const hub = new THREE.Mesh(new THREE.SphereGeometry(.22 * s, 12, 8), abM), e0 = new THREE.Mesh(new THREE.SphereGeometry(.2 * s, 12, 8), abM),
+    e1 = new THREE.Mesh(new THREE.SphereGeometry(.2 * s, 12, 8), abM), e2 = new THREE.Mesh(new THREE.SphereGeometry(.2 * s, 12, 8), abM);
+  g.add(stem, a1, a2, hub, e0, e1, e2);
+  return { g, hub, set(Hb, stemEnd, T1, T2) { hub.position.copy(Hb); e0.position.copy(stemEnd); e1.position.copy(T1); e2.position.copy(T2);
+    stick(stem, Hb, stemEnd, .17 * s); stick(a1, Hb, T1, .15 * s); stick(a2, Hb, T2, .15 * s); } }; }
+// scissors (AChE or toxin): body + two blades; set(open 0..1)
+function scissors(color, s = 1, body = true) { const g = new THREE.Group(); scene.add(g); const m = mat(color, { roughness: .35, emissive: color, emissiveIntensity: 0 });
+  if (body) { const b = new THREE.Mesh(new THREE.SphereGeometry(.26 * s, 16, 12), m); b.position.x = -.25 * s; g.add(b); }
+  const bl = sgn => { const p = new THREE.Group(); g.add(p); const blade = new THREE.Mesh(new THREE.BoxGeometry(.7 * s, .07 * s, .14 * s), m); blade.position.x = .35 * s; p.add(blade);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(.11 * s, .04 * s, 8, 16), m); ring.position.set(-.12 * s, sgn * .12 * s, 0); p.add(ring); return p; };
+  const p1 = bl(1), p2 = bl(-1); return { g, m, set(open) { p1.rotation.z = .5 * open; p2.rotation.z = -.5 * open; } }; }
+
+// ---------------------------------------------------------------- A · the NMJ in cross-section
+if (S === 'A') {
+  scene.fog.density = 0.011; const LOOP = 22;
+  const FOLDS = [-3, 0, 3], FW = .36, YC = -1.6, FD = YC - 2.8;
+  // muscle fibre block: top surface at YC with 3 junctional folds under the terminal; front face (z = 3) is the cut
+  const sh = new THREE.Shape(); sh.moveTo(-34, YC);
+  FOLDS.forEach(fx => { sh.lineTo(fx - FW, YC); sh.lineTo(fx - FW, FD); sh.absarc(fx, FD, FW, Math.PI, 2 * Math.PI, false); sh.lineTo(fx + FW, YC); });
+  sh.lineTo(34, YC); sh.lineTo(34, -12); sh.lineTo(-34, -12); sh.lineTo(-34, YC);
+  const mg = new THREE.ExtrudeGeometry(sh, { depth: 6, bevelEnabled: false, curveSegments: 10 }); mg.translate(0, 0, -3);
+  const U = { uEPP: { value: 0 }, uEPPr: { value: 0 }, uAP: { value: 0 }, uAPa: { value: 0 } };
+  const musM = mat('#e9a090', { roughness: .6 });
+  musM.onBeforeCompile = s => { Object.assign(s.uniforms, U);
+    s.vertexShader = 'varying vec3 vWP;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n vWP = (modelMatrix * vec4(transformed, 1.0)).xyz;');
+    s.fragmentShader = 'varying vec3 vWP; uniform float uEPP, uEPPr, uAP, uAPa;\n' + s.fragmentShader.replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
+      float dep = exp(min(0.0, vWP.y + 1.6) * 0.28);
+      float ax = abs(vWP.x);
+      float epp = uEPP * (1.0 - smoothstep(uEPPr - 1.2, uEPPr, ax)) * dep;
+      float ap = uAPa * exp(-pow((ax - uAP) / 1.4, 2.0)) * dep * step(4.0, uAP + 2.0);
+      totalEmissiveRadiance += vec3(1.0, 0.6, 0.16) * (epp * 0.6 + ap * 1.25);
+      diffuseColor.rgb *= 0.92 + 0.08 * step(0.5, fract(vWP.x * 0.6)) * step(vWP.y, -5.6);`); };
+  scene.add(new THREE.Mesh(mg, musM));
+  // back wall behind the fold region so the slots read as folds, not holes
+  const back = new THREE.Mesh(new THREE.BoxGeometry(9, YC - FD + FW - .05, .4), mat('#d98d7e', { roughness: .7 })); back.position.set(0, (YC + FD - FW) / 2 - .03, -2.9); scene.add(back);
+  // nerve terminal (bouton): squashed-bottom ellipsoid, glassy so the vesicles show
+  const BX = 5.2, BY = 2.6, BZ = 2.8, BC = .45, SQ = .18;
+  const bg = new THREE.SphereGeometry(1, 56, 32); { const pa = bg.attributes.position; for (let i = 0; i < pa.count; i++) if (pa.getY(i) < 0) pa.setY(i, pa.getY(i) * SQ); bg.computeVertexNormals(); }
+  const boutM = glass('#f2b38f', .3, { emissive: '#ffae2a', emissiveIntensity: 0 }), bout = new THREE.Mesh(bg, boutM); bout.scale.set(BX, BY, BZ); bout.position.y = BC; scene.add(bout);
+  const yb = (x, z) => BC - BY * SQ * Math.sqrt(Math.max(0, 1 - (x / BX) ** 2 - (z / BZ) ** 2)); // underside of the terminal
+  // motor axon: myelinated, loses its myelin before the terminal
+  const axC = new THREE.CatmullRomCurve3([V3(-15, 8.6, -.4), V3(-10, 6.9, -.2), V3(-6.2, 5.0, 0), V3(-3.6, 3.5, 0), V3(-2.2, 2.75, 0)]);
+  const axM = mat('#f1d9c2', { roughness: .5, emissive: '#ffae2a', emissiveIntensity: 0 });
+  scene.add(new THREE.Mesh(new THREE.TubeGeometry(axC, 80, .3, 14, false), axM));
+  const myM = mat('#fbf6ec', { roughness: .55 }), NODES = []; const MY_END = .64, SEG = .118;
+  for (let u = 0; u + SEG <= MY_END + 1e-6; u += SEG) { const a = axC.getPointAt(u + .008), b = axC.getPointAt(u + SEG - .008), L = a.distanceTo(b), m = new THREE.Mesh(new THREE.CapsuleGeometry(.58, Math.max(.1, L - 1.16), 6, 16), myM);
+    m.position.copy(a).add(b).multiplyScalar(.5); m.quaternion.setFromUnitVectors(UPV, b.clone().sub(a).normalize()); scene.add(m); NODES.push(u); }
+  NODES.push(MY_END);
+  const apG = new THREE.Mesh(new THREE.SphereGeometry(.62, 20, 14), new THREE.MeshBasicMaterial({ color: '#ffb640', transparent: true, opacity: .75, depthWrite: false })); scene.add(apG);
+  // active zones above the fold mouths: Ca²⁺ channels flanking each, docked vesicles on SNARE ropes
+  const AZ = FOLDS, ZR = [.9, -.9];
+  const cachM = mat(C_CACH, { roughness: .35, emissive: '#3fa2f0', emissiveIntensity: 0 }), CACH = [];
+  AZ.forEach(x => ZR.forEach(z => [-.6, .6].forEach(dx => { const p = V3(x + dx, yb(x + dx, z) + .02, z); CACH.push(p); })));
+  inst(new THREE.CylinderGeometry(.13, .13, .36, 12), cachM, CACH.map(p => ({ p })));
+  const vesM = () => glass('#c9b8f0', .5, { emissive: '#7c62c8', emissiveIntensity: .12 });
+  const DOCK = []; AZ.forEach(x => ZR.forEach(z => DOCK.push(V3(x, yb(x, z) + .58, z))));
+  const docked = DOCK.map((p, v) => { const g = new THREE.Mesh(new THREE.SphereGeometry(.32, 20, 14), vesM()); scene.add(g);
+    const r1 = new THREE.Mesh(cylGeo, mat('#7cb55a')), r2 = new THREE.Mesh(cylGeo, mat('#7cb55a')); scene.add(r1, r2);
+    return { g, r1, r2, p, tf: 5.2 + [0, 3, 1, 4, 2, 5][v] * .26 }; });
+  // reserve vesicles (static), each with a little ACh inside
+  const RES = []; while (RES.length < 34) { const x = (rnd() * 2 - 1) * 4.2, z = (rnd() * 2 - 1) * 2.1, y = BC + rnd() * 1.8;
+    if ((x / 4.6) ** 2 + ((y - BC) / 2.2) ** 2 + (z / 2.4) ** 2 > 1 || y < yb(x, z) + 1.05) continue; if (RES.some(q => q.distanceTo(V3(x, y, z)) < .72)) continue; RES.push(V3(x, y, z)); }
+  inst(new THREE.SphereGeometry(.3, 16, 12), glass('#c9b8f0', .45, { emissive: '#7c62c8', emissiveIntensity: .12 }), RES.map(p => ({ p })));
+  inst(new THREE.SphereGeometry(.09, 10, 8), achM, RES.map(p => ({ p })));
+  // basal lamina sheet in the cleft + AChE scissors tethered to it
+  const YL = YC / 2 - .05; const lam = new THREE.Mesh(new THREE.PlaneGeometry(12.5, 5.8), glass('#9fd6c8', .13)); lam.rotation.x = -Math.PI / 2; lam.position.y = YL; scene.add(lam);
+  const ACHE = [-4.5, -3, -1.5, 0, 1.5, 3, 4.5].map((x, i) => { const sc = scissors(C_ACHE, .62); const z = i % 2 ? -.55 : .7; sc.g.position.set(x + .15, YL - .12, z); sc.g.rotation.set(0, i % 2 ? .4 : -.4, .12);
+    const st = new THREE.Mesh(cylGeo, mat(C_ACHE)); stick(st, V3(x - .05, YL - .12, z), V3(x - .1, YL + .02, z), .03); scene.add(st); return { sc, p: V3(x + .28, YL - .12, z), snips: [] }; });
+  // choline transporters on the terminal underside (between active zones)
+  const CHT = [-4.3, -1.5, 1.5, 4.3].map(x => V3(x, yb(x, 0) - .02, 0));
+  inst(new THREE.CylinderGeometry(.15, .2, .34, 12), mat('#7fbf9a', { roughness: .35 }), CHT.map(p => ({ p })));
+  // nicotinic receptors on the fold CRESTS (rosettes of 5), Na⁺ channels in the fold TROUGHS
+  const RX = [-3.75, -2.25, -.75, .75, 2.25, 3.75], REC = [];
+  RX.forEach(x => ZR.forEach(z => { const g = new THREE.Group(); g.position.set(x, YC, z); scene.add(g); const m = mat('#8f7fd0', { roughness: .35, emissive: '#ffae2a', emissiveIntensity: 0 }); const subs = [];
+    for (let i = 0; i < 5; i++) { const s = new THREE.Mesh(new THREE.CapsuleGeometry(.09, .26, 4, 10), m); g.add(s); subs.push(s); }
+    REC.push({ g, m, subs, x, z, site: [V3(x - .19, YC + .42, z + .05), V3(x + .19, YC + .42, z - .05)], beads: [] }); }));
+  const setRec = (r, open) => r.subs.forEach((s, i) => { const a = i / 5 * Math.PI * 2 + open * .5, R = .13 + .07 * open; s.position.set(Math.cos(a) * R, .2, Math.sin(a) * R); s.rotation.set(Math.sin(a) * .25 * open, 0, -Math.cos(a) * .25 * open); });
+  const naChM = mat('#8f7fd0', { roughness: .35, emissive: '#ffae2a', emissiveIntensity: 0 }), NACH = [];
+  FOLDS.forEach(fx => [-1, 1].forEach(s => [2.3, .3, -1.6].forEach(z => NACH.push({ p: V3(fx + s * (FW - .06), FD + .35, z), r: [0, 0, Math.PI / 2] }))));
+  inst(new THREE.CylinderGeometry(.11, .11, .22, 10), naChM, NACH);
+  // ACh beads: 5 per docked vesicle. Per receptor exactly 2; 6 extras hover in the cleft.
+  const NB = 30, BEAD = []; const choI = new THREE.InstancedMesh(new THREE.SphereGeometry(.105, 12, 8), achM, NB), aceI = new THREE.InstancedMesh(new THREE.SphereGeometry(.075, 10, 8), aceM, NB); scene.add(choI, aceI);
+  docked.forEach((v, vi) => { for (let j = 0; j < 5; j++) BEAD.push({ v: vi, j, off: V3((rnd() - .5) * .3, (rnd() - .5) * .3, (rnd() - .5) * .3), ph: rnd() * 6.28 }); });
+  // receptors near each active zone: AZ x=-3 → RX -3.75,-2.25 ; 0 → -.75,.75 ; 3 → 2.25,3.75  (same z row as the vesicle)
+  REC.forEach((r, ri) => { const azi = Math.floor(RX.indexOf(r.x) / 2), zi = ZR.indexOf(r.z), vi = azi * 2 + zi, side = RX.indexOf(r.x) % 2;
+    const pool = BEAD.filter(b => b.v === vi && b.tgt == null); const ta1 = 8.3 + rnd() * 1.1, ta2 = ta1 + .45 + rnd() * .5;
+    pool[0].tgt = { rec: ri, site: 0, ta: side ? ta2 : ta1 }; pool[1].tgt = { rec: ri, site: 1, ta: side ? ta1 : ta2 }; r.open = Math.max(ta1, ta2) + .15; });
+  BEAD.forEach(b => { if (!b.tgt) b.tgt = { hover: V3(AZ[Math.floor(b.v / 2)] + (rnd() - .5) * 1.6, YL + .25 + rnd() * .3, ZR[b.v % 2] + (rnd() - .5) * 1.2), ta: 8.6 + rnd() * 1.4 }; });
+  // clean-up: each bead goes to its nearest AChE; snips queue 0.45 s apart
+  BEAD.forEach(b => { const v = docked[b.v].p; const x = b.tgt.rec != null ? REC[b.tgt.rec].x : b.tgt.hover.x; let best = 0; ACHE.forEach((e, i) => { if (Math.abs(e.p.x - x) < Math.abs(ACHE[best].p.x - x)) best = i; }); b.e = best; ACHE[best].snips.push(b); });
+  ACHE.forEach((e, i) => e.snips.forEach((b, k) => { b.tsn = 15.0 + k * .45 + i * .07; b.tl = Math.max(14 + (b.tgt.rec != null ? .1 * (b.tgt.rec % 4) : .2), b.tsn - 1.1); }));
+  BEAD.forEach(b => { let best = 0; CHT.forEach((c, i) => { if (Math.abs(c.x - ACHE[b.e].p.x) < Math.abs(CHT[best].x - ACHE[b.e].p.x)) best = i; }); b.cht = CHT[best];
+    b.adir = V3(ACHE[b.e].p.x > 0 ? 1 : -1, -.35 - rnd() * .3, (rnd() - .5) * 1.4).normalize(); });
+  // Ca²⁺ beads (2 per channel), Na⁺ (3 per receptor), K⁺ (1 per receptor)
+  const caI = new THREE.InstancedMesh(new THREE.SphereGeometry(.085, 10, 8), caM, CACH.length * 2), CA = []; scene.add(caI);
+  CACH.forEach((c, i) => [0, 1].forEach(j => CA.push({ c, te: 3.0 + rnd() * 1.4 + j * .35, d: V3((rnd() - .5) * .6, .35 + rnd() * .35, (rnd() - .5) * .5) })));
+  const naI = new THREE.InstancedMesh(new THREE.SphereGeometry(.075, 10, 8), naM, REC.length * 3), kI = new THREE.InstancedMesh(new THREE.SphereGeometry(.075, 10, 8), kM, REC.length), NA = [], KB = []; scene.add(naI, kI);
+  REC.forEach(r => { for (let j = 0; j < 3; j++) NA.push({ r, te: r.open + .2 + j * .55 + rnd() * .2, w: V3(r.x + (rnd() - .5) * 1.2, YC + .5 + rnd() * .3, r.z + (rnd() - .5) * .8) }); KB.push({ r, te: r.open + .5 + rnd() * .6, f: V3(r.x + (rnd() - .5) * 1.2, YL + .1 + rnd() * .2, r.z + (rnd() - .5) * .8) }); });
+  const hideM = new THREE.Matrix4().makeScale(0, 0, 0);
+  const dockPos = (v, t) => { // docked vesicle centre & scale (fuse 5.2+, rebud 19-21.2)
+    const p = v.p, f = ease((t - v.tf) / .6), fl = ease((t - v.tf - .6) / .8), rb = ease((t - 19 - (v.tf - 5.2) * .5) / .8), rd = ease((t - 19.8 - (v.tf - 5.2) * .5) / 1.4);
+    if (t < 19) return { pos: V3(p.x, lerp(p.y, p.y - .5, f), p.z), sv: V3(1 + fl * .9, 1 - fl * .85, 1 + fl * .9), op: .5 * (1 - fl), vis: fl < .99 };
+    const top = V3(p.x + (v.p.z > 0 ? .4 : -.4), p.y + 1.3, p.z * .6); return { pos: top.lerp(p, rd), sv: V3(1, 1, 1).multiplyScalar(Math.max(.01, rb)), op: .5, vis: rb > .01 }; };
+  let T = 0;
+  Object.assign(anchors, { axon: () => axC.getPointAt(.3).add(V3(0, .7, 0)), myelin: () => axC.getPointAt(.18).add(V3(0, .6, 0)), nodeOfRanvier: () => axC.getPointAt(NODES[3]),
+    terminal: () => V3(-1.5, BC + BY * .9, 0), vesicle: () => DOCK[2].clone().add(V3(0, .3, .2)), reserveVesicles: () => V3(2.2, BC + 1.2, 0), activeZone: () => V3(0, yb(0, .9), .9),
+    caChannel: () => CACH[6].clone(), calcium: () => CACH[6].clone().add(V3(0, .5, 0)), snare: () => DOCK[2].clone().add(V3(0, -.42, 0)), cleft: () => V3(5.2, (YC + yb(5, 0)) / 2 - .05, 2.6),
+    basalLamina: () => V3(-5.6, YL, 2.4), ache: () => ACHE[4].p.clone(), receptor: () => REC[5].site[0].clone().add(V3(.19, .1, 0)), ach: () => BEAD[10].pos ? BEAD[10].pos.clone() : V3(0, -.5, 0),
+    crest: () => V3(1.5, YC, 2.9), fold: () => V3(3, -2.4, 3), trough: () => V3(3, FD - .3, 3), naChannel: () => NACH[0].p.clone(), endPlate: () => V3(-5.2, YC, 2.9),
+    muscleFibre: () => V3(-9, -5.5, 3), muscleAP: () => V3(Math.min(16, Math.max(6, U.uAP.value)), YC, 2.9), choline: () => BEAD[12].cpos ? BEAD[12].cpos.clone() : CHT[2].clone(),
+    acetate: () => BEAD[12].apos ? BEAD[12].apos.clone() : V3(1.5, YL, 0), cholineTransporter: () => CHT[2].clone(), sodium: () => V3(.75, YC + .6, .9), potassium: () => V3(2.25, YL + .2, .9) });
+  const keys = [[0, [-1.5, 5.2, 25.5], [-2.6, 1.6, 0]], [3, [-1.5, 5.2, 25.5], [-2.6, 1.6, 0]], [4.3, [.4, 2.6, 14], [.2, .2, 0]], [7.6, [.4, 2.6, 14], [.2, .2, 0]],
+    [8.6, [.6, 2.6, 11.5], [.3, -1.0, 0]], [10.8, [.6, 2.6, 11.5], [.3, -1.0, 0]], [12.0, [0, 3.2, 23], [0, -.9, 0]], [14.0, [0, 3.2, 23], [0, -.9, 0]],
+    [15.0, [.6, 2.6, 12], [.2, -.9, 0]], [18.6, [.6, 2.6, 12], [.2, -.9, 0]], [21.3, [-1.5, 5.2, 25.5], [-2.6, 1.6, 0]], [22, [-1.5, 5.2, 25.5], [-2.6, 1.6, 0]]];
+  update = t => { t = ((t % LOOP) + LOOP) % LOOP; T = t;
+    camPath(keys, t); cam.setViewOffset(W, H, -W * .13, 0, W, H);
+    // AP: saltatory hops node to node (0-2.4), then the bare end (2.4-3), terminal flash
+    let u; if (t < 2.4) { const n = NODES.length - 1, f = t / 2.4 * n, i = Math.floor(f), k = ease((f - i) / .35); u = lerp(NODES[i], NODES[Math.min(n, i + 1)], k); } else u = lerp(MY_END, 1, cl((t - 2.4) / .6));
+    apG.visible = t < 3.05; apG.position.copy(axC.getPointAt(cl(u))); apG.material.opacity = .75 * (1 - cl((t - 2.85) / .2));
+    axM.emissiveIntensity = t < 3.1 ? .25 * (t > .05) : 0; boutM.emissiveIntensity = .9 * pulse(t, 2.8, .8);
+    cachM.emissiveIntensity = .9 * pulse(t, 2.9, 2.2);
+    // Ca²⁺ in through the channels only, then fade
+    CA.forEach((b, i) => { const s = t - b.te; if (s < -1.2 || t > 9) { caI.setMatrixAt(i, hideM); return; }
+      const below = V3(b.c.x + b.d.x * 1.6, YL + .12, b.c.z + b.d.z), into = V3(b.c.x + b.d.x * .5, b.c.y + b.d.y, b.c.z + b.d.z * .5);
+      if (s < 0) P.copy(below).add(V3(.05 * Math.sin(t * 3 + i), .05 * Math.sin(t * 2.3 + i), 0)); else if (s < .35) P.copy(below).lerp(V3(b.c.x, b.c.y - .25, b.c.z), ease(s / .35));
+      else if (s < .6) P.set(b.c.x, lerp(b.c.y - .25, b.c.y + .25, (s - .35) / .25), b.c.z); else P.copy(V3(b.c.x, b.c.y + .25, b.c.z).lerp(into, ease((s - .6) / .6)));
+      const sc = s < -.8 ? ease((s + 1.2) / .4) : 1 - ease((t - 7.4) / 1.2); M4.makeScale(sc, sc, sc).setPosition(P.x, P.y, P.z); caI.setMatrixAt(i, M4); }); caI.instanceMatrix.needsUpdate = true;
+    // docked vesicles + SNARE ropes
+    docked.forEach(v => { const d = dockPos(v, t); v.g.visible = d.vis; v.g.position.copy(d.pos); v.g.scale.copy(d.sv); v.g.material.opacity = d.op; v.cur = d;
+      const ropeOn = t < v.tf + .7 || t > 21.0 + (v.tf - 5.2) * .5, mem = yb(v.p.x, v.p.z); v.r1.visible = v.r2.visible = ropeOn && d.vis;
+      const vb = d.pos.y - .3 * d.sv.y; stick(v.r1, V3(v.p.x - .12, mem, v.p.z), V3(v.p.x + .1, vb, v.p.z), .025); stick(v.r2, V3(v.p.x + .12, mem, v.p.z), V3(v.p.x - .1, vb, v.p.z), .025); });
+    // receptors: open from their 2nd ACh until 14
+    REC.forEach(r => { const o = ease((t - r.open) / .3) * (1 - ease((t - 14.0) / .5)); setRec(r, o); r.m.emissiveIntensity = .3 * o; r.o = o; });
+    // ACh beads
+    BEAD.forEach((b, i) => { const v = docked[b.v], vc = v.cur, tr = v.tf + .7; let cho, ace, split = 0;
+      if (t < tr || t > 19) { if (!vc.vis) { choI.setMatrixAt(i, hideM); aceI.setMatrixAt(i, hideM); b.pos = null; return; }
+        cho = vc.pos.clone().add(b.off.clone().multiplyScalar(vc.sv.x)); }
+      else { const rel = V3(v.p.x + b.off.x * 2, yb(v.p.x, v.p.z) - .25, v.p.z + b.off.z * 2), tgt = b.tgt.rec != null ? REC[b.tgt.rec].site[b.tgt.site] : b.tgt.hover;
+        const e = ACHE[b.e].p, jit = V3(.06 * Math.sin(t * 2.2 + b.ph), .05 * Math.sin(t * 1.7 + b.ph), .06 * Math.cos(t * 1.9 + b.ph));
+        if (t < tr + .5) cho = vc.pos.clone().lerp(rel, ease((t - tr) / .5));
+        else if (t < b.tgt.ta) { const k = (t - tr - .5) / (b.tgt.ta - tr - .5); cho = rel.clone().lerp(tgt, ease(k)).add(jit.clone().multiplyScalar(Math.sin(Math.PI * k) * 3)); }
+        else if (t < b.tl) cho = tgt.clone().add(b.tgt.rec != null ? V3(0, 0, 0) : jit);
+        else if (t < b.tsn) cho = tgt.clone().lerp(e, ease((t - b.tl) / (b.tsn - b.tl - .1)));
+        else { split = 1; const s = t - b.tsn; // choline → transporter → into the terminal ; acetate drifts away
+          const under = V3(b.cht.x, b.cht.y - .3, b.cht.z); cho = s < 1.1 ? e.clone().lerp(under, ease(s / 1.1)) : under.clone().lerp(V3(b.cht.x, b.cht.y + .5, b.cht.z), ease((s - 1.1) / .6));
+          ace = e.clone().addScaledVector(b.adir, ease(s / 2.4) * 3.2); b.cpos = cho; b.apos = ace;
+          const cs = 1 - ease((s - 1.4) / .5), as = 1 - ease((s - 1.6) / 1); M4.makeScale(cs, cs, cs).setPosition(cho.x, cho.y, cho.z); choI.setMatrixAt(i, M4);
+          M4.makeScale(as, as, as).setPosition(ace.x, ace.y, ace.z); aceI.setMatrixAt(i, M4); b.pos = cho; return; } }
+      b.pos = cho; const a = b.ph + t * .8; ace = cho.clone().add(V3(Math.cos(a) * .16, Math.sin(a * .7) * .08, Math.sin(a) * .16));
+      const s = t > 19 ? vc.sv.x : 1; M4.makeScale(s, s, s).setPosition(cho.x, cho.y, cho.z); choI.setMatrixAt(i, M4); M4.makeScale(s, s, s).setPosition(ace.x, ace.y, ace.z); aceI.setMatrixAt(i, M4); });
+    choI.instanceMatrix.needsUpdate = aceI.instanceMatrix.needsUpdate = true;
+    // AChE jaws snap at each snip
+    ACHE.forEach(e => { let o = 1, f = 0; e.snips.forEach(b => { const d = t - b.tsn + .15; if (d > 0 && d < .4) { o = Math.min(o, Math.abs(d - .15) / .15); f = Math.max(f, 1 - Math.abs(d - .15) / .25); } });
+      e.sc.set(.25 + .75 * cl(o)); e.sc.m.emissiveIntensity = .5 * f; });
+    // Na⁺ in through open receptors (vanish into the muscle), K⁺ out
+    NA.forEach((b, i) => { const s = t - b.te; if (s < -1.5 || s > 1.2) { naI.setMatrixAt(i, hideM); return; } const top = V3(b.r.x, YC + .55, b.r.z);
+      if (s < 0) P.copy(b.w); else if (s < .5) P.copy(b.w).lerp(top, ease(s / .5)); else P.set(b.r.x, lerp(YC + .55, YC - .6, (s - .5) / .7), b.r.z);
+      const sc = s < -1.1 ? ease((s + 1.5) / .4) : 1 - ease((s - .7) / .5); M4.makeScale(sc, sc, sc).setPosition(P.x, P.y, P.z); naI.setMatrixAt(i, M4); });
+    KB.forEach((b, i) => { const s = t - b.te; if (s < 0 || s > 2.2) { kI.setMatrixAt(i, hideM); return; } const sc = ease(s / .2) * (1 - ease((s - 1.6) / .6));
+      if (s < .5) P.set(b.r.x, lerp(YC - .2, YC + .55, s / .5), b.r.z); else P.copy(V3(b.r.x, YC + .55, b.r.z).lerp(b.f, ease((s - .5) / 1)));
+      M4.makeScale(sc, sc, sc).setPosition(P.x, P.y, P.z); kI.setMatrixAt(i, M4); }); naI.instanceMatrix.needsUpdate = kI.instanceMatrix.needsUpdate = true;
+    // EPP spreads over the end plate and down into the troughs; Na⁺ channels there fire; muscle AP runs off both ways
+    U.uEPP.value = ease((t - 10.6) / .8) * (1 - ease((t - 13.2) / 1.6)); U.uEPPr.value = lerp(.5, 6.6, ease((t - 10.6) / 1.6));
+    naChM.emissiveIntensity = 1.1 * ease((t - 12.0) / .4) * (1 - ease((t - 13.4) / .8));
+    U.uAP.value = t < 12.3 ? 0 : 5.2 + (t - 12.3) * 7.5; U.uAPa.value = ease((t - 12.3) / .3) * (1 - ease((t - 14.2) / .5));
+  };
+}
+
+// ---------------------------------------------------------------- nicotinic receptor (B): ring α1 ε α2 δ β (α subunits not adjacent), ACh sites at α1/ε and α2/δ
+const SUB = [['alpha1', -18, '#8f7fd0'], ['epsilon', 54, '#9fd3bd'], ['alpha2', 126, '#8f7fd0'], ['delta', 198, '#f0c08f'], ['beta', 270, '#9cbfe6']];
+const SITE_A = [18, 162]; // degrees (front = 90°, +z)
+function nAChR(cx, cz) {
+  const g = new THREE.Group(); g.position.set(cx, 0, cz); scene.add(g); const geo = new THREE.CapsuleGeometry(.5, 4.3, 8, 18), ms = [];
+  const subs = SUB.map(([n, a, c]) => { const m = mat(c, { roughness: .4, emissive: '#ffae2a', emissiveIntensity: 0 }); ms.push(m); const s = new THREE.Mesh(geo, m); s.scale.set(1, 1, 1.12); g.add(s); return { n, a: a * Math.PI / 180, s }; });
+  const gate = []; const gm = mat('#6d5fb0'); for (let i = 0; i < 5; i++) { const b = new THREE.Mesh(new THREE.SphereGeometry(.17, 12, 8), gm); g.add(b); gate.push(b); }
+  const pockets = SITE_A.map(a => { const p = new THREE.Mesh(new THREE.TorusGeometry(.26, .06, 8, 20), mat('#5d4fa0')); const r = a * Math.PI / 180; p.position.set(Math.cos(r) * 1.28, 3.0, Math.sin(r) * 1.28); p.lookAt(Math.cos(r) * 5, 3.0, Math.sin(r) * 5); g.add(p); return p; });
+  const o = { g, subs, ms, pockets, open: 0,
+    set(open, t, glow = open) { o.open = open; const R = .84 + .17 * open, tw = .22 * open;
+      subs.forEach(({ a, s }) => { const aa = a + tw; s.position.set(Math.cos(aa) * R, 1.4, Math.sin(aa) * R); s.rotation.set(0, -aa, 0); s.rotateZ(-.08 * open); s.rotateY(.3 * open); });
+      gate.forEach((b, i) => { const a = i / 5 * Math.PI * 2 + tw; b.position.set(Math.cos(a) * (.3 + .38 * open), 0, Math.sin(a) * (.3 + .38 * open)); });
+      ms.forEach(m => m.emissiveIntensity = .1 * glow); },
+    site: i => { const r = SITE_A[i] * Math.PI / 180 + .22 * o.open, R = 1.38 + .17 * o.open; return V3(cx + Math.cos(r) * R, 3.0, cz + Math.sin(r) * R); },
+    siteOut: (i, d) => { const r = SITE_A[i] * Math.PI / 180; return V3(cx + Math.cos(r) * (1.38 + d), 3.0 + d * .25, cz + Math.sin(r) * (1.38 + d)); },
+    sub: n => { const s = subs.find(q => q.n === n).s; s.updateWorldMatrix(true, false); return s.localToWorld(V3(0, 2.45, 0)); },
+    w: (x, y, z) => V3(cx + x, y, cz + z) };
+  o.set(0, 0); return o; }
+// place an ACh dumbbell with the choline in the pocket, acetate pointing out
+function dockAch(m, site, ctr, k, from, t, ph = 0) { const p = from.clone().lerp(site, ease(k)); if (k < 1) p.add(V3(.15 * Math.sin(t * 2 + ph), .12 * Math.sin(t * 1.6 + ph), .1 * Math.cos(t * 1.8 + ph)).multiplyScalar(1 - ease(k)));
+  m.position.copy(p); const out = V3(site.x - ctr.x, 0, site.z - ctr.z).normalize(); m.quaternion.setFromUnitVectors(V3(1, 0, 0), k >= 1 ? out : out.lerp(V3(Math.cos(t + ph), .3, Math.sin(t + ph)).normalize(), 1 - ease(k)).normalize()); }
+// Na⁺ channel (same design as the action-potential video): helices, blue paddles (activation gate), coral ball on a chain (inactivation gate)
+const helixGeo = new THREE.CapsuleGeometry(.3, 2.6, 6, 14);
+const BALL_FREE = [.55, -1.95], BALL_IN = [-1.05, .1];
+function naChannel(cx, cz) {
+  const g = new THREE.Group(); g.position.set(cx, 0, cz); scene.add(g);
+  const hm = mat('#8f7fd0', { roughness: .35, emissive: '#ffcf6a', emissiveIntensity: 0 }), hg = glass('#8f7fd0', .22, { emissive: '#ffcf6a', emissiveIntensity: 0 });
+  for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2, x = Math.cos(a), z = Math.sin(a); const h = new THREE.Mesh(helixGeo, z > .3 ? hg : hm); h.position.set(x, 0, z); g.add(h); }
+  const gm = mat('#6c8fd6', { roughness: .35 });
+  const paddle = sgn => { const pv = new THREE.Group(); pv.position.set(sgn * 1.02, 1.95, 0); g.add(pv); const b = new THREE.Mesh(new THREE.BoxGeometry(1.04, .2, 1.7), gm); b.position.x = -sgn * .52; pv.add(b);
+    const kn = new THREE.Mesh(new THREE.SphereGeometry(.17, 12, 8), gm); pv.add(kn); return pv; };
+  const pL = paddle(-1), pR = paddle(1); const bm = mat('#e86f5a', { roughness: .35 }); const A = V3(1.05, -1.7, .35);
+  const ball = new THREE.Mesh(new THREE.SphereGeometry(.6, 24, 16), bm); g.add(ball);
+  const links = []; for (let i = 0; i < 8; i++) { const l = new THREE.Mesh(new THREE.SphereGeometry(.1, 10, 8), bm); g.add(l); links.push(l); }
+  const rF = Math.hypot(...BALL_FREE), aF = Math.atan2(BALL_FREE[1], BALL_FREE[0]), rI = Math.hypot(...BALL_IN), aI = Math.atan2(BALL_IN[1], BALL_IN[0]);
+  return { g, ball, set(open, plugK, flash, t) { pL.rotation.z = 1.15 * ease(open); pR.rotation.z = -1.15 * ease(open); hm.emissiveIntensity = hg.emissiveIntensity = .55 * flash;
+      const k = ease(plugK), sway = (1 - k) * .07 * Math.sin(t * 1.3 + cx), a = lerp(aF, aI, k) + sway, r = lerp(rF, rI, k) * (1 - .12 * Math.sin(Math.PI * k));
+      ball.position.set(A.x + Math.cos(a) * r, A.y + Math.sin(a) * r, lerp(A.z, 0, k)); const B = ball.position, C = V3((A.x + B.x) / 2, (A.y + B.y) / 2 - .5 * (1 - k) - .25, (A.z + B.z) / 2 + .1);
+      links.forEach((l, i) => { const u = i / 8; l.position.set((1 - u) ** 2 * A.x + 2 * u * (1 - u) * C.x + u * u * B.x, (1 - u) ** 2 * A.y + 2 * u * (1 - u) * C.y + u * u * B.y, (1 - u) ** 2 * A.z + 2 * u * (1 - u) * C.z + u * u * B.z); }); },
+    w: (x, y, z = 0) => V3(cx + x, y, cz + z) }; }
+// beads through a pore: wait at w, at te go to the mouth, through, drift to f. dir +1 = outside→inside (down), -1 = inside→outside (up)
+function flux(cx, cz, n, times, m, yTop, yBot, dir = 1, spread = 6, win = [-1e9, 1e9]) { const im = new THREE.InstancedMesh(new THREE.SphereGeometry(.2, 14, 10), m, n); scene.add(im); const L = [];
+  for (let i = 0; i < n; i++) { const up = [cx + (rnd() - .5) * spread, yTop + .4 + rnd() * 1.9, cz - 2 + rnd() * 3.4], dn = [cx + (rnd() - .5) * spread, yBot - .5 - rnd() * 1.4, cz - 2 + rnd() * 3.2];
+    L.push({ w: dir > 0 ? up : dn, f: dir > 0 ? dn : up, ph: rnd() * 6.28, te: times[i] ?? null }); }
+  const m0 = dir > 0 ? yTop : yBot, m1 = dir > 0 ? yBot : yTop;
+  const order = L.map((b, i) => i).sort((a, b) => Math.hypot(L[a].w[0] - cx, L[a].w[1] - m0) - Math.hypot(L[b].w[0] - cx, L[b].w[1] - m0)); const tes = L.map(b => b.te); order.forEach((idx, k) => { L[idx].te = tes[k]; });
+  return { im, set(t) { const vis = t >= win[0] && t < win[1]; im.visible = vis; if (!vis) return; L.forEach((b, i) => { const s = b.te == null ? -1 : t - b.te, j = .08;
+    const jx = j * Math.sin(t * 2.1 + b.ph), jy = j * Math.sin(t * 1.7 + b.ph * 2), jz = j * Math.cos(t * 1.9 + b.ph);
+    if (s < 0) P.set(b.w[0] + jx, b.w[1] + jy, b.w[2] + jz); else if (s < .6) { const k = ease(s / .6); P.set(lerp(b.w[0], cx, k), lerp(b.w[1], m0, k), lerp(b.w[2], cz, k)); }
+    else if (s < 1.3) P.set(cx, lerp(m0, m1, (s - .6) / .7), cz); else { const k = ease((s - 1.3) / 1.6), mm = cl((s - 1.3) / 1.6); P.set(lerp(cx, b.f[0], k) + jx * mm, lerp(m1, b.f[1], k) + jy * mm, lerp(cz, b.f[2], k) + jz * mm); }
+    M4.makeTranslation(P.x, P.y, P.z); im.setMatrixAt(i, M4); }); im.instanceMatrix.needsUpdate = true; } }; }
+const range = (a, b, st) => { const r = []; for (let x = a; x <= b + 1e-6; x += st) r.push(x); return r; };
+
+// ---------------------------------------------------------------- B · the nicotinic receptor close-up
+if (S === 'B') {
+  scene.fog.density = 0.02;
+  const ZF = 3.2, N1 = 4.4, N2 = 7.4, X0 = -40; // receptor at x=0; Na⁺ channels to the right; myasthenia trio far left
+  bilayer(26, 10, 2.5, ZF - 3.6, (x, z) => Math.hypot(x, z - ZF) < 1.55 || [N1, N2].some(c => Math.hypot(x - c, z - ZF) < 1.45));
+  const R = nAChR(0, ZF), nc1 = naChannel(N1, ZF), nc2 = naChannel(N2, ZF), ctr = V3(0, 0, ZF);
+  // section 0 (0-10): two ACh
+  const a1 = achMesh(), a2 = achMesh();
+  const na0 = flux(0, ZF, 16, range(7.25, 9.1, .13), naM, 4.1, -2.0, 1, 6, [0, 10]), k0 = flux(0, ZF, 5, [7.5, 8.15, 8.8], kM, 4.1, -2.0, -1, 6, [0, 10]);
+  // section 1 (10-15): curare, bounce, crowd
+  const cm = mat('#8a6a48', { roughness: .4 }), cur = new THREE.Group(); scene.add(cur);
+  [[0, 0, 0, .34], [.42, .12, .1, .28], [-.4, .1, -.06, .28], [.08, .42, -.2, .24], [-.1, -.32, .26, .24], [.3, -.3, -.22, .22]].forEach(([x, y, z, r]) => { const b = new THREE.Mesh(new THREE.SphereGeometry(r, 14, 10), cm); b.position.set(x, y, z); cur.add(b); });
+  const bounce = achMesh(), b2 = achMesh(), crowd = []; for (let i = 0; i < 8; i++) crowd.push({ m: achMesh(), a: i / 8 * Math.PI * 2, r: .75 + rnd() * .35, y: (rnd() - .5) * .8, ph: rnd() * 6, from: V3((rnd() - .5) * 8, 5 + rnd() * 2, ZF + (rnd() - .2) * 3) });
+  const na1 = flux(0, ZF, 6, range(14.4, 14.9, .12), naM, 4.1, -2.0, 1, 6, [10, 15]);
+  // section 2 (15-20): succinylcholine
+  const sux = [0, 1].map(() => { const g = new THREE.Group(); scene.add(g); const s1 = achMesh(), s2 = achMesh(); scene.remove(s1, s2); g.add(s1, s2); s1.position.x = 0; s2.position.x = .95; s2.rotation.y = Math.PI;
+    const bar = new THREE.Mesh(new THREE.CylinderGeometry(.06, .06, .55, 8), mat('#4a4a52')); bar.rotation.z = Math.PI / 2; bar.position.x = .48; g.add(bar); return g; });
+  const ache = scissors(C_ACHE, 1.1);
+  const na2 = flux(0, ZF, 24, range(16.6, 19.9, .14), naM, 4.1, -2.0, 1, 6, [15, 20]);
+  const naN1 = flux(N1, ZF, 6, [16.9, 17.1, 17.3, 17.5, 17.65, 99], naM, 2.3, -2.5, 1, 5, [15, 20]), naN2 = flux(N2, ZF, 6, [17.0, 17.2, 17.4, 17.6, 99, 99], naM, 2.3, -2.5, 1, 5, [15, 20]);
+  // section 3 (20-30): myasthenia at X0
+  bilayer(16, 9, X0 + .4, ZF - 3.2, (x, z) => [-2.7, 0, 3.4].some(c => Math.hypot(x - X0 - c, z - ZF) < 1.55));
+  const MR = [nAChR(X0 - 2.7, ZF), nAChR(X0, ZF), nAChR(X0 + 3.4, ZF)], pl1 = plug(X0 - 2.7, ZF, 1.5), pl2 = plug(X0, ZF, 1.5);
+  const ab1 = antibody(1.15), ab2 = antibody(1.15); const mac = []; const macM = mat('#e0b040', { roughness: .3, emissive: '#7a5200', emissiveIntensity: .3 });
+  for (let i = 0; i < 8; i++) { const m = new THREE.Mesh(new THREE.CapsuleGeometry(.14, .5, 4, 10), macM); scene.add(m); mac.push(m); }
+  const drift = []; for (let i = 0; i < 4; i++) drift.push({ m: achMesh(), p: V3(X0 - 2.7 + i * 1.6 + (rnd() - .5), 4.6 + rnd() * 1.2, ZF + (rnd() - .5) * 1.5), ph: rnd() * 6 });
+  const all3 = [a1, a2, bounce, b2, ...crowd.map(c => c.m), cur, ...sux, ache.g];
+  let sec = 0;
+  Object.assign(anchors, { alpha1: () => R.sub('alpha1'), alpha2: () => R.sub('alpha2'), epsilon: () => R.sub('epsilon'), delta: () => R.sub('delta'), beta: () => R.sub('beta'),
+    site1: () => R.site(0), site2: () => R.site(1), pore: () => V3(0, 3.6, ZF), ach1: () => a1.position.clone(), ach2: () => a2.position.clone(), sodium: () => V3(-2.4, 5.0, ZF - .5), potassium: () => V3(1.8, -3.2, ZF),
+    outside: () => V3(-4.5, 4.5, ZF - 2), inside: () => V3(-4.5, -3.5, ZF - 2), membrane: () => V3(-5.5, YM, ZF + 1.2), curare: () => cur.position.clone(), sux: () => sux[0].position.clone(),
+    ache: () => ache.g.position.clone(), naChannel1: () => nc1.w(0, 2.6), naChannel2: () => nc2.w(0, 2.6), inactivationBall: () => nc1.ball.getWorldPosition(V3()), inactivationBall2: () => nc2.ball.getWorldPosition(V3()),
+    antibody: () => ab1.hub.position.clone(), antibody2: () => ab2.hub.position.clone(), mgReceptor1: () => MR[0].g.position.clone().add(V3(0, 3.4, 0)), mgReceptor2: () => MR[1].g.position.clone().add(V3(0, 3.4, 0)),
+    mgReceptor3: () => MR[2].g.position.clone().add(V3(0, 3.4, 0)), complement: () => mac[0].position.clone(), mgMembrane: () => V3(X0 - 6, YM, ZF + 1) });
+  update = t => { sec = t < 10 ? 0 : t < 15 ? 1 : t < 20 ? 2 : 3; all3.forEach(m => m.visible = false); drift.forEach(d => d.m.visible = sec === 3);
+    na0.set(t); k0.set(t); na1.set(t); na2.set(t); naN1.set(t); naN2.set(t);
+    if (sec === 0) { a1.visible = a2.visible = true; { const op = ease((t - 6.7) / .5) * (1 - ease((t - 9.3) / .5)); R.set(op, t, op + .5 * pulse(t, 6.6, .4)); }
+      const k1 = (t - 1) / 2, k2 = (t - 4.8) / 1.8, off = ease((t - 9.2) / .8);
+      dockAch(a1, R.site(0), ctr, cl(k1), V3(-4, 5.6, ZF + 1.6), t, 1); dockAch(a2, R.site(1), ctr, cl(k2), V3(4.2, 5.8, ZF + 1.2), t, 2);
+      if (off > 0) { a1.position.lerp(V3(-3.5, 5.2, ZF + 1.4), off); a2.position.lerp(V3(3.6, 5.4, ZF + 1), off); }
+      const op = ease((t - 6.7) / .5) * (1 - ease((t - 9.3) / .5)); R.set(op, t, op + .5 * pulse(t, 6.6, .4)); R.pockets[0].material.emissiveIntensity = 0;
+      const k = t / 10; cam.position.set(Math.sin(.12 - .1 * k) * 10, 6.2 - .4 * k, ZF + Math.cos(.12 - .1 * k) * 10); cam.lookAt(0, 1.8, ZF); cam.setViewOffset(W, H, -W * .17, 0, W, H); }
+    if (sec === 1) { R.set(ease((t - 14.25) / .4), t); cur.visible = bounce.visible = b2.visible = true; crowd.forEach(c => c.m.visible = true);
+      const kc = ease((t - 10) / 1.4), out = ease((t - 13.6) / .8); const cp = V3(-4.2, 6, ZF + 1.8).lerp(R.siteOut(0, .15), kc); cur.position.copy(cp.lerp(V3(-4.5, 6.2, ZF + 2.4), out)); cur.rotation.set(t * .5 * (1 - kc + out), t * .3, 0);
+      // bounce: approaches site 1, hits curare, bounces off
+      const kb = (t - 11.6) / .8; if (t < 12.4) dockAch(bounce, R.siteOut(0, .75), ctr, cl(kb), V3(-3.6, 5.6, ZF + 2.5), t, 3); else { const kk = ease((t - 12.4) / 1); bounce.position.copy(R.siteOut(0, .75).lerp(V3(-3.2, 5.4, ZF + 3.2), kk)); bounce.rotation.set(t * 3, t * 2, 0); }
+      dockAch(b2, R.site(1), ctr, cl((t - 11.8) / .9), V3(3.8, 5.8, ZF + 1.4), t, 4);
+      crowd.forEach((c, i) => { const site = R.site(0), aim = V3(site.x + Math.cos(c.a) * c.r, site.y + c.y + .4, site.z + Math.sin(c.a) * c.r);
+        if (i === 0) { if (t < 13.9) dockAch(c.m, aim, ctr, cl((t - 13) / .8), c.from, t, c.ph); else dockAch(c.m, R.site(0), ctr, cl((t - 13.9) / .3), aim, t, c.ph); }
+        else dockAch(c.m, aim, ctr, cl((t - 13 - i * .05) / .8), c.from, t, c.ph); if (i > 0 && t > 13.9) c.m.position.add(V3(.08 * Math.sin(t * 3 + i), .06 * Math.cos(t * 2.4 + i), 0)); });
+      const op = ease((t - 14.25) / .4); R.set(op, t, op);
+      const k = (t - 10) / 5; cam.position.set(-1.2 + .4 * k, 6.0, ZF + 9.5 - .5 * k); cam.lookAt(-.6, 2.0, ZF); cam.setViewOffset(W, H, -W * .17, 0, W, H); }
+    if (sec === 2) { R.set(ease((t - 16.35) / .45), t); sux.forEach(s => s.visible = true); ache.g.visible = true;
+      [[0, 15.2, V3(-4, 5.8, ZF + 1.6)], [1, 15.5, V3(3.6, 6, ZF + 1.2)]].forEach(([i, t0, from]) => { const s = sux[i], k = ease((t - t0) / .8), site = R.site(i), outd = V3(site.x, 0, site.z).sub(ctr).setY(0).normalize();
+        s.position.copy(from.clone().lerp(site, k)); s.quaternion.setFromUnitVectors(V3(1, 0, 0), k >= 1 ? outd : outd.clone().lerp(V3(Math.cos(t), .4, Math.sin(t)).normalize(), 1 - k).normalize()); });
+      const op = ease((t - 16.35) / .45); R.set(op, t, op);
+      const ka = ease((t - 16.4) / .6), kb = ease((t - 17.5) / .8), site = R.site(0); const near = site.clone().add(V3(-.9, .7, .6)); ache.g.position.copy(V3(-4, 4.8, ZF + 2).lerp(near, ka).lerp(V3(-4.2, 5.2, ZF + 2.4), kb));
+      ache.g.rotation.set(0, .5, -.6 + .2 * Math.sin(t * 6) * (t > 17 && t < 17.5)); ache.set(t < 17 ? 1 : t < 17.25 ? 1 - ease((t - 17) / .25) : ease((t - 17.25) / .3)); ache.m.emissiveIntensity = .5 * pulse(t, 17.05, .3);
+      const nOpen = ease((t - 16.6) / .4), nPlug = ease((t - 17.7) / .9); nc1.set(nOpen, nPlug, pulse(t, 16.5, .5), t); nc2.set(nOpen, nPlug, pulse(t, 16.55, .5), t);
+      const p = ease((t - 17) / 1.0); cam.position.set(lerp(1.2, 4.6, p), lerp(5.2, 4.6, p), ZF + lerp(13, 13.5, p)); cam.lookAt(lerp(1.6, 4.9, p), lerp(1.3, .5, p), ZF); cam.setViewOffset(W, H, -W * .1, 0, W, H); }
+    else { nc1.set(0, 0, 0, t); nc2.set(0, 0, 0, t); }
+    if (sec === 3) { const s = t; MR.forEach((m, i) => m.set(0, t, 0));
+      // antibody 1 cross-links receptor 1 (α1, facing +x) and receptor 2 (α2, facing front-left); antibody 2 binds α1 and α2 of receptor 3
+      const pull = ease((s - 22.6) / 2.4), dn = V3(0, -6.5 * pull, 0), sink = ease((s - 27) / 1.5);
+      MR[0].g.position.y = MR[1].g.position.y = -6.5 * pull; MR[0].g.visible = MR[1].g.visible = pull < .98; MR[2].g.position.y = -1.6 * sink; MR[2].g.scale.setScalar(1 - .35 * sink);
+      MR[2].ms.forEach(m => { m.color.set('#8f7fd0').lerp(new THREE.Color('#b9a99a'), sink); }); MR[2].ms[1].color.set('#9fd3bd').lerp(new THREE.Color('#b9a99a'), sink); MR[2].ms[3].color.set('#f0c08f').lerp(new THREE.Color('#b9a99a'), sink); MR[2].ms[4].color.set('#9cbfe6').lerp(new THREE.Color('#b9a99a'), sink);
+      const T1 = MR[0].sub('alpha1').add(V3(.2, -.25, 0)), T2 = MR[1].sub('alpha2').add(V3(-.1, -.25, .1)), T3 = MR[2].sub('alpha1').add(V3(.1, -.25, 0)), T4 = MR[2].sub('alpha2').add(V3(-.1, -.25, .1));
+      const k1 = ease((s - 20) / 1.8), e1 = ease((s - 21.4) / .9), k2 = ease((s - 20.5) / 1.8), e2 = ease((s - 21.9) / .9);
+      const H1 = T1.clone().add(T2).multiplyScalar(.5).add(V3(0, 1.3, .2)).sub(dn), H1a = V3(X0 - 3, 9, ZF + 1.5), H2 = T3.clone().add(T4).multiplyScalar(.5).add(V3(0, 1.35 + 1.6 * sink, .25)), H2a = V3(X0 + 5, 9, ZF + 1);
+      const h1 = H1a.clone().lerp(H1, k1).add(dn), t1 = h1.clone().lerp(T1.clone().add(V3(0, 0, 0)), e1), t2 = h1.clone().lerp(T2, e1); ab1.set(h1, h1.clone().add(V3(0, 1.4, 0)), e1 > .99 ? T1 : t1.add(V3(-.3 * (1 - e1), 0, 0)), e1 > .99 ? T2 : t2.add(V3(.3 * (1 - e1), 0, 0)));
+      ab1.g.visible = pull < .98;
+      const sk = V3(0, -1.6 * sink, 0), h2 = H2a.clone().lerp(H2, k2).add(sk), t3 = h2.clone().lerp(T3, e2), t4 = h2.clone().lerp(T4, e2); ab2.set(h2, h2.clone().add(V3(0, 1.4, 0)), t3.add(V3(-.3 * (1 - e2), 0, 0)), t4.add(V3(.3 * (1 - e2), 0, 0)));
+      ab2.g.visible = true; pl1.set(ease((s - 23.5) / 1.5)); pl2.set(ease((s - 23.7) / 1.5));
+      mac.forEach((m, i) => { const a = i / 8 * Math.PI * 2, k = ease((s - 25.8 - i * .12) / .6), c = V3(X0 + 3.4 + 1.95, YM + .35, ZF + .75); m.visible = k > .01;
+        m.position.set(c.x + Math.cos(a) * .42, lerp(c.y + 3, c.y, k) - 1.0 * sink, c.z + Math.sin(a) * .42); m.scale.setScalar(k); });
+      drift.forEach((d, i) => { const p = d.p; d.m.position.set(p.x + .4 * Math.sin(t * .7 + d.ph), p.y + .25 * Math.sin(t * .9 + d.ph) - ease((t - 28) / 1.6) * .6, p.z); d.m.rotation.set(t * .8 + d.ph, t * .6, 0); d.m.visible = t > 27.6; });
+      const k = (t - 20) / 10; cam.position.set(X0 + .5, 6.4 - .6 * k, ZF + 15 - 1.5 * k); cam.lookAt(X0 + .3, .6, ZF); cam.setViewOffset(W, H, -W * .12, 0, W, H); }
+    else { MR.forEach(m => m.set(0, t, 0)); ab1.g.visible = ab2.g.visible = false; pl1.set(0); pl2.set(0); mac.forEach(m => m.visible = false); }
+  };
+}
+
+// ---------------------------------------------------------------- C · presynaptic sabotage
+if (S === 'C') {
+  scene.fog.density = 0.018;
+  const ZF = 3, XB = -40; // botulinum close-up at XB; Lambert-Eaton wide shot at x = 0
+  const vesShell = (r, op = .5) => glass('#c9b8f0', op, { emissive: '#7c62c8', emissiveIntensity: .12 });
+  function vesicle(r) { const g = new THREE.Group(); scene.add(g); const sh = new THREE.Mesh(new THREE.SphereGeometry(r, 26, 18), vesShell(r)); g.add(sh); const dots = [];
+    for (let i = 0; i < 6; i++) { const d = achMesh(r * .55); scene.remove(d); const a = i / 6 * Math.PI * 2, y = (i % 3 - 1) * .3 * r; d.position.set(Math.cos(a) * .42 * r, y, Math.sin(a) * .42 * r); d.rotation.set(i, i * 2, 0); g.add(d); dots.push(d); }
+    return { g, sh, dots }; }
+  function caChannel(x, z, parent) { const g = new THREE.Group(); g.position.set(x, 0, z); scene.add(g); const m = mat(C_CACH, { roughness: .35, emissive: '#3fa2f0', emissiveIntensity: 0 });
+    for (let i = 0; i < 4; i++) { const a = i / 4 * Math.PI * 2 + .4; const h = new THREE.Mesh(new THREE.CapsuleGeometry(.24, 2.3, 6, 12), m); h.position.set(Math.cos(a) * .36, 0, Math.sin(a) * .36); g.add(h); } return { g, m }; }
+  // --- botulinum
+  const caBX = XB + 2.4, VZ = ZF - .6;
+  const hmB = bilayer(14, 8, XB, ZF - 3, (x, z) => Math.hypot(x - caBX, z - (ZF - .2)) < .8);
+  const chB = caChannel(caBX, ZF - .2); const vB = vesicle(1.0); const VD = V3(XB, 3.45, VZ);
+  const NS = 3, NR = 14, ropeI = new THREE.InstancedMesh(new THREE.SphereGeometry(.075, 10, 8), mat('#7cb55a', { roughness: .4 }), NS * NR); scene.add(ropeI);
+  const ropeCols = ['#7cb55a', '#5f9e4a', '#9cc76a']; for (let i = 0; i < NS * NR; i++) ropeI.setColorAt(i, new THREE.Color(ropeCols[Math.floor(i / NR)]));
+  const tox = scissors('#c2357a', 1.3); const caBb = flux(caBX, ZF - .2, 3, [5.85, 6.0, 6.15], caM, 1.8, -1.8, -1, 3, [0, 8]);
+  caBb.im.geometry = new THREE.SphereGeometry(.13, 12, 8);
+  // --- Lambert-Eaton
+  const AZ = [-6.6, -2.2, 2.2, 6.6], ZFr = ZF - .2, ZBk = ZF - 2.0, FREE = [1, 3]; // channel index (front row) left free of antibodies
+  const hmL = bilayer(24, 9, 0, ZF - 3.2, (x, z) => AZ.some(a => Math.hypot(x - a, z - ZFr) < .8 || Math.hypot(x - a, z - ZBk) < .8));
+  const CH = []; AZ.forEach((a, i) => { CH.push({ ...caChannel(a, ZFr), x: a, z: ZFr, free: FREE.includes(i), front: true, i }); CH.push({ ...caChannel(a, ZBk), x: a, z: ZBk, free: false, front: false, i }); });
+  const ABS = CH.filter(c => !c.free).map((c, k) => ({ c, ab: antibody(.8), t0: 8.2 + k * .3 }));
+  const RV = .72, SPOT = []; AZ.forEach(a => [-1, 1].forEach(s => SPOT.push(V3(a + s * 1.05, 2.15, ZF - .55)))); AZ.forEach(a => [-1, 1].forEach(s => SPOT.push(V3(a + s * 1.05, 2.15, ZF - 2.35))));
+  const APS = [11.0, 16.5, 19.0, 21.5], FUSE = [[3], [2, 6], [1, 3, 5, 7], [0, 2, 3, 4, 6, 7]]; // front spots f0..f7 (2 → 4 → 6 after the first)
+  const VES = SPOT.map((p, s) => ({ s, tIn: -1, tF: 1e9 }));
+  FUSE.forEach((list, k) => list.forEach(s => { const cur = VES.filter(v => v.s === s && v.tF > 1e8).pop(); cur.tF = APS[k] + .3 + (list.indexOf(s) % 3) * .08; VES.push({ s, tIn: cur.tF + .8, tF: 1e9 }); }));
+  VES.forEach(v => { Object.assign(v, vesicle(RV)); v.sp = SPOT[v.s]; v.drop = v.dots.map(() => V3((rnd() - .5) * 1.8, -2.6 - rnd() * 1.6, (rnd() - .5) * 1.2)); });
+  const CAB = []; APS.forEach((ta, k) => CH.filter(c => c.free).forEach((c, j) => CAB.push({ c, te: ta + .15 + j * .1, home: V3(c.x + (rnd() - .5) * 2.4, 1.9 + rnd() * 1.6, c.z - .3 - rnd() * 1.4), ph: rnd() * 6 })));
+  const caL = new THREE.InstancedMesh(new THREE.SphereGeometry(.15, 12, 8), caM, CAB.length); scene.add(caL);
+  const glowM = new THREE.MeshBasicMaterial({ color: '#59b8ff', transparent: true, opacity: 0, depthWrite: false }), glow = new THREE.Mesh(new THREE.SphereGeometry(1, 32, 16), glowM);
+  glow.scale.set(10.5, 1.5, 2.6); glow.position.set(0, 2.2, ZF - 1.4); scene.add(glow);
+  const hideM = new THREE.Matrix4().makeScale(0, 0, 0);
+  let T = 0;
+  Object.assign(anchors, { vesicle: () => vB.g.position.clone().add(V3(0, .9, 0)), snare: () => V3(XB + .15, 1.95, VZ + .2), toxin: () => tox.g.position.clone(), botCaChannel: () => V3(caBX, 1.6, ZF - .2),
+    botInside: () => V3(XB - 4.5, 4.6, VZ - 1), botCleft: () => V3(XB - 4.5, -1.9, VZ + 1), botMembrane: () => V3(XB - 4.6, YM, ZF + .8),
+    caChannelFree: () => V3(AZ[1], -1.6, ZFr), caChannelBlocked: () => V3(AZ[0], -1.6, ZFr), antibody: () => ABS[0].ab.hub.position.clone(), activeZone: () => V3(AZ[2], YM + .2, ZFr),
+    calcium: () => V3(AZ[1] + .6, 2.4, ZFr), residualCa: () => V3(-4, 3.3, ZF - 1.4), fusingVesicle: () => SPOT[3].clone().add(V3(0, .8, 0)), terminalInside: () => V3(-8.5, 4.6, ZF - 2), cleft: () => V3(-8.5, -3, ZF - 1), membrane: () => V3(-9.5, YM, ZF + .8) });
+  update = t => { T = t; const bot = t < 8;
+    // ---- botulinum (0-8)
+    const cutT = 3.35, up = ease((t - 3.6) / 2.4), vp = VD.clone().lerp(V3(XB - .7, 4.5, VZ - 1.0), up); vB.g.position.copy(vp); vB.g.rotation.y = t * .15;
+    for (let s = 0; s < NS; s++) for (let k = 0; k < NR; k++) { const u = k / (NR - 1), a = s / NS * Math.PI * 2 + u * Math.PI * 3, base = V3(XB, YM + .15, VZ), top = vp.clone().add(V3(0, -.98, 0));
+      let p; if (t < cutT) p = base.clone().lerp(top, u); else if (u < .5) { const d = ease((t - cutT) / .8); p = base.clone().lerp(V3(XB, 1.92, VZ), u * 2).add(V3(.25 * d * u, -.5 * d * u * u * 2, .1 * d)); }
+      else { p = top.clone().lerp(top.clone().add(V3(0, -.55, 0)), 1 - (u - .5) * 2).add(V3(-.1, ease((t - cutT) / .6) * .2 * (1 - u), 0)); }
+      p.add(V3(Math.cos(a) * .14, 0, Math.sin(a) * .14)); M4.makeTranslation(p.x, p.y, p.z); ropeI.setMatrixAt(s * NR + k, bot ? M4 : hideM); } ropeI.instanceMatrix.needsUpdate = true;
+    const tk = ease((t - .4) / 2.6), ret = ease((t - 3.9) / 2.2); tox.g.position.copy(V3(XB - 4.6, 6.2, VZ + 1.2).lerp(V3(XB - .62, 1.98, VZ + .1), tk).lerp(V3(XB + 3.6, 5.6, VZ + 1.4), ret));
+    tox.g.rotation.set(.2 * Math.sin(t), (1 - tk) * t * .6 + ret * .8, -.15); tox.set(t < 3.0 ? 1 : t < 3.35 ? 1 - ease((t - 3) / .3) : ease((t - 3.5) / .4)); tox.m.emissiveIntensity = .6 * pulse(t, 3.2, .35);
+    hmB.emissiveIntensity = .7 * pulse(t, 6.0, .8); chB.m.emissiveIntensity = .8 * pulse(t, 6.0, 1.2); caBb.set(t);
+    // ---- Lambert-Eaton (8-24)
+    ABS.forEach(({ c, ab, t0 }) => { const k = ease((t - t0) / 2.0), bt = V3(c.x, -1.5, c.z); const hub = V3(c.x + (c.front ? .6 : -.4), -7.5, c.z + .8).lerp(V3(c.x, -2.75, c.z + .05), k);
+      const e = ease((t - t0 - 1.5) / .6); ab.set(hub, hub.clone().add(V3(0, -1.3, 0)), hub.clone().lerp(bt.clone().add(V3(-.32, 0, .1)), e).add(V3(-.35 * (1 - e), .4 * (1 - e), 0)), hub.clone().lerp(bt.clone().add(V3(.32, 0, -.1)), e).add(V3(.35 * (1 - e), .4 * (1 - e), 0))); ab.g.visible = !bot; });
+    const apF = APS.reduce((a, ta) => Math.max(a, pulse(t, ta - .1, .7)), 0); hmL.emissiveIntensity = .75 * apF; CH.forEach(c => c.m.emissiveIntensity = c.free ? .9 * apF : .25 * apF);
+    CAB.forEach((b, i) => { const s = t - b.te; if (s < 0 || bot) { caL.setMatrixAt(i, hideM); return; } const c = b.c;
+      if (s < .45) P.set(c.x, lerp(-YM - 1.6, YM + .6, s / .45), c.z); else { const k = ease((s - .45) / 1.2); P.copy(V3(c.x, YM + .6, c.z).lerp(b.home, k)).add(V3(.15 * Math.sin(t * 1.3 + b.ph) * k, .12 * Math.sin(t * 1.1 + b.ph) * k, 0)); }
+      M4.makeTranslation(P.x, P.y, P.z); caL.setMatrixAt(i, M4); }); caL.instanceMatrix.needsUpdate = true;
+    let lv = 0; APS.forEach(ta => { if (t > ta + .3) lv += .22 * Math.exp(-(t - ta - .3) / 9) * ease((t - ta - .3) / .6); }); glowM.opacity = bot ? 0 : Math.min(.5, lv * .55);
+    VES.forEach(v => { const sp = v.sp, vis = !bot && t >= v.tIn && t < v.tF + .9; v.g.visible = vis; if (!vis) return;
+      let y = sp.y, sc = 1, op = .5, sv = V3(1, 1, 1); if (v.tIn > 0) { const k = ease((t - v.tIn) / 1.2); y = lerp(6.8, sp.y, k); sc = lerp(.6, 1, k); }
+      const f = t - v.tF; if (f > 0) { const d = ease(f / .25), fl = ease((f - .25) / .6); y = lerp(sp.y, YM + .55, d); sv.set(1 + fl * .9, 1 - fl * .8, 1 + fl * .9); op = .5 * (1 - fl); }
+      v.g.position.set(sp.x, y, sp.z); v.g.scale.copy(sv).multiplyScalar(sc); v.sh.material.opacity = op; });
+    // released ACh spills into the cleft (separate from the fading shell)
+    VES.forEach(v => { const f = t - v.tF - .3; v.dots.forEach((d, j) => { if (f > 0 && !bot) { if (d.parent !== scene) { scene.add(d); d.scale.setScalar(1); }
+        const k = ease(f / 1.4), base = V3(v.sp.x, YM + .3, v.sp.z); d.position.copy(base.clone().add(V3(0, -1 * Math.min(1, f / .3), 0)).lerp(base.clone().add(v.drop[j]), k)); d.visible = f < 2.4; const s = (1 - ease((f - 1.6) / .8)) * 1.6; d.scale.setScalar(Math.max(.001, s)); }
+      else if (d.parent === scene) { v.g.add(d); const a = j / 6 * Math.PI * 2, y = (j % 3 - 1) * .3 * RV; d.position.set(Math.cos(a) * .42 * RV, y, Math.sin(a) * .42 * RV); d.scale.setScalar(1); d.visible = true; } }); });
+    if (bot) { const k = t / 8; cam.position.set(XB + .4 + .6 * k, 4.6, ZF + 10 - .8 * k); cam.lookAt(XB + .6, 2.4, VZ); cam.setViewOffset(W, H, -W * .12, 0, W, H); }
+    else { const k = (t - 8) / 16; cam.position.set(.6, 3.4 - .3 * k, ZF + 15.5 - 1.2 * k); cam.lookAt(.5, .6, ZF - 1); cam.setViewOffset(W, H, -W * .07, 0, W, H); }
+  };
+}
+
+window.renderAt = t => { update(t); renderer.render(scene, cam); };
+window.proj = (t, names) => { update(t); cam.updateMatrixWorld(); return Object.fromEntries((names || Object.keys(anchors)).map(n => { const v = anchors[n]().project(cam);
+  return [n, [Math.round((v.x + 1) / 2 * 1920), Math.round((1 - v.y) / 2 * 1080), v.z < 1 ? 1 : 0]]; })); };
+window.ready = true;
+</script></body></html>

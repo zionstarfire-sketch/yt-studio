@@ -36,3 +36,4 @@ shortsvoice-ana-01-05-08-skin-skeleton-joints-muscles | for s in 1 2; do rm -f v
 3d-bcm-04-01-03-bioenergetics-1 | bash videos/bcm-04-01-03-bioenergetics-1/edit/render3d.sh
 3d-bcm-04-07-09-etc-atp-synthase | bash videos/bcm-04-07-09-etc-atp-synthase/edit/render3d.sh
 3d-phys-02-09-11-synapse | bash videos/phys-02-09-11-synapse/edit/render3d.sh
+3d-phys-02-12-14-neurotransmitters-nmj | bash videos/phys-02-12-14-neurotransmitters-nmj/edit/render3d.sh

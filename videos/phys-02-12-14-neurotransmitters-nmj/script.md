@@ -133,7 +133,7 @@
 > The result is the end-plate potential. It's a graded potential, a local one. It's not an action potential. But it's huge. It can rise by fifty to seventy-five millivolts.
 > In your exam, write: acetylcholine binds nicotinic receptors, a ligand-gated cation channel, producing a graded end-plate potential that triggers a muscle action potential.
 
-**On screen:** 3D B 0–10 s: pentamer (α β α δ ε), one ACh docks, nothing · second ACh docks, pore opens, Na⁺ beads pour in, a few K⁺ beads out · Notebook: trace from −90 rising steeply "EPP: +50 to +75 mV" · dashed "muscle threshold" crossed · AP fires from the edge · labels "ligand-gated · graded · local" · exam line on a sticky.
+**On screen:** 3D B 0–10 s: pentamer (α ε α δ β, the two α not side by side), one ACh docks, nothing · second ACh docks, pore opens, Na⁺ beads pour in, a few K⁺ beads out · Notebook: trace from −90 rising steeply "EPP: +50 to +75 mV" · dashed "muscle threshold" crossed · AP fires from the edge · labels "ligand-gated · graded · local" · exam line on a sticky.
 
 ## VO14 · The safety factor  [Notebook]
 > Here's the key idea of this part. The end-plate potential is far bigger than it needs to be.
@@ -288,7 +288,7 @@
 - VO10 cleft 20–30 nm (Guyton); nicotinic receptors on the crests of the folds, voltage-gated Na⁺ channels concentrated in the troughs (not spoken); AChE anchored in the basal lamina.
 - VO11 ~300,000 vesicles per terminal, ~10,000 ACh per vesicle, ~125 vesicles per impulse (all Guyton); MEPP ≈ 0.4–0.5 mV ("about half a millivolt"); "under a millisecond" for release.
 - VO12 step chain; SNAREs; choline reuptake by Na⁺–choline cotransport; acetate diffuses away.
-- VO13 nicotinic receptor (adult) = 2α, β, δ, ε; two ACh needed (binding sites at α-subunit interfaces); non-selective cation channel, net Na⁺ influx; EPP 50–75 mV (Guyton wording "as much as 50 to 75 millivolts"); skeletal muscle RMP ≈ −90 mV (Guyton −80 to −90).
+- VO13 nicotinic receptor (adult) = 2α, β, δ, ε (ring order α-ε-α-δ-β); two ACh needed (binding sites at α-subunit interfaces); non-selective cation channel, net Na⁺ influx; EPP 50–75 mV (Guyton wording "as much as 50 to 75 millivolts"); skeletal muscle RMP ≈ −90 mV (Guyton −80 to −90).
 - VO14 safety factor ≈ 3 (Guyton: EPP "about three times" that required); ACh release per impulse falls with repeated stimulation (rundown); low Ca²⁺ / high Mg²⁺ reduces release; AChE block prolongs and enlarges the EPP.
 - VO15 worked example is illustrative: "release drops by about a quarter over the first few impulses" (rundown at 2–3 Hz is commonly given as ~20–30% in normal junctions; please confirm your lecturers' figure); receptor loss of two-thirds is a teaching number. Labelled "illustrative values" on screen.
 - VO19 ~85% of generalised MG have anti-AChR antibodies (rest: anti-MuSK, anti-LRP4, seronegative; ocular MG lower rate); mechanisms = blockade, cross-linking/internalisation, complement-mediated damage; ocular onset common; thymic hyperplasia in ~60–70%, thymoma in ~10–15% ("about one in ten" spoken).
