@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Exam question. Oral rehydration solution treats cholera. Why does it contain sugar as well as salt? A: sugar kills the bacteria. B: sugar closes the leaking chloride channel. C: sugar and sodium are absorbed together, and water follows.",
+  "who": null,
+  "start": 0.0,
+  "end": 15.083
+ },
+ {
+  "pause": true,
+  "start": 15.683,
+  "end": 18.683
+ },
+ {
+  "text": "It's C. Cholera toxin opens the CFTR chloride channel, and salt and water pour into the gut.",
+  "who": null,
+  "start": 18.683,
+  "end": 25.488
+ },
+ {
+  "text": "But it doesn't touch SGLT1, the carrier that brings two sodium in with every glucose.",
+  "who": null,
+  "start": 26.088,
+  "end": 32.125
+ },
+ {
+  "text": "Sodium rushes in downhill and drags glucose in with it. Water follows them back into the body.",
+  "who": null,
+  "start": 33.025,
+  "end": 39.34
+ },
+ {
+  "text": "Salt water alone is absorbed far less. Sugar is the key.",
+  "who": null,
+  "start": 39.94,
+  "end": 44.676
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 45.276,
+  "end": 48.071
+ }
+]

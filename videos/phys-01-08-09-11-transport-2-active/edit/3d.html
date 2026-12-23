@@ -11,7 +11,8 @@
      ?s=B the gut cell (30 s): 0-4 wide: lumen (left, many Na+, few glucose) · cell (more glucose inside) · capillary (right) · 4-10 close on SGLT1 (apical):
           each 3 s turn takes 2 Na+ + 1 glucose in (turns at 4, 7, 10 …, running all scene) · 10-16 pull back: glucose piles up inside ·
           16-22 close on GLUT2 (blood side, upper): glucose leaves downhill into the capillary (a turn every 2.6 s from 11.5) ·
-          22-28 close on the Na+/K+ pump (blood side, lower): each 3 s turn 3 Na+ out, 2 K+ in, phosphate flash (turns at 9, 12 … 27) · 28-30 wide again.
+          22-28 close on the Na+/K+ pump (blood side, lower): each 3 s turn 3 Na+ out, 2 K+ in, phosphate flash (turns at 15, 18, 21, 24, 27; best
+          seen 24-27) · 28-30 wide again. Na+ that came in through SGLT1 is what the pump later throws out.
      ?s=C LDL receptor-mediated endocytosis (30 s): 0-3 flat membrane, 4 LDL receptors spread out, 4 LDL above · 3-7 each LDL docks on a receptor ·
           7-10 receptors cluster, clathrin coat starts under them · 10-14 the coated pit sinks · 14-17 bud with a neck · 17-20 dynamin ring wraps the neck,
           tightens, 19.5 pinches off · 20-23 coated vesicle moves in, coat falls off · 23-26 LDL released inside, vesicle shrinks to a receptor vesicle ·
@@ -194,19 +195,19 @@ if (S === 'B') {
   const allNa = pool.concat(na.slice(NSG * 2)); allNa.forEach(o => o.p = track(o.st));
   const kk = []; for (let k = 0; k < NP; k++) for (let j = 0; j < 2; j++) { const t0 = pT(k);
     kk.push({ v0: t0 - 2.5, p: track([{ t: -1, f: bob(V3(lerp(6.8, 7.6, j), -2.6 + 1.1 * j, ZF + .3), 60 + k * 2 + j) }, { t: t0 + 1.35 + .12 * j, d: .35, f: fix(pOut) }, { t: t0 + 1.7 + .12 * j, d: .35, f: fix(pK[j]) },
-      { t: t0 + 2.5 + .1 * j, d: .3, f: fix(pIn) }, { t: t0 + 2.8 + .1 * j, d: 1.4, f: bob(cytoSpot(.5, 2.8), 80 + k * 2 + j) }]) }); }
+      { t: t0 + 2.5 + .1 * j, d: .3, f: fix(pIn) }, { t: t0 + 2.8 + .1 * j, d: 1.4, f: bob(cytoSpot(-2.6, 2.2), 80 + k * 2 + j) }]) }); }
   for (let i = 0; i < 5; i++) kk.push({ v0: -9, p: track([{ t: -1, f: bob(cytoSpot(-2, 2.8), 90 + i) }]) });
   const naI = ballSet(naM, R_NA, allNa.length), kI = ballSet(kM, R_K, kk.length);
-  const gI = new THREE.InstancedMesh(glucoseGeo(.3), gluM, glu.length); scene.add(gI);
+  const gI = new THREE.InstancedMesh(glucoseGeo(.34), gluM, glu.length); scene.add(gI);
   const piM = pM.clone(); const pi = new THREE.Mesh(new THREE.SphereGeometry(.2, 16, 12), piM); scene.add(pi);
   Object.assign(anchors, { sglt1: () => sgL(V3(1.0, 1.2, .6)), glut2: () => g2L(V3(-1.0, 1.0, .6)), pump: () => pL(V3(1.0, 1.0, .6)), lumen: () => V3(-10, 3.2, ZF),
-    blood: () => V3(10.4, 1.4, ZF - 1.5), glucoseIn: () => glu[3].p(cur), glucoseLumen: () => glu[7 + 3].p(cur), na: () => allNa[allNa.length - 1].p(cur), k: () => kk[kk.length - 1].p(cur),
+    blood: () => V3(10.4, 1.4, ZF - 1.5), glucoseIn: () => glu[3].p(cur), glucoseLumen: () => glu[7].p(cur), na: () => allNa[allNa.length - 1].p(cur), k: () => kk[kk.length - 1].p(cur),
     microvilli: () => V3(-6.6, 3.1, ZF - .3), nucleus: () => nuc.position.clone() });
   let cur = 0;
-  const WIDE = [[1.2, 1.6, 19.5], [.6, -.2, 0]];
-  const keys = [[0, ...WIDE], [3.5, [1.0, 1.5, 19], [.6, -.2, 0]], [5, [-4.5, .8, 12.5], [-5.6, 0, ZF]], [9.5, [-4.2, .6, 12], [-5.6, 0, ZF]],
-    [11.2, [.8, 1.4, 17.5], [.6, -.2, 0]], [15.2, [.8, 1.3, 17], [.6, -.2, 0]], [16.8, [6.8, 2.8, 14.5], [5.0, 1.7, ZF]], [21.5, [6.6, 2.6, 14], [5.0, 1.7, ZF]],
-    [23, [6.8, -.6, 14.5], [4.8, -2.2, ZF]], [27.8, [6.6, -.5, 14], [4.8, -2.2, ZF]], [29.4, ...WIDE], [30, ...WIDE]];
+  const WIDE = [[1.2, 1.5, 17], [.6, -.2, 0]];
+  const keys = [[0, ...WIDE], [3.5, [1.0, 1.4, 16.6], [.6, -.2, 0]], [5, [-4.5, .8, 12.5], [-5.6, 0, ZF]], [9.5, [-4.2, .6, 12], [-5.6, 0, ZF]],
+    [11.2, [.8, 1.4, 17.5], [.6, -.2, 0]], [15.2, [.8, 1.3, 17], [.6, -.2, 0]], [16.8, [5.6, 3.0, ZF + 8.8], [4.5, 2.1, ZF]], [21.5, [5.4, 2.8, ZF + 8.4], [4.5, 2.1, ZF]],
+    [23, [5.9, -1.0, ZF + 10.5], [4.6, -2.3, ZF]], [27.8, [5.7, -1.1, ZF + 10], [4.6, -2.3, ZF]], [29.4, ...WIDE], [30, ...WIDE]];
   update = t => { cur = t;
     sg.set(sgState(t)); g2.set(g2State(t)); pu.set(pState(t)); scene.updateMatrixWorld(true);
     allNa.forEach((o, i) => setAt(naI, i, o.p(t))); kk.forEach((o, i) => setAt(kI, i, o.p(t), ease((t - o.v0) / .8)));
@@ -220,16 +221,16 @@ if (S === 'B') {
 
 // ---------------------------------------------------------------- C · LDL receptor-mediated endocytosis
 if (S === 'C') {
-  scene.fog.density = 0.016; const h = .24; // half membrane thickness
+  scene.fog.density = 0.009; const h = .24; // half membrane thickness
   // membrane = lathe of a band around a centreline profile (r, y), back half only (z <= 0), cut face toward the camera
   const KF = [
-    [[11, 0], [7, 0], [4.5, 0], [3, 0], [2, 0], [1.3, 0], [.6, 0], [0, 0]],
-    [[11, 0], [7, 0], [4.5, 0], [3.1, -.1], [2.3, -.6], [1.4, -1.15], [.65, -1.4], [0, -1.45]],
-    [[11, 0], [7, 0], [4.5, 0], [3.0, -.25], [2.25, -1.4], [2.1, -2.8], [1.3, -3.7], [0, -3.95]],
-    [[11, 0], [7, 0], [3.6, 0], [1.75, -.45], [1.15, -1.5], [1.95, -2.75], [1.55, -4.25], [0, -4.75]],
-    [[11, 0], [7, 0], [3.3, 0], [1.3, -.35], [.62, -1.55], [1.95, -2.85], [1.6, -4.45], [0, -4.95]],
-    [[11, 0], [7, 0], [3.2, 0], [1.15, -.33], [.34, -1.6], [1.95, -2.9], [1.6, -4.5], [0, -5.0]],
-    [[11, 0], [7, 0], [3.2, 0], [2, -.05], [1.3, -.25], [.8, -.5], [.4, -.6], [0, -.62]]];
+    [[17, 0], [8, 0], [4.5, 0], [3, 0], [2, 0], [1.3, 0], [.6, 0], [0, 0]],
+    [[17, 0], [8, 0], [4.5, 0], [3.1, -.1], [2.3, -.6], [1.4, -1.15], [.65, -1.4], [0, -1.45]],
+    [[17, 0], [8, 0], [4.5, 0], [3.0, -.25], [2.25, -1.4], [2.1, -2.8], [1.3, -3.7], [0, -3.95]],
+    [[17, 0], [8, 0], [3.6, 0], [1.75, -.45], [1.15, -1.5], [1.95, -2.75], [1.55, -4.25], [0, -4.75]],
+    [[17, 0], [8, 0], [3.3, 0], [1.3, -.35], [.62, -1.55], [1.95, -2.85], [1.6, -4.45], [0, -4.95]],
+    [[17, 0], [8, 0], [3.2, 0], [1.15, -.33], [.34, -1.6], [1.95, -2.9], [1.6, -4.5], [0, -5.0]],
+    [[17, 0], [8, 0], [3.2, 0], [2, -.05], [1.3, -.25], [.8, -.5], [.4, -.6], [0, -.62]]];
   const kfAt = t => { const seq = [[0, 0], [10, 0], [12, 1], [14, 2], [15.5, 3], [17, 4], [18, 4], [19.5, 5]]; // [time, keyframe]
     if (t >= 19.5) { const k = ease((t - 19.5) / 2); return KF[6].map((p, i) => [lerp(p[0], KF[0][i][0], k), lerp(p[1], KF[0][i][1], k)]); }
     let i = 0; while (i < seq.length - 2 && t > seq[i + 1][0]) i++; const [t0, a] = seq[i], [t1, b] = seq[i + 1], k = ease((t - t0) / (t1 - t0));
@@ -242,7 +243,7 @@ if (S === 'C') {
     N[N.length - 1] = [0, 1]; const S = new Array(out.length).fill(0); for (let i = out.length - 2; i >= 0; i--) S[i] = S[i + 1] + out[i].distanceTo(out[i + 1]);
     return { C: out.map(p => [p.x, p.y]), N, S }; }
   function circleProfile(rb) { const C = [], N = [], S = []; for (let i = 0; i <= 48; i++) { const a = Math.PI * i / 48; C.push([rb * Math.sin(a), rb * Math.cos(a)]); N.push([-Math.sin(a), -Math.cos(a)]); S.push(rb * (Math.PI - a)); } return { C, N, S }; }
-  const headM = mat(C.head, { side: THREE.DoubleSide }), tailM = mat(C.tail, { roughness: .7, side: THREE.DoubleSide });
+  const headM = mat('#ec9670', { side: THREE.DoubleSide, sheen: .2 }), tailM = mat(C.tail, { roughness: .7, side: THREE.DoubleSide });
   function band(group) { const lat = new THREE.Mesh(new THREE.BufferGeometry(), headM), caps = [0, 1, 2].map(i => new THREE.Mesh(new THREE.BufferGeometry(), i === 1 ? tailM : headM));
     group.add(lat); caps.forEach(c => group.add(c));
     return pr => { const off = (s) => pr.C.map((c, i) => [Math.max(0, c[0] + s * pr.N[i][0]), c[1] + s * pr.N[i][1]]);
@@ -268,10 +269,10 @@ if (S === 'C') {
   const PHI = [Math.PI / 2 + .32, 3 * Math.PI / 2 - .32, Math.PI - .75, Math.PI + .75];
   const S0 = [6.8, 5.2, 7.6, 4.6], S1 = [1.55, 1.35, 2.15, 2.0], S2 = [4.4, 3.4, 6.2, 5.4];
   const ldlHome = [V3(4.6, 3.8, 1.2), V3(-3.4, 4.6, .8), V3(1.2, 5.4, -3), V3(-.8, 3.4, -1.2)];
-  const ldlFree = [V3(-1.8, -6.9, .8), V3(1.6, -7.4, 1.1), V3(-.2, -8.0, -.6), V3(2.6, -6.6, -.4)];
+  const ldlFree = [V3(-1.8, -5.9, .8), V3(1.6, -6.4, 1.1), V3(-.2, -7.0, -.6), V3(2.6, -5.6, -.4)];
   // clathrin net and dynamin
   const clM = mat('#e4def2', { roughness: .5 }); const NMAX = 420;
-  const node = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(.13, 1), clM, NMAX), strut = new THREE.InstancedMesh(new THREE.CylinderGeometry(.045, .045, 1, 6), clM, NMAX * 2);
+  const node = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(.16, 1), clM, NMAX), strut = new THREE.InstancedMesh(new THREE.CylinderGeometry(.065, .065, 1, 6), clM, NMAX * 2);
   scene.add(node, strut);
   const dynM = mat('#d9577a', { emissive: '#ff4f7a', emissiveIntensity: 0, roughness: .3 });
   const dyn = new THREE.Group(); scene.add(dyn); const tori = [-.2, .2].map(dy => { const m = new THREE.Mesh(new THREE.TorusGeometry(1, .14, 12, 48), dynM); m.rotation.x = Math.PI / 2; m.position.y = dy; dyn.add(m); return m; });
@@ -280,8 +281,8 @@ if (S === 'C') {
     const j = i - 1, k = cl((s - pr.S[i]) / ((pr.S[j] - pr.S[i]) || 1)); return { c: [lerp(pr.C[i][0], pr.C[j][0], k), lerp(pr.C[i][1], pr.C[j][1], k)], n: [lerp(pr.N[i][0], pr.N[j][0], k), lerp(pr.N[i][1], pr.N[j][1], k)] }; };
   const to3 = (c, n, phi, o) => ({ p: V3(c[0] * Math.sin(phi), c[1], c[0] * Math.cos(phi)).add(o || V3(0, 0, 0)), n: V3(n[0] * Math.sin(phi), n[1], n[0] * Math.cos(phi)).normalize() });
   const VC0 = V3(0, -3.25, 0), VC1 = V3(-.5, -5.4, .3), RB = 1.9;
-  const vesC = t => t < 20 ? VC0.clone() : t < 23 ? VC0.clone().lerp(VC1, ease((t - 20) / 3)) : t < 26 ? VC1.clone() : VC1.clone().lerp(V3(-.2, -h - .95, -.4), ease((t - 26) / 2));
-  const vesR = t => t < 23.5 ? RB : lerp(RB, .9, ease((t - 23.5) / 2.2));
+  const vesC = t => t < 20 ? VC0.clone() : t < 23 ? VC0.clone().lerp(VC1, ease((t - 20) / 3)) : t < 26 ? VC1.clone() : VC1.clone().lerp(V3(-.2, -h - 1.3, -.4), ease((t - 26) / 2));
+  const vesR = t => t < 23.5 ? RB : lerp(RB, 1.25, ease((t - 23.5) / 2.2));
   let st = {}; const tmpV = V3(0, 0, 0);
   function pose(t) { // returns everything for frame t
     const pr = profile(kfAt(t)); const pinched = t >= 19.5; const vc = vesC(t), vr = vesR(t);
@@ -305,8 +306,8 @@ if (S === 'C') {
     } else { pr = circleProfile(ps.vr); sMax = 5.0; center = ps.vc; }
     const rings = []; for (let s = .05; s <= sMax; s += .44) { const a = at(pr, s); const r = Math.max(.05, a.c[0] - a.n[0] * off); const n = Math.max(1, Math.round(r * Math.PI / .44));
       const ring = []; for (let k = 0; k <= n; k++) { const phi = Math.PI / 2 + Math.PI * (k + (rings.length % 2) * .5) / (n + 1); const q = to3([a.c[0] - a.n[0] * off, a.c[1] - a.n[1] * off], a.n, phi, center);
-        const fl = q.n.clone().multiplyScalar(-2.4 * fall); fl.y -= 1.5 * fall * fall; q.p.add(fl); ring.push(q.p); } rings.push(ring); }
-    const sc = 1 - fall * .7;
+        const fl = q.n.clone().multiplyScalar(-1.1 * fall); fl.y -= .6 * fall * fall; q.p.add(fl); ring.push(q.p); } rings.push(ring); }
+    const sc = 1 - fall;
     const addS = (a, b) => { if (si >= NMAX * 2) return; const d = b.clone().sub(a), l = d.length(); if (l > .9 || l < .01) return; Q.setFromUnitVectors(V3(0, 1, 0), d.normalize()); SC.set(sc, l, sc); M4.compose(a.clone().add(b).multiplyScalar(.5), Q, SC); strut.setMatrixAt(si++, M4); };
     rings.forEach((ring, ri) => ring.forEach((p, k) => { if (ni < NMAX) setAt(node, ni++, p, sc); if (k) addS(ring[k - 1], p);
       if (ri) { const prv = rings[ri - 1]; addS(prv[Math.round(k / ring.length * prv.length) % prv.length] || prv[0], p); } }));
@@ -316,10 +317,10 @@ if (S === 'C') {
   Object.assign(anchors, { ldl: () => ldls[0].position.clone(), receptor: () => st.rec[1].p.clone().add(st.rec[1].n.clone().multiplyScalar(.7)),
     pit: () => V3(0, cur < 19.5 ? at(st.pr, 0).c[1] : -.6, 0), clathrin: () => cur < 19.5 ? (() => { const a = at(st.pr, 1.8); return V3(a.c[0] - a.n[0] * .5, a.c[1] - a.n[1] * .5, 0); })() : st.vc.clone().add(V3(st.vr + .45, 0, 0)),
     dynamin: () => { const n = neckOf(st.pr); return V3(n[0] + .5, n[1], .3); }, vesicle: () => st.vc.clone().add(V3(-st.vr * .7, -st.vr * .7, 0)),
-    membrane: () => V3(-6.5, 0, 0), outside: () => V3(-6, 3.2, 0), inside: () => V3(-6, -4, 0) });
+    membrane: () => V3(-6.5, 0, 0), outside: () => V3(-6, 1.3, -1), inside: () => V3(-6, -4, 0) });
   update = t => { cur = t; st = pose(t); const ps = st;
     memSet(ps.pr); vesG.visible = ps.vis; if (ps.vis) { vesSet(circleProfile(ps.vr)); vesG.position.copy(ps.vc); vesG.scale.setScalar(t < 28 ? 1 : 1 - .9 * ease((t - 28) / .8)); }
-    ps.rec.forEach((r, i) => { recs[i].position.copy(r.p); recs[i].quaternion.setFromUnitVectors(V3(0, 1, 0), r.n); });
+    ps.rec.forEach((r, i) => { recs[i].position.copy(r.p); recs[i].quaternion.setFromUnitVectors(V3(0, 1, 0), r.n); recs[i].scale.setScalar(1 - .25 * ease((t - 23.5) / 2) + .25 * ease((t - 28) / .8)); });
     ldls.forEach((l, i) => { const dock = ease((t - 3 - .9 * i) / 1.3); const r = ps.rec[i]; const onR = r.p.clone().add(r.n.clone().multiplyScalar(h + 1.45));
       const home = bob(ldlHome[i], i * 1.7, .2)(t); let p = home.lerp(onR, dock);
       if (t > 23) p = onR.lerp(bob(ldlFree[i], i, .15)(t), ease((t - 23 - .3 * i) / 2.4));
@@ -330,9 +331,9 @@ if (S === 'C') {
     dyn.position.set(0, n[1] - off * .6, 0); dynM.emissiveIntensity = t > 18 ? .25 + .9 * Math.exp(-Math.abs(t - 19.5) * 4) : 0;
     tori.forEach(m => { const r = (n[0] + h + .2) * lerp(1.7, 1, asm) * (1 + off * .8); m.scale.set(r, r, Math.max(.02, asm * (1 - off))); m.visible = asm > .02 && off < .98; });
     const fk = (t - 19.45) / .6; flash.visible = fk > 0 && fk < 1; flash.position.set(0, n[1], 0); flash.scale.setScalar(.3 + 1.3 * fk); flash.material.opacity = .55 * (1 - fk);
-    const ly = t < 12 ? -.8 : t < 19 ? lerp(-.8, -2.6, ease((t - 12) / 6)) : t < 24 ? lerp(-2.6, -4.6, ease((t - 19) / 4)) : lerp(-4.6, -2.4, ease((t - 25) / 4));
-    const cz = lerp(19, 16.5, ease(t / 14)) + 1.5 * ease((t - 20) / 4) - 1.0 * ease((t - 25) / 4);
-    cam.position.set(lerp(-1.2, 1.2, t / 30), ly + 2.6, cz); cam.lookAt(0, ly, -.8); cam.setViewOffset(W, H, -W * .15, 0, W, H); };
+    const ly = t < 10 ? .4 : t < 19 ? lerp(.4, -2.3, ease((t - 10) / 7)) : t < 24 ? lerp(-2.3, -4.2, ease((t - 19) / 4)) : lerp(-4.2, -2.0, ease((t - 25) / 4));
+    const cz = lerp(17, 14.5, ease(t / 14)) + 1.5 * ease((t - 20) / 4) - 1.0 * ease((t - 25) / 4);
+    cam.position.set(lerp(-1.5, 1.5, t / 30), ly + 5.2, cz); cam.lookAt(0, ly, -.8); cam.setViewOffset(W, H, -W * .15, 0, W, H); };
 }
 
 window.renderAt = t => { update(t); renderer.render(scene, cam); };

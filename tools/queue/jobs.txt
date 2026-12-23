@@ -28,3 +28,4 @@ shortsvoice-bcm-04-07-09-etc-atp-synthase | for s in 1 2; do rm -f videos/bcm-04
 shortsvoice-phys-02-09-11-synapse | for s in 1 2; do rm -f videos/phys-02-09-11-synapse/shorts/s$s/voice/PLACEHOLDER; python3 tools/tts/voice.py videos/phys-02-09-11-synapse/shorts/s$s || exit 1; done
 shortsvoice-bcm-04-04-06-pdh-krebs | for s in 1 2; do rm -f videos/bcm-04-04-06-pdh-krebs/shorts/s$s/voice/PLACEHOLDER; python3 tools/tts/voice.py videos/bcm-04-04-06-pdh-krebs/shorts/s$s || exit 1; done
 shortsvoice-bcm-04-01-03-bioenergetics-1 | for s in 1 2; do rm -f videos/bcm-04-01-03-bioenergetics-1/shorts/s$s/voice/PLACEHOLDER; python3 tools/tts/voice.py videos/bcm-04-01-03-bioenergetics-1/shorts/s$s || exit 1; done
+3d-phys-01-08-09-11-transport-2-active | bash videos/phys-01-08-09-11-transport-2-active/edit/render3d.sh

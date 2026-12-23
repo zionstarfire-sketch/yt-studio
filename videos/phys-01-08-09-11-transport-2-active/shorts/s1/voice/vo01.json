@@ -1,0 +1,44 @@
+[
+ {
+  "text": "One flower gives us a drug that makes a failing heart beat harder. It's digoxin, from foxglove.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.443
+ },
+ {
+  "text": "Digoxin jams the sodium–potassium pump, the one that throws three sodium out for every two potassium in.",
+  "who": null,
+  "start": 7.043,
+  "end": 13.933
+ },
+ {
+  "text": "With the pump jammed, sodium builds up inside heart cells.",
+  "who": null,
+  "start": 14.533,
+  "end": 18.779
+ },
+ {
+  "text": "Heart cells push calcium out using the sodium gradient. A smaller gradient means less calcium leaves.",
+  "who": null,
+  "start": 19.379,
+  "end": 26.291
+ },
+ {
+  "text": "More calcium inside, a stronger beat.",
+  "who": null,
+  "start": 26.891,
+  "end": 30.133
+ },
+ {
+  "text": "Digoxin sits where potassium normally binds. So low potassium lets more digoxin on, and toxicity gets more likely.",
+  "who": null,
+  "start": 30.733,
+  "end": 38.819
+ },
+ {
+  "text": "Nausea, yellow-green vision, dangerous rhythms. Full video on the channel.",
+  "who": null,
+  "start": 39.419,
+  "end": 44.731
+ }
+]
