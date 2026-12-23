@@ -16,3 +16,4 @@ tts-setup | bash tools/tts/setup.sh && python3 -c "import kokoro_onnx"
 3d-phys-01-10-18-water-osmosis | bash videos/phys-01-10-18-water-osmosis/edit/render3d.sh
 shortsvoice-phys-02-02-03-04-action-potential | for s in 1 2; do rm -f videos/phys-02-02-03-04-action-potential/shorts/s$s/voice/PLACEHOLDER; python3 tools/tts/voice.py videos/phys-02-02-03-04-action-potential/shorts/s$s || exit 1; done
 shortsvoice-phys-01-15-16-17-membrane-potentials | for s in 1 2; do rm -f videos/phys-01-15-16-17-membrane-potentials/shorts/s$s/voice/PLACEHOLDER; python3 tools/tts/voice.py videos/phys-01-15-16-17-membrane-potentials/shorts/s$s || exit 1; done
+shortsvoice-phys-01-08-09-11-transport-2-active | for s in 1 2; do rm -f videos/phys-01-08-09-11-transport-2-active/shorts/s$s/voice/PLACEHOLDER; python3 tools/tts/voice.py videos/phys-01-08-09-11-transport-2-active/shorts/s$s || exit 1; done
