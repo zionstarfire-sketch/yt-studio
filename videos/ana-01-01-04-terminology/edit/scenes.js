@@ -289,11 +289,11 @@ Kit({
     tx(120, 330, 'every CT + MRI = a stack of slices', w(6, 0, 'stack of slices'), { size: 60 });
     tx(120, 420, 'name the slice, or find nothing in it', w(6, 0, 'Name the slice'), { size: 60 });
   });
-  FL(c(6, 1), c(6, 2), 3);
+  FL(c(6, 1), c(6, 2), 3, { speed: 0.3 });   // loaf stays whole (frames 0-80); the knife meets line 1 at x≈1075
   K.cine(c(6, 1), c(6, 2) - 0.1, () => {
     K.txt(120, 60, 'a loaf of bread', { t: c(6, 1) + 0.2, size: 76, font: 'k' });
     K.txt(640, 84, '(analogy)', { t: w(6, 1, 'analogy'), size: 46, color: YEL });
-    [['1  down the middle', 'down the middle', 'M1180 240 L1184 900'], ['2  front from back', 'front away', 'M930 760 L1460 380'], ['3  across, like toast', 'cut across', 'M880 560 L1500 572']]
+    [['1  down the middle', 'down the middle', 'M1072 330 L1078 990'], ['2  front from back', 'front away', 'M540 880 L1360 470'], ['3  across, like toast', 'cut across', 'M460 690 L1410 700']]
       .forEach(([s, cue, d], i) => { const t = w(6, 1, cue); K.txt(120, 300 + i * 100, s, { t, size: 60 }); P(d, { t: t + 0.2, dur: 0.6, width: 7, color: WH, dash: '22 14' }); });
   });
   F3(c(6, 2), c(6, 3), 2, 0, 4.5);
@@ -548,15 +548,15 @@ Kit({
     [['medial', 'One,', 'toward the midline'], ['plantar', 'Two,', 'sole'], ['contra-\nlateral', 'Three,'], ['dorsum\nof the hand', 'Four,'], ['coronal', 'five,', '= crown']]);
 
   // ===== VO16 Part 3: nine movements [Cinema → Notebook] =====
-  FL(K.S[16], c(16, 2), 2);
+  FL(K.S[16], c(16, 2), 2, { speed: 0.4 });   // arms rise to a T by ~710 s, crouch ~712-715.6 s
   K.cine(K.S[16], c(16, 2) - 0.1, () => {
     K.cineTitle(K.S[16] + 0.1, '[Movement]', { part: 'Part 3', y: 160 });
     tx(120, 330, 'nerve injured → the exam names', w(16, 1, 'nerve is injured'), { size: 58 });
     tx(120, 410, 'the movement that is lost', w(16, 1, 'movement'), { size: 58 });
     const ta = w(16, 1, 'Why');
-    K.arrow(1100, 640, 1460, 360, ta + 0.5, { bend: 0.35, color: WH, width: 6 });
-    K.arrow(1300, 820, 1560, 740, ta + 2, { bend: -0.4, color: WH, width: 6, sfx: false });
-    K.arrow(1180, 300, 1420, 260, ta + 3.5, { bend: 0.3, color: WH, width: 6, sfx: false });
+    K.arrow(1110, 720, 1370, 410, ta + 0.5, { bend: -0.35, color: WH, width: 6 });               // right arm rising (abduction)
+    K.arrow(860, 640, 640, 482, ta + 2, { bend: 0.35, color: WH, width: 6, sfx: false });          // left arm
+    K.arrow(770, 720, 800, 940, ta + 3.5, { bend: -0.35, color: WH, width: 6, sfx: false });        // knees bend (crouch)
   });
   card3(c(16, 2), next(16), 4, 0.5, { speed: 0.4 });
   K.page(c(16, 2), next(16), () => {

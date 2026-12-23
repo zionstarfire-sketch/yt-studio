@@ -153,15 +153,19 @@ Kit({
   };
 
   // ===== VO01 hook: one landing, every system [Cinema] =====
-  FL(K.S[1], next(1), 1);
+  // real Flow 01: touchdown ~f60, folded ~f65-85, crouch f95-119; played forward once (no reverse sand), slowing into the crouch
+  FL(K.S[1], 4.0, 1, { speed: 0.74 });
+  FL(4.0, 7.0, 1, { speed: 0.333, off: 60 });
+  FL(7.0, next(1), 1, { speed: 0.055, off: 84 });
   K.cine(K.S[1], next(1), () => {
     K.txt(120, 70, 'one landing · under a second', { t: w(1, 0, 'In under'), size: 54, out: w(1, 2, 'toolkit') - 0.4 });
-    wcirc(1010, 470, 70, 60, w(1, 0, 'hips'));
-    wcirc(1150, 650, 70, 60, w(1, 0, 'knees'));
-    wcirc(1240, 860, 60, 50, w(1, 0, 'ankles'));
-    lab(1420, 300, 'muscle', 1110, 560, w(1, 0, 'dozens of muscles'));
-    lab(1420, 520, 'joint', 1220, 650, w(1, 1, 'Every joint'));
-    lab(120, 560, 'bone', 980, 640, w(1, 2, 'bone'), { out: next(1) });
+    const tF = w(1, 1, 'Every joint') - 1.2;   // the folding joints move on: circles leave before the labels
+    wcirc(640, 620, 90, 70, w(1, 0, 'hips')).tout = tF;
+    wcirc(980, 530, 80, 60, w(1, 0, 'knees')).tout = tF;
+    wcirc(1110, 860, 80, 55, w(1, 0, 'ankles')).tout = tF;
+    lab(1420, 300, 'muscle', 800, 635, w(1, 0, 'dozens of muscles'));
+    lab(1420, 520, 'joint', 1040, 535, w(1, 1, 'Every joint'));
+    lab(120, 560, 'bone', 990, 700, w(1, 2, 'bone'), { out: next(1) });
     K.cineTitle(w(1, 2, 'toolkit') - 0.3, 'The anatomy [toolkit]', { part: 'Anatomy 2', y: 720 });
     { let x = 120; ['skin', 'fascia', 'bone', 'joints', 'muscle'].forEach((s, i) => { const str = s + (i < 4 ? ' ·' : ''); K.txt(x, 880, str, { t: w(1, 2, i ? s : 'Skin'), size: 64 }); x += K.measure(str, 64) + 26; }); }
     K.theo('point', 1440, 600, 460, { t: w(1, 2, 'toolkit') });
@@ -584,7 +588,7 @@ Kit({
     K.txt(900, 860, 'synovial joints really move', { t: c(16, 0) + 0.3, size: 50, color: SOFT });
   });
   bank(K.S[16], c(16, 1) - 0.3, [['articular cartilage', w(16, 0, 'articular cartilage')], ['synovial membrane', w(16, 0, 'synovial membrane')]]);
-  FL(c(16, 1) - 0.2, c(16, 2) - 0.2, 2);
+  FL(c(16, 1) - 0.2, c(16, 2) - 0.2, 2, { speed: 0.6 });   // hinge swings on 'door hinge', the ball is in shot by 'ball in a cup'
   K.cine(c(16, 1) - 0.2, c(16, 2) - 0.3, () => {
     K.cineTitle(c(16, 1), 'Six types of [synovial joint]', { part: 'Part 3 · synovial joints', y: 160, size: 80 });
     K.txt(120, 320, 'analogy', { t: w(16, 1, 'This is an analogy'), size: 52, color: YEL });
@@ -864,7 +868,7 @@ Kit({
   });
 
   // ===== VO28 final question and next video [Notebook → end screen] =====
-  cardF(K.S[28], c(28, 1) - 0.3, 2, { off: 160 });
+  cardF(K.S[28], c(28, 1) - 0.3, 2, { off: 98, speed: 0.15 });   // stays on the ball in its socket (shoulder question)
   K.page(K.S[28], c(28, 1) - 0.4, () => {
     const s = K.sticky(X, 160, 800, 560, c(28, 0), { title: 'Final question' });
     K.txt(s.x, s.y + 20, 'Shoulder dislocated 3×,', { t: w(28, 0, 'shoulder'), size: 54, font: 'k', silent: true });

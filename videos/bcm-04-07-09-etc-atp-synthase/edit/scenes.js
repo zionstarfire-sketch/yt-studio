@@ -143,7 +143,7 @@ Kit({
   });
 
   // ===== VO04 The big picture: the dam [Cinema → Notebook] =====
-  FL(K.S[4], c(4, 1), 2);
+  FL(K.S[4], c(4, 1), 2, { speed: 0.25 });   // stays on the top step's cascade (frames 0-38), not the dark pool mid-clip
   K.cine(K.S[4], c(4, 1) - 0.1, () => { K.cineTitle(K.S[4] + 0.2, 'The whole video in [one picture]', { size: 84 }); K.txt(120, 990, 'an analogy', { t: w(4, 0, 'analogy'), size: 52 }); });
   cardF(c(4, 1), next(4), 2, { off: 80 });
   K.page(c(4, 1), next(4), () => {

@@ -180,7 +180,7 @@ Kit({
     K.arrow(720, 640, 1040, 540, w(4, 2, 'pyruvate moves'), { bend: -0.15 });
     K.txt(mx, my - 40, 'matrix', { t: w(4, 2, 'pyruvate moves') + 0.4, size: 64, font: 'k', align: 'center' });
   });
-  FL(t4m, c(4, 3), 3);
+  FL(t4m, c(4, 3), 3, { off: 50 });   // the cut-open part of the clip: cristae + matrix inside, not the closed outer shell
   K.cine(t4m, c(4, 3) - 0.1, () => {
     K.cineTitle(t4m + 0.1, 'the mitochondrial [matrix]', { size: 84 });
     K.txt(120, 990, 'the fluid in the middle', { t: w(4, 2, 'fluid in the middle'), size: 50 });
