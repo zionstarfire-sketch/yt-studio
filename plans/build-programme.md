@@ -17,17 +17,17 @@ Details: `guides/script-style.md` → "Subject styles".
 ## The videos (production order)
 | # | Folder | Subject | Script | 3D | 2D edit | Shorts | Bank | PDF |
 |---|---|---|---|---|---|---|---|---|
-| 1 | phys-01-08-09-11-transport-2-active | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
+| 1 | phys-01-08-09-11-transport-2-active | Phys | done | done | done | 3 rendered | done | done |
 | 2 | phys-01-10-18-water-osmosis | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
 | 3 | bcm-04-01-03-bioenergetics-1 | BCM | done | done | done | 2 rendered · 1 after recording | done | done |
 | 4 | phys-01-12-13-14-junctions-signalling | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
-| 5 | ana-01-01-04-terminology | Anat | done | done | done | rendering | done | done |
+| 5 | ana-01-01-04-terminology | Anat | done | done | done | 2 rendered · 1 after recording | done | done |
 | 6 | phys-01-15-16-17-membrane-potentials | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
 | 7 | phys-02-02-03-04-action-potential | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
-| 8 | bcm-04-04-06-pdh-krebs | BCM | done | done | done | rendering | done | done |
+| 8 | bcm-04-04-06-pdh-krebs | BCM | done | done | done | s1 rendered · s2 waits for Flow 05 (rice) | done | done |
 | 9 | phys-02-01-05-08-nerve-conduction | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
-| 10 | ana-01-05-08-skin-skeleton-joints-muscles | Anat | done | done | done | rendering | done | done |
-| 11 | phys-02-09-11-synapse | Phys | done | done | done | rendering | done | done |
+| 10 | ana-01-05-08-skin-skeleton-joints-muscles | Anat | done | done | done | 2 rendered · 1 after recording | done | done |
+| 11 | phys-02-09-11-synapse | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
 | 12 | phys-02-12-14-neurotransmitters-nmj | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
 | 13 | bcm-04-07-09-etc-atp-synthase | BCM | done | done | done | 2 rendered · 1 after recording | done | done |
 | 14 | phys-02-15-17-muscle-contraction | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
