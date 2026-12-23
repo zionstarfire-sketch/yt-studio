@@ -28,8 +28,8 @@ Details: `guides/script-style.md` → "Subject styles".
 | 9 | phys-02-01-05-08-nerve-conduction | Phys | done | done | done | rendering | done | done |
 | 10 | ana-01-05-08-skin-skeleton-joints-muscles | Anat | done | done | done | page built · waits for Flow | done | done |
 | 11 | phys-02-09-11-synapse | Phys | done | done | done | page built · waits for Flow | done | done |
-| 12 | phys-02-12-14-neurotransmitters-nmj | Phys | done | done | done | rendering | done | done |
-| 13 | bcm-04-07-09-etc-atp-synthase | BCM | done | done | done | rendering | done | done |
+| 12 | phys-02-12-14-neurotransmitters-nmj | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
+| 13 | bcm-04-07-09-etc-atp-synthase | BCM | done | done | done | 2 rendered · 1 after recording | done | done |
 | 14 | phys-02-15-17-muscle-contraction | Phys | done | done | done | rendering | done | done |
 
 Per video, "done" means:
