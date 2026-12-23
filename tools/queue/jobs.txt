@@ -22,3 +22,4 @@ shortsvoice-phys-01-10-18-water-osmosis | for s in 1 2; do rm -f videos/phys-01-
 3d-phys-01-15-16-17-membrane-potentials | bash videos/phys-01-15-16-17-membrane-potentials/edit/render3d.sh
 shortsvoice-phys-02-15-17-muscle-contraction | for s in 1 2; do rm -f videos/phys-02-15-17-muscle-contraction/shorts/s$s/voice/PLACEHOLDER; python3 tools/tts/voice.py videos/phys-02-15-17-muscle-contraction/shorts/s$s || exit 1; done
 shortsvoice-phys-02-12-14-neurotransmitters-nmj | for s in 1 2; do rm -f videos/phys-02-12-14-neurotransmitters-nmj/shorts/s$s/voice/PLACEHOLDER; python3 tools/tts/voice.py videos/phys-02-12-14-neurotransmitters-nmj/shorts/s$s || exit 1; done
+shortsvoice-phys-02-01-05-08-nerve-conduction | for s in 1 2; do rm -f videos/phys-02-01-05-08-nerve-conduction/shorts/s$s/voice/PLACEHOLDER; python3 tools/tts/voice.py videos/phys-02-01-05-08-nerve-conduction/shorts/s$s || exit 1; done

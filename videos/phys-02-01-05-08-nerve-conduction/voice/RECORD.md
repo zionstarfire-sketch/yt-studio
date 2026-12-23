@@ -11,7 +11,7 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 ## VO02
 
 1. By the end of this video you'll be able to do three things.
-2. Explain why myelin makes a nerve fast, and what goes wrong in multiple sclerosis and Guillain-Barré.
+2. Explain why myelinated fibres are so much faster than unmyelinated ones, and what goes wrong in multiple sclerosis and Guillain-Barré.
 3. Rank the nerve fibre types by speed, and say which one pressure, hypoxia or a local anaesthetic knocks out first.
 4. And calculate a conduction velocity, then grade a nerve injury.
 5. Five short parts, a checkpoint after each.
