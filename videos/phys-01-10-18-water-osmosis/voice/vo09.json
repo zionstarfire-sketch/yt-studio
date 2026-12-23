@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Let's use it. Normal saline is zero point nine percent sodium chloride.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.898
+ },
+ {
+  "text": "Zero point nine percent means nine grams in every litre.",
+  "who": null,
+  "start": 5.498,
+  "end": 9.58
+ },
+ {
+  "text": "One mole of sodium chloride weighs about fifty-eight and a half grams. So nine grams is about one hundred and fifty-four millimoles.",
+  "who": null,
+  "start": 10.18,
+  "end": 19.159
+ },
+ {
+  "text": "Each one splits into two. So that's about three hundred and eight milliosmoles per litre, on paper.",
+  "who": null,
+  "start": 19.759,
+  "end": 26.698
+ },
+ {
+  "text": "In real life, sodium and chloride ions stick together a little, so they don't act fully as two particles. The effective value is closer to two hundred and eighty-five. Right in the range of plasma.",
+  "who": null,
+  "start": 27.298,
+  "end": 41.584
+ },
+ {
+  "text": "That's why it's called normal saline. It matches your plasma.",
+  "who": null,
+  "start": 42.184,
+  "end": 46.265
+ }
+]

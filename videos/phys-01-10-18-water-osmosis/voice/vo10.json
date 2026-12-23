@@ -1,0 +1,38 @@
+[
+ {
+  "text": "You can also estimate plasma osmolality from a routine blood test.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.49
+ },
+ {
+  "text": "Two times sodium, plus glucose, plus urea. All in millimoles per litre.",
+  "who": null,
+  "start": 5.09,
+  "end": 9.988
+ },
+ {
+  "text": "Why double the sodium? Because every sodium has a negative partner with it, mostly chloride and bicarbonate. Doubling counts them too.",
+  "who": null,
+  "start": 10.588,
+  "end": 19.159
+ },
+ {
+  "text": "Normal numbers. Sodium one hundred and forty, glucose five, urea five. Two eighty, plus five, plus five. Two hundred and ninety. Normal.",
+  "who": null,
+  "start": 19.759,
+  "end": 28.739
+ },
+ {
+  "text": "If your lab reports glucose and urea in milligrams per decilitre, divide glucose by eighteen and urea nitrogen by two point eight first.",
+  "who": null,
+  "start": 29.339,
+  "end": 38.727
+ },
+ {
+  "text": "And if the measured value is more than about ten above your estimate, something else is dissolved in the blood. Alcohols, like ethanol or methanol, are the classic exam answer. That difference is the osmolar gap.",
+  "who": null,
+  "start": 39.327,
+  "end": 54.02
+ }
+]

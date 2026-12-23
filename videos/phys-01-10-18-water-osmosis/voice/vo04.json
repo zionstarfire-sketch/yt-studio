@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Part one. Osmosis.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.224
+ },
+ {
+  "text": "Why care? Because almost every fluid question in medicine, from a drip bag to a swollen brain, comes down to where water goes.",
+  "who": null,
+  "start": 1.824,
+  "end": 11.212
+ },
+ {
+  "text": "Picture a box split in two by a membrane. Water can cross it. Salt can't. Pure water on the left, salt water on the right.",
+  "who": null,
+  "start": 11.812,
+  "end": 22.016
+ },
+ {
+  "text": "Watch the right side. The level rises. Water is moving towards the salt.",
+  "who": null,
+  "start": 22.616,
+  "end": 27.922
+ },
+ {
+  "text": "Here's why. Water molecules cross both ways at random. But on the salty side, part of the space is taken up by salt, so there's less free water there. More water crosses from the pure side than comes back.",
+  "who": null,
+  "start": 28.522,
+  "end": 44.441
+ },
+ {
+  "text": "As an analogy, water chases particles. In your exam, write: osmosis is the net movement of water across a semipermeable membrane, from a region of low solute concentration to a region of high solute concentration.",
+  "who": null,
+  "start": 45.041,
+  "end": 59.327
+ }
+]

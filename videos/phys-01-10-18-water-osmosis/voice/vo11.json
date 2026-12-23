@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Exam trap.",
+  "who": null,
+  "start": 0.0,
+  "end": 0.816
+ },
+ {
+  "text": "The tempting answer: albumin is the biggest molecule in plasma, so it must have the biggest osmotic effect.",
+  "who": null,
+  "start": 1.416,
+  "end": 8.763
+ },
+ {
+  "text": "Wrong. Osmotic pressure counts particles, and albumin is huge but few. Its concentration is well under one millimole per litre. Sodium is one hundred and forty.",
+  "who": null,
+  "start": 9.363,
+  "end": 19.976
+ },
+ {
+  "text": "Plasma proteins add only about one milliosmole to plasma's total of nearly three hundred.",
+  "who": null,
+  "start": 20.576,
+  "end": 26.29
+ },
+ {
+  "text": "Albumin does matter at the capillary wall, where the small ions cross freely and only protein is held back. That's a later video.",
+  "who": null,
+  "start": 26.89,
+  "end": 36.278
+ }
+]

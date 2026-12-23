@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Let's recap.",
+  "who": null,
+  "start": 0.0,
+  "end": 0.816
+ },
+ {
+  "text": "Water chases particles. Osmotic pressure depends on the number of particles, not their size. Count the pieces, not the weight.",
+  "who": null,
+  "start": 1.416,
+  "end": 9.58
+ },
+ {
+  "text": "Osmolarity is per litre, osmolality is per kilogram. R for litre, L for kilogram. Normal plasma is two seventy-five to two ninety-five.",
+  "who": null,
+  "start": 10.18,
+  "end": 19.159
+ },
+ {
+  "text": "Estimate it with two sodium, plus glucose, plus urea. Normal saline works out at about two eighty-five to three hundred and eight.",
+  "who": null,
+  "start": 19.759,
+  "end": 28.739
+ },
+ {
+  "text": "Tonicity only counts the particles that can't cross. Hypo, hippo: swells. Hyper: shrivels. Isosmotic isn't always isotonic. Think urea, and five percent dextrose.",
+  "who": null,
+  "start": 29.339,
+  "end": 38.727
+ },
+ {
+  "text": "Cells keep their size with the pump–leak mechanism. When volume changes, they move particles. Decrease, dump. Increase, import.",
+  "who": null,
+  "start": 39.327,
+  "end": 46.673
+ }
+]

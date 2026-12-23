@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Now put a piston on the salty side and push. Push hard enough, and the water stops moving.",
+  "who": null,
+  "start": 0.0,
+  "end": 7.347
+ },
+ {
+  "text": "The pressure you need to stop it is the osmotic pressure.",
+  "who": null,
+  "start": 7.947,
+  "end": 12.437
+ },
+ {
+  "text": "Van 't Hoff's law says it depends on the number of dissolved particles, and the temperature. Not their size. Not what they are. Just how many.",
+  "who": null,
+  "start": 13.037,
+  "end": 23.649
+ },
+ {
+  "text": "At body temperature, every milliosmole per litre is worth about nineteen millimetres of mercury.",
+  "who": null,
+  "start": 24.249,
+  "end": 29.963
+ },
+ {
+  "text": "Your plasma has nearly three hundred of them. That's an osmotic pressure of about five and a half thousand millimetres of mercury. More than seven times the air pressure around you.",
+  "who": null,
+  "start": 30.563,
+  "end": 43.216
+ },
+ {
+  "text": "So a tiny change in particles moves a lot of water. That's why a few millimoles of sodium can swell a brain.",
+  "who": null,
+  "start": 43.816,
+  "end": 52.796
+ }
+]

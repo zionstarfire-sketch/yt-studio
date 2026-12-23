@@ -1,0 +1,38 @@
+[
+ {
+  "text": "So the unit we use counts particles. It's called the osmole.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.49
+ },
+ {
+  "text": "Glucose doesn't split up in water. One millimole of glucose gives one milliosmole.",
+  "who": null,
+  "start": 5.09,
+  "end": 10.396
+ },
+ {
+  "text": "Salt does split. One millimole of sodium chloride gives one sodium and one chloride. Two milliosmoles.",
+  "who": null,
+  "start": 10.996,
+  "end": 17.527
+ },
+ {
+  "text": "Calcium chloride gives three. One calcium, two chlorides.",
+  "who": null,
+  "start": 18.127,
+  "end": 21.392
+ },
+ {
+  "text": "And albumin, a giant protein, still counts as one.",
+  "who": null,
+  "start": 21.992,
+  "end": 25.665
+ },
+ {
+  "text": "Memory trick: count the pieces, not the weight.",
+  "who": null,
+  "start": 26.265,
+  "end": 29.531
+ }
+]

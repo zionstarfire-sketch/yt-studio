@@ -18,7 +18,7 @@ Details: `guides/script-style.md` → "Subject styles".
 | # | Folder | Subject | Script | 3D | 2D edit | Shorts | Bank | PDF |
 |---|---|---|---|---|---|---|---|---|
 | 1 | phys-01-08-09-11-transport-2-active | Phys | done | | | scripts | done | done |
-| 2 | phys-01-10-18-water-osmosis | Phys | done | done | | | | |
+| 2 | phys-01-10-18-water-osmosis | Phys | done | done | | scripts | done | done |
 | 3 | bcm-04-01-03-bioenergetics-1 | BCM | done | | | | | done |
 | 4 | phys-01-12-13-14-junctions-signalling | Phys | done | | | scripts | done | done |
 | 5 | ana-01-01-04-terminology | Anat | done | | | | | done |

@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "Red cells are placed in a solution of one hundred and fifty millimolar sodium chloride plus one hundred millimolar urea. The total is about four hundred milliosmoles. What happens to the cells? A: they shrink and stay small. B: they swell and burst. C: after a brief change, they return to normal size. D: they crenate permanently.",
+  "who": null,
+  "start": 2.641,
+  "end": 25.906
+ },
+ {
+  "pause": true,
+  "start": 26.506,
+  "end": 29.506
+ },
+ {
+  "text": "It's C. The sodium chloride gives about three hundred, which matches the cell, so that part is isotonic. The urea is hyperosmotic on paper, so the cell may shrink for a moment, but urea walks in and the sides even out. Hyperosmotic, but isotonic.",
+  "who": null,
+  "start": 29.506,
+  "end": 47.465
+ }
+]

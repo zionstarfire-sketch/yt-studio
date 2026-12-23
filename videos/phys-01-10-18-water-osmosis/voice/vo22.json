@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Exam trap.",
+  "who": null,
+  "start": 0.0,
+  "end": 0.816
+ },
+ {
+  "text": "The tempting answer: a swollen cell pumps the extra water out.",
+  "who": null,
+  "start": 1.416,
+  "end": 5.906
+ },
+ {
+  "text": "Wrong. There's no water pump. Water only ever moves by osmosis.",
+  "who": null,
+  "start": 6.506,
+  "end": 10.996
+ },
+ {
+  "text": "Cells control their volume by moving particles. Water follows on its own.",
+  "who": null,
+  "start": 11.596,
+  "end": 16.494
+ }
+]

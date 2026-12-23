@@ -1,0 +1,49 @@
+[
+ {
+  "text": "Quick recall first. Three questions from earlier videos.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.265
+ },
+ {
+  "text": "One. For each ATP it uses, how many sodium ions does the sodium–potassium pump move out, and how many potassium ions in?",
+  "who": null,
+  "start": 3.865,
+  "end": 12.845
+ },
+ {
+  "text": "Two. Which transporter takes glucose up from the gut by riding on sodium's gradient?",
+  "who": null,
+  "start": 13.645,
+  "end": 19.359
+ },
+ {
+  "text": "Three. If a membrane doubles in thickness, what happens to the rate of diffusion?",
+  "who": null,
+  "start": 20.159,
+  "end": 25.873
+ },
+ {
+  "pause": true,
+  "start": 26.673,
+  "end": 29.673
+ },
+ {
+  "text": "One. Three sodium out, two potassium in. Keep that in mind, it comes back today.",
+  "who": null,
+  "start": 29.673,
+  "end": 35.796
+ },
+ {
+  "text": "Two. SGLT, the sodium–glucose cotransporter. That's secondary active transport.",
+  "who": null,
+  "start": 36.396,
+  "end": 40.069
+ },
+ {
+  "text": "Three. It halves. In Fick's law, the rate is divided by thickness.",
+  "who": null,
+  "start": 40.669,
+  "end": 45.567
+ }
+]

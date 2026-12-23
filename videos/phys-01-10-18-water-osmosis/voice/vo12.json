@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "Which solution has the highest osmolarity? A: one hundred and fifty millimolar sodium chloride. B: two hundred and fifty millimolar glucose. C: one hundred and twenty millimolar calcium chloride. D: two hundred and eighty millimolar urea.",
+  "who": null,
+  "start": 2.641,
+  "end": 17.335
+ },
+ {
+  "pause": true,
+  "start": 17.935,
+  "end": 20.935
+ },
+ {
+  "text": "It's C. Calcium chloride splits into three, so one hundred and twenty times three is three hundred and sixty. Sodium chloride gives three hundred. Glucose and urea don't split, so they stay at two fifty and two eighty. Count the pieces.",
+  "who": null,
+  "start": 20.935,
+  "end": 37.669
+ }
+]
