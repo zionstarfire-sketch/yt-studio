@@ -17,8 +17,8 @@ Details: `guides/script-style.md` → "Subject styles".
 ## The videos (production order)
 | # | Folder | Subject | Script | 3D | 2D edit | Shorts | Bank | PDF |
 |---|---|---|---|---|---|---|---|---|
-| 1 | phys-01-08-09-11-transport-2-active | Phys | done | done | done | rendering | done | done |
-| 2 | phys-01-10-18-water-osmosis | Phys | done | done | done | rendering | done | done |
+| 1 | phys-01-08-09-11-transport-2-active | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
+| 2 | phys-01-10-18-water-osmosis | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
 | 3 | bcm-04-01-03-bioenergetics-1 | BCM | done | done | done | page built · waits for Flow | done | done |
 | 4 | phys-01-12-13-14-junctions-signalling | Phys | done | done | done | page built · waits for Flow | done | done |
 | 5 | ana-01-01-04-terminology | Anat | done | done | done | page built · waits for Flow | done | done |
