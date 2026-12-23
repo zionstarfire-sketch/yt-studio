@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Now a second way in. Complex two is our old friend succinate dehydrogenase, from the Krebs cycle.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.939
+ },
+ {
+  "text": "It turns succinate to fumarate and passes the electrons, through FAD, straight to ubiquinone.",
+  "who": null,
+  "start": 7.539,
+  "end": 13.253
+ },
+ {
+  "text": "But it pumps no protons at all. Here's why. Succinate's electrons start much lower on the staircase, very close to Q. The drop is too small to drive a pump.",
+  "who": null,
+  "start": 13.853,
+  "end": 26.098
+ },
+ {
+  "text": "In the dam picture, this water joins the staircase below the first pump. It skips it.",
+  "who": null,
+  "start": 26.698,
+  "end": 33.229
+ },
+ {
+  "text": "So FADH2 electrons miss complex one's four protons. That's why FADH2 makes less ATP than NADH. Hold that for part three.",
+  "who": null,
+  "start": 33.829,
+  "end": 42.4
+ }
+]

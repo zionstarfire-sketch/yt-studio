@@ -1,0 +1,55 @@
+[
+ {
+  "text": "Quick recall first. Three questions. Pause if you need to.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.082
+ },
+ {
+  "text": "One. From the Krebs cycle video: what does one turn of the cycle hand over, per acetyl-CoA?",
+  "who": null,
+  "start": 4.682,
+  "end": 11.62
+ },
+ {
+  "text": "Two. Which Krebs cycle enzyme is stuck in the inner mitochondrial membrane, not floating in the matrix?",
+  "who": null,
+  "start": 12.42,
+  "end": 19.359
+ },
+ {
+  "text": "Three. From the redox video: which has the more negative redox potential, NADH or oxygen? And which way do electrons flow?",
+  "who": null,
+  "start": 20.159,
+  "end": 28.731
+ },
+ {
+  "pause": true,
+  "start": 29.531,
+  "end": 32.531
+ },
+ {
+  "text": "One. Three NADH, one FADH2, one GTP and two carbon dioxide.",
+  "who": null,
+  "start": 32.531,
+  "end": 37.02
+ },
+ {
+  "text": "Two. Succinate dehydrogenase. Keep it in mind. Today it gets a second name.",
+  "who": null,
+  "start": 37.92,
+  "end": 43.227
+ },
+ {
+  "text": "Three. NADH, at about minus zero point three two volts. Oxygen sits at about plus zero point eight two. Electrons flow from negative to positive. Downhill.",
+  "who": null,
+  "start": 43.827,
+  "end": 54.439
+ },
+ {
+  "text": "Today we spend those NADH and that FADH2.",
+  "who": null,
+  "start": 55.039,
+  "end": 58.304
+ }
+]

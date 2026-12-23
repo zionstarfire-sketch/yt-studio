@@ -1,0 +1,20 @@
+[
+ {
+  "text": "Exam trap. A question says the outer mitochondrial membrane holds the proton gradient. It sounds reasonable. It's the outer layer, after all.",
+  "who": null,
+  "start": 0.0,
+  "end": 8.98
+ },
+ {
+  "text": "It's wrong. The outer membrane has porins. Protons would leak straight through it.",
+  "who": null,
+  "start": 9.58,
+  "end": 14.886
+ },
+ {
+  "text": "The gradient sits across the inner membrane. Outer is open. Inner is impermeable.",
+  "who": null,
+  "start": 15.486,
+  "end": 20.792
+ }
+]

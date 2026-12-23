@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Here's the clever bit. As protons flow through, the c-ring and the central stalk spin. The head stays still.",
+  "who": null,
+  "start": 0.0,
+  "end": 7.755
+ },
+ {
+  "text": "The bent stalk turns inside the head, squeezing each beta subunit into a different shape in turn.",
+  "who": null,
+  "start": 8.355,
+  "end": 15.294
+ },
+ {
+  "text": "Each one goes through three states. Loose, it grabs ADP and phosphate. Tight, it makes ATP. Open, it lets the ATP go.",
+  "who": null,
+  "start": 15.894,
+  "end": 24.873
+ },
+ {
+  "text": "Memory trick. Loose, Tight, Open. Let Them Out.",
+  "who": null,
+  "start": 25.473,
+  "end": 28.739
+ },
+ {
+  "text": "And here's the surprise. Making the ATP bond in the tight site is easy. Most of the energy goes into opening the site to release the ATP.",
+  "who": null,
+  "start": 29.339,
+  "end": 40.359
+ },
+ {
+  "text": "One full turn makes three ATP.",
+  "who": null,
+  "start": 40.959,
+  "end": 43.408
+ },
+ {
+  "text": "In your exam, write: proton flow through F0 rotates the c-ring and gamma subunit, which drives conformational changes in the beta subunits of F1. This is the binding-change mechanism, or rotary catalysis.",
+  "who": null,
+  "start": 44.008,
+  "end": 57.069
+ }
+]

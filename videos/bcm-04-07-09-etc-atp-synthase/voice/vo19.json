@@ -1,0 +1,32 @@
+[
+ {
+  "text": "That door is ATP synthase. It's two pieces.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.265
+ },
+ {
+  "text": "F zero sits in the inner membrane. It's the proton channel, with a ring of small c subunits that turns as protons pass through.",
+  "who": null,
+  "start": 3.865,
+  "end": 13.661
+ },
+ {
+  "text": "F one is the knob that sticks into the matrix. Three alpha and three beta subunits around a central stalk. The beta subunits are where ATP is made.",
+  "who": null,
+  "start": 14.261,
+  "end": 25.69
+ },
+ {
+  "text": "Memory trick. Zero spins in the wall. One makes the ATP.",
+  "who": null,
+  "start": 26.29,
+  "end": 30.78
+ },
+ {
+  "text": "Quick note. It's F O, with the letter O. It's named after oligomycin, a drug that blocks it. Most people say zero anyway.",
+  "who": null,
+  "start": 31.38,
+  "end": 40.767
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Part two. The electron transport chain.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.449
+ },
+ {
+  "text": "Why does it exist? NADH holds a pair of high-energy electrons. Hand them to oxygen in one go, and most of that energy is lost as heat. A bit like a candle.",
+  "who": null,
+  "start": 3.049,
+  "end": 16.11
+ },
+ {
+  "text": "So the cell lets them fall step by step, down carriers with rising redox potential. From NADH at minus zero point three two volts, to oxygen at plus zero point eight two.",
+  "who": null,
+  "start": 16.71,
+  "end": 29.771
+ },
+ {
+  "text": "That's our staircase. And at three of the big drops, there's enough energy to pump protons.",
+  "who": null,
+  "start": 30.371,
+  "end": 36.902
+ }
+]

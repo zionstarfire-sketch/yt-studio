@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Viva question. Answer out loud before I do.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.265
+ },
+ {
+  "text": "Explain the chemiosmotic theory.",
+  "who": null,
+  "start": 3.865,
+  "end": 5.498
+ },
+ {
+  "pause": true,
+  "start": 6.098,
+  "end": 11.098
+ },
+ {
+  "text": "Three marking points.",
+  "who": null,
+  "start": 11.098,
+  "end": 12.322
+ },
+ {
+  "text": "One. Electron flow down the chain releases energy, which complexes one, three and four use to pump protons out of the matrix, across the proton-impermeable inner membrane.",
+  "who": null,
+  "start": 12.922,
+  "end": 23.943
+ },
+ {
+  "text": "Two. That creates a proton-motive force, made of a pH gradient and a membrane potential, with the matrix alkaline and negative.",
+  "who": null,
+  "start": 24.543,
+  "end": 33.114
+ },
+ {
+  "text": "Three. Protons flow back through ATP synthase. That turns F zero, which drives F one to make ATP from ADP and phosphate. So oxidation and phosphorylation are coupled by the gradient.",
+  "who": null,
+  "start": 33.714,
+  "end": 46.367
+ }
+]

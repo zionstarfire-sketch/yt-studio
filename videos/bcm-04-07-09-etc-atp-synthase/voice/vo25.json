@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint three. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A substrate is oxidised and sends two NADH and one FADH2 into the chain. Using modern P over O ratios, how many ATP are made? A: five and a half. B: six and a half. C: eight. D: nine.",
+  "who": null,
+  "start": 2.641,
+  "end": 18.559
+ },
+ {
+  "pause": true,
+  "start": 19.459,
+  "end": 22.459
+ },
+ {
+  "text": "It's B. Two NADH times two and a half is five. One FADH2 is one and a half. Six and a half. C is what you'd get with the old three and two.",
+  "who": null,
+  "start": 22.459,
+  "end": 35.929
+ }
+]

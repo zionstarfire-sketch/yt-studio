@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "Electrons from succinate enter the chain where, and how many protons do they pump per pair? A: at complex one, ten. B: at ubiquinone, through complex two, six. C: at cytochrome c, two. D: at complex four, four.",
+  "who": null,
+  "start": 2.641,
+  "end": 18.151
+ },
+ {
+  "pause": true,
+  "start": 18.751,
+  "end": 21.751
+ },
+ {
+  "text": "It's B. Complex two hands them to Q, so they skip complex one and its four protons. What's left is complex three's four plus complex four's two. Six.",
+  "who": null,
+  "start": 21.751,
+  "end": 33.18
+ }
+]

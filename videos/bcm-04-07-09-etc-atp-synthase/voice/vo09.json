@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "Which statement about the inner mitochondrial membrane is correct? A: it's freely permeable to small ions through porins. B: it's impermeable to protons, except through specific proteins such as ATP synthase. C: it contains all the Krebs cycle enzymes. D: it has fewer folds in heart muscle than in less active cells.",
+  "who": null,
+  "start": 2.641,
+  "end": 23.865
+ },
+ {
+  "pause": true,
+  "start": 24.465,
+  "end": 27.465
+ },
+ {
+  "text": "It's B. A describes the outer membrane. C is nearly backwards: the Krebs enzymes are in the matrix, and only succinate dehydrogenase sits in the membrane. And D is the wrong way round. Busy cells have more cristae.",
+  "who": null,
+  "start": 27.465,
+  "end": 42.976
+ }
+]
