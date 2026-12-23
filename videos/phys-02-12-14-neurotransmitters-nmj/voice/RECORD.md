@@ -6,7 +6,7 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 
 1. A young woman is fine in the morning. By evening her eyelids droop and she sees double.
 2. Ask her to squeeze your hand again and again. Each grip is weaker than the last.
-3. Her nerves conduct normally. Her muscle fibres are healthy. The fault is in a gap about three thousand times thinner than a hair.
+3. Her nerves conduct normally. Her muscle fibres are healthy. The fault is at the neuromuscular junction, a gap about three thousand times thinner than a hair.
 
 ## VO02
 

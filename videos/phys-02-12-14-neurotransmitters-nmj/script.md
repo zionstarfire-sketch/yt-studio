@@ -14,7 +14,7 @@
 ## VO01 · Hook: the grip that fades  [Cinema]
 > A young woman is fine in the morning. By evening her eyelids droop and she sees double.
 > Ask her to squeeze your hand again and again. Each grip is weaker than the last.
-> Her nerves conduct normally. Her muscle fibres are healthy. The fault is in a gap about three thousand times thinner than a hair.
+> Her nerves conduct normally. Her muscle fibres are healthy. The fault is at the neuromuscular junction, a gap about three thousand times thinner than a hair.
 
 **On screen:** Flow 01 (hand squeezing a ball, weakening) · white ink title "Weaker with every squeeze" · rough circle on the fingers on "weaker" · Theo (hook pose) bottom right on "a gap".
 
