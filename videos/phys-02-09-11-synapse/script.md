@@ -85,7 +85,7 @@
 > Memory trick for today. Ionotropic: it IS the channel. Metabotropic: it sends a Message.
 > In your exam, write: ionotropic receptors are ligand-gated ion channels giving fast, brief responses. Metabotropic receptors act through G proteins, giving slower, longer-lasting responses.
 
-**On screen:** Flow 03 (ring protein twists open as a molecule docks) 4 s → 3D B: left ionotropic channel opens at once, ions pour through, clock "≈ 1 ms" · right seven-pass receptor, G-protein alpha detaches, drifts to a separate channel which opens later, clock "100s of ms → s" · K.compare IONOTROPIC | METABOTROPIC: is the channel | works via G protein · fast, brief | slow, long · nicotinic, GABA-A, AMPA | muscarinic, GABA-B · callback sticky "I Get Kinda Nervous" · K.mnemonic "Ionotropic IS the channel · Metabotropic sends a Message".
+**On screen:** Flow 03 (ring protein twists open as a molecule docks) 4 s → 3D B: left ionotropic channel opens at once, ions pour through, clock "≈ 1 ms" · right seven-pass receptor, G protein splits, its βγ part drifts to a separate K⁺ channel which opens later, clock "tens–hundreds of ms" · K.compare IONOTROPIC | METABOTROPIC: is the channel | works via G protein · fast, brief | slow, long · nicotinic, GABA-A, AMPA | muscarinic, GABA-B · callback sticky "I Get Kinda Nervous" · K.mnemonic "Ionotropic IS the channel · Metabotropic sends a Message".
 
 ## VO09 · Switching it off  [Cinema]
 > Step four. The signal has to stop, or the next message gets lost. Three ways.
