@@ -1,0 +1,20 @@
+[
+ {
+  "text": "Exam trap. A question asks what creates the resting membrane potential, and \"the sodium–potassium pump\" looks like the answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 7.755
+ },
+ {
+  "text": "It isn't. The pump's own charge imbalance adds only a few millivolts to a resting potential of about minus seventy to minus ninety.",
+  "who": null,
+  "start": 8.355,
+  "end": 17.743
+ },
+ {
+  "text": "Most of the resting potential comes from potassium leaking out through potassium channels. The pump's real job is to keep the gradient that leak depends on. We'll do the numbers in the resting potential video.",
+  "who": null,
+  "start": 18.343,
+  "end": 32.629
+ }
+]

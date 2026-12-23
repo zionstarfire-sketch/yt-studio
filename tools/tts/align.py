@@ -247,6 +247,7 @@ def main():
         print("made", out, f"{t:.1f}s", flush=True)
 
     rep = video / "voice" / "align-report.md"
+    (video / "voice" / "PLACEHOLDER").unlink(missing_ok=True)
     rep.write_text("# Recording check\n\n" + ("\n".join(report) if report else "All lines found. Nothing to re-record.") + "\n")
     print(rep.read_text())
 

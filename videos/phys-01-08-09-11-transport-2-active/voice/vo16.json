@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Exam trap. \"SGLT1 is primary active transport, because glucose moves uphill.\"",
+  "who": null,
+  "start": 0.0,
+  "end": 4.49
+ },
+ {
+  "text": "Wrong. Uphill doesn't mean primary. SGLT1 never touches ATP. It runs on the sodium gradient.",
+  "who": null,
+  "start": 5.39,
+  "end": 11.512
+ },
+ {
+  "text": "Here's how to prove it. Block the sodium–potassium pump. SGLT1 still works for a while, then slows down as sodium builds up inside. The energy was always coming from the pump.",
+  "who": null,
+  "start": 12.412,
+  "end": 25.065
+ },
+ {
+  "text": "And a second trap on the same picture. Glucose leaves the gut cell through GLUT2, not SGLT.",
+  "who": null,
+  "start": 25.965,
+  "end": 32.904
+ }
+]

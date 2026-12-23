@@ -10,3 +10,5 @@ v3-shorts-voice | for s in 1 2 3 4 5 6; do python3 tools/tts/voice.py videos/phy
 v3-shorts-render | bash tools/build-shorts.sh videos/phys-01-06-07-transport-1-diffusion renders/p010607-shorts 1 2 3 4 5 6 && ls renders/p010607-shorts/short6.mp4
 v3-exam-voice | python3 tools/tts/voice.py videos/phys-01-06-07-transport-1-diffusion/exam --engine clone && bash tools/queue/save.sh v3-exam-voice
 v3-exam-render | python3 tools/exam/build.py videos/phys-01-06-07-transport-1-diffusion renders/p010607-exam --fps 10
+# ---- build programme (23 Dec 2026): see plans/build-programme.md ----
+tts-setup | bash tools/tts/setup.sh && python3 -c "import kokoro_onnx"

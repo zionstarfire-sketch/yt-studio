@@ -6,7 +6,7 @@ Common fields for every question:
 | Field | Meaning |
 |---|---|
 | id | `phys-0101-003` (course-video-number), never reused |
-| type | `mcq` · `mtf` · `sata` · `gap` · `tf` · `essay` |
+| type | `mcq` · `mtf` · `sata` · `gap` · `tf` · `essay` · `viva` |
 | bloom | 1–6 (Remember … Create) |
 | topic | course topic number(s) it tests |
 | stem | the question text |
@@ -25,3 +25,4 @@ Type-specific fields:
 - **gap**: `answers`: list per blank, each a list of accepted spellings/values; optional `tolerance` for numbers
 - **tf**: `answer` true|false
 - **essay**: `model_answer`, `marking_points`: list of `{ "point", "marks" }`
+- **viva**: like essay (`model_answer`, `marking_points`), answered out loud: the video's viva moment and the app's Viva cards / oral drill

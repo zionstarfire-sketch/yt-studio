@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Back to the flower. Foxglove gives us digoxin, which belongs to a group called cardiac glycosides. Ouabain is a related one used in the lab.",
+  "who": null,
+  "start": 0.0,
+  "end": 10.204
+ },
+ {
+  "text": "Digoxin blocks the sodium–potassium pump in heart muscle. Here's the chain.",
+  "who": null,
+  "start": 10.804,
+  "end": 15.294
+ },
+ {
+  "text": "The pump slows, so sodium builds up inside the cell.",
+  "who": null,
+  "start": 15.894,
+  "end": 19.976
+ },
+ {
+  "text": "Heart cells get rid of calcium with a second transporter, the sodium–calcium exchanger. It lets sodium in and pushes calcium out, and it's powered by the sodium gradient. We'll meet it properly in part two.",
+  "who": null,
+  "start": 20.576,
+  "end": 34.861
+ },
+ {
+  "text": "With more sodium inside, that gradient is smaller. So less calcium leaves. More calcium is stored, more is released with each beat, and the muscle contracts harder.",
+  "who": null,
+  "start": 35.461,
+  "end": 46.482
+ },
+ {
+  "text": "Two exam facts. Digoxin binds the pump at the spot where potassium normally binds. So a low blood potassium makes digoxin toxicity more likely. A patient on a diuretic that lowers potassium is the classic case.",
+  "who": null,
+  "start": 47.082,
+  "end": 61.776
+ },
+ {
+  "text": "And toxicity shows up as nausea, a yellow-green tint to vision, and dangerous heart rhythms.",
+  "who": null,
+  "start": 62.376,
+  "end": 68.498
+ }
+]
