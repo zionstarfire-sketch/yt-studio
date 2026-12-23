@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint three. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "In the reaction lactate plus NAD plus gives pyruvate plus NADH plus H plus, which statement is correct? A: lactate is reduced. B: NAD plus is the reducing agent. C: lactate is oxidised, and NAD plus is the oxidising agent. D: no electrons are transferred.",
+  "who": null,
+  "start": 2.641,
+  "end": 21.008
+ },
+ {
+  "pause": true,
+  "start": 21.608,
+  "end": 24.608
+ },
+ {
+  "text": "It's C. Lactate loses two hydrogens, so it loses electrons. It's oxidised. NAD plus takes them and gets reduced, which makes it the oxidising agent. OIL RIG.",
+  "who": null,
+  "start": 24.608,
+  "end": 35.629
+ }
+]

@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "Which compound can transfer its phosphate to ADP to make ATP, in a reaction with a negative delta G? A: glucose six-phosphate. B: glycerol three-phosphate. C: phosphoenolpyruvate. D: AMP.",
+  "who": null,
+  "start": 2.641,
+  "end": 14.478
+ },
+ {
+  "pause": true,
+  "start": 15.078,
+  "end": 18.078
+ },
+ {
+  "text": "It's C. PEP sits above ATP on the ladder, at about minus sixty-two. Handing its phosphate down to ADP is downhill. Glucose six-phosphate and glycerol three-phosphate sit below ATP, so they can't. Pretty Big Cash Tips.",
+  "who": null,
+  "start": 18.078,
+  "end": 32.771
+ }
+]

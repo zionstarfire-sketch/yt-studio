@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A reaction in the cell has a delta G nought prime of plus five kilojoules per mole, yet it runs forward. What's the best explanation? A: the enzyme makes delta G nought prime negative. B: its products are removed quickly, so the actual delta G is negative. C: positive delta G reactions always run slowly forward. D: the reaction is at equilibrium.",
+  "who": null,
+  "start": 2.641,
+  "end": 27.947
+ },
+ {
+  "pause": true,
+  "start": 28.547,
+  "end": 31.547
+ },
+ {
+  "text": "It's B. Delta G nought prime is only for standard conditions. Keep the products low, and the real delta G drops below zero. A is wrong, because enzymes never change delta G.",
+  "who": null,
+  "start": 31.547,
+  "end": 44.608
+ }
+]

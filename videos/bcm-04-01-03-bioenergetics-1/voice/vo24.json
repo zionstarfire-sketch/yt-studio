@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Last idea. How hard a molecule pulls on electrons is its redox potential, E nought prime.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.531
+ },
+ {
+  "text": "More negative, it gives electrons away easily. More positive, it pulls them in.",
+  "who": null,
+  "start": 7.131,
+  "end": 12.437
+ },
+ {
+  "text": "NADH sits near the top, at minus nought point three two volts. Oxygen sits at the bottom, at plus nought point eight two. So electrons flow from NADH down to oxygen, one step at a time.",
+  "who": null,
+  "start": 13.037,
+  "end": 27.731
+ },
+ {
+  "text": "And the drop in voltage tells you the energy. Delta G nought prime equals minus n, times F, times the change in E nought prime.",
+  "who": null,
+  "start": 28.331,
+  "end": 38.535
+ },
+ {
+  "text": "Two electrons, a drop of one point one four volts, F of ninety-six point five. About minus two hundred and twenty kilojoules per mole of NADH. Enough for several ATP, which is the electron transport chain video.",
+  "who": null,
+  "start": 39.135,
+  "end": 54.237
+ }
+]

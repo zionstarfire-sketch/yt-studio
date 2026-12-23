@@ -1,0 +1,50 @@
+[
+ {
+  "text": "Now the vans.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.224
+ },
+ {
+  "text": "NAD plus is the empty van. It takes two electrons and one hydrogen, together as a hydride ion. That's NADH, the loaded van. The other hydrogen goes into the water as a proton. That's why you'll see \"NADH plus H plus\".",
+  "who": null,
+  "start": 1.824,
+  "end": 18.559
+ },
+ {
+  "text": "NAD drives freely between enzymes, mostly carrying electrons from food toward ATP.",
+  "who": null,
+  "start": 19.159,
+  "end": 24.057
+ },
+ {
+  "text": "NADP is NAD with one extra phosphate. NADPH is used for building molecules and for antioxidant defence. Memory trick: the P is for production.",
+  "who": null,
+  "start": 24.657,
+  "end": 34.453
+ },
+ {
+  "text": "FAD takes two electrons and two hydrogens, becoming FADH two. FMN does the same. These stay bound to their enzyme. A van that never leaves its depot.",
+  "who": null,
+  "start": 35.053,
+  "end": 46.073
+ },
+ {
+  "text": "The vans are built from vitamins. NAD and NADP from niacin, B three. FAD and FMN from riboflavin, B two. N for niacin, F for flavin.",
+  "who": null,
+  "start": 46.673,
+  "end": 57.286
+ },
+ {
+  "text": "In your exam, write: NAD and FAD are coenzymes that carry electrons, as hydrogen, from oxidised substrates.",
+  "who": null,
+  "start": 57.886,
+  "end": 64.824
+ },
+ {
+  "text": "Run short of niacin, and you run short of vans. That's pellagra. Dermatitis, diarrhoea, and dementia.",
+  "who": null,
+  "start": 65.424,
+  "end": 71.955
+ }
+]

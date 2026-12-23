@@ -1,0 +1,38 @@
+[
+ {
+  "text": "One complication. The real delta G depends on how much of each chemical is around.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.122
+ },
+ {
+  "text": "So to compare reactions fairly, we use standard conditions. One molar of everything, twenty-five degrees, pH seven. That gives delta G nought prime.",
+  "who": null,
+  "start": 6.722,
+  "end": 16.11
+ },
+ {
+  "text": "It's linked to the equilibrium constant. Delta G nought prime equals minus R T, times the natural log of K.",
+  "who": null,
+  "start": 16.71,
+  "end": 24.873
+ },
+ {
+  "text": "Here's the useful version. At twenty-five degrees, every tenfold in K is worth about five point seven kilojoules per mole.",
+  "who": null,
+  "start": 25.473,
+  "end": 33.637
+ },
+ {
+  "text": "So K of ten gives minus five point seven. K of one gives zero. K of a tenth, plus five point seven.",
+  "who": null,
+  "start": 34.237,
+  "end": 43.216
+ },
+ {
+  "text": "Now the part examiners love. Cells aren't standard. If products are removed fast, the real delta G can be negative even when delta G nought prime is positive.",
+  "who": null,
+  "start": 43.816,
+  "end": 55.245
+ }
+]

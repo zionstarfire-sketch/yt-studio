@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Exam trap. A big negative delta G means a fast reaction. It's tempting. It's wrong.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.122
+ },
+ {
+  "text": "Delta G tells you whether a reaction can go, and how much energy it releases. Not how fast.",
+  "who": null,
+  "start": 6.722,
+  "end": 14.069
+ },
+ {
+  "text": "Glucose in air has a huge negative delta G for burning, and it still doesn't catch fire. It needs a push over the activation energy first. In the cell, enzymes give that push.",
+  "who": null,
+  "start": 14.669,
+  "end": 28.139
+ },
+ {
+  "text": "And enzymes change the speed, never delta G.",
+  "who": null,
+  "start": 28.739,
+  "end": 32.004
+ }
+]

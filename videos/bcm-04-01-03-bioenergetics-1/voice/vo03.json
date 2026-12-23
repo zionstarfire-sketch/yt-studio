@@ -1,0 +1,55 @@
+[
+ {
+  "text": "Quick recall first, from the active transport video.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.265
+ },
+ {
+  "text": "One. One turn of the sodium–potassium pump. How many sodium out, how many potassium in, and how many ATP?",
+  "who": null,
+  "start": 3.865,
+  "end": 11.62
+ },
+ {
+  "text": "Two. SGLT1 pulls glucose into a gut cell uphill, without touching ATP. So where does its energy come from?",
+  "who": null,
+  "start": 12.42,
+  "end": 20.176
+ },
+ {
+  "text": "Three. Roughly what share of a typical cell's ATP does the pump use?",
+  "who": null,
+  "start": 20.976,
+  "end": 26.282
+ },
+ {
+  "pause": true,
+  "start": 27.082,
+  "end": 30.082
+ },
+ {
+  "text": "One. Three sodium out, two potassium in, one ATP.",
+  "who": null,
+  "start": 30.082,
+  "end": 33.755
+ },
+ {
+  "text": "Two. From the sodium gradient, which the pump built with ATP.",
+  "who": null,
+  "start": 34.355,
+  "end": 38.845
+ },
+ {
+  "text": "Three. About a quarter. In neurons, well over half.",
+  "who": null,
+  "start": 39.445,
+  "end": 43.118
+ },
+ {
+  "text": "Every answer ends in ATP. So what is it, and why does splitting it pay for work?",
+  "who": null,
+  "start": 43.718,
+  "end": 50.657
+ }
+]

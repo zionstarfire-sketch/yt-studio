@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Free energy is the part of a reaction's energy that can do work. Delta G is the change in it.",
+  "who": null,
+  "start": 0.0,
+  "end": 8.163
+ },
+ {
+  "text": "If delta G is negative, the products are lower. Energy is released. The reaction can happen on its own. That's exergonic.",
+  "who": null,
+  "start": 8.763,
+  "end": 17.335
+ },
+ {
+  "text": "If delta G is positive, the products are higher. Energy must be put in. That's endergonic.",
+  "who": null,
+  "start": 17.935,
+  "end": 24.465
+ },
+ {
+  "text": "And if delta G is zero, nothing is changing overall. The reaction is at equilibrium.",
+  "who": null,
+  "start": 25.065,
+  "end": 31.188
+ },
+ {
+  "text": "Memory trick. EXergonic, energy EXits. ENdergonic, energy ENters.",
+  "who": null,
+  "start": 31.788,
+  "end": 35.053
+ },
+ {
+  "text": "In your exam, write: a reaction with a negative delta G is exergonic and spontaneous. A reaction with a positive delta G is endergonic and needs an input of energy.",
+  "who": null,
+  "start": 35.653,
+  "end": 47.898
+ }
+]
