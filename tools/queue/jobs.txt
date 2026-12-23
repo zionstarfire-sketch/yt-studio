@@ -32,3 +32,4 @@ shortsvoice-bcm-04-01-03-bioenergetics-1 | for s in 1 2; do rm -f videos/bcm-04-
 shortsvoice-ana-01-05-08-skin-skeleton-joints-muscles | for s in 1 2; do rm -f videos/ana-01-05-08-skin-skeleton-joints-muscles/shorts/s$s/voice/PLACEHOLDER; python3 tools/tts/voice.py videos/ana-01-05-08-skin-skeleton-joints-muscles/shorts/s$s || exit 1; done
 3d-phys-02-15-17-muscle-contraction | bash videos/phys-02-15-17-muscle-contraction/edit/render3d.sh
 3d-bcm-04-04-06-pdh-krebs | bash videos/bcm-04-04-06-pdh-krebs/edit/render3d.sh
+3d-phys-02-01-05-08-nerve-conduction | bash videos/phys-02-01-05-08-nerve-conduction/edit/render3d.sh

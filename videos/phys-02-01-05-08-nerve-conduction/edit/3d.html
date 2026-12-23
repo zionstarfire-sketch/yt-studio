@@ -1,0 +1,408 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Nerve conduction video 3D scenes. No text here: every label, "+/−" sign, day counter and "not to scale" tag is drawn by the kit on top (anchors via window.proj).
+     The script's three long 3D scenes are split into SEVEN clips (12–30 s each):  script "3D A" = ?s=A + ?s=B · "3D B" = ?s=C + ?s=D + ?s=E · "3D C" = ?s=F + ?s=G.
+     Colours (all scenes): axon membrane = peach glass · action potential / active patch / Na⁺-driven glow = amber-yellow · Na⁺ channels = small amber dots
+              · local circuit current = blue beads (flow forward INSIDE, cross OUT ahead, run BACK outside, re-enter at the active patch) · refractory patch = grey
+              · myelin = glossy cream sleeves (Schwann cell nucleus = lavender bump) · Schwann cells (bands of Büngner) = lavender · macrophages = coral
+              · endoneurial tube = pale teal glass · cell body = peach glass with lavender nucleus and dark-violet Nissl granules · muscle target = rose.
+     ?s=A local circuit currents, bare axon (25 s; script 3D A 0–25, VO08): axon runs left→right, conduction goes RIGHT.
+          0.5-2 active patch (2 units) ignites at x=-5 and holds · 3-8 blue current flows forward INSIDE only · 8-13 full loops: out through the membrane 1–3 units ahead
+          (fewer the further ahead), back outside, re-enter at the active patch · 11-14 the patch just ahead warms up (threshold) · 14 it fires and the zone moves right at 1 unit/s
+          · 14-25 steady conduction, grey refractory patch trails ~2 units (2 s) behind, no loops behind · camera tracks.
+     ?s=B diameter doubles (15 s; script 3D A 25–40, VO10): 0-1 thin axon at rest · 1-3.5 it swells to 2× diameter · 3.5-4.8 a thin copy (original size) slides out below as reference
+          · 5 both fire near the left end (x -7) · 5.4-15 race: thick top axon at √2 ≈ 1.41 units/s (wider, denser inside stream, crossings reach further) vs thin bottom one at 1 unit/s; grey refractory behind both.
+          (thick ends ≈ x 6.6, thin ≈ x 2.6 at 15 s)
+     ?s=C myelin and nodes (15 s; script 3D B 0–15, VO13): 0-1.5 bare axon · 1.5-6.2 myelin sleeves wrap on one by one (left to right) · 6.6-8.6 Na⁺ dots pop in, packed at the 5 nodes,
+          almost none under the myelin (1 per internode) · 9-12 camera pushes into the middle node · 12-15 close-up hold on the node's Na⁺ ring.
+     ?s=D saltatory conduction + race (20 s; script 3D B 15–35, VO14): 5 nodes; node fires at 1, 3, 5, 7, 9 s (left→right); after each, blue current runs inside under the myelin
+          and crosses out only at the NEXT node (tiny leak through myelin), the internode glows faintly (passive, not dark), next node flashes · 11 CUT to race: top = myelinated
+          (node every 2.4 units), bottom = bare, same diameter, both fire at 12 · myelinated pulse jumps node to node, reaches the right end at 14.8 and stays lit · bare crawls at
+          0.6 units/s (≈10× slower on screen) to ≈ x -3.6 by 20.
+     ?s=E demyelination (20 s; script 3D B 35–55, VO15; VO17 still = t 18): 0-2 intact myelinated axon · 2-4 the 2 sleeves between node 2 and node 4 dissolve (2 s) and the middle
+          node's Na⁺ channels disperse thinly over the bare stretch · RUN 1: node 1 fires 5.0, node 2 6.5 → current leaks out all along the bare stretch → node 4 charges slowly
+          (8-9.5) and fires LATE and dimmer at 9.5 (1.5 s later than normal 8.0) → node 5 fires 11.0 normally · RUN 2: node 1 13.0, node 2 14.5 → more leak → node 4 glows faintly
+          (15.6-16.6) and NEVER fires = conduction block; node 5 stays dark · 16.6-20 hold on the dim failed node.  (Nodes numbered 1–5 left→right; the "late/blocked node" anchor = node 4.)
+     ?s=F Wallerian degeneration and regrowth (28 s; script 3D C 0–28, VO25): cell body left, axon in an endoneurial tube, muscle right · 0-1.4 establish · 1.5-2.6 cut through the axon only
+          at a node (tube intact) · DAY COUNTER: day = 14 × (t − 3) / 6 for 3–9 s (0 → 14 days) · 3.5-6 distal axon breaks into fragments · 4-5.5 distal myelin breaks into ovoids (beads)
+          · 4.5-6.5 macrophages arrive · 6.6-9.4 they swallow the debris · 9.2-10.6 camera to the cell body · 10-12.5 chromatolysis: body swells, nucleus moves to the edge, Nissl granules
+          disperse · 12.5-15.5 Schwann cells multiply and line up in 3 columns inside the tube (bands of Büngner); macrophages leave · 16-17.5 proximal stump sprouts (3 sprouts)
+          · 18-27.5 one sprout with a growth cone advances along the tube at a steady rate (≈1.1 units/s; label "≈ 1 mm/day"), the side sprouts retract · 27.5-28 arrives near the muscle.
+          Proximal axon and cell body stay intact throughout.
+     ?s=G Seddon's three grades (14 s; script 3D C 28–40, VO26): three stacked rows · 0-0.6 row 1 NEURAPRAXIA appears: axon intact, one myelin patch damaged, amber pulses
+          (every 3.4 s from 0.6) run in from the left and STOP at the damaged patch · 4-4.6 row 2 AXONOTMESIS appears: axon cut, tube intact, distal = Schwann columns,
+          a sprout + growth cone advances along the same tube (4.6-14) · 8-8.6 row 3 NEUROTMESIS appears: whole nerve cut, tube ends apart and misaligned, stump forms a bulb
+          and 4 sprouts grow off in wrong directions (8.6-12) · 12-14 hold all three.
+     Render: bash videos/phys-02-01-05-08-nerve-conduction/edit/render3d.sh  (W=1280 H=720 FPS=24 → renders/phys-02-01-05-08-nerve-conduction/3d/c01…c07 = A…G) -->
+<style>html,body{margin:0;overflow:hidden;background:#f4e6da}canvas{display:block}</style>
+</head><body><canvas id="c"></canvas>
+<script type="module">
+import * as THREE from '/node_modules/three/build/three.module.min.js';
+const S = new URLSearchParams(location.search).get('s') || 'A';
+const W = innerWidth, H = innerHeight;
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H, false); renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+const scene = new THREE.Scene();
+const BG = new THREE.Color('#f2e2d4'); scene.background = BG; scene.fog = new THREE.FogExp2(BG, 0.014);
+const cam = new THREE.PerspectiveCamera(42, W / H, 0.05, 400);
+scene.add(new THREE.HemisphereLight('#fff6ee', '#9fd3cf', 1.6));
+const key = new THREE.DirectionalLight('#fff1e4', 2.2); key.position.set(6, 10, 8); scene.add(key);
+const rim = new THREE.DirectionalLight('#bfeee8', 1.2); rim.position.set(-8, 3, -6); scene.add(rim);
+let seed = 5108; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+const cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const ease = x => { x = cl(x); return x * x * (3 - 2 * x); };
+const lerp = (a, b, k) => a + (b - a) * k;
+const TAU = Math.PI * 2;
+const mat = (color, o = {}) => new THREE.MeshPhysicalMaterial({ color, roughness: .45, clearcoat: .3, clearcoatRoughness: .4, sheen: .4, sheenColor: new THREE.Color('#ffffff'), ...o });
+const glass = (color, op = .28, o = {}) => mat(color, { transparent: true, opacity: op, depthWrite: false, side: THREE.DoubleSide, ...o });
+const M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), P = new THREE.Vector3(), SC = new THREE.Vector3();
+function inst(geo, m, list, par = scene) { // list of {p, r?, s?, sv?}
+  const im = new THREE.InstancedMesh(geo, m, list.length);
+  list.forEach((d, i) => { E.set(...(d.r || [0, 0, 0])); Q.setFromEuler(E); SC.setScalar(d.s ?? 1); if (d.sv) SC.copy(d.sv); M4.compose(d.p, Q, SC); im.setMatrixAt(i, M4); });
+  par.add(im); return im; }
+function camPath(keys, t) { let i = 0; while (i < keys.length - 2 && t > keys[i + 1][0]) i++;
+  const [t0, p0, l0] = keys[i], [t1, p1, l1] = keys[i + 1], k = ease((t - t0) / (t1 - t0));
+  cam.position.set(lerp(p0[0], p1[0], k), lerp(p0[1], p1[1], k), lerp(p0[2], p1[2], k));
+  cam.lookAt(lerp(l0[0], l1[0], k), lerp(l0[1], l1[1], k), lerp(l0[2], l1[2], k)); }
+const offset = k => cam.setViewOffset(W, H, -W * k, 0, W, H); // shifts the subject right (left third stays free for ink notes)
+let update = () => {}; const anchors = {}; // name -> () => world position (for label arrows)
+let t_ = 0;
+
+// ---------------------------------------------------------------- shared: axon membrane (instanced rings), current loops, myelin, Na⁺ dots
+const BASE = new THREE.Color('#f2b493'), HOT = new THREE.Color('#ffc94a'), AMB = new THREE.Color('#ffae2a'), GREY = new THREE.Color('#9d9893'), PRE = new THREE.Color('#ffe0a8'), CC = new THREE.Color();
+const glowMat = () => new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: .22, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
+const sph = new THREE.SphereGeometry(1, 16, 12), sphLo = new THREE.SphereGeometry(1, 8, 6);
+// ringTube: axon along local x from x0 to x1; paint(fn) where fn(x) = {r, I (active 0..1), G (refractory), P (pre-depolarised tint), L (faint passive glow), gs (glow scale)}
+function ringTube(par, x0, x1, DX = .1, op = .5) {
+  const xs = []; for (let x = x0 + DX / 2; x < x1; x += DX) xs.push(x); const N = xs.length;
+  const geo = new THREE.CylinderGeometry(1, 1, DX * 1.05, 28, 1, true).rotateZ(Math.PI / 2);
+  const body = new THREE.InstancedMesh(geo, mat('#ffffff', { transparent: true, opacity: op, depthWrite: false, side: THREE.DoubleSide, roughness: .35 }), N);
+  const glow = new THREE.InstancedMesh(geo, glowMat(), N); body.renderOrder = 1; glow.renderOrder = 4;
+  for (let i = 0; i < N; i++) { body.setColorAt(i, BASE); glow.setColorAt(i, BASE); }
+  par.add(body, glow);
+  const capM = mat('#f2b493', { transparent: true, opacity: op, depthWrite: false });
+  const caps = [x0, x1].map(x => { const c = new THREE.Mesh(sph, capM); c.position.x = x; c.scale.setScalar(.5); par.add(c); return c; });
+  return { xs, N, body, glow, caps, paint(fn) {
+    for (let i = 0; i < N; i++) { const x = xs[i], q = fn(x), r = q.r, I = cl(q.I || 0);
+      M4.makeScale(1, r, r).setPosition(x, 0, 0); body.setMatrixAt(i, M4);
+      CC.copy(BASE).lerp(PRE, cl(q.P || 0)).lerp(HOT, cl(Math.max(I, q.L || 0))).lerp(GREY, cl(q.G || 0) * .85); body.setColorAt(i, CC);
+      const gr = I > .02 ? r * (q.gs || 1.35) : 0; M4.makeScale(1, gr, gr).setPosition(x, 0, 0); glow.setMatrixAt(i, M4); CC.copy(AMB).multiplyScalar(I); glow.setColorAt(i, CC); }
+    body.instanceMatrix.needsUpdate = glow.instanceMatrix.needsUpdate = true; body.instanceColor.needsUpdate = glow.instanceColor.needsUpdate = true;
+    caps[0].scale.setScalar(fn(x0).r); caps[1].scale.setScalar(fn(x1).r); } };
+}
+// continuous conduction zone: starts at c0, ignites at tI, moves at v from t0; half-length h; refractory 2 s behind; pre-depolarisation ahead falls off with length constant lam
+function contZone(x, t, { c0, v, t0, h, tI, lam }) { const c = c0 + v * Math.max(0, t - t0), d = x - c, ig = ease((t - tI) / .6);
+  const I = ig * (1 - ease((Math.abs(d) - (h - .2)) / .4)); let G = 0;
+  if (x > c0 - h && d < -h) { const tl = t - (t0 + (x + h - c0) / v); if (tl > 0) G = ease(tl / .4) * (1 - ease((tl - 2) / .6)); }
+  const Pp = d > h ? ig * .7 * Math.exp(-(d - h) / lam) : 0; return { c, I, G, P: Pp }; }
+// current loops: each bead runs inside forward (leg 0) → out across the membrane at x = c + d (leg 1) → back outside (leg 2) → in across the membrane at the active patch (leg 3)
+const curM = mat('#2f6fd0', { emissive: '#1b4cb0', emissiveIntensity: .55, roughness: .3, clearcoat: .6 });
+function loops(par, n, size) {
+  const im = new THREE.InstancedMesh(sphLo, curM, n); par.add(im); im.renderOrder = 0;
+  const ps = []; for (let i = 0; i < n; i++) ps.push({ phi: (rnd() < .5 ? 0 : Math.PI) + (rnd() - .5) * .5, ri: .45 + .55 * rnd(), e: rnd() - .5, u: rnd(), ph: rnd(), w: rnd() });
+  return { ps, place(t, f) { ps.forEach((p, i) => { const q = f(p, i); let s = 0; P.set(0, 0, 0);
+    if (q && q.env > .001) { const xa = p.e * (q.ew ?? 1), xb = q.d, rin = p.ri * q.rin, ro = q.rout + p.w * .06, l1 = Math.max(.01, xb - xa), l2 = ro - rin, T = 2 * l1 + 2 * l2;
+      const u = ((t * q.v + p.ph * T) % T + T) % T; let x, r, leg;
+      if (u < l1) { x = xa + u; r = rin; leg = 0; } else if (u < l1 + l2) { x = xb; r = rin + u - l1; leg = 1; }
+      else if (u < 2 * l1 + l2) { x = xb - (u - l1 - l2); r = ro; leg = 2; } else { x = xa; r = ro - (u - 2 * l1 - l2); leg = 3; }
+      const X = q.c + x; s = size * q.env * (q.mask ? q.mask[leg] : 1) * ((q.xmax !== undefined && X > q.xmax) ? 0 : 1);
+      P.set(X, r * Math.cos(p.phi), r * Math.sin(p.phi)); }
+    M4.makeScale(s, s, s).setPosition(P.x, P.y, P.z); im.setMatrixAt(i, M4); }); im.instanceMatrix.needsUpdate = true; } };
+}
+function sleeveGeo(L, R, RM) { const h = L / 2, t = Math.min(.45, L / 4);
+  const pts = [[R + .01, -h], [R + (RM - R) * .45, -h + t * .18], [RM * .97, -h + t * .65], [RM, -h + t], [RM, h - t], [RM * .97, h - t * .65], [R + (RM - R) * .45, h - t * .18], [R + .01, h]];
+  return new THREE.LatheGeometry(pts.map(([r, y]) => new THREE.Vector2(r, y)), 32).rotateZ(-Math.PI / 2); }
+const sleeveMat = (op = .62) => mat('#fff1d6', { transparent: true, opacity: op, depthWrite: false, side: THREE.DoubleSide, clearcoat: 1, clearcoatRoughness: .15, roughness: .25, emissive: '#ffae2a', emissiveIntensity: .1 });
+const nucM = mat('#9a8ad8', { roughness: .4 });
+const naM = mat('#f2b84b', { emissive: '#8a5600', emissiveIntensity: .6, roughness: .3 });
+// myelinated axon: sleeves between nodes (plus end sleeves), Schwann nucleus bump on each, Na⁺ dots packed at nodes, 1 per internode
+function myelAxon(par, { X0, X1, nodes, R = .5, RM = .85, gap = .42, dots = 34, op = .74 }) {
+  const ax = ringTube(par, X0, X1, .1, .5);
+  const mk = (a, b, k) => { const L = b - a, m = sleeveMat(op), s = new THREE.Mesh(sleeveGeo(L, R, RM), m); s.position.x = (a + b) / 2; s.renderOrder = 2; par.add(s);
+    const nu = new THREE.Mesh(sph, nucM); nu.scale.set(Math.min(.5, L * .14), .11, .26); nu.position.set(s.position.x + (k % 2 ? .35 : -.35) * Math.min(1, L / 3), RM * .97, .05); par.add(nu);
+    return { s, m, nu, a, b, xc: s.position.x, L }; };
+  const sl = []; for (let k = 0; k < nodes.length - 1; k++) sl.push(mk(nodes[k] + gap / 2, nodes[k + 1] - gap / 2, k));
+  const ends = []; if (nodes[0] - gap / 2 - X0 > .8) ends.push(mk(X0 + .05, nodes[0] - gap / 2, 1)); if (X1 - nodes.at(-1) - gap / 2 > .8) ends.push(mk(nodes.at(-1) + gap / 2, X1 - .05, 0));
+  const naNodes = nodes.map(xn => { const list = []; for (let i = 0; i < dots; i++) { const a = rnd() * TAU, x = xn + (rnd() - .5) * gap * .7; list.push({ p: V3(x, (R + .03) * Math.cos(a), (R + .03) * Math.sin(a)), s: .05 }); }
+    const im = inst(sphLo, naM, list, par); im.base = list; return im; });
+  const interList = sl.map(o => { const a = rnd() * TAU, x = lerp(o.a + .4, o.b - .4, rnd()); return { p: V3(x, (R + .03) * Math.cos(a), (R + .03) * Math.sin(a)), s: .05 }; });
+  const naInter = inst(sphLo, naM, interList, par); naInter.base = interList;
+  return { ax, sl, ends, naNodes, naInter, R, RM };
+}
+function setDots(im, f) { im.base.forEach((d, i) => { const q = f(d, i); M4.makeScale(q.s, q.s, q.s).setPosition(q.p.x, q.p.y, q.p.z); im.setMatrixAt(i, M4); }); im.instanceMatrix.needsUpdate = true; }
+const fl = u => u < 0 ? 0 : u < .15 ? u / .15 : 1 - ease((u - .15) / 1.4); // node flash
+const band = (x, xn, w = .18) => 1 - ease((Math.abs(x - xn) - w) / .2);
+
+// ---------------------------------------------------------------- A · local circuit currents on a bare axon
+if (S === 'A') {
+  const g = new THREE.Group(); scene.add(g);
+  const R = .5, X0 = -8.5, X1 = 9.5, c0 = -5, T0 = 14, v = 1, lam = 1.0;
+  const ax = ringTube(g, X0, X1), lp = loops(g, 300, .045);
+  const cA = t => c0 + v * Math.max(0, t - T0);
+  const ramp = s => s > 1 ? s - .5 : s > 0 ? s * s / 2 : 0;
+  Object.assign(anchors, { activeZone: () => V3(cA(t_), R + .12, 0), insidePlus: () => V3(cA(t_) - .3, 0, 0), outsideMinus: () => V3(cA(t_) - .3, R + .6, 0),
+    insideCurrent: () => V3(cA(t_) + 1.2, .05, 0), outwardCurrent: () => V3(cA(t_) + 1.7, R + .25, 0), returnLoop: () => V3(cA(t_) + .7, R + .95, 0),
+    nextPatch: () => V3(cA(t_) + 1.6, R + .1, 0), refractory: () => V3(cA(t_) - 2.1, R + .1, 0), axon: () => V3(cA(t_) + 4.2, R, 0) });
+  update = t => { t_ = t; const c = cA(t), ig = ease((t - .5) / 1.5), lo = ease((t - 8) / 1.5), li = ease((t - 3) / 1);
+    const thr = ease((t - 11) / 3) * (1 - ease((t - T0) / .5)) * .6;
+    ax.paint(x => { const z = contZone(x, t, { c0, v, t0: T0, h: 1, tI: .5, lam }); const d = x - c;
+      return { r: R, I: z.I * ig + thr * Math.exp(-(((d - 1.6) / .5) ** 2)), G: z.G, P: d > 1 ? lo * z.P : 0 }; });
+    lp.place(t, p => ({ c, d: .9 + Math.min(2.6, -Math.log(1 - p.u * .999) * lam), ew: 1.4, rin: .55 * R, rout: R + .5, v: 2.2, env: li, mask: [1, lo, lo, lo], xmax: X1 - .1 }));
+    const Lx = -3.4 + .92 * ramp(t - T0), D = lerp(10, 7.8, ease(t / 5));
+    cam.position.set(Lx - 1.6, 2.4, D); cam.lookAt(Lx, -.15, 0); offset(.14); };
+}
+
+// ---------------------------------------------------------------- B · diameter doubles: √2 faster
+if (S === 'B') {
+  const gM = new THREE.Group(), gT = new THREE.Group(); gM.position.y = 1.1; scene.add(gM, gT);
+  const X0 = -8.5, X1 = 9.5, c0 = -7, t0 = 5.4, tI = 5;
+  const axM = ringTube(gM, X0, X1), axT = ringTube(gT, X0, X1);
+  const lpM = loops(gM, 420, .06), lpT = loops(gT, 220, .06);
+  const Rt = t => lerp(.5, 1, ease((t - 1) / 2.5));
+  const ZM = { c0, v: Math.SQRT2, t0, h: Math.SQRT2, tI, lam: Math.SQRT2 }, ZT = { c0, v: 1, t0, h: 1, tI, lam: 1 };
+  const cOf = (z, t) => z.c0 + z.v * Math.max(0, t - z.t0);
+  const F = (g, v) => g.localToWorld(v.clone());
+  Object.assign(anchors, { thickAxon: () => F(gM, V3(X1 - 1.4, Rt(t_), 0)), thinAxon: () => F(gT, V3(X1 - 1.4, .5, 0)), thickZone: () => F(gM, V3(cOf(ZM, t_), Rt(t_) + .1, 0)),
+    thinZone: () => F(gT, V3(cOf(ZT, t_), .6, 0)), thickInside: () => F(gM, V3(cOf(ZM, t_) + 1.6, 0, 0)), thickReach: () => F(gM, V3(cOf(ZM, t_) + Math.SQRT2 + 2.4, Rt(t_) + .3, 0)),
+    thinReach: () => F(gT, V3(cOf(ZT, t_) + 1 + 1.7, .8, 0)), refractory: () => F(gM, V3(cOf(ZM, t_) - 2.6, Rt(t_) + .1, 0)) });
+  update = t => { t_ = t; const R = Rt(t);
+    gT.visible = t >= 3.5; gT.position.y = lerp(1.1, -1.7, ease((t - 3.5) / 1.3));
+    const paint = (ax, Z, r) => ax.paint(x => { const z = contZone(x, t, Z); return { r, I: z.I, G: z.G, P: z.P }; });
+    paint(axM, ZM, R); paint(axT, ZT, .5);
+    const ig = ease((t - tI) / .6);
+    lpM.place(t, p => ({ c: cOf(ZM, t), d: 1.25 + Math.min(3.8, -Math.log(1 - p.u * .999) * ZM.lam), ew: 2, rin: .55 * R, rout: R + .5, v: 2.8, env: ig, xmax: X1 - .1 }));
+    lpT.place(t, p => ({ c: cOf(ZT, t), d: .9 + Math.min(2.6, -Math.log(1 - p.u * .999) * ZT.lam), ew: 1.4, rin: .35, rout: .95, v: 2.2, env: ig * (t >= 3.5), xmax: X1 - .1 }));
+    const k = t / 15; cam.position.set(.2, 3.0 - .3 * k, 16.8 - 1.2 * k); cam.lookAt(1.0, -.4, 0); offset(.04); };
+}
+
+// ---------------------------------------------------------------- C · myelin wraps on, Na⁺ channels packed at nodes
+if (S === 'C') {
+  const g = new THREE.Group(); scene.add(g);
+  const nodes = [-7.2, -3.6, 0, 3.6, 7.2], A = myelAxon(g, { X0: -9.4, X1: 9.4, nodes });
+  const all = [...A.ends.slice(0, 1), ...A.sl, ...A.ends.slice(1)].sort((a, b) => a.xc - b.xc);
+  Object.assign(anchors, { axon: () => V3(-8.9, .5, 0), myelin: () => V3(1.8, .85, 0), node: () => V3(0, .55, 0), naChannels: () => V3(0, .2, .52), internode: () => V3(5.4, .85, 0),
+    schwannNucleus: () => A.sl[2].nu.position.clone(), nodeLeft: () => V3(-3.6, .55, 0) });
+  update = t => { t_ = t;
+    A.ax.paint(() => ({ r: .5 }));
+    all.forEach((o, k) => { const e = ease((t - 1.5 - k * .55) / 1.4); o.s.visible = o.nu.visible = e > .01;
+      o.s.scale.set(lerp(.25, 1, e), lerp(.5 / .85, 1, e), lerp(.5 / .85, 1, e)); o.m.opacity = .74 * e; o.nu.scale.set(Math.min(.5, o.L * .14) * e + .001, .11 * e + .001, .26 * e + .001); });
+    A.naNodes.forEach((im, n) => { const e = ease((t - 6.6 - n * .25) / .6); setDots(im, d => ({ p: d.p, s: .05 * e + .0001 })); });
+    { const e = ease((t - 7.8) / .6); setDots(A.naInter, d => ({ p: d.p, s: .05 * e + .0001 })); }
+    camPath([[0, [-1.6, 3.6, 15.6], [.6, -.2, 0]], [9, [-1.2, 3.1, 14.2], [.6, -.2, 0]], [12, [-1.0, 1.35, 3.7], [.05, -.05, 0]], [15, [-.8, 1.25, 3.4], [.05, -.05, 0]]], t);
+    offset(lerp(.12, .1, ease((t - 9) / 3))); };
+}
+
+// ---------------------------------------------------------------- D · saltatory conduction, then race vs a bare axon
+if (S === 'D') {
+  const g = new THREE.Group(), r1 = new THREE.Group(), r2 = new THREE.Group(); scene.add(g, r1, r2); r1.position.y = 1.6; r2.position.y = -1.6;
+  const nodes = [-7.2, -3.6, 0, 3.6, 7.2], tn = [1, 3, 5, 7, 9], A = myelAxon(g, { X0: -9.4, X1: 9.4, nodes });
+  const lp = loops(g, 260, .05);
+  const rn = Array.from({ length: 8 }, (_, k) => -8.4 + 2.4 * k), rt = rn.map((_, k) => 12 + .4 * k);
+  const RA = myelAxon(r1, { X0: -9.2, X1: 9.2, nodes: rn }), RB = ringTube(r2, -9.2, 9.2);
+  const ZB = { c0: -8.6, v: .6, t0: 12.3, h: .6, tI: 12, lam: 1 };
+  const cur = t => { let n = -1; tn.forEach((x, i) => { if (t >= x) n = i; }); return n; };
+  const F = (gr, v) => gr.localToWorld(v.clone());
+  const lastR = t => { let k = 0; rt.forEach((x, i) => { if (t >= x) k = i; }); return k; };
+  Object.assign(anchors, { firingNode: () => V3(nodes[Math.max(0, cur(t_))], .9, 0), nextNode: () => V3(nodes[Math.min(4, cur(t_) + 1)], .9, 0),
+    internode: () => V3(nodes[Math.max(0, Math.min(3, cur(t_)))] + 1.8, .85, 0), insideCurrent: () => V3(nodes[Math.max(0, Math.min(3, cur(t_)))] + 1.3, .05, 0),
+    myelin: () => V3(-5.4, .85, 0), raceMyelinated: () => F(r1, V3(-6, .85, 0)), raceBare: () => F(r2, V3(-6, .5, 0)),
+    myelPulse: () => F(r1, V3(rn[lastR(t_)], .9, 0)), barePulse: () => F(r2, V3(ZB.c0 + ZB.v * Math.max(0, t_ - ZB.t0), .6, 0)) });
+  update = t => { t_ = t; const race = t >= 11; g.visible = !race; r1.visible = r2.visible = race;
+    if (!race) {
+      const Ls = [0, 0, 0, 0];
+      A.ax.paint(x => { let I = 0, L = 0, G = 0; nodes.forEach((xn, n) => { const u = t - tn[n], b = band(x, xn);
+          if (b > 0) { I = Math.max(I, b * fl(u)); if (u > 1.3) G = Math.max(G, b * ease((u - 1.3) / .3) * (1 - ease((u - 2.6) / .5))); }
+          if (n < 4 && x > xn && x < nodes[n + 1] && u > 0) { const l = .35 * ease(u / .4) * (1 - ease((u - 1.2) / .8)); L = Math.max(L, l); Ls[n] = l; } });
+        return { r: .5, I, L, G, gs: 2.1 }; });
+      A.sl.forEach((o, n) => { o.m.emissiveIntensity = .1 + Ls[n] * .7; });
+      const n = cur(t);
+      lp.place(t, p => { if (n < 0 || n > 3) return null; const u = t - tn[n];
+        return { c: nodes[n], d: p.u > .05 ? 3.6 + (p.w - .5) * .1 : .6 + p.u / .05 * 2.4, ew: .3, rin: .4, rout: 1.08, v: 5, env: ease((u - .05) / .3) * (1 - ease((u - 1.7) / .3)) }; });
+      const k = t / 11; cam.position.set(-1.6 + .8 * k, 3.8 - .4 * k, 15.6 - 1.2 * k); cam.lookAt(.6, -.3, 0); offset(.1);
+    } else {
+      RA.ax.paint(x => { let I = 0, L = 0; rn.forEach((xn, k) => { const u = t - rt[k], b = band(x, xn);
+          if (b > 0) I = Math.max(I, b * (k === 7 && u > .15 ? Math.max(.55, fl(u * 3)) : fl(u * 3)));
+          if (k < 7 && x > xn && x < rn[k + 1] && u > 0) L = Math.max(L, .35 * ease(u / .1) * (1 - ease((u - .4) / .6))); });
+        return { r: .5, I, L, gs: 2.1 }; });
+      RB.paint(x => { const z = contZone(x, t, ZB); return { r: .5, I: z.I, G: z.G, P: z.P }; });
+      cam.position.set(.4, 2.3, 17.2 - .6 * (t - 11) / 9); cam.lookAt(.4, -.1, 0); offset(.06);
+    } };
+}
+
+// ---------------------------------------------------------------- E · demyelination: leak → late → block
+if (S === 'E') {
+  const g = new THREE.Group(); scene.add(g);
+  const nodes = [-7.2, -3.6, 0, 3.6, 7.2], A = myelAxon(g, { X0: -9.4, X1: 9.4, nodes }), lp = loops(g, 320, .05);
+  const fires = [{ n: 0, t: 5, a: 1 }, { n: 1, t: 6.5, a: 1 }, { n: 3, t: 9.5, a: .75 }, { n: 4, t: 11, a: 1 }, { n: 0, t: 13, a: 1 }, { n: 1, t: 14.5, a: 1 }];
+  const segs = [{ s: 5, e: 6.5, src: -7.2, k: 'n' }, { s: 6.5, e: 9.5, src: -3.6, k: 'leak', reach: .18 }, { s: 9.5, e: 11, src: 3.6, k: 'n' },
+    { s: 13, e: 14.5, src: -7.2, k: 'n' }, { s: 14.5, e: 18, src: -3.6, k: 'leak', reach: .05 }];
+  const pre = t => t < 12 ? .3 * ease((t - 7.8) / 1.7) * (t < 9.5 ? 1 : 0) : t < 16.6 ? .25 * ease((t - 15.6) / 1) : lerp(.25, .12, ease((t - 16.6) / 3.4));
+  const dm = t => ease((t - 2) / 2); // demyelination progress
+  const spread = A.naNodes[2].base.map(() => ({ x: -3.1 + rnd() * 6.2, keep: rnd() < .4 }));
+  Object.assign(anchors, { intactMyelin: () => V3(-5.4, .85, 0), demyelinated: () => V3(1.2, .52, 0), leak: () => V3(-1.6, .85, 0), firstNode: () => V3(-3.6, .9, 0),
+    lateNode: () => V3(3.6, .9, 0), blockNode: () => V3(3.6, .9, 0), lastNode: () => V3(7.2, .9, 0), naDispersed: () => V3(1.4, .3, .5) });
+  update = t => { t_ = t; const k = dm(t);
+    [1, 2].forEach(i => { const o = A.sl[i]; o.m.opacity = .74 * (1 - k); o.s.scale.set(1, lerp(1, .5 / .85 * 1.02, k), lerp(1, .5 / .85 * 1.02, k)); o.s.visible = k < .99;
+      o.nu.scale.set(Math.min(.5, o.L * .14) * (1 - k) + .001, .11 * (1 - k) + .001, .26 * (1 - k) + .001); });
+    { const e = ease((t - 2.5) / 2); setDots(A.naNodes[2], (d, i) => ({ p: V3(lerp(d.p.x, spread[i].x, e), d.p.y, d.p.z), s: .05 * (spread[i].keep ? 1 : 1 - e) + .0001 })); }
+    const Ls = [0, 0, 0, 0]; let stretch = 0;
+    A.ax.paint(x => { let I = 0, L = 0, G = 0;
+      fires.forEach(f => { const u = t - f.t, xn = nodes[f.n], b = band(x, xn);
+        if (b > 0) { I = Math.max(I, b * f.a * fl(u)); if (u > 1.3) G = Math.max(G, b * ease((u - 1.3) / .3) * (1 - ease((u - 2.6) / .5))); }
+        if (u > 0) { const env = ease(u / .4) * (1 - ease((u - (f.n === 1 ? 2.2 : 1.2)) / .8));
+          if (f.n === 1) { if (x > -3.6 && x < 3.6) { const l = .38 * env * Math.exp(-(x + 3.6) / 1.8); L = Math.max(L, l); } stretch = Math.max(stretch, env); }
+          else if (f.n < 4 && x > xn && x < nodes[f.n + 1]) { const l = .35 * env; L = Math.max(L, l); Ls[f.n] = Math.max(Ls[f.n], l); } } });
+      I = Math.max(I, band(x, 3.6) * pre(t)); return { r: .5, I, L, G, gs: 2.1 }; });
+    A.sl.forEach((o, n) => { o.m.emissiveIntensity = .1 + Ls[n] * .7; });
+    lp.place(t, p => { const sg = segs.find(s => t >= s.s && t < s.e); if (!sg) return null; const u = t - sg.s, env = ease((u - .05) / .3) * (1 - ease((u - (sg.e - sg.s - .4)) / .4));
+      if (sg.k === 'n') return { c: sg.src, d: 3.6 + (p.w - .5) * .1, ew: .3, rin: .4, rout: 1.08, v: 5, env };
+      const d = p.u < sg.reach ? 7.2 : Math.min(6.7, .35 - Math.log(1 - (p.u - sg.reach) / (1 - sg.reach) * .999) * 1.5);
+      return { c: sg.src, d, ew: .3, rin: .4, rout: .8, v: 3.2, env }; });
+    const k2 = t / 20; cam.position.set(-1.0 + .8 * k2, 3.8 - .4 * k2, 15.6 - 1.2 * k2); cam.lookAt(.7, -.3, 0); offset(.1); };
+}
+
+// ---------------------------------------------------------------- shared for F, G: lumpy blob, x-aligned stick, growth cone
+function blobGeo(r = 1, amp = .12) { const gg = new THREE.IcosahedronGeometry(r, 3), p = gg.attributes.position, o = [rnd() * 9, rnd() * 9, rnd() * 9];
+  for (let i = 0; i < p.count; i++) { P.fromBufferAttribute(p, i); const n = 1 + amp * Math.sin(P.x * 3.1 + o[0]) * Math.sin(P.y * 2.7 + o[1]) * Math.sin(P.z * 3.3 + o[2]) * 2; P.multiplyScalar(n); p.setXYZ(i, P.x, P.y, P.z); }
+  gg.computeVertexNormals(); return gg; }
+const stickGeo = (r, seg = 14) => new THREE.CylinderGeometry(r, r, 1, seg, 1).rotateZ(Math.PI / 2);
+const XAX = V3(1, 0, 0);
+function stick(m, a, b) { const d = b.clone().sub(a), L = d.length(); m.visible = L > .005; m.position.copy(a).addScaledVector(d, .5); m.quaternion.setFromUnitVectors(XAX, d.normalize()); m.scale.set(Math.max(L, .001), 1, 1); }
+const sproutM = mat('#ffc6a0', { roughness: .4, emissive: '#ff9a5a', emissiveIntensity: .15 });
+function growthCone(par, s = 1) { const gc = new THREE.Group(); par.add(gc);
+  const cone = new THREE.Mesh(new THREE.ConeGeometry(.26, .42, 18).rotateZ(-Math.PI / 2), sproutM); cone.scale.set(1, 1, .5); gc.add(cone);
+  const fil = []; for (let i = 0; i < 7; i++) { const f = new THREE.Mesh(stickGeo(.018, 6), sproutM); gc.add(f); fil.push({ f, a: (i / 6 - .5) * 1.7, b: (rnd() - .5) * .5, ph: rnd() * TAU }); }
+  gc.scale.setScalar(s);
+  gc.wig = t => fil.forEach(o => { const a = o.a + .15 * Math.sin(t * 2.3 + o.ph); const st = V3(.12, Math.sin(o.a) * .12, 0);
+    stick(o.f, st, st.clone().add(V3(Math.cos(a) * .38, Math.sin(a) * .34, o.b * .3 + .08 * Math.sin(t * 1.7 + o.ph)))); });
+  return gc; }
+const tubeM = () => glass('#bfe3de', .18, { roughness: .2, clearcoat: 1 });
+const axM = mat('#f2b493', { roughness: .45 });
+const schM = mat('#a594e0', { roughness: .4 });
+
+// ---------------------------------------------------------------- F · Wallerian degeneration and regeneration
+if (S === 'F') {
+  const R = .3, RM = .56, RT = .98, nodes = Array.from({ length: 8 }, (_, k) => -8.2 + 2.4 * k), XC = -3.4, XE = 9.1; // cut at node 3 (x = -3.4)
+  // tube
+  const tube = new THREE.Mesh(new THREE.CylinderGeometry(RT, RT, 18.2, 40, 1, true).rotateZ(Math.PI / 2), tubeM()); tube.position.x = .3; tube.renderOrder = 5; scene.add(tube);
+  [-8.8, 9.4].forEach(x => { const ring = new THREE.Mesh(new THREE.TorusGeometry(RT, .025, 8, 48).rotateY(Math.PI / 2), mat('#9ccfc8')); ring.position.x = x; scene.add(ring); });
+  // cell body (soma) with nucleus and Nissl granules, axon hillock
+  const SX = -10.3, somaM = glass('#f2b493', .55, { roughness: .4 }), soma = new THREE.Mesh(blobGeo(1.35, .05), somaM); soma.position.x = SX; soma.renderOrder = 3; scene.add(soma);
+  const nucl = new THREE.Mesh(sph, nucM); nucl.scale.setScalar(.48); scene.add(nucl);
+  const nissl = []; for (let i = 0; i < 26; i++) { const v = V3(rnd() - .5, rnd() - .5, rnd() - .5).normalize(); const m = new THREE.Mesh(sphLo, mat('#5b3f86', { roughness: .6 })); m.scale.set(.1, .06, .08); scene.add(m); nissl.push({ m, v, r: .75 + rnd() * .3 }); }
+  const hill = new THREE.Mesh(new THREE.CylinderGeometry(R, .7, 1, 20).rotateZ(-Math.PI / 2), axM); hill.position.x = SX + 1.5; scene.add(hill);
+  // proximal axon (stays), distal axon pieces (fragment), terminal + muscle
+  const prox = new THREE.Mesh(stickGeo(R, 18), axM); scene.add(prox);
+  const NP = 14, pieces = []; for (let i = 0; i < NP; i++) { const x0 = XC + .15 + i * (XE - XC - .15) / NP, L = (XE - XC - .15) / NP; const m = new THREE.Mesh(stickGeo(1, 16), axM); scene.add(m); pieces.push({ m, x: x0 + L / 2, L, d: rnd() * .8, jy: (rnd() - .5) * .14, jz: (rnd() - .5) * .14, te: 0 }); }
+  const term = new THREE.Mesh(sph, axM); term.position.x = XE + .15; term.scale.set(.35, .45, .45); scene.add(term);
+  const musM = mat('#d98a86', { roughness: .5 });
+  [[-0.5, 0], [.45, .25], [0, -.5]].forEach(([y, z], i) => { const c = new THREE.Mesh(new THREE.CapsuleGeometry(.32, 2.6, 6, 16), musM); c.position.set(10.25 + i * .35, y, z); scene.add(c); });
+  // myelin: proximal sleeves stay; distal sleeves → 4 ovoids each
+  const gap = .3, sleeves = [], ovoids = [];
+  for (let k = 0; k < 7; k++) { const a = nodes[k] + gap / 2, b = nodes[k + 1] - gap / 2, m = sleeveMat(.72), s = new THREE.Mesh(sleeveGeo(b - a, R, RM), m); s.position.x = (a + b) / 2; s.renderOrder = 2; scene.add(s);
+    const nu = new THREE.Mesh(sph, nucM); nu.scale.set(.32, .08, .18); nu.position.set(s.position.x + (k % 2 ? .3 : -.3), RM * .97, .05); scene.add(nu); sleeves.push({ s, m, nu, xc: s.position.x, distal: s.position.x > XC });
+    if (s.position.x > XC) for (let j = 0; j < 3; j++) { const om = sleeveMat(.75); const o = new THREE.Mesh(sph, om); o.renderOrder = 2; scene.add(o); ovoids.push({ o, om, x: s.position.x + (j - 1) * .68, d: rnd() * .6, te: 0, jy: (rnd() - .5) * .12 }); } }
+  // macrophages
+  const macM = mat('#e8735e', { roughness: .5, sheen: .8 });
+  const macs = [-2.0, 0, 2, 4, 6, 8].map((x, i) => { const m = new THREE.Mesh(blobGeo(1, .1), macM); scene.add(m); return { m, x, sy: 3.2 + rnd() * 1.5, sz: (rnd() - .5) * 3, ph: rnd() * TAU, i }; });
+  const nearMac = x => macs.reduce((b, m) => Math.abs(m.x - x) < Math.abs(b.x - x) ? m : b);
+  pieces.forEach(p => { p.te = 6.7 + Math.abs(nearMac(p.x).x - p.x) * 1.3 + rnd() * .5; });
+  ovoids.forEach(p => { p.te = 6.9 + Math.abs(nearMac(p.x).x - p.x) * 1.3 + rnd() * .5; });
+  // Schwann cells → bands of Büngner (3 columns at 90°, 210°, 330°)
+  const schw = []; for (let c = 0; c < 3; c++) for (let j = 0; j < 6; j++) { const a = c * TAU / 3, x = -2.6 + j * 2.0 + c * .3;
+    const m = new THREE.Mesh(new THREE.CapsuleGeometry(.13, 1.4, 4, 10).rotateZ(Math.PI / 2), schM); scene.add(m);
+    schw.push({ m, end: V3(x, .42 * Math.cos(a), .42 * Math.sin(a)), start: V3(x + (rnd() - .5) * 1.2, (rnd() - .5) * 1.1, (rnd() - .5) * 1.1), ra: rnd() * 3, d: rnd() * 1.2 }); }
+  // sprouts
+  const main = new THREE.Mesh(stickGeo(.14), sproutM); scene.add(main);
+  const sides = [V3(.6, .55, .25), V3(.55, -.35, -.5)].map(dir => ({ m: new THREE.Mesh(stickGeo(.07), sproutM), dir: dir.normalize() })); sides.forEach(s => scene.add(s.m));
+  const gc = growthCone(scene, 1.6);
+  const flash = new THREE.Mesh(sph, new THREE.MeshBasicMaterial({ color: '#ffd36a', transparent: true, opacity: .6, blending: THREE.AdditiveBlending, depthWrite: false })); flash.position.x = XC; scene.add(flash);
+  const tipP = t => -3.55 + (t < 16 ? 0 : t < 17.5 ? .65 * ease((t - 16) / 1.5) : .65 + (Math.min(t, 27.5) - 17.5) * 1.1 * (t > 18 ? 1 : 0) + (t > 17.5 && t < 18 ? 0 : 0));
+  const tip = t => t < 18 ? tipP(t) : -2.9 + (Math.min(t, 27.5) - 18) * 1.1;
+  const proxEnd = t => t < 1.5 ? XC : lerp(XC, -3.55, ease((t - 1.5) / .8));
+  Object.assign(anchors, { cellBody: () => V3(SX, 1.45, 0), nucleus: () => nucl.position.clone(), proximalAxon: () => V3(-6.5, RM, 0), cut: () => V3(XC, RT, 0), tube: () => V3(5.2, RT, 0),
+    distalFragments: () => V3(2.2, R + .1, 0), myelinOvoids: () => V3(5.0, .5, 0), macrophage: () => macs[2].m.position.clone(), schwannColumn: () => V3(4.6, .55, 0),
+    proximalStump: () => V3(-3.6, R + .05, 0), sprout: () => V3(-3.1, .7, .2), growthCone: () => V3(tip(t_) + .2, .25, 0), muscle: () => V3(10.6, 1.6, 0) });
+  update = t => { t_ = t;
+    const pe = proxEnd(t); stick(prox, V3(SX + 1.9, 0, 0), V3(pe, 0, 0));
+    flash.scale.setScalar(.5 * Math.sin(Math.PI * cl((t - 1.5) / 1.1))); flash.visible = t > 1.5 && t < 2.6;
+    // distal axon: intact → fragments (3.5-6, staggered) → engulfed
+    pieces.forEach(p => { const f = ease((t - 3.5 - p.d) / 1.4), e = ease((t - p.te) / .7), dx = t > 1.5 ? ease((t - 1.5) / .8) * .1 : 0;
+      p.m.visible = e < .99; const len = p.L * lerp(1.03, .6, f), rr = R * lerp(1, 1.15, f) * (1 - e);
+      p.m.scale.set(len * (1 - e) + .001, rr + .001, rr + .001); p.m.position.set(p.x + dx, p.jy * f, p.jz * f); p.m.rotation.set(0, p.jz * 3 * f, p.jy * 3 * f); });
+    { const e = ease((t - 6.2) / 1.5); term.scale.set(.35 * (1 - e) + .001, .45 * (1 - e) + .001, .45 * (1 - e) + .001); }
+    // myelin
+    sleeves.forEach(o => { if (!o.distal) return; const f = ease((t - 4) / 1.5); o.m.opacity = .72 * (1 - f); o.s.visible = f < .99; o.nu.visible = f < .5; });
+    ovoids.forEach(p => { const f = ease((t - 4 - p.d * .5) / 1.5), e = ease((t - p.te) / .7); p.o.visible = f > .01 && e < .99;
+      const s = f * (1 - e); p.o.scale.set(.31 * s + .001, (RM * .8) * s + .001, (RM * .8) * s + .001); p.o.position.set(p.x, p.jy * f, 0); p.om.opacity = .75; });
+    // macrophages: in 4.5-6.5, eat 6.6-9.4 (drift a little), leave 10-12
+    macs.forEach(o => { const a = ease((t - 4.5 - o.i * .25) / 2), l = ease((t - 10 - o.i * .2) / 2), eat = cl((t - 6.6) / 2.8);
+      o.m.visible = a > .01 && l < .99; const sc = .42 * (1 + .25 * eat) * (1 - l);
+      o.m.scale.setScalar(sc + .001); o.m.position.set(o.x + .6 * Math.sin(eat * Math.PI + o.ph) * (eat > 0), lerp(o.sy, .12, a) + l * 3.5, lerp(o.sz, .3, a) + l * 1.2); o.m.rotation.set(t * .3 + o.ph, t * .2, 0); });
+    // cell body chromatolysis (10-12.5)
+    { const c = ease((t - 10) / 2.5); soma.scale.setScalar(1 + .14 * c); soma.position.x = SX - .1 * c; nucl.position.set(SX - .62 * c, .5 * c, .15 * c);
+      nissl.forEach(o => { const r = lerp(o.r, 1.3, c); o.m.position.set(SX + o.v.x * r * 1.0, o.v.y * r, o.v.z * r); o.m.material.opacity = 1; o.m.scale.set(.1 * (1 - .5 * c), .06 * (1 - .5 * c), .08 * (1 - .5 * c)); }); }
+    // Schwann cells appear (multiply) 9.5-12.5, align 12.5-15.5
+    schw.forEach(o => { const ap = ease((t - 9.5 - o.ra) / 1), al = ease((t - 12.5 - o.d) / 2); o.m.visible = ap > .01;
+      o.m.position.copy(o.start).lerp(o.end, al); o.m.scale.set(lerp(.6, 1, al) * ap + .001, ap + .001, ap + .001); o.m.rotation.set(0, (1 - al) * (o.ra - 1.5) * .5, (1 - al) * (o.d - .6) * .6); });
+    // sprouts from the proximal stump (16-17.5), main one with growth cone advances 18-27.5, side sprouts retract 20-22
+    const tp = tip(t); main.visible = t > 16; stick(main, V3(pe - .05, 0, 0), V3(tp, 0, 0));
+    sides.forEach(s => { const L = .85 * ease((t - 16) / 1.5) * (1 - ease((t - 20) / 2)); s.m.visible = L > .01; stick(s.m, V3(pe - .1, 0, 0), V3(pe - .1, 0, 0).addScaledVector(s.dir, L)); });
+    gc.visible = t > 16; gc.position.set(tp, 0, 0); gc.scale.setScalar(1.6 * ease((t - 16) / 1)); gc.wig(t);
+    // camera
+    if (t < 18) camPath([[0, [.3, 6.5, 21], [.2, 0, 0]], [1.4, [-2.6, 3.2, 8.6], [-2.8, 0, 0]], [2.8, [-2.4, 3.1, 8.2], [-2.6, 0, 0]], [4.5, [3.5, 3.6, 10.5], [3, 0, 0]],
+      [9.2, [4, 3.2, 9.8], [3.2, 0, 0]], [10.6, [-9, 2.7, 7.8], [-9.7, 0, 0]], [12.6, [-9.2, 2.6, 7.3], [-9.9, 0, 0]], [14.2, [3, 3.6, 10.5], [2.8, 0, 0]],
+      [16, [-1.7, 2.4, 6.8], [-2.5, 0, 0]], [18, [-1.5, 2.4, 7.2], [-2.1, 0, 0]]], t);
+    else { const k = ease((t - 18) / 1.2), lx = lerp(-2.1, Math.min(tp, 8.4) - .5, k); cam.position.set(lx + .6, 2.4 + .3 * k, 7.2 + .6 * k); cam.lookAt(lx, 0, 0); }
+    offset(.12); };
+}
+
+// ---------------------------------------------------------------- G · Seddon: neurapraxia, axonotmesis, neurotmesis
+if (S === 'G') {
+  const R = .22, RM = .42, RT = .72, rows = [2.5, 0, -2.5].map(y => { const g = new THREE.Group(); g.position.y = y; scene.add(g); return g; });
+  const nodes = Array.from({ length: 7 }, (_, k) => -6.4 + 2 * k), gap = .26;
+  const nerve = (g, x0, x1, { sleeves = true, axon = true, tubeOn = true } = {}) => { // straight nerve piece from x0 to x1 in group g
+    if (tubeOn) { const tb = new THREE.Mesh(new THREE.CylinderGeometry(RT, RT, x1 - x0, 32, 1, true).rotateZ(Math.PI / 2), tubeM()); tb.position.x = (x0 + x1) / 2; tb.renderOrder = 5; g.add(tb); }
+    if (axon) { const a = new THREE.Mesh(stickGeo(R, 16), axM); stick(a, V3(x0, 0, 0), V3(x1, 0, 0)); g.add(a); }
+    const sl = []; if (sleeves) for (let k = 0; k < nodes.length - 1; k++) { const a = Math.max(x0, nodes[k] + gap / 2), b = Math.min(x1, nodes[k + 1] - gap / 2); if (b - a < .5) continue;
+      const m = sleeveMat(.75), s = new THREE.Mesh(sleeveGeo(b - a, R, RM), m); s.position.x = (a + b) / 2; s.renderOrder = 2; g.add(s); sl.push({ s, m, a, b }); }
+    return sl; };
+  const column = (g, x0, x1) => { for (let c = 0; c < 3; c++) for (let x = x0 + .7 + c * .25; x < x1 - .6; x += 1.5) { const a = c * TAU / 3;
+    const m = new THREE.Mesh(new THREE.CapsuleGeometry(.09, 1.05, 4, 10).rotateZ(Math.PI / 2), schM); m.position.set(x, .3 * Math.cos(a), .3 * Math.sin(a)); g.add(m); } };
+  // row 1 · neurapraxia: everything intact except one damaged myelin patch (sleeve 3); pulses stop there
+  const ax1 = ringTube(rows[0], -6.6, 6.6, .1, .9); ax1.caps.forEach(c => c.material = axM);
+  const sl1 = nerve(rows[0], -6.6, 6.6, { axon: false }); const dmg = sl1[3]; dmg.s.visible = false; const XB = dmg.a;
+  [[.25, .7, .2], [.75, .55, -.15], [1.3, .8, .1], [1.7, .5, -.2]].forEach(([dx, s, rz]) => { const m = new THREE.Mesh(blobGeo(1, .22), mat('#e3cfa9', { transparent: true, opacity: .8, depthWrite: false, roughness: .7 })); m.position.set(dmg.a + dx, .16 * Math.sign(rz), .1); m.scale.set(.42 * s, .55 * s, .55 * s); m.rotation.z = rz; rows[0].add(m); });
+  // row 2 · axonotmesis: axon cut at -1.5, tube intact, distal = Schwann columns, sprout grows along the same tube
+  nerve(rows[1], -6.6, 6.6, { axon: false, sleeves: false }); const sl2 = nerve(rows[1], -6.6, -1.6, { tubeOn: false }); column(rows[1], -1.3, 6.6);
+  const sp2 = new THREE.Mesh(stickGeo(.1), sproutM); rows[1].add(sp2); const gc2 = growthCone(rows[1], 1.15);
+  // row 3 · neurotmesis: whole nerve cut, ends apart and misaligned, bulb + misdirected sprouts
+  nerve(rows[2], -6.6, -1.3); const dist = new THREE.Group(); dist.position.set(.9, -.35, 0); dist.rotation.z = -.12; rows[2].add(dist);
+  nerve(dist, 0, 5.8, { axon: false, sleeves: false }); column(dist, 0, 5.8);
+  const bulb = new THREE.Mesh(blobGeo(1, .2), sproutM); bulb.position.x = -1.3; rows[2].add(bulb);
+  const curves = [[[-1.2, 0, 0], [-.6, .5, .2], [-.4, 1.1, .1], [-.9, 1.5, 0]], [[-1.2, 0, 0], [-.5, -.3, .4], [.1, -.9, .6], [.0, -1.5, .3]],
+    [[-1.2, 0, 0], [-.4, .2, -.4], [.3, .7, -.6], [.6, 1.3, -.4]], [[-1.2, 0, 0], [-1.0, -.5, -.3], [-1.6, -1.0, -.2], [-2.2, -1.2, 0]]]
+    .map(pts => { const tg = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map(p => V3(...p))), 40, .06, 6); const m = new THREE.Mesh(tg, sproutM); rows[2].add(m); return m; });
+  const tip2 = t => -1.5 + Math.max(0, t - 4.6) * .52;
+  const F = (g, v) => g.localToWorld(v.clone());
+  Object.assign(anchors, { neurapraxia: () => F(rows[0], V3(-6.2, RT + .1, 0)), damagedMyelin: () => F(rows[0], V3(XB + .9, RM, 0)), blockPoint: () => F(rows[0], V3(XB, R + .1, 0)),
+    axonotmesis: () => F(rows[1], V3(-6.2, RT + .1, 0)), cut2: () => F(rows[1], V3(-1.5, R + .1, 0)), tubeIntact: () => F(rows[1], V3(4.5, RT, 0)), sprout2: () => F(rows[1], V3(tip2(t_), .25, 0)),
+    neurotmesis: () => F(rows[2], V3(-6.2, RT + .1, 0)), gap3: () => F(rows[2], V3(-.2, RT, 0)), tubeEnds3: () => F(dist, V3(0, RT, 0)), sprouts3: () => F(rows[2], V3(-.6, 1.3, 0)) });
+  update = t => { t_ = t;
+    rows.forEach((g, i) => { const e = ease((t - 4 * i) / .6); g.visible = e > .01; g.scale.setScalar(.001 + .999 * e); g.position.x = (1 - e) * 2; });
+    // pulses every 3.4 s from 0.6, run at 3 units/s and stop at the damaged patch
+    ax1.paint(x => { let I = 0; for (let k = 0; k < 4; k++) { const u = t - .6 - 3.4 * k; if (u < 0) continue; const c = Math.min(-6.6 + 3 * u, XB - .25), reach = (XB - .25 + 6.6) / 3;
+        const fade = 1 - ease((u - reach) / .9); I = Math.max(I, fade * (1 - ease((Math.abs(x - c) - .4) / .4)) * (x < XB ? 1 : 0)); } return { r: R, I, gs: 1.6 }; });
+    const tp = tip2(t); sp2.visible = t > 4.6; stick(sp2, V3(-1.6, 0, 0), V3(tp, 0, 0)); gc2.visible = t > 4.6; gc2.position.set(tp, 0, 0); gc2.wig(t);
+    { const b = ease((t - 8.6) / 2); bulb.scale.set(.2 + .25 * b, .3 + .32 * b, .3 + .32 * b); }
+    curves.forEach((m, i) => { const k = ease((t - 8.8 - i * .4) / 2.6); m.visible = k > .01; m.geometry.setDrawRange(0, 36 * Math.floor(40 * k)); });
+    cam.position.set(1.2, 1.4, 14.2 - .9 * t / 14); cam.lookAt(.8, 0, 0); offset(.12); };
+}
+
+window.renderAt = t => { update(t); renderer.render(scene, cam); };
+window.proj = (t, names) => { update(t); cam.updateMatrixWorld(); return Object.fromEntries((names || Object.keys(anchors)).map(n => { const v = anchors[n]().project(cam);
+  return [n, [Math.round((v.x + 1) / 2 * 1920), Math.round((1 - v.y) / 2 * 1080), v.z < 1 ? 1 : 0]]; })); };
+window.ready = true;
+</script></body></html>
