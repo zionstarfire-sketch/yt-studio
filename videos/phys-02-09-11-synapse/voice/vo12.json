@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A toxin cleaves SNAP twenty-five in a nerve terminal. What is the direct effect? A: calcium can no longer enter the terminal. B: vesicles can't fuse, so transmitter isn't released. C: postsynaptic receptors are blocked. D: transmitter isn't broken down in the cleft.",
+  "who": null,
+  "start": 2.641,
+  "end": 20.192
+ },
+ {
+  "pause": true,
+  "start": 20.792,
+  "end": 23.792
+ },
+ {
+  "text": "It's B. SNAP twenty-five is a surface SNARE. Without it the zip can't close, so calcium still comes in but the vesicle never fuses. C is a receptor blocker, and D is an enzyme problem.",
+  "who": null,
+  "start": 23.792,
+  "end": 38.078
+ }
+]

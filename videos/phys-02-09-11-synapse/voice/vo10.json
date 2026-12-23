@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Not every synapse needs a bottle. Some neurons are wired together through gap junctions. Remember connexins.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.531
+ },
+ {
+  "text": "That's an electrical synapse. The gap is only about two to four nanometres, and current flows straight from one cell into the next.",
+  "who": null,
+  "start": 7.131,
+  "end": 16.518
+ },
+ {
+  "text": "So there's almost no delay. It usually works both ways. But it can't amplify, and it can't easily turn a signal into inhibition.",
+  "who": null,
+  "start": 17.118,
+  "end": 26.506
+ },
+ {
+  "text": "So you find them where cells must act together. Heart muscle, smooth muscle, and some brain circuits that fire in sync.",
+  "who": null,
+  "start": 27.106,
+  "end": 35.678
+ },
+ {
+  "text": "Chemical synapses are slower, but flexible. They can excite or inhibit, amplify, and change with use.",
+  "who": null,
+  "start": 36.278,
+  "end": 42.808
+ }
+]

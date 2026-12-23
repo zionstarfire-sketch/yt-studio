@@ -1,0 +1,38 @@
+[
+ {
+  "text": "So how does the neuron decide? It adds everything up, at one place. The axon hillock, where the axon leaves the cell body.",
+  "who": null,
+  "start": 0.0,
+  "end": 9.388
+ },
+ {
+  "text": "Why there? It has the most voltage-gated sodium channels of anywhere in the neuron, so its threshold is the easiest to reach. It's the trigger zone.",
+  "who": null,
+  "start": 9.988,
+  "end": 20.6
+ },
+ {
+  "text": "Two ways to add up. Temporal summation is one input firing again and again, fast, so each EPSP lands on the tail of the last.",
+  "who": null,
+  "start": 21.2,
+  "end": 31.404
+ },
+ {
+  "text": "Spatial summation is many inputs firing at the same moment, from different places on the neuron.",
+  "who": null,
+  "start": 32.004,
+  "end": 38.535
+ },
+ {
+  "text": "Picture it as a bathtub. This is an analogy. EPSPs are taps pouring in. IPSPs are the drain. The tub only overflows, and the neuron only fires, if the water reaches the rim at the hillock.",
+  "who": null,
+  "start": 39.135,
+  "end": 53.829
+ },
+ {
+  "text": "And location matters. An EPSP on a far dendrite fades before it arrives.",
+  "who": null,
+  "start": 54.429,
+  "end": 59.735
+ }
+]

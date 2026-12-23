@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Alkalosis makes neurons more excitable. Someone with epilepsy who overbreathes blows off carbon dioxide, the blood becomes alkaline, and that can set off a seizure.",
+  "who": null,
+  "start": 0.0,
+  "end": 10.204
+ },
+ {
+  "text": "Acidosis does the opposite. It depresses neurons. A severe acidosis, like uncontrolled diabetic ketoacidosis, can end in coma.",
+  "who": null,
+  "start": 10.804,
+  "end": 18.151
+ },
+ {
+  "text": "Hypoxia is fast. Stop blood flow to the brain, and you lose consciousness within a few seconds.",
+  "who": null,
+  "start": 18.751,
+  "end": 25.69
+ },
+ {
+  "text": "And drugs. Caffeine makes neurons easier to excite. Strychnine blocks glycine receptors. Tetanus stops glycine being released, strychnine stops it working. Both cause convulsions.",
+  "who": null,
+  "start": 26.29,
+  "end": 36.086
+ }
+]

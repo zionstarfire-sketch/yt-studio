@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A neuron at rest receives one EPSP that brings it to minus sixty-five. A second, identical EPSP arrives from the same synapse two milliseconds later. What is the best description? A: spatial summation. B: temporal summation. C: presynaptic inhibition. D: no summation, because the neuron is refractory.",
+  "who": null,
+  "start": 2.641,
+  "end": 21.824
+ },
+ {
+  "pause": true,
+  "start": 22.424,
+  "end": 25.424
+ },
+ {
+  "text": "It's B. Same synapse, quick succession. The first EPSP lasts about fifteen milliseconds, so the second lands on top of it. D is a trap. Graded potentials have no refractory period.",
+  "who": null,
+  "start": 25.424,
+  "end": 38.078
+ }
+]

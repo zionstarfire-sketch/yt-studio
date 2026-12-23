@@ -1,0 +1,32 @@
+[
+ {
+  "text": "One more kind of inhibition, and it's a favourite in vivas.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.49
+ },
+ {
+  "text": "Normal, postsynaptic inhibition puts an IPSP on the neuron itself. That dampens every input to it.",
+  "who": null,
+  "start": 5.09,
+  "end": 11.62
+ },
+ {
+  "text": "Presynaptic inhibition is more precise. An inhibitory neuron synapses onto the axon terminal of one excitatory neuron. An axon-to-axon synapse.",
+  "who": null,
+  "start": 12.22,
+  "end": 20.384
+ },
+ {
+  "text": "It releases GABA there. That opens chloride channels in the terminal, so the next action potential arriving there is smaller. Smaller spike, less calcium in, less transmitter out.",
+  "who": null,
+  "start": 20.984,
+  "end": 32.412
+ },
+ {
+  "text": "In your exam, write: presynaptic inhibition reduces transmitter release from a specific terminal via an axo-axonic synapse, usually through GABA, without changing the postsynaptic neuron's excitability.",
+  "who": null,
+  "start": 33.012,
+  "end": 43.624
+ }
+]

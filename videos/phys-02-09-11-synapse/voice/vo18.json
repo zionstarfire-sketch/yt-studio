@@ -1,0 +1,20 @@
+[
+ {
+  "text": "Exam trap. An IPSP always makes the inside more negative. It sounds right. It's not quite.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.531
+ },
+ {
+  "text": "If chloride's equilibrium is close to the resting potential, opening chloride channels barely moves the voltage. It's still inhibitory. The open channels hold the membrane near rest, so any EPSP arriving at the same time is cancelled out.",
+  "who": null,
+  "start": 7.131,
+  "end": 22.641
+ },
+ {
+  "text": "What makes it inhibitory is pulling the membrane away from threshold, or holding it below. Not the size of the dip.",
+  "who": null,
+  "start": 23.241,
+  "end": 31.812
+ }
+]

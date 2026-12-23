@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Two things about these little bumps.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.449
+ },
+ {
+  "text": "First, they're graded potentials. From the last but one video, FADS. They fade with distance, add up, depend on the stimulus, and stay short range.",
+  "who": null,
+  "start": 3.049,
+  "end": 13.253
+ },
+ {
+  "text": "Second, one EPSP is tiny, often under a millivolt. And it lasts about fifteen milliseconds. That's far longer than a one-millisecond spike.",
+  "who": null,
+  "start": 13.853,
+  "end": 22.833
+ },
+ {
+  "text": "Because they're slow to fade, a new one can land before the last one has gone. That's the key to everything next.",
+  "who": null,
+  "start": 23.433,
+  "end": 32.412
+ },
+ {
+  "text": "In your exam, write: an EPSP is a local depolarisation, usually from sodium entry. An IPSP is a local hyperpolarisation, usually from chloride entry or potassium exit.",
+  "who": null,
+  "start": 33.012,
+  "end": 44.033
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Step four. The signal has to stop, or the next message gets lost. Three ways.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.122
+ },
+ {
+  "text": "Diffusion. Some transmitter simply drifts out of the cleft.",
+  "who": null,
+  "start": 6.722,
+  "end": 10.396
+ },
+ {
+  "text": "Uptake. The terminal pumps it back in to reuse it. That's how noradrenaline, dopamine and serotonin are cleared.",
+  "who": null,
+  "start": 10.996,
+  "end": 18.343
+ },
+ {
+  "text": "Enzymes. Acetylcholinesterase splits acetylcholine in the cleft within milliseconds.",
+  "who": null,
+  "start": 18.943,
+  "end": 22.616
+ },
+ {
+  "text": "Memory trick. The signal is DUE to end. Diffusion, Uptake, Enzymes.",
+  "who": null,
+  "start": 23.216,
+  "end": 27.706
+ },
+ {
+  "text": "Now use it. Block serotonin uptake, and serotonin stays in the cleft longer. That's how SSRI antidepressants work. Block acetylcholinesterase, and acetylcholine builds up. That's the next video.",
+  "who": null,
+  "start": 28.306,
+  "end": 39.735
+ }
+]

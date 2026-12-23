@@ -1,0 +1,14 @@
+[
+ {
+  "text": "Exam trap. A question asks what triggers transmitter release, and sodium entry into the terminal looks right. It's wrong.",
+  "who": null,
+  "start": 0.0,
+  "end": 7.755
+ },
+ {
+  "text": "Sodium carries the action potential into the terminal. But calcium is the trigger. Block the calcium channels and the action potential still arrives, yet nothing is released.",
+  "who": null,
+  "start": 8.355,
+  "end": 19.376
+ }
+]

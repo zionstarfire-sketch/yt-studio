@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Step three. The transmitter crosses the cleft by diffusion and binds receptors on the postsynaptic membrane. There are two families.",
+  "who": null,
+  "start": 0.0,
+  "end": 8.163
+ },
+ {
+  "text": "Ionotropic receptors are the channel. The transmitter binds, the channel opens, and ions flow within about a millisecond. Nicotinic acetylcholine receptors work like this.",
+  "who": null,
+  "start": 8.763,
+  "end": 18.559
+ },
+ {
+  "text": "Metabotropic receptors are G-protein coupled. The transmitter binds, a G protein switches on, and it opens a separate channel or changes a second messenger. Slower, tens to hundreds of milliseconds, but longer lasting. Muscarinic receptors are the classic example.",
+  "who": null,
+  "start": 19.159,
+  "end": 35.078
+ },
+ {
+  "text": "You've met this order before. I Get Kinda Nervous. Ion channel is fastest. G protein next.",
+  "who": null,
+  "start": 35.678,
+  "end": 42.208
+ },
+ {
+  "text": "Memory trick for today. Ionotropic: it IS the channel. Metabotropic: it sends a Message.",
+  "who": null,
+  "start": 42.808,
+  "end": 48.522
+ },
+ {
+  "text": "In your exam, write: ionotropic receptors are ligand-gated ion channels giving fast, brief responses. Metabotropic receptors act through G proteins, giving slower, longer-lasting responses.",
+  "who": null,
+  "start": 49.122,
+  "end": 58.918
+ }
+]

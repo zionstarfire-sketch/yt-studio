@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Step one. The action potential spreads into the terminal and depolarises it.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.898
+ },
+ {
+  "text": "That opens voltage-gated calcium channels, clustered right next to the vesicles, at sites called active zones.",
+  "who": null,
+  "start": 5.498,
+  "end": 12.029
+ },
+ {
+  "text": "Calcium outside is about ten thousand times higher than inside. So it floods in.",
+  "who": null,
+  "start": 12.629,
+  "end": 18.343
+ },
+ {
+  "text": "No calcium, no release. That's the rule to remember.",
+  "who": null,
+  "start": 18.943,
+  "end": 22.616
+ },
+ {
+  "text": "What happens if you lower calcium in the fluid around the synapse? Less calcium enters, fewer vesicles fuse, and the signal weakens. Raise magnesium, which competes with calcium at those channels, and you get the same thing.",
+  "who": null,
+  "start": 23.216,
+  "end": 38.318
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Last property. How neurons are wired.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.449
+ },
+ {
+  "text": "Convergence is many neurons feeding into one. A spinal motor neuron has thousands of synaptic knobs on it. That's what makes spatial summation possible.",
+  "who": null,
+  "start": 3.049,
+  "end": 12.845
+ },
+ {
+  "text": "Divergence is one neuron feeding many. One signal from the motor cortex can reach many motor neurons. It amplifies.",
+  "who": null,
+  "start": 13.445,
+  "end": 21.2
+ },
+ {
+  "text": "Memory trick. Converge to Collect. Diverge to Distribute.",
+  "who": null,
+  "start": 21.8,
+  "end": 25.065
+ }
+]
