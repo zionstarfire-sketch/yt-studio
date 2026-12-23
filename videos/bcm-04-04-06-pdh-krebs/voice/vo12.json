@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A man has been poisoned with arsenic. Which cofactor of pyruvate dehydrogenase is directly targeted? A: thiamine pyrophosphate. B: lipoic acid. C: FAD. D: biotin.",
+  "who": null,
+  "start": 2.641,
+  "end": 12.845
+ },
+ {
+  "pause": true,
+  "start": 13.445,
+  "end": 16.445
+ },
+ {
+  "text": "It's B. Arsenite binds the two sulphur groups of lipoic acid, so the swinging arm on E two stops. Biotin isn't in this complex at all. It belongs to carboxylases, and you'll meet one in part three.",
+  "who": null,
+  "start": 16.445,
+  "end": 31.547
+ }
+]

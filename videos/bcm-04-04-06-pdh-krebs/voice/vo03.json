@@ -1,0 +1,55 @@
+[
+ {
+  "text": "Quick recall from the last biochemistry video. Three questions.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.673
+ },
+ {
+  "text": "One. A reaction has a negative delta G. What does that tell you, and what doesn't it tell you?",
+  "who": null,
+  "start": 4.273,
+  "end": 12.029
+ },
+ {
+  "text": "Two. Where is the energy in ATP stored, and roughly how much comes out when one phosphate is removed?",
+  "who": null,
+  "start": 12.829,
+  "end": 20.584
+ },
+ {
+  "text": "Three. When NAD plus is reduced, what does it become, and what is it carrying?",
+  "who": null,
+  "start": 21.384,
+  "end": 27.506
+ },
+ {
+  "pause": true,
+  "start": 28.306,
+  "end": 31.306
+ },
+ {
+  "text": "One. It's exergonic, so it can go forward on its own. It says nothing about speed.",
+  "who": null,
+  "start": 31.306,
+  "end": 37.837
+ },
+ {
+  "text": "Two. In the phosphoanhydride bonds. Removing the end phosphate has a delta G of about minus thirty point five kilojoules per mole.",
+  "who": null,
+  "start": 38.437,
+  "end": 47.416
+ },
+ {
+  "text": "Three. It becomes NADH. It carries two electrons, as a hydride ion, to the electron transport chain.",
+  "who": null,
+  "start": 48.016,
+  "end": 54.955
+ },
+ {
+  "text": "Today we make a lot of that NADH.",
+  "who": null,
+  "start": 55.555,
+  "end": 58.82
+ }
+]

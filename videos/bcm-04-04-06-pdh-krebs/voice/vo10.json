@@ -1,0 +1,38 @@
+[
+ {
+  "text": "One gate, so it needs a lock. Here's the analogy. A phosphate on pyruvate dehydrogenase is a padlock.",
+  "who": null,
+  "start": 0.0,
+  "end": 7.347
+ },
+ {
+  "text": "PDH kinase adds the phosphate. Padlock on, gate closed.",
+  "who": null,
+  "start": 7.947,
+  "end": 11.62
+ },
+ {
+  "text": "PDH phosphatase takes it off. Gate open.",
+  "who": null,
+  "start": 12.22,
+  "end": 15.078
+ },
+ {
+  "text": "When does it get locked? When energy is plentiful. ATP, NADH and acetyl coenzyme A switch the kinase on. NADH and acetyl CoA are the gate's own products, so they also slow it directly.",
+  "who": null,
+  "start": 15.678,
+  "end": 29.555
+ },
+ {
+  "text": "When does it open? When fuel is needed. Pyruvate and ADP block the kinase. In exercising muscle, calcium switches on the phosphatase. In fat tissue, insulin does.",
+  "who": null,
+  "start": 30.155,
+  "end": 41.176
+ },
+ {
+  "text": "In your exam, write: PDH is inactivated by phosphorylation by PDH kinase, and activated by dephosphorylation by PDH phosphatase.",
+  "who": null,
+  "start": 41.776,
+  "end": 49.531
+ }
+]

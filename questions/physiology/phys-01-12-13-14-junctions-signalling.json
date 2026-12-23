@@ -1,0 +1,1053 @@
+{
+ "meta": {
+  "course": "physiology",
+  "subcourse": "01-general-and-cell",
+  "video": "phys-01-12-13-14-junctions-signalling",
+  "title": "Junctions and Signalling",
+  "status": "34-question practice bank: 17 MCQ, 3 MTF, 3 SATA, 3 gap, 3 TF, 2 essay, 3 viva; the script has no spoken viva moment (written before that rule), viva phys-0112-032 (adrenaline seconds vs cortisol hours) is the recommended one to add; answers need the owner's review"
+ },
+ "questions": [
+  {
+   "id": "phys-0112-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    12
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "Which proteins form the sealing strands of the tight junction?",
+   "options": [
+    "Connexins",
+    "Cadherins",
+    "Claudins and occludin",
+    "Integrins"
+   ],
+   "answer": 2,
+   "explanation": "Tight junctions are zipped shut by claudins and occludin: Claudins Close.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-002",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    12
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The 'fence' function of the tight junction means it:",
+   "options": [
+    "Controls what passes between the cells",
+    "Keeps apical and basolateral membrane proteins apart, maintaining polarity",
+    "Anchors the epidermis to the basement membrane",
+    "Lets ions pass from one cell's cytoplasm to the next"
+   ],
+   "answer": 1,
+   "explanation": "The fence stops top-membrane proteins drifting into the bottom membrane, so the cell keeps a different set of pumps and channels on each side (polarity).",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-003",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    12
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "Water and salt passing BETWEEN epithelial cells, through the tight junction, is called:",
+   "options": [
+    "Transcellular transport",
+    "Paracellular transport",
+    "Transcytosis",
+    "Primary active transport"
+   ],
+   "answer": 1,
+   "explanation": "Paracellular = between the cells, driven only by gradients; transcellular = through the cell, using transporters.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-004",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    12
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which of these is a LEAKY epithelium that reabsorbs about two thirds of the filtered load?",
+   "options": [
+    "Collecting duct",
+    "Urinary bladder",
+    "Proximal tubule",
+    "Epidermis"
+   ],
+   "answer": 2,
+   "explanation": "The proximal tubule is leaky: water and salt pour between its cells. The collecting duct and bladder are tight and hold big gradients.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-005",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    12
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "PLAB"
+   ],
+   "stem": "A 50-year-old has painful mouth sores followed by soft skin blisters that burst with the slightest rub. Antibodies are most likely directed against:",
+   "options": [
+    "Hemidesmosome proteins",
+    "Desmoglein",
+    "Connexins",
+    "Claudins"
+   ],
+   "answer": 1,
+   "explanation": "Pemphigus vulgaris: antibodies against desmoglein, a desmosomal cadherin; cells pull apart inside the epidermis, so the blisters are flaccid.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-006",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    12
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "PLAB"
+   ],
+   "stem": "An elderly patient has large TENSE blisters. Biopsy shows the whole epidermis lifted off the basement membrane. The target is:",
+   "options": [
+    "Desmosomes (cell to cell)",
+    "Hemidesmosomes (cell to basement membrane)",
+    "Gap junctions",
+    "Tight junctions"
+   ],
+   "answer": 1,
+   "explanation": "Bullous pemphigoid: antibodies against hemidesmosomes (cell to base); the thick roof makes the blisters tense.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-007",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    12
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "Gap junctions in the intercalated discs allow cardiac muscle to behave as:",
+   "options": [
+    "A set of independent motor units",
+    "An electrical syncytium",
+    "A tight epithelium",
+    "A paracrine gland"
+   ],
+   "answer": 1,
+   "explanation": "Ions pass through gap junctions, so current spreads cell to cell and the muscle contracts almost as one unit: an electrical syncytium.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-008",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    12
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "A-level",
+    "MBBS"
+   ],
+   "stem": "How many connexins make one connexon (hemichannel)?",
+   "options": [
+    "Two",
+    "Four",
+    "Six",
+    "Twelve"
+   ],
+   "answer": 2,
+   "explanation": "Six connexins form one ring (connexon); one connexon from each cell lines up to make the channel.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-009",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    13
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "NCLEX",
+    "MBBS",
+    "A-level"
+   ],
+   "stem": "Histamine released by a mast cell acts on the blood vessels right next to it. This is:",
+   "options": [
+    "Autocrine",
+    "Paracrine",
+    "Endocrine",
+    "Neural"
+   ],
+   "answer": 1,
+   "explanation": "The chemical spreads to nearby cells only: paracrine (\"the room\").",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-010",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    13
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "NCLEX",
+    "MBBS",
+    "A-level"
+   ],
+   "stem": "A gland releases a chemical into the blood that reaches every tissue. Which type of signalling, and which classic example?",
+   "options": [
+    "Paracrine: histamine",
+    "Neural: acetylcholine",
+    "Endocrine: insulin",
+    "Autocrine: nitric oxide"
+   ],
+   "answer": 2,
+   "explanation": "Endocrine is the radio broadcast; insulin is the classic example.",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-011",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    13
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Why does a steroid hormone use an intracellular receptor while a peptide hormone uses a surface receptor?",
+   "options": [
+    "Steroids are larger than peptides",
+    "Steroids are lipid-soluble and cross the membrane; peptides are water-soluble and cannot",
+    "Peptides are destroyed inside the cell",
+    "Steroids act only on the nucleus of gland cells"
+   ],
+   "answer": 1,
+   "explanation": "Fat-soluble messengers slip through the lipid bilayer; water-soluble ones cannot cross it, so their receptors sit on the surface.",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-012",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    13,
+    14
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "Adrenaline constricts arterioles in the skin but dilates arterioles in skeletal muscle at the same moment. The best explanation is:",
+   "options": [
+    "Skin vessels receive more adrenaline",
+    "Different receptors: α1 in skin, β2 in skeletal muscle",
+    "Muscle breaks adrenaline down faster",
+    "Adrenaline is paracrine in muscle and endocrine in skin"
+   ],
+   "answer": 1,
+   "explanation": "Same hormone, different receptors: α1 in skin/gut constricts, β2 in skeletal muscle dilates. The receptor decides.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-013",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    14
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Ranked fastest to slowest, the four receptor families are:",
+   "options": [
+    "Nuclear, kinase, G protein, ion channel",
+    "Ion channel, G protein, kinase-linked, nuclear",
+    "G protein, ion channel, nuclear, kinase",
+    "Ion channel, kinase-linked, G protein, nuclear"
+   ],
+   "answer": 1,
+   "explanation": "I Get Kinda Nervous: Ion channel (ms), G protein (s), Kinase-linked (min–h), Nuclear (h–days).",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-014",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    14
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "What switches a G protein's alpha subunit OFF after hormone binding?",
+   "options": [
+    "The hormone leaving the receptor",
+    "Its intrinsic GTPase hydrolysing GTP to GDP",
+    "Protein kinase A",
+    "Phosphodiesterase breaking down GTP"
+   ],
+   "answer": 1,
+   "explanation": "Alpha's own GTPase cuts GTP back to GDP: the built-in timer terminates the signal.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-015",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    14
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "Vagal acetylcholine slows the heart through M2 receptors. Which G protein and which messenger change?",
+   "options": [
+    "Gs: cAMP rises",
+    "Gi: cAMP falls",
+    "Gq: IP3 and Ca²⁺ rise",
+    "No G protein: it is an ion-channel receptor"
+   ],
+   "answer": 1,
+   "explanation": "The twos say no: M2 is Gi, which inhibits adenylyl cyclase, so cAMP falls and the heart slows.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-016",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    14
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "Milrinone strengthens cardiac contraction by blocking phosphodiesterase. Its effect is to:",
+   "options": [
+    "Activate Gq",
+    "Keep cAMP high",
+    "Open gap junctions",
+    "Block the insulin receptor"
+   ],
+   "answer": 1,
+   "explanation": "Phosphodiesterase breaks cAMP down; blocking it keeps cAMP high, so the Gs (β1) effect lasts longer.",
+   "source_vo": "VO19",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-017",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    14
+   ],
+   "difficulty": 4,
+   "marks": 3,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "Cholera toxin and pertussis toxin both raise cAMP. Which pairing of targets is correct?",
+   "options": [
+    "Cholera: Gi off · Pertussis: Gs on",
+    "Cholera: Gs on · Pertussis: Gi off",
+    "Both lock Gs on",
+    "Both inhibit phosphodiesterase"
+   ],
+   "answer": 1,
+   "explanation": "Cholera jams the accelerator (Gs locked ON by breaking its GTPase); pertussis cuts the brake (Gi locked OFF).",
+   "source_vo": "VO23-VO24",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-018",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    12
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning intercellular junctions:",
+   "statements": [
+    {
+     "text": "Tight junctions form a belt near the top (apical end) of epithelial cells.",
+     "answer": true,
+     "why": "The seal sits near the top of each cell."
+    },
+    {
+     "text": "Desmosomes link cells through connexins attached to microtubules.",
+     "answer": false,
+     "why": "Desmosomes use cadherins linked to intermediate filaments (keratin in skin)."
+    },
+    {
+     "text": "Gap junctions allow cAMP and IP3 to pass between cells.",
+     "answer": true,
+     "why": "Ions and small molecules, including second messengers, pass."
+    },
+    {
+     "text": "Hemidesmosomes join two neighbouring epidermal cells.",
+     "answer": false,
+     "why": "They fix a cell to the basement membrane (half a desmosome)."
+    },
+    {
+     "text": "Desmosomes are plentiful in tissues that are stretched, such as skin and heart muscle.",
+     "answer": true,
+     "why": "They spread pulling force across the whole sheet."
+    }
+   ],
+   "explanation": "True: a, c, e. False: b, d.",
+   "source_vo": "VO05-VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-019",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    13
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "Concerning cell signalling:",
+   "statements": [
+    {
+     "text": "In autocrine signalling a cell acts on its own receptors.",
+     "answer": true,
+     "why": "A note to yourself."
+    },
+    {
+     "text": "Neural signalling acts on one specific cell in milliseconds.",
+     "answer": true,
+     "why": "A private phone line across a tiny gap."
+    },
+    {
+     "text": "Every tissue reached by a hormone responds to it.",
+     "answer": false,
+     "why": "Only cells with the receptor respond."
+    },
+    {
+     "text": "Some hormones circulate at about 1 pg/mL.",
+     "answer": true,
+     "why": "Hence the need for amplification."
+    },
+    {
+     "text": "Thyroid hormone binds a receptor on the outer cell surface.",
+     "answer": false,
+     "why": "Thyroid hormone is fat-soluble; its receptor is inside the cell."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO12-VO14",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-020",
+   "type": "mtf",
+   "bloom": 3,
+   "topic": [
+    14
+   ],
+   "difficulty": 3,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "Concerning G-protein coupled receptors and their messengers:",
+   "statements": [
+    {
+     "text": "A GPCR crosses the membrane seven times.",
+     "answer": true,
+     "why": "One protein, seven passes."
+    },
+    {
+     "text": "Gq activates phospholipase C.",
+     "answer": true,
+     "why": "PLC splits PIP2 into IP3 and DAG."
+    },
+    {
+     "text": "DAG releases calcium from the endoplasmic reticulum.",
+     "answer": false,
+     "why": "IP3 releases Ca²⁺; DAG stays in the membrane and, with Ca²⁺, activates PKC."
+    },
+    {
+     "text": "α2 receptors are coupled to Gs.",
+     "answer": false,
+     "why": "The twos say no: α2 is Gi."
+    },
+    {
+     "text": "β1 and β2 receptors are both coupled to Gs.",
+     "answer": true,
+     "why": "Betas boost."
+    }
+   ],
+   "explanation": "True: a, b, e. False: c, d.",
+   "source_vo": "VO18-VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-021",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    13,
+    14
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Which of these hormones act mainly through intracellular (nuclear) receptors? Select all that apply.",
+   "options": [
+    "Cortisol",
+    "Insulin",
+    "Aldosterone",
+    "Thyroid hormone",
+    "Adrenaline",
+    "Vitamin D"
+   ],
+   "answers": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "explanation": "Steroids (cortisol, aldosterone), thyroid hormone and vitamin D are lipid-soluble and use intracellular receptors; insulin and adrenaline use surface receptors.",
+   "source_vo": "VO13,VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-022",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    14
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "Which receptors are coupled to Gq? Select all that apply.",
+   "options": [
+    "α1",
+    "α2",
+    "β1",
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "answers": [
+    0,
+    3,
+    5
+   ],
+   "explanation": "The rest go through q: α1, M1 and M3. α2 and M2 are Gi; β1 is Gs.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-023",
+   "type": "sata",
+   "bloom": 3,
+   "topic": [
+    14
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "In cholera, which steps lead to the watery diarrhoea? Select all that apply.",
+   "options": [
+    "Gsα's GTPase is disabled",
+    "cAMP rises and stays high",
+    "CFTR chloride channels open",
+    "The gut epithelium is destroyed",
+    "Chloride is secreted into the gut lumen, with sodium and water following"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "explanation": "Toxin breaks Gsα's GTPase → Gs stuck on → adenylyl cyclase on → cAMP ↑ → PKA → CFTR opens → Cl⁻ out, Na⁺ and water follow. The gut cells are not destroyed.",
+   "source_vo": "VO23",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-024",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    12
+   ],
+   "difficulty": 1,
+   "marks": 3,
+   "time_s": 45,
+   "tags": [
+    "A-level",
+    "MBBS"
+   ],
+   "stem": "Mnemonic: Claudins ___, Cadherins ___, Connexins ___.",
+   "answers": [
+    [
+     "close"
+    ],
+    [
+     "cling"
+    ],
+    [
+     "connect"
+    ]
+   ],
+   "explanation": "Claudins Close (tight junction), Cadherins Cling (desmosome), Connexins Connect (gap junction).",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-025",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    14
+   ],
+   "difficulty": 1,
+   "marks": 3,
+   "time_s": 45,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "Gs says yes to ___. Gi says ___. Gq calls ___.",
+   "answers": [
+    [
+     "cAMP",
+     "cyclic AMP"
+    ],
+    [
+     "no"
+    ],
+    [
+     "calcium",
+     "Ca",
+     "Ca2+"
+    ]
+   ],
+   "explanation": "Gs ↑ cAMP; Gi ↓ cAMP; Gq → IP3 → calcium.",
+   "source_vo": "VO19",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-026",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    14
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 45,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "The insulin receptor adds phosphate groups to the amino acid ___, so it is called a receptor ___ kinase.",
+   "answers": [
+    [
+     "tyrosine"
+    ],
+    [
+     "tyrosine"
+    ]
+   ],
+   "explanation": "Insulin binding makes the inner parts phosphorylate each other on tyrosine: a receptor tyrosine kinase.",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-027",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    12
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The collecting duct and urinary bladder are tight epithelia that can hold a large difference between urine and blood.",
+   "answer": true,
+   "explanation": "True: tight junctions let them hold big gradients.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-028",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    14
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "A steroid injection works within the first few minutes of a severe allergic reaction.",
+   "answer": false,
+   "explanation": "False: nuclear receptors change gene reading and new proteins must be made, which takes hours.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-029",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    14
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "In the insulin receptor, the receptor itself is the enzyme.",
+   "answer": true,
+   "explanation": "True: kinase-linked receptors are enzymes; the phosphorylated tyrosines become docking points for relay proteins.",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-030",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    14
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Describe how a G-protein coupled receptor transmits a signal, and explain how cholera toxin and pertussis toxin each raise intracellular cAMP.",
+   "model_answer": "A GPCR is a single protein that crosses the membrane seven times and is coupled on the inside to a heterotrimeric G protein (α, β, γ). At rest α holds GDP (off). Ligand binding makes the receptor cause α to exchange GDP for GTP; α dissociates and activates an effector. Gs stimulates adenylyl cyclase → cAMP ↑ → protein kinase A; Gi inhibits adenylyl cyclase → cAMP ↓; Gq activates phospholipase C → PIP2 → IP3 (Ca²⁺ release from the ER) + DAG (PKC). The α subunit's intrinsic GTPase hydrolyses GTP to GDP and terminates the signal. Cholera toxin modifies Gsα and disables its GTPase, so Gs is stuck on, adenylyl cyclase never stops and cAMP stays high; in gut cells PKA opens CFTR, Cl⁻ is secreted and Na⁺ and water follow (rice-water diarrhoea). Pertussis toxin targets Gi and prevents it from switching on, so the inhibitory brake on adenylyl cyclase is lost and cAMP rises. Cholera: Gs locked on; pertussis: Gi locked off.",
+   "marking_points": [
+    {
+     "point": "Seven-pass receptor; heterotrimeric G protein α β γ",
+     "marks": 1
+    },
+    {
+     "point": "Ligand → α swaps GDP for GTP → dissociates → effector",
+     "marks": 2
+    },
+    {
+     "point": "Gs → adenylyl cyclase → cAMP → PKA; Gi inhibits; Gq → PLC → IP3/Ca²⁺ + DAG/PKC",
+     "marks": 2
+    },
+    {
+     "point": "Intrinsic GTPase terminates the signal",
+     "marks": 1
+    },
+    {
+     "point": "Cholera disables Gsα GTPase → Gs stuck on → cAMP ↑ → PKA → CFTR → Cl⁻, Na⁺, water secreted",
+     "marks": 2
+    },
+    {
+     "point": "Pertussis blocks Gi activation → brake removed → cAMP ↑",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO18-VO24",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-031",
+   "type": "essay",
+   "bloom": 3,
+   "topic": [
+    12
+   ],
+   "difficulty": 2,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Compare tight junctions, desmosomes and gap junctions: structure, function, one tissue where each matters, and one consequence of each failing.",
+   "model_answer": "Tight junctions are a belt of claudin and occludin strands near the apical end of epithelial cells. They act as a gate for the paracellular route and as a fence that keeps apical and basolateral membrane proteins apart (polarity). Leaky ones (proximal tubule) allow bulk paracellular reabsorption; tight ones (collecting duct, bladder) hold large gradients; if a tight epithelium's junctions loosen, its gradients collapse. Desmosomes are plaques joined across the gap by cadherins (desmoglein) and anchored inside to intermediate filaments (keratin), spreading mechanical stress in skin and heart muscle; antibodies against desmoglein cause pemphigus vulgaris (intraepidermal split, flaccid blisters). (Hemidesmosomes fix cells to the basement membrane; their loss gives bullous pemphigoid.) Gap junctions are channels of two connexons (six connexins each) linking cytoplasms; they pass ions and small molecules such as cAMP and IP3, making cardiac muscle an electrical syncytium via the intercalated discs; their loss in scar tissue slows and disorders conduction and predisposes to arrhythmia.",
+   "marking_points": [
+    {
+     "point": "Tight: claudins/occludin, apical belt; gate + fence",
+     "marks": 2
+    },
+    {
+     "point": "Leaky vs tight epithelia with examples; loss → gradients collapse",
+     "marks": 2
+    },
+    {
+     "point": "Desmosome: cadherins (desmoglein) + intermediate filaments; skin/heart",
+     "marks": 2
+    },
+    {
+     "point": "Anti-desmoglein → pemphigus vulgaris (vs hemidesmosome → pemphigoid)",
+     "marks": 1
+    },
+    {
+     "point": "Gap: connexins → connexon → channel; ions + small molecules",
+     "marks": 2
+    },
+    {
+     "point": "Heart syncytium; scar → slow patchy conduction → arrhythmia",
+     "marks": 1
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO05-VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-032",
+   "type": "viva",
+   "bloom": 4,
+   "topic": [
+    13,
+    14
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 120,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Adrenaline works in seconds; cortisol takes hours. Explain why, using where each receptor is.",
+   "model_answer": "Adrenaline is water-soluble, so it cannot cross the lipid bilayer and binds a G-protein coupled receptor on the cell surface; the G protein switches on enzymes and second messengers such as cAMP that act on existing proteins within seconds. Cortisol is a lipid-soluble steroid, so it crosses the membrane and binds an intracellular receptor; the hormone–receptor complex binds DNA and changes which genes are read, and the cell must make new proteins, which takes hours.",
+   "marking_points": [
+    {
+     "point": "Adrenaline: water-soluble → surface GPCR → second messengers modify existing proteins → seconds",
+     "marks": 1
+    },
+    {
+     "point": "Cortisol: lipid-soluble steroid → crosses the membrane → intracellular (nuclear) receptor",
+     "marks": 1
+    },
+    {
+     "point": "Gene transcription and new protein synthesis → hours (I Get Kinda Nervous order)",
+     "marks": 1
+    }
+   ],
+   "explanation": "Location decides the receptor family, and the family decides the speed.",
+   "source_vo": "VO13,VO17,VO22,VO26",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-033",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    14
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 120,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "PLAB"
+   ],
+   "stem": "Explain how cholera toxin causes watery diarrhoea when the gut lining looks almost normal.",
+   "model_answer": "Cholera toxin enters the gut cells and modifies the alpha subunit of Gs so that its GTPase can't switch it off. Gs stays on, adenylyl cyclase keeps making cAMP, and protein kinase A opens the CFTR chloride channel. Chloride is secreted into the lumen, sodium follows and water follows the salt, giving rice-water diarrhoea of up to about a litre an hour. Oral rehydration works because the sodium–glucose carrier (SGLT1) is still intact.",
+   "marking_points": [
+    {
+     "point": "Toxin disables Gsα GTPase → Gs stuck on",
+     "marks": 1
+    },
+    {
+     "point": "Adenylyl cyclase → cAMP ↑ → PKA → CFTR opens → Cl⁻ out, Na⁺ and water follow",
+     "marks": 1
+    },
+    {
+     "point": "Epithelium intact; ORS works because SGLT1 still works",
+     "marks": 1
+    }
+   ],
+   "explanation": "The cells are not damaged; their Gs switch is stuck on.",
+   "source_vo": "VO23",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0112-034",
+   "type": "viva",
+   "bloom": 2,
+   "topic": [
+    12
+   ],
+   "difficulty": 1,
+   "marks": 3,
+   "time_s": 120,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Name the three junctions that hold epithelial cells together, the protein family of each, and a disease or consequence linked to each.",
+   "model_answer": "Tight junctions are sealed by claudins and occludin; they gate the paracellular route and fence in cell polarity, and if they loosen in a tight epithelium its gradients collapse. Desmosomes use cadherins such as desmoglein, linked to intermediate filaments; antibodies against desmoglein cause pemphigus vulgaris (antibodies against hemidesmosomes cause bullous pemphigoid). Gap junctions are built of connexins; they make the heart an electrical syncytium, and their loss in scar tissue sets up arrhythmias.",
+   "marking_points": [
+    {
+     "point": "Tight junction: claudins/occludin; seal (gate + fence)",
+     "marks": 1
+    },
+    {
+     "point": "Desmosome: cadherins (desmoglein) → pemphigus vulgaris",
+     "marks": 1
+    },
+    {
+     "point": "Gap junction: connexins → electrical syncytium; scar → arrhythmia",
+     "marks": 1
+    }
+   ],
+   "explanation": "Claudins Close, Cadherins Cling, Connexins Connect.",
+   "source_vo": "VO05-VO10",
+   "reviewed": false
+  }
+ ]
+}

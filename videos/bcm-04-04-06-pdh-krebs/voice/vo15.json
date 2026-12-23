@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Now the car has four carbons, and it rebuilds itself into oxaloacetate.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.898
+ },
+ {
+  "text": "Step five. Succinyl coenzyme A holds a high-energy thioester bond, from the last video. Succinyl CoA synthetase breaks it and makes one GTP. That's the cycle's only substrate-level phosphorylation.",
+  "who": null,
+  "start": 5.498,
+  "end": 17.335
+ },
+ {
+  "text": "Step six. Succinate dehydrogenase. Succinate becomes fumarate, and the electrons go to FAD, making FADH two. This is the only cycle enzyme built into the inner mitochondrial membrane. It's also complex two of the electron transport chain.",
+  "who": null,
+  "start": 17.935,
+  "end": 33.037
+ },
+ {
+  "text": "Step seven. Fumarase adds water. Fumarate becomes malate.",
+  "who": null,
+  "start": 33.637,
+  "end": 36.902
+ },
+ {
+  "text": "Step eight. Malate dehydrogenase makes oxaloacetate and the third NADH.",
+  "who": null,
+  "start": 37.502,
+  "end": 41.584
+ },
+ {
+  "text": "Odd thing: step eight has a positive delta G. It keeps going because step one pulls oxaloacetate away so fast. Coupling, like last video.",
+  "who": null,
+  "start": 42.184,
+  "end": 51.98
+ }
+]

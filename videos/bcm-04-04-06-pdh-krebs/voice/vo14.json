@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Step two. Aconitase reshapes citrate into isocitrate. Same six carbons, rearranged so the next step can work.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.939
+ },
+ {
+  "text": "Step three. Isocitrate dehydrogenase. One carbon leaves as carbon dioxide, and we get the first NADH. Six carbons become five. That's alpha-ketoglutarate.",
+  "who": null,
+  "start": 7.539,
+  "end": 16.518
+ },
+ {
+  "text": "Step four. Alpha-ketoglutarate dehydrogenase. Another carbon dioxide, another NADH. Five becomes four. That's succinyl coenzyme A.",
+  "who": null,
+  "start": 17.118,
+  "end": 23.649
+ },
+ {
+  "text": "Remember the five cofactors? This enzyme is built like pyruvate dehydrogenase, with the same five. Tender Loving Care For Nancy, again. So thiamine deficiency and arsenic hit both.",
+  "who": null,
+  "start": 24.249,
+  "end": 35.678
+ },
+ {
+  "text": "That's both carbon dioxides for this turn. Two carbons in, two carbons out. Strictly, they aren't the same two carbons that just got on. For your exam, the count is what matters.",
+  "who": null,
+  "start": 36.278,
+  "end": 49.339
+ }
+]

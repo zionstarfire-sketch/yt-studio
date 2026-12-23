@@ -1,0 +1,1076 @@
+{
+ "meta": {
+  "course": "physiology",
+  "subcourse": "01-general-and-cell",
+  "video": "phys-01-15-16-17-membrane-potentials",
+  "title": "Membrane Potentials: Nernst Equation, Resting Membrane Potential & Gibbs-Donnan",
+  "status": "35 questions: 14 MCQ, 4 MTF, 4 SATA, 4 gap, 4 TF, 2 essay, 3 viva; the script has no spoken viva moment (written before the rule), so phys-0115-033 (hyperkalaemia) is the video's designated viva; answers need the owner's review",
+  "nernst_constant": "61 mV at 37 °C (Guyton); 61.5 accepted"
+ },
+ "questions": [
+  {
+   "id": "phys-0115-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    15
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MCAT",
+    "MBBS"
+   ],
+   "stem": "Which TWO conditions are needed to create a diffusion potential across a membrane?",
+   "options": [
+    "An ATP supply and a pump",
+    "A concentration gradient and a membrane selectively permeable to one ion",
+    "Equal concentrations on both sides and open channels",
+    "A gradient of water and aquaporins"
+   ],
+   "answer": 1,
+   "explanation": "A gradient plus a selective 'door': the permeant ion leaks down its gradient and carries charge with it, leaving its counter-ions behind.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-002",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    15
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Potassium leaks out of a cell through leak channels. Why does the inside become negative?",
+   "options": [
+    "Chloride rushes in with it",
+    "Each K⁺ that leaves carries a positive charge out, while large negative proteins cannot follow",
+    "The pump moves negative ions in",
+    "Sodium leaves the cell at the same time"
+   ],
+   "answer": 1,
+   "explanation": "Positive charge leaves; the impermeant anions (proteins) stay behind, so the inner face becomes negative.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-003",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    15
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "The equilibrium (Nernst) potential of an ion is the membrane potential at which:",
+   "options": [
+    "The ion's concentration is equal on both sides",
+    "The electrical force exactly balances the concentration gradient, so there is no net movement of that ion",
+    "The ion stops crossing the membrane completely",
+    "The Na⁺/K⁺ pump stops working"
+   ],
+   "answer": 1,
+   "explanation": "Ions still cross both ways; inflow equals outflow, so NET flux is zero.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-004",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Using the Nernst equation (61 mV at 37 °C), K⁺ = 4 mmol/L outside and 140 mmol/L inside. What is E_K?",
+   "options": [
+    "−61 mV",
+    "−76 mV",
+    "−94 mV",
+    "+94 mV"
+   ],
+   "answer": 2,
+   "explanation": "61 × log(4/140) = 61 × (−1.54) ≈ −94 mV.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-005",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "A membrane permeable only to a monovalent cation has the cation 100 times more concentrated outside than inside. What is the equilibrium potential (inside)?",
+   "options": [
+    "+61 mV",
+    "+122 mV",
+    "−122 mV",
+    "−61 mV"
+   ],
+   "answer": 1,
+   "explanation": "Tenfold = 61 mV, hundredfold = 122 mV; cation moves in, inside goes positive.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-006",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "In the Nernst equation, how is the equilibrium potential of Ca²⁺ handled compared with a monovalent cation?",
+   "options": [
+    "Multiply 61 by 2",
+    "Divide 61 by 2 (z = 2)",
+    "Flip the sign",
+    "Use 61 unchanged"
+   ],
+   "answer": 1,
+   "explanation": "E = (61/z) log(out/in). For Ca²⁺, z = 2, so 61 ÷ 2 per tenfold.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-007",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    15
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Arrange the equilibrium potentials from most negative to most positive.",
+   "options": [
+    "Na⁺, K⁺, Cl⁻, Ca²⁺",
+    "K⁺, Cl⁻, Na⁺, Ca²⁺",
+    "Cl⁻, K⁺, Ca²⁺, Na⁺",
+    "K⁺, Na⁺, Cl⁻, Ca²⁺"
+   ],
+   "answer": 1,
+   "explanation": "Keep CLimbing, Never CAve: K (−94), Cl (≈ −70 to −90), Na (+61), Ca (> +120).",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-008",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    16
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "What is the typical resting membrane potential of skeletal muscle and large nerve fibres?",
+   "options": [
+    "−20 mV",
+    "−55 mV",
+    "−70 mV",
+    "−90 mV"
+   ],
+   "answer": 3,
+   "explanation": "≈ −90 mV in skeletal muscle and large fibres; ≈ −70 mV in a typical neuron.",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-009",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "Why is the resting membrane potential closest to the equilibrium potential of potassium?",
+   "options": [
+    "The pump moves more K⁺ than Na⁺",
+    "There is more K⁺ than Na⁺ in the body",
+    "At rest the membrane is far more permeable to K⁺ than to Na⁺",
+    "Na⁺ has no concentration gradient"
+   ],
+   "answer": 2,
+   "explanation": "Many open K⁺ leak channels: K⁺ has most of the 'votes' in the Goldman equation. The pump adds only ≈ −4 mV directly.",
+   "source_vo": "VO19",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-010",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "In Guyton's breakdown for a large nerve fibre, roughly how much does the Na⁺/K⁺ pump's electrogenic effect contribute directly to the −90 mV resting potential?",
+   "options": [
+    "About −4 mV",
+    "About −20 mV",
+    "About −50 mV",
+    "About −90 mV"
+   ],
+   "answer": 0,
+   "explanation": "K⁺ leak −94 → with Na⁺ leak ≈ −86 → pump adds ≈ −4 more → ≈ −90 mV.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-011",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Extracellular K⁺ rises from 4 to 8 mmol/L (inside 140). What happens to E_K?",
+   "options": [
+    "It becomes about −112 mV",
+    "It stays at −94 mV",
+    "It becomes about −76 mV",
+    "It becomes about +18 mV"
+   ],
+   "answer": 2,
+   "explanation": "61 × log(8/140) ≈ 61 × (−1.24) ≈ −76 mV: depolarised by ≈ 18 mV.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-012",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    16
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "A man with kidney failure has a serum K⁺ of 7.5 mmol/L. Why does severe hyperkalaemia slow conduction in the heart?",
+   "options": [
+    "The membrane hyperpolarises and cells can't reach threshold",
+    "Sustained depolarisation inactivates voltage-gated Na⁺ channels, so fewer are available",
+    "Calcium channels are blocked by potassium",
+    "The Na⁺/K⁺ pump runs faster"
+   ],
+   "answer": 1,
+   "explanation": "RMP becomes less negative; held depolarised, Na⁺ channels stick in the inactivated state → slow spread → wide QRS, arrhythmias.",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-013",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "In severe hyperkalaemia, why is intravenous calcium given first?",
+   "options": [
+    "It lowers serum potassium quickly",
+    "It stabilises the heart cell membrane while other treatments shift K⁺ into cells",
+    "It blocks the kidneys from retaining K⁺",
+    "It activates the Na⁺/K⁺ pump"
+   ],
+   "answer": 1,
+   "explanation": "IV calcium does not lower K⁺; it protects the myocardial membrane. (Mechanism only, not treatment advice.)",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-014",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    17
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "The Na⁺/K⁺ pump of a cell is blocked with ouabain. What happens to cell volume over the next hour?",
+   "options": [
+    "It shrinks",
+    "It swells",
+    "It stays the same",
+    "It bursts within seconds"
+   ],
+   "answer": 1,
+   "explanation": "Na⁺ is no longer kept out: Na⁺ and Cl⁻ enter, trapped proteins remain, particles rise inside, water follows. Slow, not seconds.",
+   "source_vo": "VO24",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-015",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Concerning diffusion and equilibrium potentials:",
+   "statements": [
+    {
+     "text": "A very small fraction of the ions (far less than 1 in 10,000) needs to move to set up the potential.",
+     "answer": true,
+     "why": "Concentrations don't measurably change."
+    },
+    {
+     "text": "At E_K the K⁺ concentration gradient has disappeared.",
+     "answer": false,
+     "why": "The gradient is still there (140 vs 4), just balanced by the voltage."
+    },
+    {
+     "text": "At E_K, K⁺ ions still cross the membrane in both directions.",
+     "answer": true,
+     "why": "Inflow = outflow; net flux zero."
+    },
+    {
+     "text": "For a negative ion like Cl⁻, the sign of the Nernst result is flipped.",
+     "answer": true,
+     "why": "z is negative."
+    },
+    {
+     "text": "The Nernst equation needs the ion's permeability as an input.",
+     "answer": false,
+     "why": "Only the gradient and the charge; permeability matters in the Goldman equation."
+    }
+   ],
+   "explanation": "True: a, c, d. False: b, e.",
+   "source_vo": "VO06-VO11",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-016",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "Concerning the resting membrane potential:",
+   "statements": [
+    {
+     "text": "At rest the membrane is roughly 100 times more permeable to K⁺ than to Na⁺.",
+     "answer": true,
+     "why": "Guyton's figure."
+    },
+    {
+     "text": "The Goldman-Hodgkin-Katz equation weights each ion's pull by its permeability.",
+     "answer": true,
+     "why": "A weighted vote."
+    },
+    {
+     "text": "A typical neuron rests nearer −70 mV because it leaks more Na⁺.",
+     "answer": true,
+     "why": "Na⁺'s extra votes drag it up."
+    },
+    {
+     "text": "Blocking the pump makes the RMP collapse to zero instantly.",
+     "answer": false,
+     "why": "Only the few electrogenic mV go at once; the rest fades as gradients run down."
+    },
+    {
+     "text": "The pump's main job for the RMP is keeping the gradients there.",
+     "answer": true,
+     "why": "It undoes the slow leaks."
+    }
+   ],
+   "explanation": "True: a, b, c, e. False: d.",
+   "source_vo": "VO13-VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-017",
+   "type": "mtf",
+   "bloom": 3,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning potassium and the heart:",
+   "statements": [
+    {
+     "text": "Hyperkalaemia depolarises the resting membrane.",
+     "answer": true,
+     "why": "Smaller gradient → less K⁺ leaves → inside less negative."
+    },
+    {
+     "text": "Hypokalaemia depolarises the resting membrane.",
+     "answer": false,
+     "why": "It hyperpolarises."
+    },
+    {
+     "text": "Tall peaked T waves are an early ECG sign of hyperkalaemia.",
+     "answer": true,
+     "why": "Then a wide QRS, then VF/asystole."
+    },
+    {
+     "text": "A serum K⁺ of 6.5 mmol/L or more is treated as an emergency.",
+     "answer": true,
+     "why": "Severe hyperkalaemia."
+    },
+    {
+     "text": "The kidneys excrete most of the potassium we eat.",
+     "answer": true,
+     "why": "So kidney failure lets K⁺ build up."
+    }
+   ],
+   "explanation": "True: a, c, d, e. False: b.",
+   "source_vo": "VO16-VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-018",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    17
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "Concerning Gibbs-Donnan equilibrium:",
+   "statements": [
+    {
+     "text": "It arises because of impermeant anions (mostly proteins and organic phosphates) inside the cell.",
+     "answer": true,
+     "why": "They can't leave."
+    },
+    {
+     "text": "At equilibrium, [K⁺]in × [Cl⁻]in = [K⁺]out × [Cl⁻]out.",
+     "answer": true,
+     "why": "The Donnan product rule."
+    },
+    {
+     "text": "At equilibrium each diffusible ion has equal concentrations on both sides.",
+     "answer": false,
+     "why": "Products equal, concentrations not."
+    },
+    {
+     "text": "The protein side ends up with more osmotically active particles.",
+     "answer": true,
+     "why": "So water tends to move in."
+    },
+    {
+     "text": "Cl⁻ is concentrated on the protein side.",
+     "answer": false,
+     "why": "Cl⁻ is lower on the protein side; K⁺ is higher."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO20-VO23",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-019",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Which of the following determine an ion's Nernst equilibrium potential? Select all that apply.",
+   "options": [
+    "The concentration outside",
+    "The concentration inside",
+    "The ion's charge (valence)",
+    "Temperature",
+    "The membrane's permeability to the ion"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "explanation": "Nernst uses the gradient and the charge (61 mV is the value at 37 °C, so temperature is built in). Permeability is a Goldman input, not a Nernst one.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-020",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "Which contribute to the resting membrane potential of about −90 mV in a large nerve fibre? Select all that apply.",
+   "options": [
+    "K⁺ diffusion through leak channels",
+    "A small Na⁺ leak inwards",
+    "The electrogenic Na⁺/K⁺ pump",
+    "Opening of voltage-gated Na⁺ channels",
+    "Calcium entry"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "K sets it, Na nudges it, the pump tops it up. Voltage-gated Na⁺ channels belong to the action potential.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-021",
+   "type": "sata",
+   "bloom": 3,
+   "topic": [
+    16
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "A patient's serum K⁺ rises to 7.5 mmol/L. Which changes would you expect? Select all that apply.",
+   "options": [
+    "Resting membrane potential becomes less negative",
+    "Inactivation of voltage-gated Na⁺ channels",
+    "Tall peaked T waves",
+    "Hyperpolarisation of cardiac cells",
+    "Risk of ventricular fibrillation or asystole"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "explanation": "Hyperkalaemia depolarises, inactivates Na⁺ channels and slows conduction. It does not hyperpolarise.",
+   "source_vo": "VO16-VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-022",
+   "type": "sata",
+   "bloom": 3,
+   "topic": [
+    17
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "A cell runs out of ATP (for example in a stroke). Which follow? Select all that apply.",
+   "options": [
+    "The Na⁺/K⁺ pump stops",
+    "Na⁺ and Cl⁻ enter the cell",
+    "Water follows into the cell",
+    "The cell shrinks",
+    "Cytotoxic oedema"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "explanation": "Without the pump, Na⁺ is no longer 'effectively impermeant': Na⁺, Cl⁻ and water enter and the cell swells.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-023",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    15
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Nernst equation at body temperature: E = (___ / z) × log([out] / [in]) mV.",
+   "answers": [
+    [
+     "61",
+     "61.5"
+    ]
+   ],
+   "explanation": "61 mV (Guyton); some books 61.5, which changes answers by < 1 mV.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-024",
+   "type": "gap",
+   "bloom": 3,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Na⁺ is 142 mmol/L outside and 14 mmol/L inside. E_Na ≈ ___ mV.",
+   "answers": [
+    [
+     "+61",
+     "61",
+     "+61 mV"
+    ]
+   ],
+   "tolerance": 2,
+   "explanation": "Tenfold gradient → 61 mV; Na⁺ moves in, so the inside goes positive.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-025",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    16
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "The equation that combines each ion's gradient weighted by its permeability to give the resting potential is the ___ equation.",
+   "answers": [
+    [
+     "Goldman",
+     "Goldman-Hodgkin-Katz",
+     "GHK"
+    ]
+   ],
+   "explanation": "Goldman-Hodgkin-Katz: a weighted vote.",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-026",
+   "type": "gap",
+   "bloom": 2,
+   "topic": [
+    17
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "Pump failure from lack of ATP causes Na⁺, Cl⁻ and water to enter cells; this swelling is called ___ oedema.",
+   "answers": [
+    [
+     "cytotoxic",
+     "cellular"
+    ]
+   ],
+   "explanation": "Cytotoxic oedema, e.g. in stroke or myocardial infarction.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-027",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "Hyperkalaemia hyperpolarises the resting membrane because there is more positive charge outside.",
+   "answer": false,
+   "explanation": "Trap. Less K⁺ leaves through the smaller gradient, so the inside is less negative: hyperkalaemia depolarises.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-028",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    15
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "A-level",
+    "MBBS"
+   ],
+   "stem": "Calcium has the most positive equilibrium potential of the common ions, over +120 mV.",
+   "answer": true,
+   "explanation": "≈ 10,000-fold gradient; even ÷2 for its double charge gives > +120 mV.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-029",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    17
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "The Na⁺/K⁺ pump prevents Donnan swelling by making Na⁺ behave as if it were impermeant.",
+   "answer": true,
+   "explanation": "Na⁺ leaks in but is pumped straight out, balancing the trapped proteins (the pump-leak model).",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-030",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    17
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "The Donnan potential contributes only a few millivolts.",
+   "answer": true,
+   "explanation": "Small charge imbalance from unevenly spread diffusible ions.",
+   "source_vo": "VO23",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-031",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    15,
+    16
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Explain how the resting membrane potential of a large nerve fibre is generated. Include the Nernst potentials of K⁺ and Na⁺, the role of relative permeability and the contribution of the Na⁺/K⁺ pump.",
+   "model_answer": "K⁺ is about 140 mmol/L inside and 4 outside, and the resting membrane contains many K⁺ leak channels. K⁺ diffuses out carrying positive charge, leaving impermeant anions behind, so a diffusion potential builds until the electrical pull balances the chemical gradient: E_K = 61 × log(4/140) ≈ −94 mV. Na⁺ (142 out, 14 in) has E_Na ≈ +61 mV. The resting potential is a weighted average of these (Goldman-Hodgkin-Katz equation), each ion weighted by its permeability. At rest the membrane is about 100 times more permeable to K⁺ than Na⁺, so the potential lies close to E_K: K⁺ alone gives −94, the small Na⁺ leak raises it to about −86 mV. The electrogenic pump (3 Na⁺ out, 2 K⁺ in, net +1 out) adds about −4 mV, giving about −90 mV. The pump's larger role is to maintain the gradients against the leaks; if blocked, the potential falls by a few mV at once and then decays slowly.",
+   "marking_points": [
+    {
+     "point": "K⁺ gradient (140 vs 4) + K⁺ leak channels → K⁺ efflux, anions left behind",
+     "marks": 2
+    },
+    {
+     "point": "E_K ≈ −94 mV by Nernst, E_Na ≈ +61 mV",
+     "marks": 2
+    },
+    {
+     "point": "Goldman: weighted by permeability; P_K ≈ 100 × P_Na → RMP near E_K; Na⁺ leak → ≈ −86",
+     "marks": 2
+    },
+    {
+     "point": "Pump electrogenic 3:2 → ≈ −4 mV → ≈ −90 mV",
+     "marks": 2
+    },
+    {
+     "point": "Pump's main role: maintains gradients; ouabain → small step then slow decay",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO04-VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-032",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    16,
+    17
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Explain Gibbs-Donnan equilibrium and why animal cells would swell and burst without the Na⁺/K⁺ pump. Give one clinical example.",
+   "model_answer": "Cells contain large negative molecules (proteins, organic phosphates such as ATP) that cannot cross the membrane. They hold extra diffusible cations (K⁺) inside and repel diffusible anions (Cl⁻), so at equilibrium the diffusible ions are unevenly distributed: [K⁺]in × [Cl⁻]in = [K⁺]out × [Cl⁻]out (products equal, not concentrations). K⁺ is higher and Cl⁻ lower on the protein side, producing a small Donnan potential. Adding the trapped proteins, the inside has more osmotically active particles, so water enters by osmosis; with a compliant membrane this never reaches a stable state and the cell swells and bursts. The Na⁺/K⁺ pump prevents this: Na⁺ leaks in but is pumped straight out, so it behaves as an impermeant solute outside, balancing the proteins inside (pump-leak / double Donnan). When ATP runs out, e.g. in ischaemic stroke or myocardial infarction, the pump stops, Na⁺, Cl⁻ and water enter and the cell swells: cytotoxic oedema.",
+   "marking_points": [
+    {
+     "point": "Impermeant intracellular anions (proteins, organic phosphates)",
+     "marks": 2
+    },
+    {
+     "point": "Uneven distribution; Donnan product rule; K⁺ in > out, Cl⁻ in < out; small Donnan potential",
+     "marks": 2
+    },
+    {
+     "point": "More particles inside → osmotic water entry → swelling/lysis",
+     "marks": 2
+    },
+    {
+     "point": "Pump makes Na⁺ effectively impermeant → balances proteins → volume stable",
+     "marks": 2
+    },
+    {
+     "point": "Clinical: ischaemia/no ATP → pump fails → Na⁺, Cl⁻, water in → cytotoxic oedema",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO20-VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-033",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 120,
+   "tags": [
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "Viva: Why does hyperkalaemia depolarise the resting membrane, and why does that make it dangerous for the heart?",
+   "model_answer": "Raising extracellular K⁺ reduces the K⁺ gradient, so by Nernst E_K becomes less negative (4 → 8 mmol/L moves E_K from −94 to about −76 mV); less K⁺ leaves, so the RMP, which follows K⁺, depolarises. Sustained depolarisation inactivates voltage-gated Na⁺ channels, so fewer are available, conduction slows and the ECG shows peaked T waves then a wide QRS, leading to VF or asystole. It's a trap to say it hyperpolarises.",
+   "marking_points": [
+    {
+     "point": "Smaller K⁺ gradient → E_K less negative (Nernst, −94 → ≈ −76) → RMP depolarises",
+     "marks": 2
+    },
+    {
+     "point": "Sustained depolarisation → Na⁺ channel inactivation → slow conduction",
+     "marks": 2
+    },
+    {
+     "point": "ECG: peaked T → wide QRS → VF/asystole; K⁺ ≥ 6.5 = emergency",
+     "marks": 1
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO16-VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-034",
+   "type": "viva",
+   "bloom": 2,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Viva: What is an equilibrium potential, and what is E_K in a typical cell?",
+   "model_answer": "It is the membrane potential at which the electrical force on an ion exactly balances its concentration gradient, so there is no net movement of that ion, although ions still cross both ways. It is given by the Nernst equation, E = (61/z) log([out]/[in]) mV at 37 °C. For K⁺ (4 out, 140 in) E_K ≈ −94 mV. Very few ions need to move to set it up, so the gradient remains.",
+   "marking_points": [
+    {
+     "point": "Definition: electrical force balances chemical gradient → no NET flux",
+     "marks": 2
+    },
+    {
+     "point": "Nernst equation with 61/z and log(out/in)",
+     "marks": 1
+    },
+    {
+     "point": "E_K ≈ −94 mV; gradient still present, very few ions move",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO06-VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0115-035",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    17
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 120,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Viva: What is the Gibbs-Donnan effect and why do cells need the Na⁺/K⁺ pump to keep their volume?",
+   "model_answer": "Trapped intracellular anions (proteins, organic phosphates) hold diffusible cations in and push diffusible anions out, so at equilibrium [K⁺]in[Cl⁻]in = [K⁺]out[Cl⁻]out with uneven concentrations. The side with the proteins has more particles, so water enters and the cell would swell and burst. The pump expels the Na⁺ that leaks in, making Na⁺ effectively impermeant outside and balancing the proteins; without ATP the cell swells (cytotoxic oedema).",
+   "marking_points": [
+    {
+     "point": "Impermeant anions → uneven diffusible ions; product rule",
+     "marks": 2
+    },
+    {
+     "point": "More particles inside → water in → swelling",
+     "marks": 1
+    },
+    {
+     "point": "Pump makes Na⁺ effectively impermeant; no ATP → cytotoxic oedema",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO20-VO22",
+   "reviewed": false
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Back to our patient. Heavy alcohol use often means a poor diet and poor thiamine absorption. So pyruvate dehydrogenase slows down.",
+  "who": null,
+  "start": 0.0,
+  "end": 8.571
+ },
+ {
+  "text": "The brain runs almost entirely on glucose, so it's hit first. Pyruvate piles up and gets turned into lactate.",
+  "who": null,
+  "start": 9.171,
+  "end": 16.927
+ },
+ {
+  "text": "That's Wernicke's encephalopathy. The classic triad spells CoA, like coenzyme A. Confusion. Ophthalmoplegia, the eye movement problem. Ataxia, the unsteady walk.",
+  "who": null,
+  "start": 17.527,
+  "end": 26.098
+ },
+ {
+  "text": "And the glucose drip? It pushed more pyruvate at a gate that couldn't open. In your exam, thiamine is given before glucose.",
+  "who": null,
+  "start": 26.698,
+  "end": 35.678
+ },
+ {
+  "text": "Thiamine deficiency also causes beriberi, once common where people lived on polished white rice. Dry beriberi damages nerves. Wet beriberi causes heart failure and swelling.",
+  "who": null,
+  "start": 36.278,
+  "end": 46.482
+ }
+]

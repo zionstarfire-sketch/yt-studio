@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Why does this gate matter? Once pyruvate goes through, there's no way back.",
+  "who": null,
+  "start": 0.0,
+  "end": 5.306
+ },
+ {
+  "text": "Picture the gate as a workshop with three robot arms in a row. Still the analogy. Each arm changes the part and hands it on.",
+  "who": null,
+  "start": 5.906,
+  "end": 16.11
+ },
+ {
+  "text": "Arm one cuts a carbon off pyruvate. Three carbons become two. The spare carbon leaves as carbon dioxide.",
+  "who": null,
+  "start": 16.71,
+  "end": 24.057
+ },
+ {
+  "text": "Arm two passes the two-carbon piece, an acetyl group, onto coenzyme A. That's acetyl coenzyme A, the passenger for the roundabout.",
+  "who": null,
+  "start": 24.657,
+  "end": 33.229
+ },
+ {
+  "text": "Arm three resets arm two. The electrons it collects go onto NAD plus, and that makes one NADH.",
+  "who": null,
+  "start": 33.829,
+  "end": 41.176
+ }
+]

@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "Which enzyme of the Krebs cycle sits in the inner mitochondrial membrane and makes FADH two? A: isocitrate dehydrogenase. B: succinate dehydrogenase. C: malate dehydrogenase. D: aconitase.",
+  "who": null,
+  "start": 2.641,
+  "end": 13.661
+ },
+ {
+  "pause": true,
+  "start": 14.261,
+  "end": 17.261
+ },
+ {
+  "text": "It's B. Succinate dehydrogenase is complex two, so it hands its electrons straight to the chain. The others float free in the matrix. And A and C make NADH, not FADH two.",
+  "who": null,
+  "start": 17.261,
+  "end": 30.322
+ }
+]

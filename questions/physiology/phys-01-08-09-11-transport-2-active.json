@@ -1,0 +1,1015 @@
+{
+ "meta": {
+  "course": "physiology",
+  "subcourse": "01-general-and-cell",
+  "video": "phys-01-08-09-11-transport-2-active",
+  "title": "Membrane Transport II: Na⁺/K⁺ pump, secondary active transport, endocytosis & exocytosis",
+  "status": "33-question bank: 16 MCQ, 3 MTF, 3 SATA, 3 GAP, 3 TF, 2 ESSAY, 3 viva; the script has no spoken viva moment (written before the rule): viva 1 is its final comments question (VO24); answers need the owner's review"
+ },
+ "questions": [
+  {
+   "id": "phys-0108-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "For each ATP it uses, the Na⁺/K⁺ ATPase moves:",
+   "options": [
+    "2 Na⁺ out and 3 K⁺ in",
+    "3 Na⁺ out and 2 K⁺ in",
+    "3 Na⁺ in and 2 K⁺ out",
+    "1 Na⁺ out and 1 K⁺ in"
+   ],
+   "answer": 1,
+   "explanation": "Three salts out, two bananas in: 3 Na⁺ out, 2 K⁺ in, 1 ATP per turn.",
+   "source_vo": "VO05-VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-002",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Primary active transport is defined as movement of a substance against its gradient using energy that comes:",
+   "options": [
+    "from the Na⁺ gradient",
+    "directly from ATP hydrolysis",
+    "from the membrane potential alone",
+    "from random thermal motion"
+   ],
+   "answer": 1,
+   "explanation": "Primary = energy straight from ATP. Secondary = energy borrowed from an ion gradient.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-003",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Typical intracellular and extracellular concentrations (mmol/L) are best given by:",
+   "options": [
+    "Na⁺ in 142, out 14; K⁺ in 4, out 140",
+    "Na⁺ in 14, out 142; K⁺ in 140, out 4",
+    "Na⁺ in 14, out 142; K⁺ in 4, out 140",
+    "Na⁺ in 140, out 140; K⁺ in 4, out 4"
+   ],
+   "answer": 1,
+   "explanation": "Sodium is ~10× higher outside (142 vs 14); potassium ~35× higher inside (140 vs 4).",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-004",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "In the pump cycle, what happens immediately after three Na⁺ bind on the inside?",
+   "options": [
+    "Two K⁺ bind",
+    "ATP is split and a phosphate attaches to the pump, which flips to face outside",
+    "The phosphate falls off",
+    "Na⁺ is released into the cytoplasm"
+   ],
+   "answer": 1,
+   "explanation": "Na⁺ binding allows ATP hydrolysis; phosphorylation flips the pump outward, where Na⁺ drops off and K⁺ binds.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-005",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "A cell's pumps move 900 Na⁺ out. How many ATP were used?",
+   "options": [
+    "900",
+    "450",
+    "300",
+    "600"
+   ],
+   "answer": 2,
+   "explanation": "Find the turns first: 900 ÷ 3 = 300 turns; 1 ATP per turn = 300 ATP (and 600 K⁺ in, net 300 + out).",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-006",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The Na⁺/K⁺ pump is called electrogenic because:",
+   "options": [
+    "it creates the whole resting membrane potential",
+    "each turn moves one net positive charge out of the cell",
+    "it moves Cl⁻ with Na⁺",
+    "it opens voltage-gated channels"
+   ],
+   "answer": 1,
+   "explanation": "3 positive charges out, 2 in → net 1 + out per turn, making the inside slightly more negative.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-007",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "How does digoxin make cardiac muscle contract harder?",
+   "options": [
+    "It opens L-type Ca²⁺ channels directly",
+    "It blocks the Na⁺/K⁺ pump → Na⁺ rises inside → the Na⁺/Ca²⁺ exchanger removes less Ca²⁺ → more Ca²⁺ stored and released",
+    "It activates β1 receptors",
+    "It blocks the Na⁺/Ca²⁺ exchanger directly"
+   ],
+   "answer": 1,
+   "explanation": "Pump blocked → smaller Na⁺ gradient → NCX slows → Ca²⁺ inside rises → stronger contraction.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-008",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "Which is a classic sign of digoxin toxicity?",
+   "options": [
+    "Blue-tinted vision",
+    "Yellow-green tint to vision",
+    "Excess salivation",
+    "Hair loss"
+   ],
+   "answer": 1,
+   "explanation": "Toxicity: nausea, yellow-green vision, dangerous arrhythmias.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-009",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "NCLEX",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Proton pump inhibitors such as omeprazole block which pump?",
+   "options": [
+    "Na⁺/K⁺ ATPase",
+    "Ca²⁺ ATPase of the SR",
+    "H⁺/K⁺ ATPase of gastric parietal cells",
+    "Na⁺/H⁺ exchanger"
+   ],
+   "answer": 2,
+   "explanation": "The H⁺/K⁺ ATPase in parietal cells pumps H⁺ into the stomach (acid); PPIs block it. Salt · Calm · Acid.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-010",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Glucose leaves the intestinal epithelial cell into the blood through:",
+   "options": [
+    "SGLT1, by secondary active transport",
+    "GLUT2, by facilitated diffusion",
+    "the Na⁺/K⁺ pump",
+    "GLUT4, after insulin"
+   ],
+   "answer": 1,
+   "explanation": "SGLT1 brings it in on the gut side; GLUT2 lets it out downhill on the blood side.",
+   "source_vo": "VO13, VO16",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-011",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    9
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "SGLT1 in the gut couples glucose to Na⁺ in the ratio:",
+   "options": [
+    "1 Na⁺ : 1 glucose",
+    "2 Na⁺ : 1 glucose",
+    "3 Na⁺ : 1 glucose",
+    "1 Na⁺ : 2 glucose"
+   ],
+   "answer": 1,
+   "explanation": "SGLT1: two Na⁺ with each glucose (galactose uses the same carrier).",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-012",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "The Na⁺/Ca²⁺ exchanger is an example of:",
+   "options": [
+    "symport, 3 Na⁺ in and 1 Ca²⁺ in",
+    "antiport, 3 Na⁺ in and 1 Ca²⁺ out",
+    "primary active transport",
+    "facilitated diffusion"
+   ],
+   "answer": 1,
+   "explanation": "Anti = away: Na⁺ in, Ca²⁺ out (3:1), powered by the Na⁺ gradient.",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-013",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "SGLT2 inhibitors (gliflozins) lower blood glucose in type 2 diabetes by:",
+   "options": [
+    "increasing insulin release",
+    "blocking glucose reabsorption in the kidney so it is lost in urine",
+    "blocking SGLT1 in the gut",
+    "activating GLUT4"
+   ],
+   "answer": 1,
+   "explanation": "SGLT2 takes back most filtered glucose in the kidney; blocking it → glucose in the urine.",
+   "source_vo": "VO14-VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-014",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    11
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "Pinocytosis is best described as:",
+   "options": [
+    "cell eating of bacteria by neutrophils",
+    "small sips of extracellular fluid and its dissolved solutes, taken in continuously by most cells",
+    "release of vesicle contents triggered by Ca²⁺",
+    "transport of IgG across the placenta"
+   ],
+   "answer": 1,
+   "explanation": "Eat · Drink · Order: pinocytosis is cell drinking.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-015",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    11
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which protein pinches a clathrin-coated pit off the membrane?",
+   "options": [
+    "Clathrin",
+    "Dynamin",
+    "Actin",
+    "SNARE"
+   ],
+   "answer": 1,
+   "explanation": "Clathrin lines the pit; dynamin pinches it off; the coat then falls away.",
+   "source_vo": "VO19",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-016",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    11
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Maternal IgG crosses the placenta by:",
+   "options": [
+    "phagocytosis",
+    "simple diffusion",
+    "transcytosis",
+    "exocytosis alone"
+   ],
+   "answer": 2,
+   "explanation": "Transcytosis: taken in on one side, carried across, released on the other.",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-017",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning the Na⁺/K⁺ ATPase:",
+   "statements": [
+    {
+     "text": "It uses about a quarter of a typical cell's ATP.",
+     "answer": true,
+     "why": "≈ 25%; well over half in neurons."
+    },
+    {
+     "text": "In neurons it uses less ATP than in a typical cell.",
+     "answer": false,
+     "why": "Neurons spend well over half their ATP on it."
+    },
+    {
+     "text": "Stopping the pump makes cells swell.",
+     "answer": true,
+     "why": "Na⁺ builds up inside, water follows."
+    },
+    {
+     "text": "Digoxin binds the pump at the site where K⁺ normally binds.",
+     "answer": true,
+     "why": "So K⁺ and digoxin compete."
+    },
+    {
+     "text": "Hyperkalaemia makes digoxin toxicity more likely.",
+     "answer": false,
+     "why": "Hypokalaemia does: less K⁺ competing, more digoxin binds."
+    }
+   ],
+   "explanation": "True: a, c, d. False: b, e.",
+   "source_vo": "VO06, VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-018",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "Concerning cholera and oral rehydration solution (ORS):",
+   "statements": [
+    {
+     "text": "Cholera toxin raises cyclic AMP in gut cells.",
+     "answer": true,
+     "why": "cAMP forces CFTR open."
+    },
+    {
+     "text": "Chloride pours into the gut lumen through CFTR, and Na⁺ and water follow.",
+     "answer": true,
+     "why": "That is the watery diarrhoea."
+    },
+    {
+     "text": "Cholera toxin blocks SGLT1.",
+     "answer": false,
+     "why": "SGLT1 is untouched; that is why ORS works."
+    },
+    {
+     "text": "Standard ORS contains about 75 mmol/L Na⁺ and 75 mmol/L glucose.",
+     "answer": true,
+     "why": "WHO low-osmolarity ORS."
+    },
+    {
+     "text": "Salt water alone is absorbed as well as salt plus glucose.",
+     "answer": false,
+     "why": "Glucose is the key; salt alone is absorbed far less."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-019",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    11
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning endocytosis and exocytosis:",
+   "statements": [
+    {
+     "text": "Phagocytosis is driven by actin-powered arms of membrane.",
+     "answer": true,
+     "why": "Neutrophils and macrophages extend actin-driven arms."
+    },
+    {
+     "text": "After phagocytosis the vesicle fuses with a lysosome.",
+     "answer": true,
+     "why": "Acid enzymes digest the cargo."
+    },
+    {
+     "text": "Regulated exocytosis is almost always triggered by a rise in Ca²⁺.",
+     "answer": true,
+     "why": "Ca²⁺ acts on SNARE machinery."
+    },
+    {
+     "text": "SNAREs are the proteins that line clathrin-coated pits.",
+     "answer": false,
+     "why": "Clathrin lines pits; SNAREs zip vesicles to the membrane in exocytosis."
+    },
+    {
+     "text": "The LDL receptor is destroyed after each use.",
+     "answer": false,
+     "why": "It returns to the surface to be used again."
+    }
+   ],
+   "explanation": "True: a, b, c. False: d, e.",
+   "source_vo": "VO18-VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-020",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "Which are functions of the Na⁺/K⁺ pump? Select all that apply.",
+   "options": [
+    "Maintaining the Na⁺ and K⁺ gradients",
+    "Making the inside slightly more negative",
+    "Controlling cell volume",
+    "Creating most of the resting membrane potential directly",
+    "Secreting gastric acid"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Gradients, electrogenic, volume. The RMP comes mostly from K⁺ leak; acid is the H⁺/K⁺ pump.",
+   "source_vo": "VO06, VO09-VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-021",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Which of these are secondary active transporters? Select all that apply.",
+   "options": [
+    "SGLT1",
+    "Na⁺/Ca²⁺ exchanger",
+    "Na⁺/H⁺ exchanger",
+    "H⁺/K⁺ ATPase",
+    "GLUT2"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "SGLT1 (symport), NCX and NHE (antiport) run on the Na⁺ gradient. H⁺/K⁺ ATPase is primary; GLUT2 is facilitated diffusion.",
+   "source_vo": "VO13-VO14",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-022",
+   "type": "sata",
+   "bloom": 3,
+   "topic": [
+    11
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "A 30-year-old has a heart attack, very high LDL and tendon xanthomas; his father had an early MI. Which statements are correct? Select all that apply.",
+   "options": [
+    "The LDL receptor is faulty",
+    "LDL is normally taken in by receptor-mediated endocytosis in clathrin-coated pits",
+    "Statins help partly by increasing hepatic LDL receptors",
+    "The defect is in phagocytosis",
+    "LDL builds up in the blood and artery walls"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "explanation": "Familial hypercholesterolaemia: faulty LDL receptor → LDL stays in blood. Statins raise liver LDL receptors.",
+   "source_vo": "VO19, VO23",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-023",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 40,
+   "tags": [
+    "A-level",
+    "MBBS"
+   ],
+   "stem": "Free Ca²⁺ inside a cell is kept about ___ times lower than outside; the Ca²⁺ pump in the ___ pulls it back into storage so muscle can relax.",
+   "answers": [
+    [
+     "10000",
+     "10,000",
+     "ten thousand"
+    ],
+    [
+     "sarcoplasmic reticulum",
+     "SR",
+     "SERCA"
+    ]
+   ],
+   "explanation": "Ca²⁺ inside ≈ 10,000× lower; SR Ca²⁺ ATPase (SERCA) refills the store.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-024",
+   "type": "gap",
+   "bloom": 3,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "A-level"
+   ],
+   "stem": "Pumps move 600 Na⁺ out of a cell. That is ___ turns, ___ K⁺ in, and a net ___ positive charges out.",
+   "answers": [
+    [
+     "200"
+    ],
+    [
+     "400"
+    ],
+    [
+     "200"
+    ]
+   ],
+   "explanation": "600 ÷ 3 = 200 turns; 200 × 2 = 400 K⁺; 600 − 400 = 200 net + out.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-025",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    11
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 40,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Botulinum toxin cuts the ___ proteins, so ___ cannot be released at the neuromuscular junction.",
+   "answers": [
+    [
+     "SNARE",
+     "SNAREs",
+     "SNARE proteins"
+    ],
+    [
+     "acetylcholine",
+     "ACh"
+    ]
+   ],
+   "explanation": "No SNAREs → no fusion → no ACh release → flaccid paralysis.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-026",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "SGLT1 is primary active transport because glucose moves uphill.",
+   "answer": false,
+   "explanation": "Uphill ≠ primary. SGLT1 uses no ATP of its own; it runs on the Na⁺ gradient (secondary).",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-027",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The Na⁺/K⁺ pump's own charge imbalance contributes only a few millivolts to the resting membrane potential.",
+   "answer": true,
+   "explanation": "Most of the −70 to −90 mV comes from K⁺ leak; the pump keeps the gradient.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-028",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    11
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "Botulinum toxin causes paralysis by blocking the acetylcholine receptor on the muscle.",
+   "answer": false,
+   "explanation": "It acts before the gap (no ACh release). Receptor attack is myasthenia gravis.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-029",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    8
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Describe the cycle of the Na⁺/K⁺ ATPase and its three functions. Explain how digoxin increases cardiac contractility and why hypokalaemia increases the risk of toxicity.",
+   "model_answer": "The Na⁺/K⁺ ATPase is primary active transport: it uses ATP directly. Facing the inside, it binds 3 Na⁺; this allows ATP hydrolysis, a phosphate attaches and the pump flips to face outside, where Na⁺ is released and 2 K⁺ bind. The phosphate falls off, the pump flips back and K⁺ is released inside: 3 Na⁺ out, 2 K⁺ in, 1 ATP per turn. Functions: it maintains the Na⁺ and K⁺ gradients (Na⁺ ~142 out vs ~14 in; K⁺ ~140 in vs ~4 out) on which nerves, muscle and secondary transport depend; it is electrogenic (net 1 + out per turn), adding a few mV of negativity; and it controls cell volume, since Na⁺ is pumped out as fast as it leaks in, so water stays put (pump failure → swelling). Digoxin, a cardiac glycoside from foxglove, blocks the pump in cardiac muscle; intracellular Na⁺ rises, the Na⁺ gradient driving the Na⁺/Ca²⁺ exchanger (3 Na⁺ in, 1 Ca²⁺ out) falls, so less Ca²⁺ is removed, more is stored and released per beat, and contraction is stronger. Digoxin binds the K⁺ site of the pump; with low K⁺ (e.g. a K⁺-lowering diuretic) less K⁺ competes, more digoxin binds, and toxicity (nausea, yellow-green vision, arrhythmias) is more likely.",
+   "marking_points": [
+    {
+     "point": "Cycle: 3 Na⁺ bind inside → phosphorylation → flip → Na⁺ out, 2 K⁺ in → dephosphorylation → flip back",
+     "marks": 2
+    },
+    {
+     "point": "Stoichiometry 3 Na⁺ : 2 K⁺ : 1 ATP; primary active",
+     "marks": 1
+    },
+    {
+     "point": "Three functions: gradients, electrogenic, cell volume",
+     "marks": 2
+    },
+    {
+     "point": "Digoxin chain: pump ✗ → Na⁺ᵢ ↑ → NCX slows → Ca²⁺ᵢ ↑ → stronger contraction",
+     "marks": 3
+    },
+    {
+     "point": "Digoxin binds the K⁺ site → hypokalaemia (diuretics) ↑ toxicity; names a toxic feature",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO04-VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-030",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    9
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "Explain how glucose is absorbed across the small-intestinal epithelium, distinguishing primary from secondary active transport, and use this to explain why oral rehydration solution works in cholera.",
+   "model_answer": "On the luminal side, glucose enters the enterocyte with Na⁺ through SGLT1 (2 Na⁺ : 1 glucose; galactose shares it). Na⁺ moves downhill, because it is far higher outside and the inside is negative, and drags glucose uphill. This is secondary active transport: SGLT1 uses no ATP itself but spends the Na⁺ gradient. Glucose then leaves on the blood side down its gradient through GLUT2 (facilitated diffusion), and the Na⁺ that entered is pumped into the blood by the basolateral Na⁺/K⁺ ATPase, which spends ATP directly (primary active) and keeps intracellular Na⁺ low so SGLT1 can keep working. Block the pump and SGLT1 slows as Na⁺ builds up. In cholera, the toxin raises cAMP, which opens CFTR; Cl⁻ is secreted into the lumen and Na⁺ and water follow, causing litres of watery stool. SGLT1 is untouched, so giving Na⁺ and glucose together by mouth (ORS ≈ 75 mmol/L each) lets them be absorbed together, and water follows the solute back in. Salt alone is absorbed far less.",
+   "marking_points": [
+    {
+     "point": "SGLT1 on the luminal side, 2 Na⁺ : 1 glucose, Na⁺ downhill drags glucose uphill",
+     "marks": 2
+    },
+    {
+     "point": "Exit via GLUT2 on the blood side by facilitated diffusion",
+     "marks": 1
+    },
+    {
+     "point": "Basolateral Na⁺/K⁺ pump keeps Na⁺ᵢ low; primary (ATP) vs secondary (gradient) defined",
+     "marks": 3
+    },
+    {
+     "point": "Cholera: toxin → cAMP ↑ → CFTR open → Cl⁻, Na⁺, water into lumen",
+     "marks": 2
+    },
+    {
+     "point": "SGLT1 spared → Na⁺ + glucose absorbed together, water follows; ORS ≈ 75/75",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO12-VO16",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-031",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 6,
+   "time_s": 120,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Viva: If every Na⁺/K⁺ pump in a cell stopped, why would the cell slowly swell?",
+   "model_answer": "Normally Na⁺ leaks in all the time but the pump throws it out about as fast as it enters, so Na⁺ behaves as if it cannot get in and water stays put. If the pump stops, Na⁺ accumulates inside the cell, raising intracellular solute, and water follows it in by osmosis, so the cell swells. The swelling is slow because it depends on the leak rate.",
+   "marking_points": [
+    {
+     "point": "Na⁺ normally leaks in and is pumped out as fast as it enters (effectively impermeant)",
+     "marks": 2
+    },
+    {
+     "point": "Pump stops → Na⁺ accumulates inside the cell",
+     "marks": 2
+    },
+    {
+     "point": "Water follows Na⁺ (osmosis) → cell swells; slow because it depends on the leak",
+     "marks": 2
+    }
+   ],
+   "explanation": "The pump controls cell volume; this is the video's final question and leads into osmosis.",
+   "source_vo": "VO06, VO24",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-032",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 6,
+   "time_s": 120,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "Viva: Why does oral rehydration solution contain glucose as well as salt?",
+   "model_answer": "Cholera toxin raises cAMP and opens CFTR, so chloride, sodium and water pour into the gut. The toxin does not affect SGLT1, the sodium–glucose symporter on the gut side. Glucose and sodium given together are absorbed through SGLT1 (2 Na⁺ per glucose) by secondary active transport, and water follows the absorbed solute back into the body. Salt alone is absorbed far less.",
+   "marking_points": [
+    {
+     "point": "Cholera: cAMP ↑ → CFTR open → Cl⁻, Na⁺, water lost into the gut",
+     "marks": 2
+    },
+    {
+     "point": "SGLT1 is untouched by the toxin; Na⁺ and glucose absorbed together (secondary active)",
+     "marks": 2
+    },
+    {
+     "point": "Water follows the absorbed solute; salt alone works far less",
+     "marks": 2
+    }
+   ],
+   "explanation": "Checkpoint 2 as an oral question.",
+   "source_vo": "VO15, VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0108-033",
+   "type": "viva",
+   "bloom": 4,
+   "topic": [
+    11
+   ],
+   "difficulty": 3,
+   "marks": 6,
+   "time_s": 120,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Viva: Botulinum toxin and myasthenia gravis both cause muscle weakness. How do their mechanisms differ?",
+   "model_answer": "Botulinum toxin acts on the sending side, inside the nerve ending: it cuts the SNARE proteins that zip acetylcholine vesicles to the membrane, so Ca²⁺-triggered exocytosis fails and acetylcholine is not released, giving a flaccid paralysis. In myasthenia gravis the problem is on the receiving side: antibodies attack the acetylcholine receptor on the muscle, so released acetylcholine has fewer receptors to act on. Ask: sending or receiving?",
+   "marking_points": [
+    {
+     "point": "Botulinum: presynaptic, cleaves SNAREs → no vesicle fusion",
+     "marks": 2
+    },
+    {
+     "point": "Result: no ACh release → flaccid paralysis",
+     "marks": 2
+    },
+    {
+     "point": "Myasthenia gravis: postsynaptic, antibodies against the ACh receptor (sending vs receiving)",
+     "marks": 2
+    }
+   ],
+   "explanation": "Exam trap 3 as an oral question.",
+   "source_vo": "VO20, VO22",
+   "reviewed": false
+  }
+ ]
+}

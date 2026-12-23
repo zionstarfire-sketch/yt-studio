@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Now the real names.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.633
+ },
+ {
+  "text": "Arm one is E one, pyruvate dehydrogenase. Arm two is E two, dihydrolipoyl transacetylase. Arm three is E three, dihydrolipoyl dehydrogenase.",
+  "who": null,
+  "start": 2.233,
+  "end": 10.804
+ },
+ {
+  "text": "E two carries a flexible arm of lipoic acid. It swings the acetyl group between active sites, so nothing drifts away.",
+  "who": null,
+  "start": 11.404,
+  "end": 19.976
+ },
+ {
+  "text": "The whole reaction: pyruvate, plus coenzyme A, plus NAD plus, gives acetyl coenzyme A, carbon dioxide and NADH.",
+  "who": null,
+  "start": 20.576,
+  "end": 27.922
+ },
+ {
+  "text": "Chemists call it an oxidative decarboxylation. And it's irreversible.",
+  "who": null,
+  "start": 28.522,
+  "end": 32.196
+ },
+ {
+  "text": "In your exam, write: the pyruvate dehydrogenase complex, in the mitochondrial matrix, irreversibly converts pyruvate to acetyl CoA, releasing carbon dioxide and NADH.",
+  "who": null,
+  "start": 32.796,
+  "end": 42.184
+ }
+]

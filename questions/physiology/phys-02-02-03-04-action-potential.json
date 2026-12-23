@@ -1,0 +1,1168 @@
+{
+  "meta": {
+    "course": "physiology",
+    "subcourse": "02-nerve-and-muscle",
+    "video": "phys-02-02-03-04-action-potential",
+    "title": "Action Potential: graded vs action potential, the spike step by step, refractory periods and the strength–duration curve",
+    "status": "39-question practice bank: 22 MCQ, 3 MTF, 3 SATA, 3 GAP, 3 TF, 2 ESSAY, 3 VIVA; answers need the owner's review. The script has no spoken viva moment; phys-0202-037 is the chosen viva question."
+  },
+  "questions": [
+    {
+      "id": "phys-0202-001",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        2
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "NCLEX"
+      ],
+      "stem": "Which statement describes a graded potential?",
+      "options": [
+        "It is all-or-none",
+        "It travels the full length of the axon without decrement",
+        "Its size depends on the size of the stimulus",
+        "It has an absolute refractory period"
+      ],
+      "answer": 2,
+      "explanation": "Graded potentials are proportional to stimulus size, decremental and able to summate; the other three are action-potential rules.",
+      "source_vo": "VO05",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-002",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        2
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "NCLEX"
+      ],
+      "stem": "Where do graded potentials meet and get summed to decide whether a neuron fires?",
+      "options": [
+        "Dendritic spines",
+        "Axon hillock",
+        "Node of Ranvier",
+        "Axon terminal"
+      ],
+      "answer": 1,
+      "explanation": "The axon hillock is the trigger zone: if the summed graded potentials reach threshold (≈ −55 mV) there, the neuron fires.",
+      "source_vo": "VO05",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-003",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        2
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Two EPSPs arrive at the same synapse a few milliseconds apart and add together. This is:",
+      "options": [
+        "Spatial summation",
+        "Temporal summation",
+        "Accommodation",
+        "Electrotonic block"
+      ],
+      "answer": 1,
+      "explanation": "Same place, quick succession = temporal summation. Different places at the same time = spatial summation.",
+      "source_vo": "VO05",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-004",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        2
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "NCLEX"
+      ],
+      "stem": "Why does a graded potential shrink as it spreads along the membrane?",
+      "options": [
+        "Its sodium channels inactivate",
+        "It spreads passively and charge leaks out across the membrane",
+        "The Na⁺/K⁺ pump removes the charge",
+        "It is blocked by the refractory period"
+      ],
+      "answer": 1,
+      "explanation": "Electrotonic (passive) spread: current leaks out as it goes, so the potential is decremental.",
+      "source_vo": "VO05",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-005",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        2
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "NCLEX"
+      ],
+      "stem": "A stronger stimulus is applied to a sensory nerve. How does the nerve signal the increased strength?",
+      "options": [
+        "Each action potential becomes taller",
+        "Each action potential lasts longer",
+        "More action potentials per second",
+        "The threshold falls"
+      ],
+      "answer": 2,
+      "explanation": "Action potentials are all-or-none, so height is fixed; intensity is coded by frequency.",
+      "source_vo": "VO07",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-006",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        3
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "NCLEX"
+      ],
+      "stem": "Which ion movement produces the upstroke (depolarisation phase) of a nerve action potential?",
+      "options": [
+        "K⁺ efflux",
+        "Na⁺ influx",
+        "Cl⁻ influx",
+        "Ca²⁺ efflux"
+      ],
+      "answer": 1,
+      "explanation": "Sodium storms in through voltage-gated Na⁺ channels.",
+      "source_vo": "VO11",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-007",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        3
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "MCAT"
+      ],
+      "stem": "Why is the upstroke of the action potential so steep once threshold is reached?",
+      "options": [
+        "The Na⁺/K⁺ pump stops",
+        "Positive feedback: depolarisation opens more Na⁺ channels, letting in more Na⁺",
+        "K⁺ channels open first",
+        "Cl⁻ rushes out of the cell"
+      ],
+      "answer": 1,
+      "explanation": "Na⁺ in → more depolarisation → more Na⁺ channels open → more Na⁺ in: a positive feedback loop (upstroke < 0.5 ms).",
+      "source_vo": "VO11",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-008",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        3
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "NCLEX"
+      ],
+      "stem": "At rest, which gate of the voltage-gated Na⁺ channel is closed?",
+      "options": [
+        "The inactivation gate (inner)",
+        "The activation gate (outer)",
+        "Both gates",
+        "Neither gate"
+      ],
+      "answer": 1,
+      "explanation": "At rest the outer activation gate is shut and the inner inactivation gate (ball and chain) is open: closed but ready.",
+      "source_vo": "VO10",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-009",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        3
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "The peak of the action potential (about +30 to +35 mV) does not reach E_Na (+60 mV) mainly because:",
+      "options": [
+        "The Na⁺/K⁺ pump speeds up",
+        "Na⁺ inactivation gates close and voltage-gated K⁺ channels open",
+        "Cl⁻ channels open",
+        "Na⁺ concentration inside equals outside"
+      ],
+      "answer": 1,
+      "explanation": "Two things at once: Na⁺ inflow stops as inactivation gates shut, and slow K⁺ channels (triggered at threshold) open.",
+      "source_vo": "VO12",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-010",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        3
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "What causes the afterhyperpolarisation (undershoot) to about −80 mV?",
+      "options": [
+        "Na⁺ channels reopen",
+        "Voltage-gated K⁺ channels are slow to close, so K⁺ permeability is above resting",
+        "The Na⁺/K⁺ pump moves 3 Na⁺ out",
+        "Cl⁻ leaves the cell"
+      ],
+      "answer": 1,
+      "explanation": "Extra K⁺ channels still open pull the voltage toward E_K (−90 mV) until they close.",
+      "source_vo": "VO13",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-011",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        3
+      ],
+      "difficulty": 3,
+      "marks": 1,
+      "time_s": 75,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "A drug blocks voltage-gated K⁺ channels in a nerve. What happens to the action potential?",
+      "options": [
+        "No upstroke",
+        "The spike is wider because repolarisation slows",
+        "The resting potential becomes +60 mV",
+        "The undershoot becomes bigger"
+      ],
+      "answer": 1,
+      "explanation": "The upstroke is Na⁺, so it still happens; fewer K⁺ channels slow repolarisation (wider spike) and shrink the undershoot.",
+      "source_vo": "VO16",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-012",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        3
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "NCLEX"
+      ],
+      "stem": "Lidocaine produces local anaesthesia by:",
+      "options": [
+        "Blocking voltage-gated Na⁺ channels from the inside of the axon",
+        "Blocking K⁺ channels from the outside",
+        "Hyperpolarising the membrane via Cl⁻ channels",
+        "Blocking acetylcholine receptors"
+      ],
+      "answer": 0,
+      "explanation": "Lidocaine enters the nerve and blocks voltage-gated Na⁺ channels from the inside: no upstroke, no action potential.",
+      "source_vo": "VO15",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-013",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        3
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "PLAB"
+      ],
+      "stem": "After a dental lidocaine block, a patient feels pressure but no pain. Why?",
+      "options": [
+        "Pressure fibres have no Na⁺ channels",
+        "Small pain fibres are blocked before large touch and pressure fibres",
+        "Lidocaine only acts on the brain",
+        "Pressure is carried by graded potentials only"
+      ],
+      "answer": 1,
+      "explanation": "Small pain fibres are blocked first and large touch/pressure fibres last.",
+      "source_vo": "VO15",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-014",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        3
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Tetrodotoxin (pufferfish) is dangerous mainly because it:",
+      "options": [
+        "Blocks voltage-gated Na⁺ channels from the outside, stopping nerve firing including the nerves that drive breathing",
+        "Opens K⁺ channels permanently",
+        "Inhibits the Na⁺/K⁺ pump",
+        "Blocks Ca²⁺ channels in the heart"
+      ],
+      "answer": 0,
+      "explanation": "TTX plugs the outer mouth of the Na⁺ channel; treatment is supportive with breathing support until it wears off.",
+      "source_vo": "VO15",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-015",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        4
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "During the absolute refractory period, no stimulus can fire a second action potential because:",
+      "options": [
+        "K⁺ channels are all closed",
+        "Na⁺ channels are already open or inactivated",
+        "The Na⁺/K⁺ pump has stopped",
+        "The membrane is at E_Na"
+      ],
+      "answer": 1,
+      "explanation": "Absolute = absolutely not: the Na⁺ channels are either open or inactivated, so none are ready.",
+      "source_vo": "VO18",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-016",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        4
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Which statement about the relative refractory period is correct?",
+      "options": [
+        "No stimulus can fire an action potential",
+        "A stronger-than-normal stimulus can fire an action potential, which is smaller",
+        "Any action potential fired is larger than normal",
+        "It occurs before threshold"
+      ],
+      "answer": 1,
+      "explanation": "Some Na⁺ channels have reset but not all, and extra K⁺ channels are open: really hard, and the spike is smaller.",
+      "source_vo": "VO18",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-017",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        4
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "A large nerve fibre has an absolute refractory period of about 1 ms. What is its approximate maximum firing rate?",
+      "options": [
+        "10 per second",
+        "100 per second",
+        "1000 per second",
+        "10,000 per second"
+      ],
+      "answer": 2,
+      "explanation": "1 second ÷ ~1 ms locked out ≈ 1000 action potentials per second at most.",
+      "source_vo": "VO18",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-018",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        4
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Why does an action potential normally travel in only one direction along an axon?",
+      "options": [
+        "Na⁺ channels exist only on one side of the axon",
+        "The membrane just behind the spike is refractory",
+        "Myelin blocks backward conduction",
+        "K⁺ flows only forward"
+      ],
+      "answer": 1,
+      "explanation": "The patch the spike has just left is refractory, so it can only regenerate ahead.",
+      "source_vo": "VO18",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-019",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        4
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "MCAT"
+      ],
+      "stem": "The rheobase is:",
+      "options": [
+        "The duration of a stimulus at twice threshold strength",
+        "The weakest current that can excite the tissue if applied for a very long time",
+        "The resting membrane potential",
+        "The time constant of the membrane"
+      ],
+      "answer": 1,
+      "explanation": "Rheobase = the floor: the minimum strength that fires the tissue with an infinitely long pulse.",
+      "source_vo": "VO20",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-020",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        4
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "MCAT"
+      ],
+      "stem": "A muscle has a rheobase of 3 V. Its chronaxie is:",
+      "options": [
+        "The time needed to fire it with a 3 V pulse",
+        "The time needed to fire it with a 6 V pulse",
+        "The strength needed for a 1 ms pulse",
+        "The weakest pulse that can ever fire it"
+      ],
+      "answer": 1,
+      "explanation": "Chronaxie = pulse duration needed at twice the rheobase (2 × 3 = 6 V). D defines rheobase.",
+      "source_vo": "VO23",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-021",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        4
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "physiotherapy"
+      ],
+      "stem": "A skeletal muscle loses its nerve supply. What happens to its strength–duration curve?",
+      "options": [
+        "Chronaxie becomes much longer",
+        "Chronaxie becomes shorter",
+        "Rheobase becomes zero",
+        "The curve becomes a straight horizontal line"
+      ],
+      "answer": 0,
+      "explanation": "Denervated muscle is less excitable: its chronaxie lengthens (curve shifts right). Nerve has a shorter chronaxie than muscle.",
+      "source_vo": "VO20",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-022",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        4
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "A current is increased very slowly instead of as a sudden square pulse. The nerve fails to fire even though the voltage passes the old threshold. This is:",
+      "options": [
+        "Summation",
+        "Accommodation",
+        "Facilitation",
+        "Saltatory conduction"
+      ],
+      "answer": 1,
+      "explanation": "Slow depolarisation lets Na⁺ inactivation gates close and more K⁺ channels open, so threshold drifts upward.",
+      "source_vo": "VO22",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-023",
+      "type": "mtf",
+      "bloom": 2,
+      "topic": [
+        2
+      ],
+      "difficulty": 2,
+      "marks": 5,
+      "time_s": 90,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "A-level"
+      ],
+      "stem": "Compare graded potentials and action potentials:",
+      "statements": [
+        {
+          "text": "Graded potentials can be depolarising or hyperpolarising.",
+          "answer": true,
+          "why": "They can go either way: toward firing or away from it."
+        },
+        {
+          "text": "Action potentials summate when two arrive close together.",
+          "answer": false,
+          "why": "The refractory period stops action potentials summating; graded potentials summate."
+        },
+        {
+          "text": "Graded potentials spread by electrotonic (passive) spread.",
+          "answer": true,
+          "why": "Current leaks along the membrane, so they are decremental."
+        },
+        {
+          "text": "An action potential needs a threshold to be reached.",
+          "answer": true,
+          "why": "Below threshold nothing; at or above it a full spike."
+        },
+        {
+          "text": "Every action potential in a given neuron has the same height.",
+          "answer": true,
+          "why": "All-or-none."
+        }
+      ],
+      "explanation": "True: a, c, d, e. False: b.",
+      "source_vo": "VO05-VO06",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-024",
+      "type": "mtf",
+      "bloom": 2,
+      "topic": [
+        3
+      ],
+      "difficulty": 2,
+      "marks": 5,
+      "time_s": 90,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Concerning the voltage-gated Na⁺ channel:",
+      "statements": [
+        {
+          "text": "The activation gate is on the outside and opens fast on depolarisation.",
+          "answer": true,
+          "why": "Outer, fast activation gate."
+        },
+        {
+          "text": "The inactivation gate is open at rest.",
+          "answer": true,
+          "why": "The ball hangs free at rest."
+        },
+        {
+          "text": "The inactivation gate closes before the activation gate opens.",
+          "answer": false,
+          "why": "It is slow: it shuts a fraction of a millisecond after the activation gate opens."
+        },
+        {
+          "text": "An inactivated channel can open again as soon as a new stimulus arrives.",
+          "answer": false,
+          "why": "It cannot open until the membrane repolarises and the gate resets."
+        },
+        {
+          "text": "The channel has three states: closed, open and inactivated.",
+          "answer": true,
+          "why": "Closed (ready), open, inactivated (plugged)."
+        }
+      ],
+      "explanation": "True: a, b, e. False: c, d.",
+      "source_vo": "VO10",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-025",
+      "type": "mtf",
+      "bloom": 2,
+      "topic": [
+        4
+      ],
+      "difficulty": 2,
+      "marks": 5,
+      "time_s": 90,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "physiotherapy"
+      ],
+      "stem": "Concerning the strength–duration curve:",
+      "statements": [
+        {
+          "text": "A strong stimulus needs only a short pulse to reach threshold.",
+          "answer": true,
+          "why": "Strength and duration trade off."
+        },
+        {
+          "text": "A stimulus weaker than the rheobase will fire the tissue if it is held long enough.",
+          "answer": false,
+          "why": "Below rheobase, nothing, ever."
+        },
+        {
+          "text": "The shorter the chronaxie, the more excitable the tissue.",
+          "answer": true,
+          "why": "Less time needed at 2 × rheobase."
+        },
+        {
+          "text": "Nerve has a longer chronaxie than muscle.",
+          "answer": false,
+          "why": "Nerve has a shorter chronaxie than muscle."
+        },
+        {
+          "text": "The curve falls steeply, then flattens out.",
+          "answer": true,
+          "why": "It flattens at the rheobase."
+        }
+      ],
+      "explanation": "True: a, c, e. False: b, d.",
+      "source_vo": "VO20",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-026",
+      "type": "sata",
+      "bloom": 2,
+      "topic": [
+        2
+      ],
+      "difficulty": 2,
+      "marks": 2,
+      "time_s": 75,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "A-level"
+      ],
+      "stem": "Which are properties of action potentials? Select all that apply.",
+      "options": [
+        "All-or-none",
+        "Propagated without decrement",
+        "Have a refractory period",
+        "Can summate",
+        "Size depends on stimulus strength"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Action potentials are ALL: all-or-none, long distance, locked out. Summation and size-by-stimulus belong to graded potentials (FADS).",
+      "source_vo": "VO06",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-027",
+      "type": "sata",
+      "bloom": 3,
+      "topic": [
+        3
+      ],
+      "difficulty": 2,
+      "marks": 2,
+      "time_s": 75,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Which events contribute to repolarisation of the nerve action potential? Select all that apply.",
+      "options": [
+        "Inactivation of voltage-gated Na⁺ channels",
+        "K⁺ efflux through voltage-gated K⁺ channels",
+        "Na⁺/K⁺ pump activity during the spike",
+        "Cl⁻ efflux",
+        "Opening of more Na⁺ activation gates"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Repolarisation = Na⁺ inactivation + K⁺ efflux. The pump keeps gradients long term; it does not repolarise.",
+      "source_vo": "VO13-VO14",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-028",
+      "type": "sata",
+      "bloom": 3,
+      "topic": [
+        3,
+        4
+      ],
+      "difficulty": 3,
+      "marks": 2,
+      "time_s": 90,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "NCLEX"
+      ],
+      "stem": "Sustained, severe hyperkalaemia. Which statements are correct? Select all that apply.",
+      "options": [
+        "The resting potential becomes less negative",
+        "Partial depolarisation closes Na⁺ inactivation gates",
+        "More Na⁺ channels become ready to fire",
+        "Excitability falls, which can cause muscle weakness",
+        "It can cause dangerous heart rhythms"
+      ],
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "Raised ECF K⁺ → RMP less negative → inactivation gates close slowly → fewer ready Na⁺ channels → excitability ↓ (weakness, arrhythmias).",
+      "source_vo": "VO15",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-029",
+      "type": "gap",
+      "bloom": 1,
+      "topic": [
+        2
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 30,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "NCLEX"
+      ],
+      "stem": "The threshold at the axon hillock is about ___ mV.",
+      "answers": [
+        [
+          "-55",
+          "−55",
+          "minus 55"
+        ]
+      ],
+      "tolerance": 5,
+      "explanation": "Threshold ≈ −55 mV; resting ≈ −70 mV.",
+      "source_vo": "VO05",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-030",
+      "type": "gap",
+      "bloom": 1,
+      "topic": [
+        3
+      ],
+      "difficulty": 1,
+      "marks": 2,
+      "time_s": 40,
+      "tags": [
+        "A-level",
+        "MBBS"
+      ],
+      "stem": "Sodium storms ___. Potassium strolls ___.",
+      "answers": [
+        [
+          "in"
+        ],
+        [
+          "out"
+        ]
+      ],
+      "explanation": "Upstroke = Na⁺ influx; repolarisation = K⁺ efflux.",
+      "source_vo": "VO13",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-031",
+      "type": "gap",
+      "bloom": 3,
+      "topic": [
+        4
+      ],
+      "difficulty": 2,
+      "marks": 2,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "physiotherapy"
+      ],
+      "stem": "A nerve's strength–duration curve flattens at 2 V and crosses 4 V at 0.3 ms. Rheobase = ___ V; chronaxie = ___ ms.",
+      "answers": [
+        [
+          "2"
+        ],
+        [
+          "0.3"
+        ]
+      ],
+      "explanation": "Rheobase = where it flattens (2 V); chronaxie = duration at 2 × rheobase (4 V) = 0.3 ms.",
+      "source_vo": "VO21",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-032",
+      "type": "tf",
+      "bloom": 2,
+      "topic": [
+        3
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 15,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "The Na⁺/K⁺ pump is responsible for repolarising the membrane after each action potential.",
+      "answer": false,
+      "explanation": "K⁺ efflux through voltage-gated K⁺ channels repolarises; one spike barely changes concentrations, and the pump keeps gradients long term.",
+      "source_vo": "VO14",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-033",
+      "type": "tf",
+      "bloom": 2,
+      "topic": [
+        4
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 15,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "During the absolute refractory period the Na⁺ channels are closed, exactly as at rest.",
+      "answer": false,
+      "explanation": "They are inactivated (plugged), not closed. A closed channel is ready; an inactivated one can't open until the membrane repolarises.",
+      "source_vo": "VO19",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-034",
+      "type": "tf",
+      "bloom": 1,
+      "topic": [
+        4
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 15,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "A-level"
+      ],
+      "stem": "Cardiac muscle cannot be tetanised because its refractory period lasts nearly as long as its contraction.",
+      "answer": true,
+      "explanation": "Long refractory period → no summation of contractions → no tetanus.",
+      "source_vo": "VO19",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-035",
+      "type": "essay",
+      "bloom": 4,
+      "topic": [
+        3
+      ],
+      "difficulty": 3,
+      "marks": 10,
+      "time_s": 900,
+      "tags": [
+        "MBBS"
+      ],
+      "stem": "Describe the ionic basis of the nerve action potential, relating each phase to the behaviour of voltage-gated Na⁺ and K⁺ channels.",
+      "model_answer": "At rest (≈ −70 mV) the membrane is far more permeable to K⁺ through leak channels, so the voltage sits near E_K (−90 mV). A graded depolarisation to threshold (≈ −55 mV) opens enough voltage-gated Na⁺ channels (fast outer activation gates) for Na⁺ influx to exceed K⁺ efflux. Positive feedback follows: Na⁺ entry depolarises the membrane, opening more Na⁺ channels, giving a steep upstroke (< 0.5 ms) and an overshoot to about +30 to +35 mV. The peak falls short of E_Na (+60 mV) because the slow inner inactivation gates close and slow voltage-gated K⁺ channels, triggered at threshold, open. K⁺ efflux then repolarises the membrane. Because K⁺ channels are slow to close, K⁺ permeability briefly exceeds resting and the voltage dips to about −80 mV (afterhyperpolarisation) before returning to −70 mV, while the inactivation gates reset. The Na⁺/K⁺ pump does not repolarise the membrane; it maintains the gradients long term.",
+      "marking_points": [
+        {
+          "point": "Resting state: K⁺ leak dominates, RMP ≈ −70 mV near E_K",
+          "marks": 1
+        },
+        {
+          "point": "Threshold ≈ −55 mV: Na⁺ influx exceeds K⁺ efflux",
+          "marks": 1
+        },
+        {
+          "point": "Positive feedback opening of voltage-gated Na⁺ channels → steep upstroke",
+          "marks": 2
+        },
+        {
+          "point": "Overshoot/peak +30 to +35 mV; short of E_Na due to Na⁺ inactivation + K⁺ opening",
+          "marks": 2
+        },
+        {
+          "point": "Repolarisation by K⁺ efflux through voltage-gated K⁺ channels",
+          "marks": 2
+        },
+        {
+          "point": "Afterhyperpolarisation ≈ −80 mV: slow K⁺ channel closure; inactivation gates reset",
+          "marks": 1
+        },
+        {
+          "point": "Pump maintains gradients, does not repolarise",
+          "marks": 1
+        }
+      ],
+      "explanation": "See the marking points.",
+      "source_vo": "VO09-VO14",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-036",
+      "type": "essay",
+      "bloom": 4,
+      "topic": [
+        4
+      ],
+      "difficulty": 3,
+      "marks": 10,
+      "time_s": 900,
+      "tags": [
+        "MBBS",
+        "physiotherapy"
+      ],
+      "stem": "Explain the absolute and relative refractory periods and their consequences. Then describe the strength–duration curve, defining rheobase and chronaxie, and explain accommodation.",
+      "model_answer": "The absolute refractory period runs from threshold until repolarisation is about one-third complete (≈ 1 ms in a large fibre); no stimulus can fire a spike because Na⁺ channels are open or inactivated. The relative refractory period follows, to the end of the afterhyperpolarisation: some Na⁺ channels have reset and extra K⁺ channels remain open, so only a stronger-than-normal stimulus fires a spike, and it is smaller. Consequences: a maximum firing rate of about 1000/s, one-way propagation (membrane behind the spike is refractory), no summation of action potentials, and in the heart a refractory period nearly as long as contraction, so no tetanus. The strength–duration curve plots the stimulus strength needed to reach threshold against pulse duration: it falls steeply then flattens. Rheobase is the weakest current that fires the tissue with an infinitely long pulse; chronaxie is the duration needed at twice rheobase. Shorter chronaxie = more excitable: nerve shorter than muscle; denervated muscle lengthens. Accommodation: a slowly rising stimulus allows Na⁺ inactivation and K⁺ channel opening, so threshold rises and the tissue may not fire.",
+      "marking_points": [
+        {
+          "point": "ARP: threshold → ~⅓ repolarisation, ≈ 1 ms; Na⁺ channels open/inactivated",
+          "marks": 2
+        },
+        {
+          "point": "RRP: to end of undershoot; stronger stimulus, smaller AP; partial Na⁺ recovery + raised gK",
+          "marks": 2
+        },
+        {
+          "point": "Consequences: max ≈ 1000/s, one-way conduction, no summation; heart can't tetanise",
+          "marks": 2
+        },
+        {
+          "point": "Rheobase and chronaxie defined correctly",
+          "marks": 2
+        },
+        {
+          "point": "Chronaxie and excitability: nerve < muscle; denervation lengthens",
+          "marks": 1
+        },
+        {
+          "point": "Accommodation: slow ramp → inactivation + K⁺ opening → threshold rises",
+          "marks": 1
+        }
+      ],
+      "explanation": "See the marking points.",
+      "source_vo": "VO17-VO22",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-037",
+      "type": "viva",
+      "bloom": 2,
+      "topic": [
+        4
+      ],
+      "difficulty": 2,
+      "marks": 3,
+      "time_s": 60,
+      "tags": [
+        "MBBS"
+      ],
+      "stem": "Why is the absolute refractory period 'absolute'? And what is the difference between a closed and an inactivated sodium channel?",
+      "model_answer": "During the absolute refractory period every voltage-gated Na⁺ channel is either already open or inactivated, so no stimulus, however strong, can fire another spike. A closed channel has its outer activation gate shut and is ready to open the moment the membrane depolarises. An inactivated channel is plugged by its inner inactivation gate (ball and chain) and cannot open until the membrane repolarises and the gate resets.",
+      "marking_points": [
+        {
+          "point": "Na⁺ channels open or inactivated → no stimulus can fire, however strong",
+          "marks": 1
+        },
+        {
+          "point": "Closed = activation gate shut, ready to open on depolarisation",
+          "marks": 1
+        },
+        {
+          "point": "Inactivated = inactivation gate plugs the pore; needs repolarisation to reset",
+          "marks": 1
+        }
+      ],
+      "explanation": "Chosen as this video's viva question (the script has no spoken viva moment). Absolute = absolutely not.",
+      "source_vo": "VO18-VO19",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-038",
+      "type": "viva",
+      "bloom": 3,
+      "topic": [
+        3
+      ],
+      "difficulty": 2,
+      "marks": 3,
+      "time_s": 60,
+      "tags": [
+        "MBBS"
+      ],
+      "stem": "Why doesn't the action potential reach the sodium equilibrium potential of +60 mV?",
+      "model_answer": "It peaks at about +30 to +35 mV because two things happen together near the peak: the slow inactivation gates of the Na⁺ channels swing shut, stopping Na⁺ entry, and the slow voltage-gated K⁺ channels, triggered at threshold, open and let K⁺ out. The voltage follows whichever ion has more channels open.",
+      "marking_points": [
+        {
+          "point": "Peak ≈ +30 to +35 mV, short of E_Na +60",
+          "marks": 1
+        },
+        {
+          "point": "Na⁺ inactivation gates close → Na⁺ entry stops",
+          "marks": 1
+        },
+        {
+          "point": "Slow voltage-gated K⁺ channels open → K⁺ efflux",
+          "marks": 1
+        }
+      ],
+      "explanation": "Voltage follows the most open channels.",
+      "source_vo": "VO12",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0202-039",
+      "type": "viva",
+      "bloom": 4,
+      "topic": [
+        3
+      ],
+      "difficulty": 3,
+      "marks": 3,
+      "time_s": 75,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "A patient's serum potassium rises sharply and stays up. Why do their muscles become weaker rather than twitchier?",
+      "model_answer": "Raised extracellular K⁺ makes the resting membrane potential less negative. Sitting partly depolarised slowly closes the Na⁺ channel inactivation gates, so fewer Na⁺ channels are ready to open. Excitability therefore falls, causing muscle weakness and dangerous cardiac arrhythmias.",
+      "marking_points": [
+        {
+          "point": "High ECF K⁺ → RMP less negative (partial depolarisation)",
+          "marks": 1
+        },
+        {
+          "point": "Sustained depolarisation closes Na⁺ inactivation gates",
+          "marks": 1
+        },
+        {
+          "point": "Fewer ready Na⁺ channels → excitability ↓ → weakness, arrhythmias",
+          "marks": 1
+        }
+      ],
+      "explanation": "This is the video's final comment question.",
+      "source_vo": "VO15, VO24",
+      "reviewed": false
+    }
+  ]
+}

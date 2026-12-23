@@ -1,0 +1,20 @@
+[
+ {
+  "text": "Exam trap. No step of the Krebs cycle uses oxygen. So it's tempting to call it anaerobic.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.939
+ },
+ {
+  "text": "It isn't. The cycle needs a steady supply of NAD plus and FAD. Those are only regenerated when the electron transport chain passes electrons to oxygen.",
+  "who": null,
+  "start": 7.539,
+  "end": 18.151
+ },
+ {
+  "text": "No oxygen, no NAD plus, and the cycle stops. It's strictly aerobic.",
+  "who": null,
+  "start": 18.751,
+  "end": 23.649
+ }
+]
