@@ -14,6 +14,17 @@ YouTube sees only what is posted, not how fast it's made. The risk is the *mix*:
 - **Variety:** rotate the three templates (Notebook, Cinema, Case file), vary hook styles and title patterns, every thumbnail its own design.
 - **Watch:** if retention or impressions fall sharply or YouTube sends a monetisation review notice, slow down and change formats.
 
+## Subject mix (owner's decision, 22 Dec 2026): physiology + biochemistry + anatomy from now
+A small library on one subject only catches one subject's searches. So every posting week mixes all three:
+**Mon, Tue, Thu = physiology (in course order) · Wed = biochemistry · Fri = anatomy.** Each subject keeps its own playlist in its own order, so learners can still follow a course straight through.
+- **Physiology** stays the backbone, in strict course order (General & Cell → Nerve & Muscle → …).
+- **Biochemistry** starts with Bioenergetics (pairs with Nerve & Muscle: ATP), then Carbohydrate metabolism (glycolysis, TCA: very high search), then the rest. Bioenergetics I = free energy, ATP, redox (Flow prompts ready).
+- **Anatomy** starts with Introduction & Anatomical Terminology (planes, positions, movements: searched by every first-year medicine, nursing and A&P student, and quick to make with 2D drawings), then Thorax (pairs with the cardiovascular and respiratory physiology blocks), Upper limb (brachial plexus), etc. Anatomy precision comes from Claude's 3D/2D, Flow only for real-world shots (3 Flow clips per anatomy video).
+- Review after ~15 videos are live: shift the 3:1:1 ratio towards the subject with the best impressions and watch time.
+- Other courses (pharmacology, pathology, histology…) join only after this data, as the owner chooses.
+
+Production order (scripts): Phys 4 Transport II · Phys 5 Water · BCM 1 Bioenergetics I · Phys 6 Junctions · ANA 1 Anatomical terminology · Phys 7 Membrane potentials · Phys 8 Action potential · BCM 2 Bioenergetics II (PDH, TCA) · Phys 9 Nerve conduction · ANA 2 Terminology II / body cavities & tissues (or Thorax start) · …
+
 ## Production (as fast as the pipeline allows)
 - Claude scripts 2–3 videos ahead so the owner can record several in one sitting; the owner batches Flow clips, thumbnails and fact-checks.
 - Every heavy step runs through the production queue (`tools/queue/jobs.txt`, `bash tools/queue/run.sh`): one job at a
