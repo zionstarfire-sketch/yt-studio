@@ -23,7 +23,8 @@ A small library on one subject only catches one subject's searches. So every pos
 - Review after ~15 videos are live: shift the 3:1:1 ratio towards the subject with the best impressions and watch time.
 - Other courses (pharmacology, pathology, histology…) join only after this data, as the owner chooses.
 
-Production order (scripts): Phys 4 Transport II · Phys 5 Water · BCM 1 Bioenergetics I · Phys 6 Junctions · ANA 1 Anatomical terminology · Phys 7 Membrane potentials · Phys 8 Action potential · BCM 2 Bioenergetics II (PDH, TCA) · Phys 9 Nerve conduction · ANA 2 Terminology II / body cavities & tissues (or Thorax start) · …
+Production order (scripts): Phys 4 Transport II · Phys 5 Water · BCM 1 Bioenergetics I · Phys 6 Junctions · ANA 1 Anatomical terminology · Phys 7 Membrane potentials · Phys 8 Action potential · BCM 2 Bioenergetics II (PDH, TCA) · Phys 9 Nerve conduction · ANA 2 Skin, skeleton, joints, muscles (anatomy intro 5–8) · Phys 10 Synapse (N&M 9–11) · Phys 11 Neurotransmitters & NMJ (N&M 12–14) · BCM 3 Mitochondria, ETC, ATP synthase · Phys 12 Muscle contraction (N&M 15–17) · …
+Flow prompts for all of these: `plans/flow-prompts-next-12.md`. Video 9 (nerve conduction) also takes N&M topic 8, nerve injury.
 
 ## Production (as fast as the pipeline allows)
 - Claude scripts 2–3 videos ahead so the owner can record several in one sitting; the owner batches Flow clips, thumbnails and fact-checks.
@@ -54,4 +55,4 @@ Videos 2–3's per-video practice exams are already made: hold them back, or pos
 | 9 | Nerve & Muscle 2: nerve conduction, myelin, fibre types | N&M 1, 5–7 | — | prompts ready | — | — |
 | 10 | Biochemistry · Bioenergetics I: free energy, ATP, redox | BCM 4: 1–3 | — | prompts ready | — | — |
 
-Flow prompts for videos 6–10: `plans/flow-prompts-videos-6-10.md`.
+Flow prompts for videos 6–10: `plans/flow-prompts-next-12.md`.
