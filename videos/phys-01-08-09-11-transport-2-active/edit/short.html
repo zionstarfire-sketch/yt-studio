@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html><head><meta charset="utf-8">
-<!-- Vertical Shorts for Transport II: short.html?s=N (1-2; the third Short is cut from the owner's recorded main video). Voice: shorts/sN/voice/vo01.json (Kokoro voice B).
+<!-- Vertical Shorts for Transport II: short.html?s=N (1-2 AI voice B; 3 = cut from the owner's recorded main video, VO18). Voice: shorts/sN/voice/vo01.json (Kokoro voice B).
      Clips: 'new:NN' (16:9 Flow frames) or '3d:NN' (edit/3d.html frame sets), with start second and crop centre. -->
 <style>
 @font-face{font-family:Kalam;font-weight:700;src:url(/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
@@ -46,6 +46,8 @@ const SETS={fl:{frames:'/renders/phys-01-08-09-11-transport-2-active/flow',clips
 const CFG={
  1:{hook:'How <span class="hlw">digoxin</span> works',clips:[[0,'fl:02|0|50%'],[1,'3d:01|3|60%'],[2,'3d:01|13|62%'],[3,'fl:01|0|50%'],[4,'3d:01|8|60%'],[5,'3d:01|16.5|62%'],[6,'fl:02|3|50%']],
     sticky:{1:'3 Na⁺ out · 2 K⁺ in',2:'pump jammed → Na⁺ inside ↑',3:'Na⁺/Ca²⁺ exchanger slows',4:'Ca²⁺ ↑ → stronger beat',5:'low K⁺ → more toxicity'}},
+ 3:{hook:'Phagocytosis vs <span class="hlw">pinocytosis</span>',clips:[[0,'fl:04|0|50%'],[1,'fl:05|0|50%'],[2,'fl:04|2|50%'],[3,'fl:05|3|50%'],[4,'3d:03|3|50%'],[5,'3d:03|9|50%']],
+    sticky:{1:'endocytosis = in, inside a vesicle',2:'phago = cell EATING',3:'pino = cell DRINKING',4:'receptor-mediated = ORDERING'}},
  2:{hook:'Why ORS has <span class="hlw">sugar</span>',clips:[[0,'fl:03|0|50%'],[2,'fl:03|4|50%'],[3,'3d:02|6|74%'],[4,'3d:02|7.5|74%'],[5,'fl:03|2|50%']],
     quiz:{opts:['A  kills the bacteria','B  closes the Cl⁻ channel','C  in with Na⁺ (SGLT1)'],cues:['A:','B:','C:'],answer:2}},
 };
