@@ -1,0 +1,381 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Video "How muscle contracts" (phys-02-15-17) 3D scenes. NO text in 3D: every label (A/I/H, lengths, step words) is drawn by the kit on top,
+     placed with `node tools/proj3d.js "videos/phys-02-15-17-muscle-contraction/edit/3d.html?s=A" 1,5` (anchors listed per scene below).
+     ?s=A sarcomere that shortens (20 s, c01). To scale: 1 µm = 4 units; thick 1.6 µm, thin 1.0 µm, never change length.
+          0-3 rest 2.5 µm (A 1.6 · I 0.9 · H 0.5), slow orbit · 3-7 heads ratchet, thin filaments slide to M, Z discs close in → 2.0 µm (I 0.4 · H 0), titin springs compress
+          · 7-9 hold short · 9-12 camera pulls back: 3 sarcomeres in series (all short) · 12-14 all relax to 2.5 · 14-18 all 3 shorten together · 18-20 hold.
+          Anchors: zL zR mLine aL aR hL hR iL iR aTop hTop iTop thick thin heads titin s1 s2 s3 (s1/s3 = neighbours, from 9 s).
+     ?s=B triad + calcium switch (32 s, c02). 0-8 establishing orbit (T tubule centre, SR terminal cisternae above/below, DHPR tetrads facing alternate RyR1 feet, link rods)
+          · 7.8-9.4 voltage ring runs along the T tubule · each DHPR tetrad twists as the ring passes (≈8.3-9.6) and its linked RyR1 splays open 0.2 s later (unpaired RyR1s stay shut)
+          · 9.8-14 Ca²⁺ beads stream out of the SR through open RyR1 into the cytosol (48 beads) · 14-16.5 camera moves down to a thin filament
+          · 15.5-16.6 8 Ca²⁺ land on 4 troponins (2 per TnC) · 17-19.5 tropomyosin rolls into the groove, yellow myosin-binding sites light up · 20.5-22 one myosin head reaches up and binds
+          · 24-26 camera pulls back to SR + filament · 24-32 6 SERCA pumps × 4 cycles: 2 Ca²⁺ dock, 1 ATP token docks and splits (ADP + Pi leave), 2 Ca²⁺ pushed INTO the SR
+          · 26.5-27.3 head lets go · 27 troponin releases Ca²⁺ · 27.5-29.5 tropomyosin rolls back over the sites (those 8 Ca²⁺ pumped 30-32). RyR1 close at 15-16.
+          Anchors: ttubule srTop srBottom dhpr ryr1 ryr1Unpaired gap pulse calcium calsequestrin thin actin tropomyosin troponin tnC tnI tnT site head serca atp
+     ?s=D malignant hyperthermia variant (6 s, c04): no voltage pulse, every RyR1 shut except one mutant (coral-tinted) stuck open, Ca²⁺ pours out nonstop 0-6 s. Anchors: mutant normal calcium sr ttubule
+     ?s=C one myosin head, 4-step cycle, then rigor (30 s, c03). M line is to the LEFT: the stroke slides actin left (toward M) by one site spacing (≈10 nm).
+          0-2 RIGOR (attached at 45°, no nucleotide) · 2-3 ATP docks · 3.1-3.9 1 RELEASE (detaches) · 5-5.6 ATP splits → ADP + Pi (both stay) · 6-7.8 2 COCK (to 90°)
+          · 9.2-10.4 3 CATCH next yellow site · 12-12.8 Pi leaves · 12.8-14.3 4 PULL power stroke, actin slides left · 14.8-15.6 ADP leaves → rigor
+          · fast loop: 16-16.5 ATP docks · 16.5-16.9 release · 17-17.2 split · 17.2-17.8 cock · 17.8-18.4 catch · 18.5-18.8 Pi off · 18.8-19.5 pull · 19.55-19.95 ADP off
+          · 20.5-23 ATP supply (cluster lower left) fades out; its last ATP: 20.2-21 docks · 21-21.6 release · 21.7-22 split · 22-22.8 cock · 22.9-23.5 catch · 23.5-24 Pi off
+          · 24-25.2 final power stroke · 25.4-26.2 ADP off · 26.2-30 frozen in RIGOR (attached, no ATP comes).
+          Anchors: head neck lever actin site nextSite atp adp pi thick supply toM
+     Colour code (all scenes): Ca²⁺ yellow #FFD45C spheres · ATP gold token (base + 3 beads) → ADP white (base + 2) + Pi white bead · actin coral · tropomyosin teal
+          · troponin blue lobes · myosin violet · titin pink · Z disc cream · T tubule peach · SR pale blue glass · DHPR orange-red · RyR1 steel blue · SERCA green · binding sites yellow discs.
+     Render: bash videos/phys-02-15-17-muscle-contraction/edit/render3d.sh  (W=1280 H=720 FPS=24) -->
+<style>html,body{margin:0;overflow:hidden;background:#f4e6da}canvas{display:block}</style>
+</head><body><canvas id="c"></canvas>
+<script type="module">
+import * as THREE from '/node_modules/three/build/three.module.min.js';
+const S = new URLSearchParams(location.search).get('s') || 'A';
+const W = innerWidth, H = innerHeight;
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H, false); renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+const scene = new THREE.Scene();
+const BG = new THREE.Color('#f2e2d4'); scene.background = BG; scene.fog = new THREE.FogExp2(BG, 0.018);
+const cam = new THREE.PerspectiveCamera(42, W / H, 0.05, 400);
+scene.add(new THREE.HemisphereLight('#fff6ee', '#9fd3cf', 1.6));
+const key = new THREE.DirectionalLight('#fff1e4', 2.2); key.position.set(6, 10, 8); scene.add(key);
+const rim = new THREE.DirectionalLight('#bfeee8', 1.2); rim.position.set(-8, 3, -6); scene.add(rim);
+let seed = 1517; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+const cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const ease = x => { x = cl(x); return x * x * (3 - 2 * x); };
+const lerp = (a, b, k) => a + (b - a) * k;
+const win = (t, a, b) => ease((t - a) / (b - a));
+const mat = (color, o = {}) => new THREE.MeshPhysicalMaterial({ color, roughness: .45, clearcoat: .3, clearcoatRoughness: .4, sheen: .4, sheenColor: new THREE.Color('#ffffff'), ...o });
+const glass = (color, op = .28, o = {}) => mat(color, { transparent: true, opacity: op, depthWrite: false, side: THREE.DoubleSide, ...o });
+const M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), P = new THREE.Vector3(), SC = new THREE.Vector3();
+const UPY = V3(0, 1, 0), AX = V3(1, 0, 0);
+function inst(geo, m, list, parent = scene) {
+  const im = new THREE.InstancedMesh(geo, m, list.length);
+  list.forEach((d, i) => { E.set(...(d.r || [0, 0, 0])); Q.setFromEuler(E); SC.setScalar(d.s || 1); if (d.sv) SC.copy(d.sv); M4.compose(d.p, Q, SC); im.setMatrixAt(i, M4); });
+  parent.add(im); return im; }
+// place a unit (height 1, along Y) cylinder/capsule between a and b
+function rodQ(a, b, r, q = Q, s = SC) { const d = b.clone().sub(a), len = d.length(); q.setFromUnitVectors(UPY, d.multiplyScalar(1 / (len || 1))); s.set(r, len, r); return a.clone().add(b).multiplyScalar(.5); }
+function orient(obj, a, b, r) { obj.position.copy(rodQ(a, b, r, obj.quaternion, obj.scale)); }
+function setRod(im, i, a, b, r) { const p = rodQ(a, b, r); M4.compose(p, Q, SC); im.setMatrixAt(i, M4); }
+function setAt(im, i, p, s = 1, q = null) { if (q) Q.copy(q); else Q.identity(); SC.setScalar(s); M4.compose(p, Q, SC); im.setMatrixAt(i, M4); }
+function camPath(keys, t) { let i = 0; while (i < keys.length - 2 && t > keys[i + 1][0]) i++;
+  const [t0, p0, l0] = keys[i], [t1, p1, l1] = keys[i + 1], k = ease((t - t0) / (t1 - t0));
+  cam.position.set(lerp(p0[0], p1[0], k), lerp(p0[1], p1[1], k), lerp(p0[2], p1[2], k));
+  cam.lookAt(lerp(l0[0], l1[0], k), lerp(l0[1], l1[1], k), lerp(l0[2], l1[2], k)); }
+let update = () => {}; const anchors = {};
+
+// shared colours
+const C = { ca: '#FFD45C', gold: '#f2ad35', white: '#fbf8f1', actin: '#ef8f78', tm: '#3fa89b', tn: ['#5f86d6', '#86a6e6', '#3f62b0'], myo: '#8f7fd0', head: '#7d6bc8',
+  titin: '#e88fa8', z: '#d2ab80', tt: '#f3a37e', sr: '#9cc8e6', dhpr: '#d9674a', ryr: '#4d86b0', serca: '#5fb486', site: '#FFD45C', csq: '#d9d2f0', mutant: '#e8604c' };
+const caMat = () => mat(C.ca, { emissive: '#8a6200', emissiveIntensity: .45, roughness: .25 });
+const unitCyl = new THREE.CylinderGeometry(1, 1, 1, 12), unitCylX = unitCyl.clone().rotateZ(Math.PI / 2);
+
+// nucleotide token: gold base + 3 phosphate beads (ATP). split → base + 2 white (ADP), 3rd bead white (Pi) flies off on its own.
+const GOLD = new THREE.Color(C.gold), WHITE = new THREE.Color(C.white);
+function token(s = 1) {
+  const m = mat(C.gold, { roughness: .3, emissive: '#5a3a00', emissiveIntensity: .25, transparent: true }), mp = m.clone();
+  const g = new THREE.Group(); scene.add(g);
+  const base = new THREE.Mesh(new THREE.CapsuleGeometry(.13 * s, .16 * s, 6, 12), m); base.rotation.z = Math.PI / 2; g.add(base);
+  const beads = [1, 2].map(i => { const b = new THREE.Mesh(new THREE.SphereGeometry(.085 * s, 12, 8), m); b.position.x = (.2 + .16 * i) * s; g.add(b); return b; });
+  const pi = new THREE.Mesh(new THREE.SphereGeometry(.095 * s, 12, 8), mp); scene.add(pi);
+  const o = { g, pi, m, mp, s,
+    // k: 0 = ATP gold, 1 = ADP + Pi white; fadeA/fadeP: opacity
+    set(pos, quat, k, piOff, fadeA = 1, fadeP = 1) { g.position.copy(pos); if (quat) g.quaternion.copy(quat); m.color.copy(GOLD).lerp(WHITE, k); mp.color.copy(m.color);
+      m.emissiveIntensity = .25 * (1 - k); mp.emissiveIntensity = m.emissiveIntensity; m.opacity = fadeA; mp.opacity = fadeP; g.visible = fadeA > .02;
+      const home = V3((.2 + .16 * 3) * s + k * .07 * s, 0, 0).applyQuaternion(g.quaternion).add(pos); pi.position.copy(piOff || home); pi.visible = fadeP > .02; } };
+  return o; }
+
+// myosin head rig: S2 rod (backbone point B → neck Q), lever (Q → D), motor domain ellipsoid at D
+function headRig(sz = 1, color = C.head) {
+  const m = mat(color, { roughness: .4 }), g = new THREE.Group(); scene.add(g);
+  const s2 = new THREE.Mesh(unitCyl, m), lev = new THREE.Mesh(unitCyl, m), md = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), m), nk = new THREE.Mesh(new THREE.SphereGeometry(.16 * sz, 16, 12), m);
+  g.add(s2, lev, md, nk);
+  return { m, set(B, Qp, D) { orient(s2, B, Qp, .09 * sz); orient(lev, Qp, D, .12 * sz); nk.position.copy(Qp);
+    md.position.copy(D); md.quaternion.setFromUnitVectors(UPY, D.clone().sub(Qp).normalize()); md.scale.set(.36 * sz, .55 * sz, .32 * sz); } }; }
+
+// ================================================================ A · sarcomere that shortens
+if (S === 'A') {
+  scene.fog.density = 0.011;
+  const U = 4, THICK = 1.6 * U, THIN = 1.0 * U, LR = 2.5 * U, LS = 2.0 * U, HT = THICK / 2;
+  const Ls = t => t < 12 ? lerp(LR, LS, win(t, 3, 7)) : t < 14 ? lerp(LS, LR, win(t, 12, 14)) : lerp(LR, LS, win(t, 14, 18));
+  const active = t => (t > 3 && t < 7) || (t > 14 && t < 18) ? Math.sin(Math.PI * cl(((t > 14 ? t - 14 : t - 3)) / 4)) : 0;
+  const RL = 1.15, yz = (r, a) => [r * Math.sin(a), r * Math.cos(a)];
+  // one clean slab of the lattice (the cross-section hexagon is drawn by the 2D kit): 3 thick, 4 thin per Z side, like the textbook band diagram
+  const thickYZ = [[-1.2, 0], [0, 0], [1.2, 0]], thinYZ = [[-1.8, 0], [-.6, 0], [.6, 0], [1.8, 0]];
+  // thin bundles: one group per Z-disc side; beads in a double helix + tropomyosin rod
+  const beadG = new THREE.SphereGeometry(.068, 10, 7), actM = mat(C.actin, { roughness: .4 }), tmM = mat(C.tm, { roughness: .35 });
+  const zG = new THREE.BoxGeometry(.14, 4.4, 1.1), zM = mat(C.z, { roughness: .6 });
+  const NZ = 4, zd = [], bundles = [];
+  for (let j = 0; j < NZ; j++) { const z = new THREE.Mesh(zG, zM); scene.add(z); zd.push(z);
+    for (const s of [-1, 1]) { if ((j === 0 && s < 0) || (j === NZ - 1 && s > 0)) continue;
+      const g = new THREE.Group(); scene.add(g); const beads = [], rods = [];
+      thinYZ.forEach(([y, z], f) => { for (let i = 0; i < 20; i++) for (const st of [0, 1]) { const x = s * (.1 + (i + st * .5) * .195), a = x * 1.6 + st * Math.PI + f;
+          beads.push({ p: V3(x, y + .045 * Math.cos(a), z + .045 * Math.sin(a)) }); }
+        rods.push({ p: V3(s * (THIN / 2 + .05), y + .06, z + .03), sv: V3(THIN / 2 - .05, .022, .022) }); });
+      inst(beadG, actM, beads, g); inst(unitCylX, tmM, rods, g); bundles.push({ g, j, s }); } }
+  // thick filaments + heads, M lines, titin, band shading, per sarcomere
+  const NS = 3, myoM = mat(C.myo, { roughness: .4 }), headM = mat(C.head, { roughness: .4 });
+  const backbone = new THREE.InstancedMesh(unitCylX, myoM, NS * thickYZ.length); scene.add(backbone);
+  const headDefs = []; thickYZ.forEach(([y, z], f) => { for (const side of [-1, 1]) for (let i = 0; i < 11; i++) {
+    const x = side * (.42 + i * .272), az = ((i + f) % 2 ? 1 : -1) * Math.PI / 2 + (rnd() - .5) * .7; headDefs.push({ f, y, z, x, side, az, ph: rnd() }); } });
+  const heads = new THREE.InstancedMesh(new THREE.CapsuleGeometry(.05, .26, 4, 8), headM, NS * headDefs.length); scene.add(heads);
+  const mG = new THREE.BoxGeometry(.07, 3.2, .8), mM = mat('#e6dcf6', { transparent: true, opacity: .55, depthWrite: false });
+  const mlines = []; for (let i = 0; i < NS; i++) { const m = new THREE.Mesh(mG, mM); scene.add(m); mlines.push(m); }
+  // titin: coil from Z disc to the thick-filament tip (the elastic I-band part), then a straight strand along the thick filament to M
+  const coilPts = []; for (let i = 0; i <= 160; i++) { const u = i / 160, a = u * Math.PI * 2 * 9; coilPts.push(V3(u, .06 * Math.cos(a), .06 * Math.sin(a))); }
+  const coilG = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(coilPts), 220, .016, 5), tiM = mat(C.titin, { roughness: .35, side: THREE.DoubleSide });
+  const titinFs = [0, 1, 2], titins = [];
+  for (let i = 0; i < NS; i++) for (const f of titinFs) for (const s of [-1, 1]) { const c = new THREE.Mesh(coilG, tiM), r = new THREE.Mesh(unitCylX, tiM); scene.add(c, r); titins.push({ i, f, s, c, r }); }
+  // band shading boxes (unit boxes scaled in x): A = violet tint (two halves round H), H = pale cream, I = white
+  const boxG = new THREE.BoxGeometry(1, 4.6, 1.4);
+  const bandM = { A: glass('#a597de', .2), H: glass('#fff3cf', .35), I: glass('#ffffff', .32) };
+  const bands = []; for (let i = 0; i < NS; i++) bands.push(['A', 'A', 'H'].map(k => { const b = new THREE.Mesh(boxG, bandM[k]); b.renderOrder = 2; scene.add(b); return b; }));
+  const ibands = []; for (let j = 0; j < NZ; j++) { const b = new THREE.Mesh(boxG, bandM.I); b.renderOrder = 2; scene.add(b); ibands.push(b); }
+  let L = LR; const cx = i => (i - 1) * L, zx = j => (j - 1.5) * L;
+  const top = 2.45;
+  Object.assign(anchors, { zL: () => V3(zx(1), top, 0), zR: () => V3(zx(2), top, 0), mLine: () => V3(0, top - .2, 0),
+    aL: () => V3(-HT, -top, 0), aR: () => V3(HT, -top, 0), hL: () => V3(-(L - 2 * THIN) / 2, -top, 0), hR: () => V3((L - 2 * THIN) / 2, -top, 0),
+    iL: () => V3(HT, -top, 0), iR: () => V3(L - HT, -top, 0),
+    aTop: () => V3(-HT * .55, top, 0), hTop: () => V3(0, top, 0), iTop: () => V3(L / 2, top, 0),
+    thick: () => V3(-1.9, 1.2, .1), thin: () => V3(L / 2 - 1.0, 1.8, .07), heads: () => V3(1.75, 1.45, .1),
+    titin: () => V3(L / 2 - (L / 2 - HT) / 2, 1.2, .17),
+    s1: () => V3(-L, top, 0), s2: () => V3(0, top, 0), s3: () => V3(L, top, 0) });
+  update = t => {
+    L = Ls(t); const act = active(t);
+    zd.forEach((z, j) => z.position.x = zx(j));
+    bundles.forEach(b => b.g.position.x = zx(b.j));
+    let n = 0;
+    for (let i = 0; i < NS; i++) mlines[i].position.x = cx(i);
+    n = 0; for (let i = 0; i < NS; i++) thickYZ.forEach(([y, z]) => { Q.identity(); SC.set(THICK, .085, .085); M4.compose(V3(cx(i), y, z), Q, SC); backbone.setMatrixAt(n++, M4); });
+    backbone.instanceMatrix.needsUpdate = true;
+    n = 0;
+    for (let i = 0; i < NS; i++) headDefs.forEach(h => { const tilt = .62 + act * .38 * Math.sin(2 * Math.PI * (t * 2.2 + h.ph));
+      const rad = V3(0, Math.sin(h.az), Math.cos(h.az)), dir = rad.clone().multiplyScalar(Math.cos(tilt)).add(V3(h.side * Math.sin(tilt), 0, 0)).normalize();
+      const base = V3(cx(i) + h.x, h.y, h.z).addScaledVector(rad, .07), p = base.addScaledVector(dir, .2);
+      Q.setFromUnitVectors(UPY, dir); SC.setScalar(1); M4.compose(p, Q, SC); heads.setMatrixAt(n++, M4); });
+    heads.instanceMatrix.needsUpdate = true;
+    titins.forEach(o => { const [y, z0] = thickYZ[o.f], z = z0 + .17;
+      const zX = cx(o.i) + o.s * L / 2, tip = cx(o.i) + o.s * HT;
+      o.c.position.set(zX, y, z); o.c.scale.set(tip - zX, 1, 1);
+      o.r.position.set((tip + cx(o.i)) / 2, y, z); o.r.scale.set(Math.abs(tip - cx(o.i)), .012, .012); });
+    const Hw = Math.max(0, L - 2 * THIN);
+    bands.forEach((b, i) => { const wa = HT - Hw / 2; b[0].position.x = cx(i) - Hw / 2 - wa / 2; b[1].position.x = cx(i) + Hw / 2 + wa / 2; b[0].scale.x = b[1].scale.x = wa;
+      b[2].position.x = cx(i); b[2].scale.x = Math.max(.001, Hw); b[2].visible = Hw > .02; });
+    ibands.forEach((b, j) => { b.position.x = zx(j); b.scale.x = j === 0 || j === NZ - 1 ? (L - THICK) / 2 : L - THICK; b.position.x += j === 0 ? (L - THICK) / 4 : j === NZ - 1 ? -(L - THICK) / 4 : 0; });
+    // camera: close side-on orbit, pull back 9-12 to the 3 sarcomeres
+    const k = win(t, 9, 12), a = .16 * Math.sin(t * .11) - .1, dist = lerp(14, 22, k), el = lerp(.17, .14, k);
+    cam.position.set(Math.sin(a) * dist, el * dist, Math.cos(a) * dist); cam.lookAt(0, 0, 0);
+    cam.setViewOffset(W, H, -W * lerp(.13, .04, k), 0, W, H); };
+}
+
+// ================================================================ B / D · triad (T tubule + 2 terminal cisternae)
+function triad(mode) {
+  const ttM = mat(C.tt, { roughness: .5 }), srM = glass(C.sr, .32, { roughness: .2 });
+  const tt = new THREE.Mesh(new THREE.CylinderGeometry(.75, .75, 34, 40, 1, true).rotateZ(Math.PI / 2), mat(C.tt, { roughness: .5, side: THREE.DoubleSide })); scene.add(tt);
+  const SRY = 2.8, SRR = 1.0;
+  for (const s of [1, -1]) { const c = new THREE.Mesh(new THREE.CapsuleGeometry(SRR, 18, 12, 40).rotateZ(Math.PI / 2), srM); c.position.y = s * SRY; scene.add(c); }
+  // calsequestrin blobs in the SR lumen
+  const csq = []; for (const s of [1, -1]) for (let i = 0; i < 8; i++) csq.push({ p: V3(-7.5 + i * 2.15 + rnd() * .5, s * SRY + (rnd() - .5) * .6, (rnd() - .5) * .6), s: .17 + rnd() * .06 });
+  inst(new THREE.IcosahedronGeometry(1, 1), mat(C.csq, { roughness: .6 }), csq);
+  // RyR1 feet (4 subunits) and DHPR tetrads on alternate feet, with link rods
+  const ry = []; for (const s of [1, -1]) for (let i = 0; i < 13; i++) { const x = -6.6 + 1.1 * i; ry.push({ x, s, paired: i % 2 === 0, mutant: mode === 'D' && s === 1 && i === 6 }); }
+  const subOff = [[-1, -1], [-1, 1], [1, -1], [1, 1]];
+  const ryM = mat(C.ryr, { roughness: .4 }), muM = mat(C.mutant, { roughness: .4, emissive: '#5a1408', emissiveIntensity: .3 });
+  const rySub = new THREE.InstancedMesh(new THREE.BoxGeometry(.26, .46, .26), ryM, ry.filter(r => !r.mutant).length * 4); scene.add(rySub);
+  const muSub = new THREE.InstancedMesh(new THREE.BoxGeometry(.26, .46, .26), muM, 4); scene.add(muSub);
+  const pore = new THREE.InstancedMesh(new THREE.SphereGeometry(.13, 12, 8), caMat(), ry.length); scene.add(pore);
+  const dh = ry.filter(r => r.paired);
+  const dhI = new THREE.InstancedMesh(new THREE.CapsuleGeometry(.09, .12, 4, 10), mat(C.dhpr, { roughness: .4 }), dh.length * 4); scene.add(dhI);
+  const linkI = new THREE.InstancedMesh(unitCyl, mat('#b9a58c', { roughness: .5 }), dh.length * 4); scene.add(linkI);
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(.88, .11, 10, 48).rotateY(Math.PI / 2), mat('#fff3b0', { emissive: '#ffe27a', emissiveIntensity: 2.2, transparent: true })); scene.add(ring);
+  ry.forEach(r => { r.tTw = 7.8 + (r.x + 12) / 24 * 1.6; r.tOpen = r.tTw + .2; });
+  const twist = (r, t) => mode === 'D' ? 0 : r.paired ? win(t, r.tTw, r.tTw + .4) * (1 - win(t, 15, 16)) : 0;
+  const open = (r, t) => r.mutant ? 1 : mode === 'D' ? 0 : r.paired ? win(t, r.tOpen, r.tOpen + .5) * (1 - win(t, 15, 16)) : 0;
+  const footY = s => s * (SRY - SRR - .23);           // RyR foot centre (hangs from the SR into the gap)
+  const dhY = s => s * .86;                            // DHPR on the T-tubule surface
+  const update = t => {
+    let a = 0, b = 0, m = 0, l = 0;
+    ry.forEach((r, ri) => { const o = open(r, t), sp = .15 + .1 * o, tw = twist(r, t);
+      subOff.forEach(([dx, dz], k) => { const p = V3(r.x + dx * sp, footY(r.s), dz * sp); Q.setFromEuler(E.set(dz * .25 * o * r.s, 0, -dx * .25 * o * r.s)); SC.setScalar(1);
+        M4.compose(p, Q, SC); if (r.mutant) muSub.setMatrixAt(m++, M4); else rySub.setMatrixAt(a++, M4);
+        if (r.paired) { const c = Math.cos(tw * .5), s = Math.sin(tw * .5), ddx = dx * .17, ddz = dz * .17, px = ddx * c - ddz * s, pz = ddx * s + ddz * c;
+          const dp = V3(r.x + px, dhY(r.s), pz); Q.setFromEuler(E.set(0, tw * .5, 0)); M4.compose(dp, Q, SC.setScalar(1)); dhI.setMatrixAt(b++, M4);
+          setRod(linkI, l++, dp.clone().add(V3(0, r.s * .14, 0)), V3(r.x + dx * sp * .8, footY(r.s) - r.s * .23, dz * sp * .8), .028); } });
+      setAt(pore, ri, V3(r.x, footY(r.s) - r.s * .1, 0), .2 + .9 * o); });
+    [rySub, muSub, dhI, linkI, pore].forEach(im => im.instanceMatrix.needsUpdate = true);
+    const u = (t - 7.8) / 1.6; ring.visible = mode !== 'D' && u > 0 && u < 1; ring.position.x = lerp(-12, 12, u); ring.material.opacity = Math.sin(Math.PI * cl(u)); };
+  return { ry, open, update, SRY, SRR, footY, dhY };
+}
+// Ca²⁺ beads in the lumen (homes near calsequestrin) for a cisterna
+function lumenHomes(n, s, SRY) { const h = []; for (let i = 0; i < n; i++) { const a = rnd() * Math.PI * 2, r = Math.sqrt(rnd()) * .68; h.push(V3(-8 + 16 * (i + rnd()) / n, s * SRY + r * Math.cos(a), r * Math.sin(a))); } return h; }
+const jit = (j, t, amp) => V3(Math.sin(t * 1.3 + j * 1.7) * amp, Math.sin(t * 1.1 + j * 2.3) * amp, Math.sin(t * .9 + j * 3.1) * amp);
+
+if (S === 'B') {
+  scene.fog.density = 0.016;
+  const T = triad('B'), { ry, SRY, SRR } = T;
+  // ---- thin filament below the triad, axis y = -6, z = 2, along x
+  const FY = -6, FZ = 2, OM = Math.PI / (7 * .55), SP = .55;
+  const fil = new THREE.Group(); fil.position.set(0, FY, FZ); scene.add(fil);
+  const beads = [], sites = [];
+  for (let i = -18; i <= 17; i++) for (const st of [0, 1]) { const x = (i + st * .5) * SP, a = OM * x + st * Math.PI;
+    beads.push({ p: V3(x, .24 * Math.cos(a), .24 * Math.sin(a)) }); const sa = a + .85; sites.push(V3(x, .24 * Math.cos(a) + .17 * Math.cos(sa), .24 * Math.sin(a) + .17 * Math.sin(sa))); }
+  inst(new THREE.SphereGeometry(.27, 14, 10), mat(C.actin, { roughness: .4 }), beads, fil);
+  const siteM = mat(C.site, { emissive: '#ffb300', emissiveIntensity: 0, roughness: .3 });
+  const siteI = inst(new THREE.SphereGeometry(.13, 10, 8), siteM, sites.map(p => ({ p })), fil);
+  // tropomyosin: two helical tubes; rolling = rotating them about the filament axis (δ)
+  const tmG = s0 => { const pts = []; for (let i = 0; i <= 120; i++) { const x = -10 + 20 * i / 120, a = OM * x + s0 + 1.0; pts.push(V3(x, .5 * Math.cos(a), .5 * Math.sin(a))); } return new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 300, .085, 8); };
+  const tmRot = new THREE.Group(); fil.add(tmRot); const tmMat = mat(C.tm, { roughness: .35 });
+  tmRot.add(new THREE.Mesh(tmG(0), tmMat), new THREE.Mesh(tmG(Math.PI), tmMat));
+  // troponins on whichever strand faces the camera: x = .70 + 3.85k
+  const tnMats = C.tn.map(c => mat(c, { roughness: .4 })), tns = [];
+  for (let k = -2; k <= 1; k++) { const x = .70 + 3.85 * k, a = OM * x + 1.0 + (k % 2 ? Math.PI : 0), g = new THREE.Group(); tmRot.add(g);
+    const r = V3(0, Math.cos(a), Math.sin(a)); g.position.set(x, .5 * r.y, .5 * r.z);
+    const lobes = [[.0, .28, tnMats[0], .26], [-.3, .18, tnMats[1], .2], [.36, .1, tnMats[2], .2]].map(([dx, out, m, rad]) => { const l = new THREE.Mesh(new THREE.SphereGeometry(rad, 16, 12), m); l.position.set(dx, out * r.y, out * r.z); if (rad === .2 && dx > 0) l.scale.set(1.6, .8, .8); g.add(l); return l; });
+    tns.push({ g, lobes, r, x }); }
+  const tnSite = (k, j) => { const l = tns[k].lobes[0]; fil.updateMatrixWorld(true); return l.localToWorld(V3(j ? .14 : -.14, .16 * tns[k].r.y, .16 * tns[k].r.z)); };
+  // myosin: a thick-filament stub below with idle heads + one active head
+  const stub = new THREE.Mesh(unitCylX, mat(C.myo, { roughness: .4 })); stub.position.set(0, FY - 2.3, FZ - .3); stub.scale.set(22, .32, .32); scene.add(stub);
+  const idle = []; for (let i = 0; i < 12; i++) { const x = -8.4 + i * 1.5; if (Math.abs(x - 1.1) < .8) continue; idle.push({ p: V3(x, FY - 1.85, FZ - .3 + (i % 2 ? .25 : -.25)), r: [0, 0, -.5], sv: V3(.16, .34, .16) }); }
+  inst(new THREE.SphereGeometry(1, 14, 10), mat(C.head, { roughness: .4 }), idle);
+  const head = headRig(.85), HX = 1.1;
+  // ---- Ca²⁺ beads: 110 in the lumen; 48 released through paired RyR1 (8 of them go to troponin C)
+  const homes = [...lumenHomes(55, 1, SRY), ...lumenHomes(55, -1, SRY)];
+  const NB = homes.length, used = new Set(), rel = [];
+  const chans = ry.filter(r => r.paired);
+  chans.forEach((r, ci) => { const want = ci < 6 ? 4 : 3; for (let q = 0; q < want; q++) {
+    let best = -1, bd = 1e9; homes.forEach((h, j) => { if (used.has(j) || Math.sign(h.y) !== r.s) return; const d = Math.abs(h.x - r.x); if (d < bd) { bd = d; best = j; } });
+    used.add(best); rel.push({ j: best, r }); } });
+  while (rel.length > 48) used.delete(rel.pop().j);
+  // pumps: 6 SERCA on the lower cisterna, facing the filament (angle 150° round the SR axis, towards camera/below)
+  const PH = (150 / 180) * Math.PI, pdir = V3(0, Math.cos(PH), Math.sin(PH));
+  const pumps = [-5, -3, -1, 1, 3, 5].map(x => { const surf = V3(x, -SRY, 0).addScaledVector(pdir, SRR); return { x, surf, mouth: surf.clone().addScaledVector(pdir, .62), inside: surf.clone().addScaledVector(pdir, -.35) }; });
+  const pumpM = mat(C.serca, { roughness: .4 }), pumpMesh = pumps.map(p => { const m = new THREE.Mesh(new THREE.CapsuleGeometry(.24, .5, 6, 16), pumpM); m.position.copy(p.surf).addScaledVector(pdir, .2); m.quaternion.setFromUnitVectors(UPY, pdir); scene.add(m); return m; });
+  // Tn beads: from bottom-cistern channels, released 10.5-12; assign 2 per troponin
+  const bottomRel = rel.filter(o => o.r.s < 0); const tnRel = bottomRel.slice(0, 8);
+  // pump schedule: cycle c at 24 + 2c, 2 beads per pump per cycle; Tn beads take cycle 3 pumps 0-3
+  const otherRel = rel.filter(o => !tnRel.includes(o)); let oi = 0;
+  for (let c = 0; c < 4; c++) pumps.forEach((p, pi) => { for (let q = 0; q < 2; q++) { const o = c === 3 && pi < 4 ? tnRel[pi * 2 + q] : otherRel[oi++]; o.pump = pi; o.cyc = c; o.slot = q; } });
+  rel.forEach(o => { const isTn = tnRel.includes(o); o.tn = isTn ? tnRel.indexOf(o) : -1; const r = o.r;
+    o.t0 = isTn ? 10.4 + rnd() * 1.4 : r.tOpen + .3 + rnd() * 3.1; o.t1 = isTn ? 15.5 + o.tn * .14 : o.t0 + 1.6 + rnd() * .8;
+    o.dest = isTn ? null : V3(-7 + rnd() * 14, -5.2 + rnd() * 6.4, 1.6 + rnd() * 1.8);
+    if (!isTn && o.dest.y < -3.5 && o.dest.y > -7.5) o.dest.z += 1.6; // keep the filament's own space clear
+    o.wander = isTn ? V3(r.x * .5 + (rnd() - .5) * 2, FY + 1.1 + rnd(), FZ + 1.2 + rnd()) : null;
+    const pump = pumps[o.pump]; o.home2 = V3(pump.x + (rnd() - .5) * 1.4, -SRY + (rnd() - .5) * .9, (rnd() - .5) * .9);
+    o.slotP = pump.mouth.clone().add(V3(o.slot ? .16 : -.16, 0, 0)); o.tp = 24 + 2 * o.cyc;
+    const home = homes[o.j], pin = V3(r.x, r.s * (SRY - SRR + .15), 0), pout = V3(r.x, r.s * (SRY - SRR - .52), 0), gex = V3(r.x + (rnd() - .5) * .6, r.s * 1.3, 1.5);
+    const dst = isTn ? tnSite(o.tn >> 1, o.tn & 1) : o.dest, mid = gex.clone().lerp(dst, .5).add(V3(0, 0, .8));
+    o.c1 = new THREE.CatmullRomCurve3([home, pin, pout, gex, mid, dst]);
+    o.c2 = new THREE.CatmullRomCurve3([pump.mouth, pump.surf, pump.inside, o.home2]); });
+  const relOf = new Map(rel.map(o => [o.j, o]));
+  const caI = new THREE.InstancedMesh(new THREE.SphereGeometry(.15, 12, 9), caMat(), NB); scene.add(caI);
+  // SERCA ATP tokens: one per pump per cycle
+  const tk = []; pumps.forEach((p, pi) => { for (let c = 0; c < 4; c++) tk.push({ o: token(1.1), p, tp: 24 + 2 * c, side: V3(.45, 0, 0), from: p.mouth.clone().add(V3(.4 + rnd() * .6, -1.6 - rnd(), 1.2)), drift: V3((rnd() - .5) * 1.2, -1.2, 1) }); });
+  let tmDelta = 0, siteGlow = 0;
+  const caPos = (j, t) => { const o = relOf.get(j); if (!o || t < o.t0) return homes[j].clone().add(jit(j, t, .05));
+    if (t < o.t1) return o.c1.getPoint(ease((t - o.t0) / (o.t1 - o.t0)));
+    let w; if (o.tn >= 0) { const site = tnSite(o.tn >> 1, o.tn & 1); w = t < 27 ? site : site.clone().lerp(o.wander.clone().add(jit(j, t, .2)), win(t, 27, 28.2)); }
+    else w = o.dest.clone().add(jit(j, t, .22));
+    if (t < o.tp) return w; if (t < o.tp + .6) return w.lerp(o.slotP, ease((t - o.tp) / .6)); if (t < o.tp + 1.3) return o.slotP.clone();
+    if (t < o.tp + 1.9) return o.c2.getPoint(ease((t - o.tp - 1.3) / .6)); return o.home2.clone().add(jit(j, t, .05)); };
+  Object.assign(anchors, { ttubule: () => V3(-5.2, 0, .75), srTop: () => V3(-5.5, SRY + SRR, 0), srBottom: () => V3(-5.5, -SRY - SRR * .7, .7),
+    dhpr: () => V3(ry[2].x, T.dhY(1) + .1, .2), ryr1: () => V3(ry[2].x, T.footY(1) + .1, .3), ryr1Unpaired: () => V3(ry[3].x, T.footY(1) + .1, .3), gap: () => V3(0, 1.3, .6),
+    pulse: () => V3(lerp(-12, 12, cl((cur - 7.8) / 1.6)), .9, 0), calcium: () => caPos(rel[20].j, cur), calsequestrin: () => V3(-1.05, -SRY, .3),
+    thin: () => V3(-6, FY + .5, FZ), actin: () => V3(-4.4, FY - .3, FZ + .3), tropomyosin: () => fil.localToWorld(V3(-2.2, .5 * Math.cos(OM * -2.2 + 1 + tmDelta), .5 * Math.sin(OM * -2.2 + 1 + tmDelta))),
+    troponin: () => tns[2].g.getWorldPosition(V3()), tnC: () => tns[2].lobes[0].getWorldPosition(V3()), tnI: () => tns[2].lobes[1].getWorldPosition(V3()), tnT: () => tns[2].lobes[2].getWorldPosition(V3()),
+    site: () => fil.localToWorld(sites.reduce((b, s) => (Math.abs(s.x + 2.7) < Math.abs(b.x + 2.7) && s.z > 0 ? s : b), sites[0]).clone()),
+    head: () => headD.clone(), serca: () => pumps[3].mouth.clone(), atp: () => tk[3 * 4 + Math.min(3, Math.max(0, Math.floor((cur - 24) / 2)))].o.g.position.clone() });
+  let cur = 0, headD = V3();
+  const keys = [[0, [6, 3.6, 15.5], [0, 0, 0]], [7.6, [-2.5, 2.2, 13], [0, 0, 0]], [14, [-3.2, 1.2, 11.5], [0, -.6, 0]], [16.5, [0, -4.6, 11], [0, -6.1, 2]], [23.8, [1.6, -5.2, 10], [.6, -6.1, 2]],
+    [26, [-.5, -1.6, 19.5], [0, -3.8, 1]], [32, [-2, -1.2, 18.5], [0, -3.8, 1]]];
+  update = t => { cur = t; T.update(t); camPath(keys, t); cam.setViewOffset(W, H, -W * .12, 0, W, H);
+    tmDelta = .62 * win(t, 17, 19.5) * (1 - win(t, 27.5, 29.5)); tmRot.rotation.x = tmDelta;
+    siteGlow = win(t, 17.8, 19.5) * (1 - win(t, 27.5, 29)); siteM.emissiveIntensity = 1.6 * siteGlow; siteM.color.set(C.site).lerp(new THREE.Color('#c9a88a'), 1 - siteGlow);
+    sites.forEach((p, i) => setAt(siteI, i, p, .55 + .45 * siteGlow)); siteI.instanceMatrix.needsUpdate = true;
+    // Tn: small conformational nudge when Ca²⁺ bound
+    const bound = win(t, 16.2, 16.8) * (1 - win(t, 27, 27.6)); tns.forEach(n => n.lobes[0].scale.setScalar(1 + .12 * bound));
+    // active head: rest (detached, low) → reach & bind the filament underside at x = HX
+    const reach = win(t, 20.5, 22) * (1 - win(t, 26.5, 27.3)), B = V3(HX + .9, FY - 2.0, FZ - .3), Dt = V3(HX - .3, FY - .52, FZ + .05), Dr = V3(HX - .6, FY - 1.25, FZ - .1);
+    headD = Dr.clone().lerp(Dt, reach); const ang = lerp(2.2, 1.62, reach), Qp = headD.clone().sub(V3(Math.cos(ang) * .95, Math.sin(ang) * .95, 0)); head.set(B, Qp, headD);
+    for (let j = 0; j < NB; j++) setAt(caI, j, caPos(j, t)); caI.instanceMatrix.needsUpdate = true;
+    pumps.forEach((p, i) => { const ph = ((t - 24) % 2 + 2) % 2, on = t > 24 && t < 32; const sq = on ? Math.sin(Math.PI * cl((ph - 1.3) / .6)) : 0; pumpMesh[i].scale.set(1 + .18 * sq, 1 - .12 * sq, 1 + .18 * sq); });
+    tk.forEach(k => { const u = t - k.tp; if (u < .4 || u > 2.3) { k.o.g.visible = false; k.o.pi.visible = false; return; }
+      const dock = k.p.mouth.clone().add(k.side), split = win(t, k.tp + 1.05, k.tp + 1.3), leave = win(t, k.tp + 1.35, k.tp + 2.2);
+      const pos = u < 1 ? k.from.clone().lerp(dock, ease((u - .4) / .6)) : dock.clone().addScaledVector(k.drift, leave);
+      const piP = split > 0 ? dock.clone().add(V3(.62, 0, 0)).addScaledVector(V3(.8, -.5, 1.3), leave) : null;
+      Q.setFromEuler(E.set(0, 0, -.6)); k.o.set(pos, Q, split, piP, 1 - leave, 1 - leave); }); };
+}
+
+if (S === 'D') {
+  scene.fog.density = 0.02;
+  const T = triad('D'), { ry, SRY, SRR } = T, mu = ry.find(r => r.mutant);
+  const homes = [...lumenHomes(60, 1, SRY), ...lumenHomes(60, -1, SRY)], N = 120;
+  const caI = new THREE.InstancedMesh(new THREE.SphereGeometry(.15, 12, 9), caMat(), homes.length + N); scene.add(caI);
+  // the beads nearest the mutant channel drain first
+  const order = homes.map((h, j) => j).filter(j => homes[j].y > 0).sort((a, b) => Math.abs(homes[a].x - mu.x) - Math.abs(homes[b].x - mu.x)).slice(0, 26);
+  const pin = V3(mu.x, SRY - SRR + .15, 0), pout = V3(mu.x, SRY - SRR - .52, 0);
+  const pour = []; for (let i = 0; i < N; i++) { const t0 = -1.2 + i * .06, gex = V3(mu.x + (rnd() - .5) * .8, 1.3, 1.5), dst = V3(mu.x + (rnd() - .5) * 6.5, .8 - rnd() * 3.8, 1.6 + rnd() * 2);
+    pour.push({ t0, c: new THREE.CatmullRomCurve3([V3(mu.x + (rnd() - .5) * 1.2, SRY + (rnd() - .5) * .8, (rnd() - .5) * .8), pin, pout, gex, dst]), dur: 2.3 + rnd() * .8 }); }
+  Object.assign(anchors, { mutant: () => V3(mu.x, T.footY(1) + .1, .3), normal: () => V3(ry[8].x, T.footY(1) + .1, .3), calcium: () => V3(mu.x + .8, .2, 2.2), sr: () => V3(mu.x - 4, SRY + SRR * .8, 0), ttubule: () => V3(mu.x - 4, 0, .75) });
+  update = t => { T.update(t);
+    const a = .18 * Math.sin(t * .2) + .05; cam.position.set(mu.x + Math.sin(a) * 9.5, 1.6, Math.cos(a) * 9.5); cam.lookAt(mu.x, .6, 0); cam.setViewOffset(W, H, -W * .12, 0, W, H);
+    homes.forEach((h, j) => { const k = order.indexOf(j), gone = k >= 0 && t > k * .2; setAt(caI, j, h.clone().add(jit(j, t, .05)), gone ? 0 : 1); });
+    pour.forEach((o, i) => { const u = (t - o.t0) / o.dur; setAt(caI, homes.length + i, u <= 0 || u >= 1.6 ? V3(0, -99, 0) : o.c.getPoint(ease(cl(u))).add(jit(i, t, .15 * cl(u - .8))), u <= 0 ? 0 : 1); });
+    caI.instanceMatrix.needsUpdate = true; };
+}
+
+// ================================================================ C · one myosin head, the cross-bridge cycle, then rigor
+if (S === 'C') {
+  scene.fog.density = 0.02;
+  const Lv = 1.7, d = Lv * Math.SQRT1_2, YC = 2.85, YDET = .85, AY = YC + .78;
+  // thick filament stub along x (M line off-frame to the LEFT), with ghosted neighbour heads
+  const thick = new THREE.Mesh(unitCylX, mat(C.myo, { roughness: .4 })); thick.scale.set(44, .36, .36); scene.add(thick);
+  const ghosts = []; for (let i = -5; i <= 5; i++) { if (i === 0 || i === 1) continue; ghosts.push({ p: V3(i * 1.55 + .4, .62, i % 2 ? -.55 : -.35), r: [0, 0, -.55], sv: V3(.2, .4, .2) }); }
+  inst(new THREE.SphereGeometry(1, 14, 10), mat(C.head, { roughness: .45, transparent: true, opacity: .45 }), ghosts);
+  // actin strand above (moves as a group), binding sites every d on its underside
+  const act = new THREE.Group(); scene.add(act); const ab = [], st = [];
+  for (let i = -30; i <= 30; i++) for (const s of [0, 1]) { const x = (i + s * .5) * (d / 2), a = x * 1.05 + s * Math.PI; ab.push({ p: V3(x, AY + .27 * Math.cos(a), .27 * Math.sin(a)) }); }
+  for (let k = -15; k <= 15; k++) st.push({ p: V3(k * d, YC + .06, .3), sv: V3(.22, .1, .22) });
+  inst(new THREE.SphereGeometry(.33, 16, 12), mat(C.actin, { roughness: .4 }), ab, act);
+  inst(new THREE.SphereGeometry(1, 14, 10), mat(C.site, { emissive: '#ffb300', emissiveIntensity: .7, roughness: .3 }), st, act);
+  const head = headRig(1.25);
+  // ATP supply cluster (lower left) + one ATP per cycle
+  const supply = []; for (let i = 0; i < 5; i++) supply.push({ o: token(1.9), p: V3(-5.6 + (i % 3) * 1.4 + (rnd() - .5) * .3, -1.2 - (i > 2 ? 1.0 : 0) + (i % 2) * .35, 1.6 + rnd() * .6), ph: rnd() * 6 });
+  const cyc = [
+    { arr: [2, 3], det: [3.1, 3.9], spl: [5, 5.6], cock: [6, 7.8], cat: [9.2, 10.4], pi: [12, 12.8], str: [12.8, 14.3], adp: [14.8, 15.6] },
+    { arr: [16, 16.5], det: [16.5, 16.9], spl: [17, 17.2], cock: [17.2, 17.8], cat: [17.8, 18.4], pi: [18.5, 18.8], str: [18.8, 19.5], adp: [19.55, 19.95] },
+    { arr: [20.2, 21], det: [21, 21.6], spl: [21.7, 22], cock: [22, 22.8], cat: [22.9, 23.5], pi: [23.5, 24], str: [24, 25.2], adp: [25.4, 26.2] }];
+  cyc.forEach((c, i) => { c.o = token(1.9); c.from = i === 2 ? supply[0].p.clone() : V3(-3.6 + i, -1.6, 2.4); c.piTo = V3(-2.5 + i, 4.8, 2.5); c.adpTo = V3(-4, 4.2, 2.8); });
+  // state at time t
+  let th = 135, att = 1, Xa = 0, D = V3(), Qp = V3(), cur = 0;
+  const state = t => { th = 135; att = 1; Xa = 0;
+    cyc.forEach((c, i) => { if (t >= c.det[0]) att = 1 - win(t, ...c.det); if (t >= c.cock[0]) th = lerp(135, 90, win(t, ...c.cock)); if (t >= c.cat[0]) att = win(t, ...c.cat);
+      if (t >= c.str[0]) { th = lerp(90, 135, win(t, ...c.str)); } });
+    // actin offset: −d per completed stroke; during a stroke it follows the attached head exactly
+    let n = 0; cyc.forEach(c => { if (t >= c.str[1]) n++; }); const sc = cyc.find(c => t >= c.str[0] && t < c.str[1]);
+    Xa = sc ? -d * (n + 1) + d + Lv * Math.cos(th * Math.PI / 180) : -d * n;
+    const r = th * Math.PI / 180, qy = lerp(YDET, YC - Lv * Math.sin(r), att);
+    Qp.set(0, qy, .3); D.set(Lv * Math.cos(r), qy + Lv * Math.sin(r), .3); };
+  const pocket = () => D.clone().add(V3(.15, -.2, .5));
+  Object.assign(anchors, { head: () => D.clone(), neck: () => Qp.clone(), lever: () => Qp.clone().lerp(D, .5), actin: () => V3(2.4, AY + .45, .2), site: () => V3(Xa + Math.round((D.x - Xa) / d) * d, YC, .3),
+    nextSite: () => { const k = Math.round((D.x - Xa) / d) + (att > .5 && th > 100 ? 1 : 0); return V3(Xa + k * d, YC, .3); }, atp: () => cyc[Math.min(2, cyc.findIndex(c => cur < c.adp[1]) < 0 ? 2 : cyc.findIndex(c => cur < c.adp[1]))].o.g.position.clone(),
+    adp: () => anchors.atp(), pi: () => { const c = cyc.find(c => cur < c.pi[1]) || cyc[2]; return c.o.pi.position.clone(); }, thick: () => V3(3.4, .4, .4), supply: () => V3(-4.2, -1.4, 2), toM: () => V3(-6, .5, 0) });
+  update = t => { cur = t; state(t); act.position.x = Xa;
+    head.set(V3(-1.3, .3, .1), Qp, D); // S2 rises away from M (tail points to M), lever leans toward M after the stroke
+    const pk = pocket();
+    cyc.forEach(c => { const a = win(t, ...c.arr), k = win(t, ...c.spl), pOff = win(t, ...c.pi), aOff = win(t, ...c.adp);
+      if (t < c.arr[0] || t > c.adp[1] + .1) { c.o.g.visible = false; c.o.pi.visible = false; return; }
+      const pos = c.from.clone().lerp(pk, a).lerp(c.adpTo, aOff); Q.setFromEuler(E.set(0, 0, .3));
+      const piHome = pk.clone().add(V3(.95 + .1 * k, -.05, .1)), piP = k > 0 ? piHome.lerp(c.piTo, pOff) : null;
+      c.o.set(pos, Q, k, piP, 1 - aOff, 1 - pOff); });
+    const sf = 1 - win(t, 20.5, 23);
+    supply.forEach((s, i) => { if (i === 0 && t > 20.2) { s.o.g.visible = false; s.o.pi.visible = false; return; }
+      const p = s.p.clone().add(V3(Math.sin(t * .7 + s.ph) * .15, Math.sin(t * .9 + s.ph) * .12, 0)); Q.setFromEuler(E.set(0, t * .3 + s.ph, .3)); s.o.set(p, Q, 0, null, sf, sf); });
+    const k = win(t, 26, 30);
+    cam.position.set(lerp(1.2, .4, k) + Math.sin(t * .1) * .6, lerp(1.3, 1.7, k), lerp(13.5, 11, k)); cam.lookAt(-.6, 1.6, 0); cam.setViewOffset(W, H, -W * .12, 0, W, H); };
+}
+
+window.renderAt = t => { update(t); renderer.render(scene, cam); };
+window.proj = (t, names) => { update(t); cam.updateMatrixWorld(); return Object.fromEntries((names || Object.keys(anchors)).map(n => { const v = anchors[n]().project(cam);
+  return [n, [Math.round((v.x + 1) / 2 * 1920), Math.round((1 - v.y) / 2 * 1080), v.z < 1 ? 1 : 0]]; })); };
+window.ready = true;
+</script></body></html>
