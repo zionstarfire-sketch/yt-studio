@@ -1,0 +1,1221 @@
+{
+ "meta": {
+  "course": "anatomy",
+  "subcourse": "01-introduction-and-terminology",
+  "video": "ana-01-05-08-skin-skeleton-joints-muscles",
+  "title": "Skin, fascia, bones, joints and muscles: the anatomy toolkit (Anatomy intro, topics 5–8)",
+  "status": "39-question practice bank: 20 MCQ, 4 MTF, 3 SATA, 4 GAP, 3 TF, 2 ESSAY, 3 VIVA; anatomy recall-heavy (name-the-term, labelling gaps, term matching). ana-0105-037 is the video's spoken viva (VO18). Answers need the owner's review."
+ },
+ "questions": [
+  {
+   "id": "ana-0105-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    5
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "From the surface inwards, what is the correct order of the layers?",
+   "options": [
+    "Dermis → epidermis → subcutaneous tissue → deep fascia",
+    "Epidermis → dermis → subcutaneous tissue → deep fascia",
+    "Epidermis → subcutaneous tissue → dermis → deep fascia",
+    "Epidermis → dermis → deep fascia → subcutaneous tissue"
+   ],
+   "answer": 1,
+   "explanation": "Epidermis (epi = upon) sits upon the dermis; then the fatty subcutaneous tissue; then the tough deep fascia wrapping the muscles.",
+   "source_vo": "VO04-VO05",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-002",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    5
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "Name the term: a thickened band of deep fascia at the wrist or ankle that holds tendons down.",
+   "options": [
+    "Aponeurosis",
+    "Intermuscular septum",
+    "Retinaculum",
+    "Periosteum"
+   ],
+   "answer": 2,
+   "explanation": "Retinaculum, Latin for a rope that holds back. The flexor retinaculum roofs the carpal tunnel.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-003",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "NCLEX",
+    "A-level",
+    "MBBS"
+   ],
+   "stem": "A paper cut that stays within the epidermis does not bleed. Why?",
+   "options": [
+    "The epidermis has no blood vessels",
+    "Keratin clots blood instantly",
+    "The dermis contracts and seals the vessels",
+    "Subcutaneous fat absorbs the blood"
+   ],
+   "answer": 0,
+   "explanation": "The epidermis is avascular; vessels start in the dermis.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-004",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "A surgeon wants the finest possible scar on the lower abdomen. The incision should run:",
+   "options": [
+    "Across the tension lines",
+    "Parallel to the tension lines",
+    "Vertically, whatever the lines do",
+    "In any direction; it makes no difference"
+   ],
+   "answer": 1,
+   "explanation": "Along the lines the collagen of the dermis isn't pulled apart, so the edges stay together. On the trunk the lines run across, hence low horizontal scars.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-005",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    5
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB",
+    "NCLEX"
+   ],
+   "stem": "Hours after a tibial fracture, a patient has severe leg pain that is worse when the toes are passively stretched. Which anatomical feature explains why the pressure keeps rising?",
+   "options": [
+    "The skin is only 1–2 mm thick",
+    "The superficial fascia is full of fat",
+    "The deep fascia and septa form closed, barely stretchy compartments",
+    "The periosteum is richly innervated"
+   ],
+   "answer": 2,
+   "explanation": "Deep fascia barely stretches, so bleeding into a closed compartment raises the pressure until nerves and muscle starve: compartment syndrome. Fasciotomy opens the box.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-006",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    5
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 50,
+   "tags": [
+    "MBBS",
+    "A-level"
+   ],
+   "stem": "Tension lines in the skin are also called ___ lines or ___ lines.",
+   "answers": [
+    [
+     "Langer's",
+     "Langer",
+     "Langers"
+    ],
+    [
+     "cleavage"
+    ]
+   ],
+   "explanation": "Named after Karl Langer (1861), whose round punctures pulled into slits along the collagen grain.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-007",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The superficial fascia sends septa to the bone and divides the limb into compartments.",
+   "answer": false,
+   "explanation": "Superficial fascia is the old name for the fatty subcutaneous layer. Compartments are built by the deep fascia and its intermuscular septa.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-008",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 6,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "Concerning skin and fascia:",
+   "statements": [
+    {
+     "text": "In most places, the whole skin is only 1–2 mm thick.",
+     "answer": true,
+     "why": "Thicker on the back, palms and soles."
+    },
+    {
+     "text": "Superficial veins and cutaneous nerves run in the subcutaneous tissue.",
+     "answer": true,
+     "why": "The fatty layer carries them."
+    },
+    {
+     "text": "On the trunk, tension lines run mainly vertically.",
+     "answer": false,
+     "why": "They run across (transversely) on the trunk and neck; they spiral along the limbs."
+    },
+    {
+     "text": "The leg has four fascial compartments.",
+     "answer": true,
+     "why": "Anterior, lateral, superficial posterior and deep posterior."
+    },
+    {
+     "text": "The arm has two compartments: flexors in front, extensors behind.",
+     "answer": true,
+     "why": "Anterior flexor and posterior extensor."
+    },
+    {
+     "text": "The median nerve runs on top of the flexor retinaculum.",
+     "answer": false,
+     "why": "It runs under it, in the carpal tunnel; squeeze the tunnel and the nerve suffers."
+    }
+   ],
+   "explanation": "True: a, b, d, e. False: c, f.",
+   "source_vo": "VO04-VO05",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-009",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    6
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "An adult skeleton has 206 bones. How many are appendicular?",
+   "options": [
+    "80",
+    "106",
+    "126",
+    "146"
+   ],
+   "answer": 2,
+   "explanation": "206 = 80 axial + 126 appendicular (limbs plus girdles).",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-010",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Which of these bones belongs to the axial skeleton?",
+   "options": [
+    "Clavicle",
+    "Scapula",
+    "Hip bone",
+    "Sacrum"
+   ],
+   "answer": 3,
+   "explanation": "The sacrum is part of the vertebral column (axial). Clavicle, scapula and hip bone are girdles, and girdles are appendicular.",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-011",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    6
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Name the term: a bone that develops inside a tendon, like the patella.",
+   "options": [
+    "Irregular bone",
+    "Sesamoid bone",
+    "Short bone",
+    "Accessory bone"
+   ],
+   "answer": 1,
+   "explanation": "Sesamoid, from the sesame seed. The patella is the biggest.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-012",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Biceps pulls on a rough bump on the radius. Using 'rough for ropes, smooth for joints, holes for cables', name it.",
+   "options": [
+    "Radial condyle",
+    "Radial tuberosity",
+    "Radial fossa",
+    "Radial foramen"
+   ],
+   "answer": 1,
+   "explanation": "Rough markings are where tendons pull; a large rough bump is a tuberosity. Condyles are smooth and articular; foramina and fossae are holes and hollows.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-013",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "PLAB"
+   ],
+   "stem": "A 12-year-old fractures the lower femur through the epiphyseal plate. What is the main long-term worry?",
+   "options": [
+    "Loss of the periosteum",
+    "The femur may not grow normally in length",
+    "Red marrow stops making blood",
+    "The nutrient artery is cut"
+   ],
+   "answer": 1,
+   "explanation": "The epiphyseal plate is where a bone grows in length; damage it in a child and the limb may end up short or angled.",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-014",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    6
+   ],
+   "difficulty": 1,
+   "marks": 3,
+   "time_s": 65,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Label the long bone: the shaft is the ___, each end is an ___, and the flared zone between them is the ___.",
+   "answers": [
+    [
+     "diaphysis"
+    ],
+    [
+     "epiphysis",
+     "epiphyses"
+    ],
+    [
+     "metaphysis"
+    ]
+   ],
+   "explanation": "Diaphysis (shaft), epiphyses (ends), metaphysis (flared zone next to the growth plate).",
+   "source_vo": "VO11",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-015",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 6,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning a long bone:",
+   "statements": [
+    {
+     "text": "The periosteum covers the articular cartilage.",
+     "answer": false,
+     "why": "It covers everything except the joint surfaces."
+    },
+    {
+     "text": "The periosteum is richly supplied with nerves.",
+     "answer": true,
+     "why": "That's why a kick to the shin really hurts."
+    },
+    {
+     "text": "The inner layer of the periosteum can make bone.",
+     "answer": true,
+     "why": "Outer fibrous layer, inner bone-forming layer."
+    },
+    {
+     "text": "In adults, the medullary cavity of the shaft holds mainly red marrow.",
+     "answer": false,
+     "why": "It holds yellow, fatty marrow; red marrow sits in spongy bone."
+    },
+    {
+     "text": "The nutrient artery enters through the nutrient foramen.",
+     "answer": true,
+     "why": "It feeds the marrow and inner wall; periosteal arteries feed the outer wall."
+    },
+    {
+     "text": "Phalanges are classified as long bones.",
+     "answer": true,
+     "why": "Long means longer than wide, not big."
+    }
+   ],
+   "explanation": "True: b, c, e, f. False: a, d.",
+   "source_vo": "VO09-VO11",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-016",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Which of these belong to the appendicular skeleton? Select all that apply.",
+   "options": [
+    "Clavicle",
+    "Hip bone",
+    "Femur",
+    "Sacrum",
+    "Hyoid",
+    "Scapula"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "explanation": "Limbs and girdles are appendicular. The sacrum (vertebral column) and the hyoid are axial.",
+   "source_vo": "VO09, VO12",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-017",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "In the lower limb, nutrient canals point towards the knee.",
+   "answer": false,
+   "explanation": "'To the elbow I go, from the knee I flee': in the lower limb they point away from the knee.",
+   "source_vo": "VO11",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-018",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Name the term: the fibrous joint between a tooth and its socket.",
+   "options": [
+    "Suture",
+    "Syndesmosis",
+    "Gomphosis",
+    "Synchondrosis"
+   ],
+   "answer": 2,
+   "explanation": "Gomphosis, Greek gomphos = a bolt. Stitch, Strap, Socket: suture, syndesmosis, gomphosis.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-019",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "What type of joint is the pubic symphysis?",
+   "options": [
+    "Fibrous",
+    "Primary cartilaginous",
+    "Secondary cartilaginous",
+    "Synovial"
+   ],
+   "answer": 2,
+   "explanation": "A symphysis is a secondary cartilaginous joint: fibrocartilage in the midline, a little movement and a lot of strength.",
+   "source_vo": "VO19",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-020",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Which synovial joint type is found at the base of the thumb?",
+   "options": [
+    "Condyloid",
+    "Saddle",
+    "Hinge",
+    "Plane"
+   ],
+   "answer": 1,
+   "explanation": "Two saddle-shaped surfaces crossed: two axes. The first carpometacarpal joint.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-021",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "PLAB"
+   ],
+   "stem": "You shake your head to say 'no'. Which joint does most of that movement?",
+   "options": [
+    "Atlanto-occipital joint",
+    "Median atlanto-axial joint",
+    "Intervertebral discs",
+    "Temporomandibular joint"
+   ],
+   "answer": 1,
+   "explanation": "The atlas turns around the dens of the axis: a pivot, one axis. Yes at the atlas, no at the axis.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-022",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    7
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "The shoulder and the hip are both ball-and-socket joints, yet the shoulder dislocates far more often. What is the best explanation?",
+   "options": [
+    "The shoulder has more axes of movement",
+    "The shoulder's socket is shallow, so it trades stability for mobility",
+    "The hip has no ligaments, so it is more flexible",
+    "The shoulder is a hinge joint"
+   ],
+   "answer": 1,
+   "explanation": "Both have three axes. The shoulder's shallow socket (golf ball on a tee) gives the most movement and the least stability; the hip has a deep socket and very strong ligaments.",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-023",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 6,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning the classification of joints:",
+   "statements": [
+    {
+     "text": "Skull sutures are fibrous joints.",
+     "answer": true,
+     "why": "Stitch, Strap, Socket."
+    },
+    {
+     "text": "The interosseous membrane between radius and ulna forms a syndesmosis.",
+     "answer": true,
+     "why": "Bones tied by a ligament or sheet."
+    },
+    {
+     "text": "A growth plate is a primary cartilaginous joint made of hyaline cartilage.",
+     "answer": true,
+     "why": "Primary = plate; mostly temporary."
+    },
+    {
+     "text": "The joint between two vertebral bodies is synovial.",
+     "answer": false,
+     "why": "It is a symphysis (secondary cartilaginous) with an intervertebral disc."
+    },
+    {
+     "text": "The acromioclavicular joint is a plane joint.",
+     "answer": true,
+     "why": "Flat surfaces that glide; no real axis."
+    },
+    {
+     "text": "The elbow is a pivot joint.",
+     "answer": false,
+     "why": "The elbow is a hinge; the pivot example is the median atlanto-axial joint."
+    }
+   ],
+   "explanation": "True: a, b, c, e. False: d, f.",
+   "source_vo": "VO15-VO19",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-024",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 3,
+   "time_s": 65,
+   "tags": [
+    "MBBS",
+    "A-level"
+   ],
+   "stem": "Number of axes: a hinge joint has ___, a condyloid joint has ___, and a ball-and-socket joint has ___.",
+   "answers": [
+    [
+     "1",
+     "one"
+    ],
+    [
+     "2",
+     "two"
+    ],
+    [
+     "3",
+     "three"
+    ]
+   ],
+   "explanation": "Please Help People Carry Shopping Bags: 0, 1, 1, 2, 2, 3.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-025",
+   "type": "sata",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Which features does every synovial joint have? Select all that apply.",
+   "options": [
+    "Articular cartilage on the bone ends",
+    "A joint cavity containing synovial fluid",
+    "A capsule lined by synovial membrane",
+    "A fibrocartilage disc in the midline",
+    "A hyaline growth plate between the bones"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Cartilage, cavity with fluid, capsule lined by synovial membrane. Midline fibrocartilage = symphysis; growth plate = primary cartilaginous joint.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-026",
+   "type": "sata",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "Which of these are fibrous joints? Select all that apply.",
+   "options": [
+    "Suture",
+    "Syndesmosis",
+    "Gomphosis",
+    "Pubic symphysis",
+    "Epiphyseal plate"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Stitch, Strap, Socket. The pubic symphysis is secondary cartilaginous; the epiphyseal plate is primary cartilaginous.",
+   "source_vo": "VO15, VO19",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-027",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Hilton's law: the nerve supplying a joint also supplies the muscles that move it and the skin over their attachments.",
+   "answer": true,
+   "explanation": "So joint pain travels along that nerve and the same nerve tightens the muscles around it, a built-in splint.",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-028",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Name the term: a flat, sheet-like tendon.",
+   "options": [
+    "Retinaculum",
+    "Aponeurosis",
+    "Fascia lata",
+    "Septum"
+   ],
+   "answer": 1,
+   "explanation": "A fleshy belly attaches by a tendon; a flat, sheet-like tendon is an aponeurosis.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-029",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "Compared with a fusiform muscle of the same size, a pennate muscle such as deltoid has:",
+   "options": [
+    "More force and less range",
+    "Less force and more range",
+    "More force and more range",
+    "The same force and range"
+   ],
+   "answer": 0,
+   "explanation": "Short fibres slanting into a tendon (penna = feather) pack more fibres in: more force, less range.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-030",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "You clench your fist hard. The wrist extensors contract to stop the wrist from bending. What is their role?",
+   "options": [
+    "Agonist",
+    "Antagonist",
+    "Synergist",
+    "Fixator"
+   ],
+   "answer": 2,
+   "explanation": "The long finger flexors also cross the wrist; the wrist extensors cancel that unwanted flexion. A fixator steadies the base, further up.",
+   "source_vo": "VO26",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-031",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Decode the name 'extensor carpi radialis longus'. Which description fits?",
+   "options": [
+    "A long muscle that flexes the wrist on the ulnar side",
+    "A long muscle that extends the wrist on the radial side",
+    "A short muscle that extends the fingers on the radial side",
+    "A long muscle that supinates the forearm"
+   ],
+   "answer": 1,
+   "explanation": "Extensor = extends, carpi = wrist, radialis = radial side, longus = the long one. Four facts from one name.",
+   "source_vo": "VO24",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-032",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    8
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "During a pull-up, the hands are fixed and latissimus dorsi pulls the trunk up. What does this show?",
+   "options": [
+    "Latissimus dorsi is acting as an antagonist",
+    "The insertion is always the end that moves",
+    "Either attachment can move: a reverse action",
+    "Latissimus dorsi is a fixator"
+   ],
+   "answer": 2,
+   "explanation": "The proximal attachment ('origin') is usually more fixed, but not always. Here the so-called origin moves: reverse action.",
+   "source_vo": "VO25",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-033",
+   "type": "mtf",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Match the muscle to its shape:",
+   "statements": [
+    {
+     "text": "Orbicularis oris: circular.",
+     "answer": true,
+     "why": "It closes an opening."
+    },
+    {
+     "text": "Pectoralis major: convergent.",
+     "answer": true,
+     "why": "Fans to a point."
+    },
+    {
+     "text": "Biceps brachii: pennate.",
+     "answer": false,
+     "why": "Biceps is fusiform (spindle)."
+    },
+    {
+     "text": "External oblique: flat.",
+     "answer": true,
+     "why": "A sheet."
+    },
+    {
+     "text": "Deltoid: fusiform.",
+     "answer": false,
+     "why": "Deltoid is pennate (multipennate)."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-034",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 4,
+   "time_s": 80,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Mover, Opposer, Helper, Holder = ___, ___, ___ and ___.",
+   "answers": [
+    [
+     "agonist",
+     "prime mover"
+    ],
+    [
+     "antagonist"
+    ],
+    [
+     "synergist"
+    ],
+    [
+     "fixator"
+    ]
+   ],
+   "explanation": "The four functional roles of muscles in a movement.",
+   "source_vo": "VO23",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-035",
+   "type": "essay",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Classify joints by the tissue that joins the bones, with an example of each subtype. Then describe the six types of synovial joint, giving the number of axes and one example of each.",
+   "model_answer": "Joints are classified by what holds the bones together. Fibrous joints barely move: sutures (skull), syndesmoses (radius–ulna interosseous membrane) and gomphoses (tooth in its socket). Cartilaginous joints are primary (synchondroses, hyaline cartilage, mostly temporary, e.g. the epiphyseal growth plate) or secondary (symphyses, fibrocartilage in the midline, e.g. the pubic symphysis and the joints between vertebral bodies with their intervertebral discs). Synovial joints move freely and have articular cartilage, a cavity with synovial fluid and a fibrous capsule lined by synovial membrane. The shape of the surfaces sets the number of axes: plane (gliding, no real axis; acromioclavicular), hinge (one axis; elbow, interphalangeal), pivot (one axis, rotation; median atlanto-axial), condyloid (two axes; wrist, knuckles/metacarpophalangeal), saddle (two axes; base of the thumb) and ball and socket (three axes; shoulder, hip).",
+   "marking_points": [
+    {
+     "point": "Fibrous: suture, syndesmosis, gomphosis with examples",
+     "marks": 2
+    },
+    {
+     "point": "Primary cartilaginous (hyaline, growth plate) vs secondary (fibrocartilage, midline symphysis)",
+     "marks": 2
+    },
+    {
+     "point": "Features of a synovial joint: articular cartilage, cavity + fluid, capsule lined by synovial membrane",
+     "marks": 2
+    },
+    {
+     "point": "Six types named correctly with axes 0/1/1/2/2/3",
+     "marks": 2
+    },
+    {
+     "point": "A correct example for each synovial type",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO15-VO16",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-036",
+   "type": "essay",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Describe the structure of a typical long bone in an adult and in a child, including its blood supply, and explain why an injury to the epiphyseal plate matters in a child.",
+   "model_answer": "A long bone has a shaft (diaphysis), two ends (epiphyses) and a flared zone between them (metaphysis). The shaft wall is thick compact bone; the ends are spongy bone, a lattice of trabeculae containing red, blood-forming marrow. The shaft encloses the medullary cavity, which in adults holds yellow, fatty marrow. Articular cartilage caps the joint surfaces. In a child, a plate of hyaline cartilage, the epiphyseal plate, lies between epiphysis and metaphysis; growth in length happens here, and by the late teens or early twenties it becomes a bony epiphyseal line. The periosteum surrounds the bone except at the articular surfaces: an outer fibrous layer and an inner bone-forming layer; it is richly innervated. A nutrient artery enters through the nutrient foramen (canal pointing towards the elbow and away from the knee) to supply the marrow and inner wall; periosteal arteries supply the outer wall. Damage through the growth plate in a child can disturb growth in length, leaving the limb short or angled.",
+   "marking_points": [
+    {
+     "point": "Diaphysis, epiphyses, metaphysis",
+     "marks": 2
+    },
+    {
+     "point": "Compact vs spongy bone; medullary cavity with yellow marrow, red marrow in spongy bone",
+     "marks": 2
+    },
+    {
+     "point": "Epiphyseal plate (hyaline) → epiphyseal line in adults",
+     "marks": 2
+    },
+    {
+     "point": "Periosteum: two layers, absent over articular cartilage, richly innervated",
+     "marks": 2
+    },
+    {
+     "point": "Nutrient artery via nutrient foramen + periosteal arteries; growth-plate injury → short or angled limb",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO11, VO13",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-037",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "Viva: A seven-year-old limps with knee pain, but the knee is normal on examination. Using Hilton's law, what else should be examined, and why?",
+   "model_answer": "Hilton's law says the nerve that supplies a joint also supplies the muscles that move it and the skin over their attachments. The obturator and femoral nerves supply both the hip and the knee. So pain arising in the hip can be felt in the knee. In a child with knee pain and a normal knee, examine the hip too.",
+   "marking_points": [
+    {
+     "point": "States Hilton's law: nerve to a joint also supplies the muscles moving it and the skin over their attachments",
+     "marks": 1
+    },
+    {
+     "point": "Obturator and femoral nerves supply both hip and knee",
+     "marks": 1
+    },
+    {
+     "point": "Hip pain can be referred to the knee → examine the hip",
+     "marks": 1
+    }
+   ],
+   "explanation": "The video's spoken viva (VO18). Knee pain in a child? Examine the hip too.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-038",
+   "type": "viva",
+   "bloom": 4,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Viva: One person's shoulder has dislocated three times, but their hip never has. Using bone shape, ligaments and muscles, explain why.",
+   "model_answer": "Three things hold a joint: bone shape, ligaments and muscles, and stability and mobility are inversely related. Both are ball-and-socket joints. The shoulder's socket is shallow, like a golf ball on a tee, so bone shape gives little stability and it relies mostly on muscles; it moves the most and dislocates most often, usually forwards. The hip has a deep socket and very strong ligaments, so it usually takes a high-energy injury such as a car crash to dislocate it.",
+   "marking_points": [
+    {
+     "point": "Stability vs mobility are inversely related; three holders: bone shape, ligaments, muscles",
+     "marks": 1
+    },
+    {
+     "point": "Shoulder: shallow socket, relies on muscles → most mobile, most dislocated (usually anterior)",
+     "marks": 1
+    },
+    {
+     "point": "Hip: deep socket + strong ligaments → dislocates only with high energy",
+     "marks": 1
+    }
+   ],
+   "explanation": "The video's final question (VO28). More mobility, less stability.",
+   "source_vo": "VO17, VO28",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0105-039",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "PLAB",
+    "USMLE"
+   ],
+   "stem": "Viva: What is compartment syndrome? Explain it from the anatomy of the deep fascia, and give its classic clinical clue and treatment.",
+   "model_answer": "Deep fascia is a tough sheet around the muscles that barely stretches. In a limb it sends intermuscular septa to the bone, dividing it into closed compartments (four in the leg). After a tibial fracture, bleeding or swelling inside a compartment has nowhere to go, so the pressure rises until nerves and muscle are starved of blood. The classic clue is severe pain on passive stretch of the muscles in that compartment. The treatment is a fasciotomy: cutting the fascia open to release the pressure.",
+   "marking_points": [
+    {
+     "point": "Deep fascia is inelastic and with septa forms closed compartments",
+     "marks": 1
+    },
+    {
+     "point": "Bleeding/swelling → pressure rises → nerves and muscle starve",
+     "marks": 1
+    },
+    {
+     "point": "Clue: severe pain on passive stretch; treatment: fasciotomy",
+     "marks": 1
+    }
+   ],
+   "explanation": "Closed box + swelling → pressure up. Open the box.",
+   "source_vo": "VO05",
+   "reviewed": false
+  }
+ ]
+}
