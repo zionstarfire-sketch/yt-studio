@@ -19,10 +19,10 @@ Details: `guides/script-style.md` → "Subject styles".
 |---|---|---|---|---|---|---|---|---|
 | 1 | phys-01-08-09-11-transport-2-active | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
 | 2 | phys-01-10-18-water-osmosis | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
-| 3 | bcm-04-01-03-bioenergetics-1 | BCM | done | done | done | rendering | done | done |
-| 4 | phys-01-12-13-14-junctions-signalling | Phys | done | done | done | rendering | done | done |
+| 3 | bcm-04-01-03-bioenergetics-1 | BCM | done | done | done | 2 rendered · 1 after recording | done | done |
+| 4 | phys-01-12-13-14-junctions-signalling | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
 | 5 | ana-01-01-04-terminology | Anat | done | done | done | page built · waits for Flow | done | done |
-| 6 | phys-01-15-16-17-membrane-potentials | Phys | done | done | done | rendering | done | done |
+| 6 | phys-01-15-16-17-membrane-potentials | Phys | done | done | done | 2 rendered · 1 after recording | done | done |
 | 7 | phys-02-02-03-04-action-potential | Phys | done | done | done | rendering | done | done |
 | 8 | bcm-04-04-06-pdh-krebs | BCM | done | done | done | page built · waits for Flow | done | done |
 | 9 | phys-02-01-05-08-nerve-conduction | Phys | done | done | done | rendering | done | done |
