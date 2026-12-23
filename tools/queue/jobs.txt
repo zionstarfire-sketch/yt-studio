@@ -33,3 +33,4 @@ shortsvoice-ana-01-05-08-skin-skeleton-joints-muscles | for s in 1 2; do rm -f v
 3d-phys-02-15-17-muscle-contraction | bash videos/phys-02-15-17-muscle-contraction/edit/render3d.sh
 3d-bcm-04-04-06-pdh-krebs | bash videos/bcm-04-04-06-pdh-krebs/edit/render3d.sh
 3d-phys-02-01-05-08-nerve-conduction | bash videos/phys-02-01-05-08-nerve-conduction/edit/render3d.sh
+3d-bcm-04-01-03-bioenergetics-1 | bash videos/bcm-04-01-03-bioenergetics-1/edit/render3d.sh

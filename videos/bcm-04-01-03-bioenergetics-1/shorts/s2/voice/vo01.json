@@ -1,0 +1,49 @@
+[
+ {
+  "text": "Exam question. A sprinter's muscles hold only about three seconds of ATP at full effort. What refills it in the next few seconds? A: fat. B: creatine phosphate. C: glucose from the liver.",
+  "who": null,
+  "start": 0.0,
+  "end": 12.416
+ },
+ {
+  "pause": true,
+  "start": 13.016,
+  "end": 16.016
+ },
+ {
+  "text": "It's B, creatine phosphate.",
+  "who": null,
+  "start": 16.016,
+  "end": 18.768
+ },
+ {
+  "text": "The enzyme creatine kinase moves its phosphate onto ADP, and remakes ATP almost instantly.",
+  "who": null,
+  "start": 19.368,
+  "end": 26.6
+ },
+ {
+  "text": "Together, ATP and creatine phosphate cover roughly the first eight to ten seconds. Then glycolysis and oxidation take over.",
+  "who": null,
+  "start": 27.2,
+  "end": 35.883
+ },
+ {
+  "text": "Two lab tests come from this. Creatine kinase leaks into the blood when muscle is damaged.",
+  "who": null,
+  "start": 36.483,
+  "end": 42.627
+ },
+ {
+  "text": "And creatine breaks down steadily into creatinine, which the kidneys clear. That's why creatinine helps estimate kidney function.",
+  "who": null,
+  "start": 43.227,
+  "end": 51.504
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 52.104,
+  "end": 54.899
+ }
+]

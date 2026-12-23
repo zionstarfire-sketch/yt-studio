@@ -125,8 +125,8 @@ function buildATP() {
   // bond highlight sheaths: ester (white) on C5′–O5′–Pα, anhydrides (yellow) on Pα–O–Pβ and Pβ–O–Pγ
   const sheath = c => { const mm = new THREE.Mesh(CYL, new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: 0, depthWrite: false })); scene.add(mm); return mm; };
   I.hl = { ester: [[I.C5p, I.O5p], [I.O5p, I.Pa]], an1: [[I.Pa, I.Oab], [I.Oab, I.Pb]], an2: [[I.Pb, I.Obg], [I.Obg, I.Pg]] };
-  I.sh = { ester: [sheath('#ffffff'), sheath('#ffffff')], an1: [sheath('#ffd45c'), sheath('#ffd45c')], an2: [sheath('#ffd45c'), sheath('#ffd45c')] };
-  I.setHl = (name, a) => I.sh[name].forEach((mm, i) => { const [p, q] = I.hl[name][i]; mm.visible = a > .01; if (mm.visible) { stick(mm, m.P(p), m.P(q), .26); mm.material.opacity = .55 * a; } });
+  I.sh = { ester: [sheath('#ffffff'), sheath('#ffffff')].map(x => (x.material.color.setRGB(1, 1, 1), x)), an1: [sheath('#ffd45c'), sheath('#ffd45c')], an2: [sheath('#ffd45c'), sheath('#ffd45c')] };
+  I.setHl = (name, a) => I.sh[name].forEach((mm, i) => { const [p, q] = I.hl[name][i]; mm.visible = a > .01; if (mm.visible) { stick(mm, m.P(p), m.P(q), .3); mm.material.opacity = (mm.material.color.r > .99 && mm.material.color.b > .99 ? 1 : .85) * a; } });
   // four negative charges (ATP⁴⁻ at pH 7): α 1, β 1, γ 2
   I.qAt = [I.Oa2, I.Ob2, I.Og[1], I.Og[2]]; I.q = I.qAt.map(() => glow('#ff3b1f', 1.5, .85));
   I.mgHome = m.P(I.Ob2).clone().add(m.P(I.Og[1])).multiplyScalar(.5).add(V3(0, -1.15, .45));
@@ -140,7 +140,7 @@ if (S === 'A1') {
   Object.assign(anchors, { adenine: () => m.P(I.C4).clone().lerp(m.P(I.C6), .5).add(V3(-.5, 0)), ribose: () => m.P(I.C1p).clone().lerp(m.P(I.C3p), .5),
     alpha: () => m.P(I.Pa), beta: () => m.P(I.Pb), gamma: () => m.P(I.Pg), ester: () => m.P(I.O5p), anhydride1: () => m.P(I.Oab), anhydride2: () => m.P(I.Obg),
     charges: () => m.P(I.Ob2).clone().lerp(m.P(I.Og[1]), .5), mg: () => m.P(I.Mg), glycosidic: () => m.P(I.N9).clone().lerp(m.P(I.C1p), .5) });
-  const keys = [[0, [-6.6, 2.2, 10.5], [-7.2, .7, 0]], [5, [-6.2, 2.1, 10.5], [-7, .6, 0]], [9.5, [-4.8, 2.3, 13.5], [-5.2, -.1, 0]], [16, [-.5, 2.8, 19], [-1.2, -.3, 0]],
+  const keys = [[0, [-6.6, 3.0, 12.5], [-7.2, 1.6, 0]], [5, [-6.2, 2.9, 12.5], [-7, 1.5, 0]], [9.5, [-4.8, 2.3, 13.5], [-5.2, -.1, 0]], [16, [-.5, 2.8, 19], [-1.2, -.3, 0]],
     [20, [.2, 2.8, 20.5], [-.5, -.3, 0]], [26, [3.2, 2.2, 14.5], [3.2, -.4, 0]], [30, [3.6, 2.1, 13.8], [3.4, -.5, 0]]];
   update = t => {
     camPath(keys, t); shiftRight(.12);
@@ -168,8 +168,11 @@ if (S === 'A2') {
   // resonance halos (after the split) over each phosphate: α, β, Pᵢ
   const halo = [glow('#ff5a2e', 3.6, .42), glow('#ff5a2e', 3.9, .5), glow('#ff5a2e', 4.0, .5)];
   // hydration shells: 12 waters around ADP's tail, 10 around Pᵢ
-  const shellA = [], shellP = []; for (let i = 0; i < 12; i++) shellA.push({ w: waterMol(), d: fib(12, i), from: fib(12, i).multiplyScalar(9).add(V3(rnd() * 3, rnd() * 3, rnd() * 3)), t0: 9 + rnd() * 2.5 });
-  for (let i = 0; i < 10; i++) shellP.push({ w: waterMol(), d: fib(10, i), from: fib(10, i).multiplyScalar(9).add(V3(rnd() * 3, rnd() * 3, rnd() * 3)), t0: 9.3 + rnd() * 2.5 });
+  const shellA = [], shellP = [], tail = ['C5p', 'O5p', 'Pa', 'Oa1', 'Oa2', 'Oab', 'Pb', 'Ob1', 'Ob2', 'Obg', 'Mg'].map(n => m.atoms[I[n]].base);
+  const fromOf = d => { const f = d.clone().multiplyScalar(8); f.z = Math.min(f.z, -2); return f.add(V3(rnd() * 2, rnd() * 2, -rnd() * 2)); };
+  for (let i = 0; i < 60 && shellA.length < 12; i++) { const c = i % 2 ? ch.Pa : ch.Pb, h = c.clone().addScaledVector(fib(30, (i * 7) % 30), 3.0);
+    if (tail.every(p => p.distanceTo(h) > 2.35) && shellA.every(o => o.home.distanceTo(h) > 2.1)) shellA.push({ w: waterMol(), home: h.sub(ch.Pa.clone().lerp(ch.Pb, .5)), q: c === ch.Pa ? 'a' : 'b', from: fromOf(fib(30, (i * 7) % 30)), t0: 9 + rnd() * 2.5 }); }
+  for (let i = 0; i < 8; i++) shellP.push({ w: waterMol(), home: fib(8, i).multiplyScalar(3.1), from: fromOf(fib(8, i)), t0: 9.3 + rnd() * 2.5 });
   const energy = glow('#ff9a3c', 5, .7); const eRing = [glow('#ff9a3c', 2.2, .8), glow('#ff9a3c', 2.2, .8), glow('#ff9a3c', 2.2, .8)];
   Object.assign(anchors, { atp: () => m.P(I.Pb), gamma: () => m.P(I.Pg), water: () => m.P(Ow), adp: () => m.P(I.Pa).clone().lerp(m.P(I.Pb), .5), pi: () => m.P(I.Pg), hplus: () => m.P(Hw2),
     mg: () => m.P(I.Mg), charges: () => m.P(I.Ob2).clone().lerp(m.P(I.Og[1]), .5), shell: () => m.P(I.Pg).clone().add(V3(0, 2.6, 0)), pulse: () => m.P(I.Obg) });
@@ -181,7 +184,7 @@ if (S === 'A2') {
     const ap = ramp(te, 2, 6), sw = ramp(te, 6, 7.5), dr = ramp(te, 7.5, 12), hp = ramp(te, 6.6, 9.5);
     const crowd = 1 - ramp(te, 7, 10); // 1 = ATP-style crowded point charges
     const jit = crowd * (t < 15 ? .7 : ramp(t, 18, 19) * .7);
-    const off = {}; for (const p of PART) off[p] = V3(0, 0);
+    const off = {}; for (const p of [...PART, "w"]) off[p] = V3(0, 0);
     for (const p of ['a', 'b', 'g']) { const s = p.charCodeAt(0); off[p].add(V3(.12 * (p === 'b') + .25 * (p === 'g'), 0)).multiplyScalar(crowd).add(V3(Math.sin(t * 9.1 + s) * .06, Math.sin(t * 11.3 + s * 2) * .06, Math.sin(t * 7.7 + s * 3) * .04).multiplyScalar(jit)); }
     // Pᵢ = Pγ + its three O + water O (+ one H): drifts off and turns slowly
     const piT = PiOff.clone().multiplyScalar(dr), rot = new THREE.Quaternion().setFromEuler(new THREE.Euler(.5 * dr, .9 * dr, .3 * dr));
@@ -206,9 +209,9 @@ if (S === 'A2') {
     setGlow(I.mgGlow, 1); I.mgGlow.position.copy(m.P(I.Mg));
     // hydration shells (H ends toward the charge), in 9-13, out 14.5-16
     const out = ramp(t, 14.5, 16);
-    const shell = (list, c, R) => list.forEach((o, i) => { const k = ramp(t, o.t0, o.t0 + 2) * (1 - out), bob = V3(Math.sin(t * 1.3 + i), Math.sin(t * 1.1 + i * 2), Math.sin(t * .9 + i * 3)).multiplyScalar(.08);
-      const home = c.clone().addScaledVector(o.d, R).add(bob); o.w.visible = k > .01; o.w.position.copy(c.clone().add(o.from).lerp(home, k)); pointH(o.w, c.clone().sub(o.w.position)); o.w.rotateY(i); });
-    const cA = m.P(I.Pa).clone().lerp(m.P(I.Pb), .6); shell(shellA, cA, 3.1); shell(shellP, m.P(I.Pg), 2.7);
+    const shell = (list, c, tgt) => list.forEach((o, i) => { const k = ramp(t, o.t0, o.t0 + 2) * (1 - out), bob = V3(Math.sin(t * 1.3 + i), Math.sin(t * 1.1 + i * 2), Math.sin(t * .9 + i * 3)).multiplyScalar(.08);
+      const home = c.clone().add(o.home).add(bob); o.w.visible = k > .01; o.w.position.copy(c.clone().add(o.from).lerp(home, k)); pointH(o.w, tgt(o).clone().sub(o.w.position)); o.w.rotateY(i); });
+    shell(shellA, m.P(I.Pa).clone().lerp(m.P(I.Pb), .5), o => m.P(o.q === 'a' ? I.Pa : I.Pb)); shell(shellP, m.P(I.Pg), () => m.P(I.Pg));
     // recharge energy: ember pulse travels along the tail and settles on the re-formed bond
     const ep = ramp(t, 15.3, 18.3); energy.position.copy(m.P(I.Pa).clone().lerp(m.P(I.Obg), ep)); setGlow(energy, pulse(t, 15.3, 18.6, .6), .8 + .4 * Math.sin(t * 10));
     eRing.forEach((g, i) => { g.position.copy(m.P(I.Obg)); setGlow(g, pulse(t, 17.6 + .25 * i, 18.8 + .25 * i, .3), 1 + 1.4 * ramp(t, 17.6 + .25 * i, 18.8 + .25 * i)); });
@@ -239,19 +242,19 @@ if (S === 'B1') {
   const hc = r2[3].clone().add(V3(-2.4, -.6, -.4)), ah = [30, 90, 150, 210, 270, 330].map(a => pol(hc, 1.4, a)), ahi = ah.map((p, i) => dimM.A(i % 2 ? 'N' : 'C', p)); ahi.forEach((a, i) => dimM.B(a, ahi[(i + 1) % 6])); dimM.B(r2i[3], ahi[0]);
   const glyc = new THREE.Mesh(CYL, bondDim); scene.add(glyc);
   // substrate (dim, upper left): a C–H that gives the hydride and an O–H that gives the proton (e.g. lactate → pyruvate)
-  const sc = V3(-3.6, 3.4, 1.2); const sC = sub.A('C', sc), sO = sub.A('O', sc.clone().add(V3(-1.2, .7, -.2))), sMe = sub.A('C', sc.clone().add(V3(-.6, -1.3, -.4))), sCo = sub.A('C', sc.clone().add(V3(1.0, .9, -.6)));
+  const sc = V3(-3.9, 2.0, 1.0); const sC = sub.A('C', sc), sO = sub.A('O', sc.clone().add(V3(-1.2, .7, -.2))), sMe = sub.A('C', sc.clone().add(V3(-.6, -1.3, -.4))), sCo = sub.A('C', sc.clone().add(V3(1.0, .9, -.6)));
   const sO1 = sub.A('O', sub.P(sCo).clone().add(V3(1.1, .3, 0))), sO2 = sub.A('O', sub.P(sCo).clone().add(V3(-.1, 1.2, -.3)));
   [[sC, sO], [sC, sMe], [sC, sCo], [sCo, sO1], [sCo, sO2]].forEach(([a, b]) => sub.B(a, b));
   const Hp = m.A('H', sub.P(sO).clone().add(V3(-.6, .75, .1)));
   // background water (dim, fogged)
-  const bgW = []; for (let i = 0; i < 46; i++) { const w = waterMol(true); const p = V3((rnd() - .5) * 26, (rnd() - .5) * 15, -4 - rnd() * 10); if (Math.abs(p.x) < 6 && Math.abs(p.y) < 5 && p.z > -6) p.z -= 5; w.position.copy(p); w.rotation.set(rnd() * 6, rnd() * 6, rnd() * 6); bgW.push({ w, p, ph: rnd() * 6 }); }
+  const bgW = []; for (let i = 0; i < 30; i++) { const w = waterMol(true); const p = V3((rnd() - .5) * 30, (rnd() - .5) * 17, -7 - rnd() * 12); if (Math.abs(p.x) < 7 && Math.abs(p.y) < 6) p.z -= 6; w.position.copy(p); w.rotation.set(rnd() * 6, rnd() * 6, rnd() * 6); bgW.push({ w, p, ph: rnd() * 6 }); }
   const plus = glow('#4f9dff', 2.0, .8), arom = new THREE.Mesh(new THREE.TorusGeometry(.82, .1, 10, 48), new THREE.MeshBasicMaterial({ color: '#ffb35c', transparent: true, opacity: .8, depthWrite: false })); scene.add(arom);
   const aromGlow = glow('#ffb35c', 3.2, .45);
   const e1 = eDot(), e2 = eDot(), hyGlow = glow('#ffd45c', 1.6, .7), hpGlow = glow('#4f9dff', 1.1, .6);
-  Object.assign(anchors, { nicotinamide: () => V3(0, 0).add(drift), nplus: () => m.P(I.N1), c4: () => m.P(I.C4), hydride: () => m.P(Hh), proton: () => m.P(Hp), rest: () => dimM.P(chain[1]), substrate: () => sub.P(sC), amide: () => m.P(I.C7) });
+  Object.assign(anchors, { nicotinamide: () => V3(0, 0).add(drift), nplus: () => m.P(I.N1), c4: () => m.P(I.C4), hydride: () => m.P(Hh), proton: () => m.P(Hp), rest: () => dimM.P(ri[1]), substrate: () => sub.P(sC), amide: () => m.P(I.C7) });
   const base = m.atoms.map(a => a.base.clone()), dbase = dimM.atoms.map(a => a.base.clone()); let drift = V3(0, 0);
   const hStart = sc.clone().add(V3(.35, .9, .7)), c4p = r.C4.clone(), Hfront = c4p.clone().add(V3(0, .55, .83).multiplyScalar(1.09)), Hback = c4p.clone().add(V3(0, .55, -.83).multiplyScalar(1.09));
-  const keys = [[0, [1.2, 1.0, 11], [.4, .3, 0]], [7, [1.0, 1.4, 11.8], [0, .6, 0]], [12, [.2, 1.8, 12.5], [-.6, 1.0, 0]], [18, [.4, 1.2, 12.5], [0, .5, 0]], [25, [1.8, .6, 13], [1.4, .2, 0]]];
+  const keys = [[0, [1.0, .6, 12.5], [.2, -.1, 0]], [7, [.6, 1.0, 13.5], [-.4, .3, 0]], [12, [.4, 1.4, 14], [-.8, .5, 0]], [17, [3.6, 1.6, 12.5], [0, .2, 0]], [25, [4.6, .8, 13.5], [1.6, -.2, 0]]];
   update = t => {
     camPath(keys, t); shiftRight(.12);
     const dk = ramp(t, 18, 25); drift = V3(2.4 * dk, -.6 * dk, -2.2 * dk); const dq = new THREE.Quaternion().setFromEuler(new THREE.Euler(.15 * dk, -.5 * dk, .2 * dk));
@@ -259,7 +262,7 @@ if (S === 'B1') {
     m.atoms.forEach((a, i) => { a.pos.copy(mv(base[i])); a.s = 1; }); dimM.atoms.forEach((a, i) => a.pos.copy(mv(dbase[i])));
     // hydride: substrate → front face of C4 (8-12), bond (12-13.5); old H4 tips to the back face
     const hk = ramp(t, 8, 12.2), bk = ramp(t, 12, 13.5);
-    const path = hStart.clone().lerp(c4p.clone().add(V3(0, 1.4, 1.6)), hk); path.y += Math.sin(hk * Math.PI) * 1.0;
+    const path = hStart.clone().lerp(c4p.clone().add(V3(0, 1.4, 1.6)), hk); path.y += Math.sin(hk * Math.PI) * .5;
     m.atoms[Hh].pos.copy(path.lerp(mv(Hfront), bk));
     m.atoms[I.H4].pos.copy(mv(c4p.clone().add(V3(0, 1.08)).lerp(Hback, bk)));
     m.atoms[Hh].s = ramp(t, 7.4, 8);
@@ -301,18 +304,18 @@ if (S === 'B2') {
   let prev = I.N10; for (let i = 0; i < 4; i++) { const p = m.P(prev).clone().add(V3(i % 2 ? .5 : -.5, -1.4, -.5)); const a = m.A('C', p); m.B(prev, a); if (i < 3) m.B(a, m.A('O', p.clone().add(V3(i % 2 ? .9 : -.9, .2, .9)))); prev = a; }
   // enzyme pocket: a soft dusty-rose surface wrapping under and behind the flavin
   const pl = []; for (let x = -12; x <= 12; x += .85) for (let z = -10; z <= 4; z += .85) { const r = .75 + rnd() * .45, jx = (rnd() - .5) * .4, jz = (rnd() - .5) * .4;
-    const y = -2.9 + 2.6 * ease((Math.abs(x + jx) - 4.6) / 4) + 5.5 * ease((-2.2 - (z + jz)) / 5); pl.push({ p: V3(x + jx, y - r * .5 + (rnd() - .5) * .3, z + jz), s: r }); }
-  const prot = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 16, 12), mat('#d99f8a', { roughness: .75, clearcoat: .1 }), pl.length);
+    const y = -3.0 + 1.6 * ease((Math.abs(x + jx) - 5.5) / 4) + 3.2 * ease((-3.2 - (z + jz)) / 5); pl.push({ p: V3(x + jx, y - r * .5 + (rnd() - .5) * .3, z + jz), s: r }); }
+  const prot = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 16, 12), mat('#dcae9a', { roughness: .8, clearcoat: .05 }), pl.length);
   const M4 = new THREE.Matrix4(); pl.forEach((d, i) => { M4.makeScale(d.s, d.s, d.s).setPosition(d.p); prot.setMatrixAt(i, M4); }); scene.add(prot);
   // substrate above (dim): two CH2 carbons (e.g. succinate) that give one H each
-  const s1 = sub.A('C', V3(-.4, 4.4, 1.4)), s2 = sub.A('C', V3(1.0, 4.6, 1.2)); sub.B(s1, s2); sub.B(s1, sub.A('C', V3(-1.5, 5.3, 1.0))); sub.B(s2, sub.A('C', V3(2.1, 5.5, .9)));
+  const s1 = sub.A('C', V3(-.4, 3.6, 1.4)), s2 = sub.A('C', V3(1.0, 3.8, 1.2)); sub.B(s1, s2); sub.B(s1, sub.A('C', V3(-1.5, 4.5, 1.0))); sub.B(s2, sub.A('C', V3(2.1, 4.7, .9)));
   const Ha = m.A('H', V3(0, 0)), Hb = m.A('H', V3(0, 0)); const bA = m.B(I.N5, Ha), bB = m.B(I.N1, Hb);
   const ea = eDot(.12), eb = eDot(.12), ga = glow('#ffd45c', 1.2, .6), gb = glow('#ffd45c', 1.2, .6);
-  const flav = glow('#ffe14a', 7.5, .55), flav2 = glow('#ffd23c', 4.0, .5);
+  const flav = glow('#ffe14a', 9, .95), flav2 = glow('#ffd23c', 5.0, .55);
   const base = m.atoms.map(a => a.base.clone());
-  const aStart = V3(-.4, 3.6, 1.6), bStart = V3(1.0, 3.8, 1.5), aEnd = at.N5.clone().add(V3(0, 1.0, .1)), bEnd = at.N1.clone().add(V3(0, -.75, .65));
+  const aStart = V3(-.4, 2.9, 1.6), bStart = V3(1.0, 3.1, 1.5), aEnd = at.N5.clone().add(V3(0, 1.0, .1)), bEnd = at.N1.clone().add(V3(0, -.75, .65));
   Object.assign(anchors, { flavin: () => V3(0, 0), n5: () => m.P(I.N5), n1: () => m.P(I.N1), enzyme: () => V3(-4, -4, 0), h1: () => m.P(Ha), h2: () => m.P(Hb), ribityl: () => m.P(I.N10).clone().add(V3(0, -2.5, -.8)), substrate: () => sub.P(s1) });
-  const keys = [[0, [1.3, 3.2, 12.5], [.6, .2, 0]], [6, [1.0, 3.0, 12], [.4, .4, 0]], [12, [1.6, 2.4, 11.2], [.6, 0, 0]]];
+  const keys = [[0, [1.0, 4.2, 14.5], [.4, .2, 0]], [6, [.8, 4.0, 14], [.3, .4, 0]], [12, [1.8, 3.4, 13], [.6, 0, 0]]];
   update = t => {
     camPath(keys, t); shiftRight(.1);
     const fold = 14 * D * ramp(t, 7, 8.5);
@@ -320,7 +323,7 @@ if (S === 'B2') {
     // H to N5 (over the top) and H to N1 (round the right side, under the ring)
     const ka = ramp(t, 3, 6.5), kb = ramp(t, 3.4, 7);
     const pa = aStart.clone().lerp(aEnd, ka); pa.z += Math.sin(ka * Math.PI) * 1.2;
-    const pb = bStart.clone().lerp(bEnd, kb); pb.x += Math.sin(kb * Math.PI) * 4.6; pb.z += Math.sin(kb * Math.PI) * 1.6;
+    const pb = bStart.clone().lerp(bEnd, kb); pb.x += Math.sin(kb * Math.PI) * 3.0; pb.z += Math.sin(kb * Math.PI) * 1.6;
     const N5u = m.P(I.N5).clone().add(V3(0, 1, 0)), N1u = m.P(I.N1).clone().add(V3(0, -.75, .65));
     m.atoms[Ha].pos.copy(t < 6.5 ? pa : N5u); m.atoms[Hb].pos.copy(t < 7 ? pb : N1u); m.atoms[Ha].s = ramp(t, 2.5, 3); m.atoms[Hb].s = ramp(t, 2.9, 3.4);
     bA.s = ramp(t, 6.3, 6.9); bB.s = ramp(t, 6.8, 7.4); m.lay();
@@ -328,7 +331,7 @@ if (S === 'B2') {
     [[ea, ga, Ha, 6.5], [eb, gb, Hb, 7]].forEach(([e, g, h, tb], j) => { const p = m.P(h), a = t * 5 + j * 2, o = .34 * (1 - ramp(t, tb, tb + .8));
       e.position.copy(p).add(V3(Math.cos(a) * o, Math.sin(a) * o * .6, Math.sin(a) * o)); if (t > tb) e.position.lerp(p.clone().lerp(m.P(j ? I.N1 : I.N5), .5), ramp(t, tb, tb + .8));
       e.scale.setScalar(t < 2.5 + .4 * j ? 0 : .12 * (1 - .4 * ramp(t, tb + .8, tb + 2))); g.position.copy(p); setGlow(g, ramp(t, 2.5, 3.2) * (1 - ramp(t, tb, tb + 1))); });
-    const ox = 1 - ramp(t, 7, 8.6); flav.position.set(0, 0, -.6); setGlow(flav, ox * (.9 + .1 * Math.sin(t * 2))); flav2.position.set(0, 0, .4); setGlow(flav2, ox);
+    const ox = 1 - ramp(t, 7, 8.6); flav.position.set(0, 0, -.5); setGlow(flav, ox * (.9 + .1 * Math.sin(t * 2))); flav2.position.set(0, 0, .4); setGlow(flav2, ox);
   };
 }
 
@@ -342,8 +345,10 @@ if (S === 'C') {
     const lip = new THREE.Mesh(new THREE.BoxGeometry(TW - .02, .1, TD + .04), mat('#fff3e4', { roughness: .4 })); lip.position.set(x(i), y(e) + .05, 0); scene.add(lip); return b; });
   const floor = new THREE.Mesh(new THREE.CircleGeometry(40, 48), mat('#ecd8c4', { roughness: .9, clearcoat: 0 })); floor.rotation.x = -Math.PI / 2; floor.position.y = FLOOR; scene.add(floor);
   const top = i => V3(x(i), y(E[i]) + .55, .4);
-  const e1 = eDot(.17), e2 = eDot(.17), eg = glow('#ffd45c', 1.9, .8);
-  const flashes = E.slice(1).map((e, i) => ({ g: glow('#ff8a2a', 2.4 + (E[i + 1] - E[i]) * 9, .85), g2: glow('#ffc070', 1.2 + (E[i + 1] - E[i]) * 4, .9), t: 5.7 + 2 * i, i: i + 1 }));
+  const e1 = eDot(.24), e2 = eDot(.24), eg = glow('#ffc23a', 2.6, 1);
+  const ripM = () => new THREE.MeshBasicMaterial({ color: '#ff7a1f', transparent: true, opacity: 0, depthWrite: false });
+  const flashes = E.slice(1).map((e, i) => { const dE = E[i + 1] - E[i]; const rp = new THREE.Mesh(new THREE.RingGeometry(.8, 1, 48), ripM()); rp.rotation.x = -Math.PI / 2; scene.add(rp);
+    return { g: glow('#ff6a10', 3.2 + dE * 12, 1), g2: glow('#ffb347', 1.8 + dE * 5, 1), rp, dE, t: 5.7 + 2 * i, i: i + 1 }; });
   // O₂ on the bottom step; two H⁺ waiting in the water in front
   const B7 = top(7), Oa = new THREE.Mesh(SPH, elMat('O')), Ob = new THREE.Mesh(SPH, elMat('O')); Oa.scale.setScalar(.45); Ob.scale.setScalar(.45); scene.add(Oa, Ob);
   const oo = new THREE.Mesh(CYL, bondM); scene.add(oo); const oo2 = new THREE.Mesh(CYL, bondM); scene.add(oo2);
@@ -354,27 +359,28 @@ if (S === 'C') {
     const a = top(n), b = top(n + 1), h = ease(k / .7); const p = a.clone().lerp(b, h); p.y += Math.sin(cl(k / .7) * Math.PI) * .9; return p; };
   Object.assign(anchors, { top: () => V3(x(0), y(E[0]) + .2, TD / 2), bottom: () => V3(x(7), y(E[7]) + .2, TD / 2), electrons: () => e1.position.clone().lerp(e2.position, .5), oxygen: () => Oa.position.clone(),
     water: () => Oa.position.clone(), stairs: () => V3(x(3.5), y(E[4]), TD / 2), drop: () => V3(x(3.5), -3.5, TD / 2) });
-  const keys = [[0, [-10, 3.5, 13], [-6, -1.5, 0]], [5, [-4.5, 4.5, 20], [-.5, -3.3, 0]], [12, [-2, 4.0, 21], [.3, -3.8, 0]], [19, [2.6, 1.5, 15], [6.3, -6.4, 0]], [25, [3.6, .3, 12], [7.3, -6.6, 0]]];
+  const keys = [[0, [-11, 6, 14], [-5.5, -1.8, 0]], [5, [-4.5, 7.5, 16.5], [-.2, -4.2, 0]], [17, [-3.5, 7, 17], [.8, -4.4, 0]], [21, [1.5, 2.8, 14], [6.2, -6.3, 0]], [25, [2.4, 1.8, 12.5], [6.8, -6.4, 0]]];
   update = t => {
     camPath(keys, t); shiftRight(.1);
     let c = ePos(t); const fin = ramp(t, 19, 20.5); c = c.clone().lerp(OaHome.clone().add(V3(-.05, .2, .2)), fin);
     const a = t * 5, o = .42 * (1 - fin * .85);
     e1.position.copy(c).add(V3(Math.cos(a) * o, Math.sin(a) * o * .35, Math.sin(a) * o)); e2.position.copy(c).add(V3(-Math.cos(a) * o, -Math.sin(a) * o * .35, -Math.sin(a) * o));
     const es = .17 * ramp(t, 1.5, 3) * (1 - .55 * ramp(t, 20, 21.5)); e1.scale.setScalar(es); e2.scale.setScalar(es); eg.position.copy(c); setGlow(eg, ramp(t, 1.5, 3) * (1 - .6 * fin), 1 + .1 * Math.sin(t * 6));
-    flashes.forEach(f => { const k = (t - f.t) / 1.4; const p = top(f.i).add(V3(0, -.3, 0)); f.g.position.copy(p); f.g2.position.copy(p); setGlow(f.g, k > 0 && k < 1 ? 1 - k : 0, .5 + 1.2 * cl(k)); setGlow(f.g2, k > 0 && k < 1 ? (1 - k) ** 2 : 0, .7 + .5 * cl(k)); });
+    flashes.forEach(f => { const k = (t - f.t) / 1.4, on = k > 0 && k < 1; const p = top(f.i).add(V3(0, -.1, 0)); f.g.position.copy(p); f.g2.position.copy(p); setGlow(f.g, on ? 1 - k : 0, .5 + 1.2 * cl(k)); setGlow(f.g2, on ? (1 - k) ** 2 : 0, .7 + .5 * cl(k));
+      f.rp.visible = on; f.rp.position.set(x(f.i), y(E[f.i]) + .12, .4); f.rp.scale.setScalar(.2 + (.9 + f.dE * 2.5) * Math.sqrt(cl(k))); f.rp.material.opacity = on ? .9 * (1 - k) : 0; });
     // ½ O₂ separates and takes the pair (19-21); two H⁺ bond (20.5-22.5); water rises (22.5-25)
-    const sep = ramp(t, 19.2, 21); Oa.position.copy(OaHome); Ob.position.copy(ObHome.clone().add(V3(.9 * sep, .25 * sep, -.6 * sep)));
+    const sep = ramp(t, 19.2, 21); Oa.position.copy(OaHome); Ob.position.copy(ObHome.clone().add(V3(1.4 * sep, .3 * sep, -2.6 * sep)));
     stick(oo, Oa.position.clone().add(V3(0, .08, 0)), Ob.position.clone().add(V3(0, .08, 0)), .09 * (1 - sep)); stick(oo2, Oa.position.clone().add(V3(0, -.08, 0)), Ob.position.clone().add(V3(0, -.08, 0)), .09 * (1 - sep));
     oo.visible = oo2.visible = sep < .98;
     const hk = ramp(t, 20.5, 22.5), rise = V3(-.2, .9, .3).multiplyScalar(ramp(t, 22.5, 25)); Oa.position.add(rise);
-    Hs.forEach((h, i) => { const s = i ? 1 : -1, home = Oa.position.clone().add(V3(s * .757, .586, .25).multiplyScalar(1.1)), from = OaHome.clone().add(V3(s * 2.8, 2.2, 3.2));
+    Hs.forEach((h, i) => { const s = i ? 1 : -1, home = Oa.position.clone().add(V3(s * .95, -.25, .75).multiplyScalar(1.1)), from = OaHome.clone().add(V3(s * 2.8, 1.2, 3.4));
       h.position.copy(from.lerp(home, hk)); h.visible = t > 19.8; h.scale.setScalar(.27 * ramp(t, 19.8, 20.4)); hg[i].position.copy(h.position); setGlow(hg[i], ramp(t, 19.8, 20.4) * (1 - ramp(t, 22, 22.8)));
       hb[i].visible = hk > .95; stick(hb[i], Oa.position, h.position, .09); });
   };
 }
 
 window.renderAt = t => { update(t); renderer.render(scene, cam); };
-window.proj = (t, names) => { update(t); cam.updateMatrixWorld(); cam.updateProjectionMatrix(); return Object.fromEntries((names || Object.keys(anchors)).map(n => { const v = anchors[n]().project(cam);
+window.proj = (t, names) => { update(t); cam.updateMatrixWorld(); cam.updateProjectionMatrix(); return Object.fromEntries((names || Object.keys(anchors)).map(n => { const v = anchors[n]().clone().project(cam);
   return [n, [Math.round((v.x + 1) / 2 * 1920), Math.round((1 - v.y) / 2 * 1080), v.z < 1 ? 1 : 0]]; })); };
 window.ready = true;
 </script></body></html>
