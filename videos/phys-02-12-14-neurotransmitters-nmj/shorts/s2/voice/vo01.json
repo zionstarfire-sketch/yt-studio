@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Exam question. Is acetylcholine an excitatory or an inhibitory neurotransmitter? A: excitatory. B: inhibitory. C: it depends on the receptor.",
+  "who": null,
+  "start": 0.0,
+  "end": 10.176
+ },
+ {
+  "pause": true,
+  "start": 10.776,
+  "end": 13.776
+ },
+ {
+  "text": "It's C. At skeletal muscle, acetylcholine opens nicotinic receptors. Sodium rushes in, and the muscle fires.",
+  "who": null,
+  "start": 13.776,
+  "end": 21.712
+ },
+ {
+  "text": "At the heart, the same acetylcholine binds M2 muscarinic receptors. Potassium channels open, and the heart slows.",
+  "who": null,
+  "start": 22.312,
+  "end": 30.269
+ },
+ {
+  "text": "Same molecule. Different receptor. Opposite effect.",
+  "who": null,
+  "start": 31.169,
+  "end": 35.073
+ },
+ {
+  "text": "In your exam, write: the receptor decides the effect, not the transmitter.",
+  "who": null,
+  "start": 35.673,
+  "end": 40.9
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 41.5,
+  "end": 44.295
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Autocrine, paracrine, endocrine. Here's how to never mix them up.",
+  "who": null,
+  "start": 0.0,
+  "end": 5.163
+ },
+ {
+  "text": "Autocrine is a note to yourself. A cell releases a chemical that acts back on its own receptors.",
+  "who": null,
+  "start": 5.763,
+  "end": 12.291
+ },
+ {
+  "text": "Paracrine is talking to the room. The chemical reaches nearby cells only, like histamine from a mast cell acting on the vessel next to it.",
+  "who": null,
+  "start": 12.891,
+  "end": 21.488
+ },
+ {
+  "text": "Neural is a private phone line. A neuron signals one specific cell, in milliseconds.",
+  "who": null,
+  "start": 22.088,
+  "end": 28.296
+ },
+ {
+  "text": "Endocrine is a radio broadcast. A hormone like insulin goes into the blood and reaches every tissue.",
+  "who": null,
+  "start": 28.896,
+  "end": 35.915
+ },
+ {
+  "text": "But only cells with the right receptor respond. The radio has to be tuned in.",
+  "who": null,
+  "start": 36.515,
+  "end": 41.933
+ },
+ {
+  "text": "Note, room, phone line, radio. Full video on the channel.",
+  "who": null,
+  "start": 42.533,
+  "end": 46.885
+ }
+]

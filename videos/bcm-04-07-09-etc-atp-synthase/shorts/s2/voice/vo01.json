@@ -1,0 +1,49 @@
+[
+ {
+  "text": "Exam question. How many ATP does one glucose make when it's fully oxidised, using modern textbook values? A: thirty-eight. B: thirty to thirty-two. C: two.",
+  "who": null,
+  "start": 0.0,
+  "end": 10.624
+ },
+ {
+  "pause": true,
+  "start": 11.224,
+  "end": 14.224
+ },
+ {
+  "text": "It's B. Thirty to thirty-two.",
+  "who": null,
+  "start": 14.224,
+  "end": 17.083
+ },
+ {
+  "text": "ATP synthase needs about four protons per ATP. Three to turn the rotor, and one to bring phosphate into the matrix.",
+  "who": null,
+  "start": 17.683,
+  "end": 25.981
+ },
+ {
+  "text": "NADH pumps ten protons, so it's worth two and a half ATP. FADH2 pumps six, so one and a half.",
+  "who": null,
+  "start": 26.581,
+  "end": 33.664
+ },
+ {
+  "text": "One glucose gives ten NADH and two FADH2. That's twenty-five plus three, plus four ATP made directly. Thirty-two, or thirty, depending on how the cytoplasm's NADH gets in.",
+  "who": null,
+  "start": 34.564,
+  "end": 46.169
+ },
+ {
+  "text": "Thirty-eight is the old count, with three and two per carrier. Two is glycolysis alone.",
+  "who": null,
+  "start": 47.069,
+  "end": 53.0
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 53.6,
+  "end": 56.395
+ }
+]

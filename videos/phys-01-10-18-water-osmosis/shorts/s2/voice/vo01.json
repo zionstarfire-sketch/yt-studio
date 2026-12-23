@@ -1,0 +1,49 @@
+[
+ {
+  "text": "Exam question. A red cell is put in three hundred milliosmolar urea. That's the same osmolarity as the cell. What happens? A: nothing. B: it shrivels. C: it swells and bursts.",
+  "who": null,
+  "start": 0.0,
+  "end": 11.648
+ },
+ {
+  "pause": true,
+  "start": 12.248,
+  "end": 15.248
+ },
+ {
+  "text": "It's C. Urea crosses the cell membrane.",
+  "who": null,
+  "start": 15.248,
+  "end": 18.683
+ },
+ {
+  "text": "It moves in until both sides match. Now the inside has its own particles plus the urea, so water follows it in.",
+  "who": null,
+  "start": 19.283,
+  "end": 26.899
+ },
+ {
+  "text": "The cell swells, and bursts.",
+  "who": null,
+  "start": 27.499,
+  "end": 30.208
+ },
+ {
+  "text": "Same osmolarity, but it acts like plain water. Isosmotic, but hypotonic.",
+  "who": null,
+  "start": 30.808,
+  "end": 36.547
+ },
+ {
+  "text": "Tonicity only counts the particles that can't get in.",
+  "who": null,
+  "start": 37.147,
+  "end": 41.093
+ },
+ {
+  "text": "Full video on the channel.",
+  "who": null,
+  "start": 41.693,
+  "end": 44.125
+ }
+]

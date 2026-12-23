@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Exam question. A nerve has just fired. During the absolute refractory period, what can a very strong stimulus do? A: fire a normal spike. B: fire a smaller spike. C: nothing at all.",
+  "who": null,
+  "start": 0.0,
+  "end": 11.733
+ },
+ {
+  "pause": true,
+  "start": 12.333,
+  "end": 15.333
+ },
+ {
+  "text": "It's C. Nothing at all. The sodium channels are either already open, or inactivated, plugged by their ball and chain.",
+  "who": null,
+  "start": 15.333,
+  "end": 23.099
+ },
+ {
+  "text": "B is the relative refractory period. Some sodium channels have reset, so a stronger stimulus can fire a smaller spike.",
+  "who": null,
+  "start": 23.699,
+  "end": 31.549
+ },
+ {
+  "text": "Absolute: absolutely not. Relative: really hard.",
+  "who": null,
+  "start": 32.149,
+  "end": 36.331
+ },
+ {
+  "text": "That lockout is why a nerve tops out around a thousand spikes a second.",
+  "who": null,
+  "start": 36.931,
+  "end": 41.752
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 42.352,
+  "end": 45.147
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "text": "Every cell is full of proteins that can't leave. Without one pump, that would burst it.",
+  "who": null,
+  "start": 0.0,
+  "end": 5.44
+ },
+ {
+  "text": "Those proteins are negative. So they hold extra potassium inside, and push chloride out.",
+  "who": null,
+  "start": 6.04,
+  "end": 11.885
+ },
+ {
+  "text": "That's the Gibbs-Donnan effect. Potassium times chloride inside equals potassium times chloride outside. The products are equal. The concentrations are not.",
+  "who": null,
+  "start": 12.485,
+  "end": 22.405
+ },
+ {
+  "text": "Add the trapped proteins on top, and the inside has more particles. So water moves in by osmosis.",
+  "who": null,
+  "start": 23.005,
+  "end": 29.917
+ },
+ {
+  "text": "Left alone, the cell swells and bursts.",
+  "who": null,
+  "start": 30.517,
+  "end": 33.76
+ },
+ {
+  "text": "The sodium–potassium pump saves it. It throws leaked sodium straight back out, so sodium acts trapped outside and balances the proteins.",
+  "who": null,
+  "start": 34.36,
+  "end": 43.256
+ },
+ {
+  "text": "Run out of ATP, in a stroke for example, and the cell swells. That's cytotoxic oedema.",
+  "who": null,
+  "start": 43.856,
+  "end": 50.256
+ },
+ {
+  "text": "Follow for more physiology.",
+  "who": null,
+  "start": 50.856,
+  "end": 53.416
+ }
+]

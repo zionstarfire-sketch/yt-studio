@@ -1,0 +1,49 @@
+[
+ {
+  "text": "Exam question. Why does a body go stiff a few hours after death? A: calcium can't be released. B: ATP runs out, so myosin can't let go of actin. C: the filaments shrink.",
+  "who": null,
+  "start": 0.0,
+  "end": 10.901
+ },
+ {
+  "pause": true,
+  "start": 11.501,
+  "end": 14.501
+ },
+ {
+  "text": "It's B. ATP isn't needed for myosin to grab actin. It's needed to let go.",
+  "who": null,
+  "start": 14.501,
+  "end": 20.347
+ },
+ {
+  "text": "With no ATP, every head finishes its pull and stays locked on. The muscle goes rigid.",
+  "who": null,
+  "start": 20.947,
+  "end": 27.219
+ },
+ {
+  "text": "Calcium leaking out of its store lets even more heads bind.",
+  "who": null,
+  "start": 27.819,
+  "end": 31.979
+ },
+ {
+  "text": "Over a day or two it fades. Not because ATP comes back, but because the proteins break down.",
+  "who": null,
+  "start": 32.579,
+  "end": 39.0
+ },
+ {
+  "text": "No ATP, stuck contracted. No calcium, stuck relaxed.",
+  "who": null,
+  "start": 39.6,
+  "end": 44.165
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 44.765,
+  "end": 47.56
+ }
+]

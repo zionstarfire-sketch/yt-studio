@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Why can you feel the dentist's drill pressing, but not the pain?",
+  "who": null,
+  "start": 0.0,
+  "end": 4.203
+ },
+ {
+  "text": "Lidocaine. It gets into the nerve and blocks voltage-gated sodium channels from the inside.",
+  "who": null,
+  "start": 5.003,
+  "end": 10.869
+ },
+ {
+  "text": "No sodium rushing in means no upstroke. No upstroke, no action potential. The pain signal never leaves your gum.",
+  "who": null,
+  "start": 11.469,
+  "end": 19.299
+ },
+ {
+  "text": "Small pain fibres are blocked first. Big touch and pressure fibres go last. So the pain goes, and the pressure stays.",
+  "who": null,
+  "start": 19.899,
+  "end": 27.387
+ },
+ {
+  "text": "A toxin from pufferfish, tetrodotoxin, plugs the same channel from the outside.",
+  "who": null,
+  "start": 27.987,
+  "end": 33.768
+ },
+ {
+  "text": "One protein. Two blockers. That's local anaesthesia.",
+  "who": null,
+  "start": 34.368,
+  "end": 38.528
+ },
+ {
+  "text": "Full video on the channel.",
+  "who": null,
+  "start": 39.128,
+  "end": 41.56
+ }
+]

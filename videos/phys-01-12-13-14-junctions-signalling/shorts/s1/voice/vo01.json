@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Pemphigus or pemphigoid? Examiners love this one.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.181
+ },
+ {
+  "text": "Exam question. An older patient has big, tense blisters. The whole top layer of skin has lifted off its base in one piece. Which structure is under attack? A: desmosomes. B: hemidesmosomes. C: gap junctions.",
+  "who": null,
+  "start": 4.781,
+  "end": 18.456
+ },
+ {
+  "pause": true,
+  "start": 19.056,
+  "end": 22.056
+ },
+ {
+  "text": "It's B, hemidesmosomes. They fix the skin cells to the basement membrane underneath. That's bullous pemphigoid. The roof is thick, so the blisters are tense.",
+  "who": null,
+  "start": 22.056,
+  "end": 31.4
+ },
+ {
+  "text": "Pemphigus vulgaris attacks desmosomes instead, the welds between skin cells. The split is inside the skin, the roof is thin, and the blisters burst easily.",
+  "who": null,
+  "start": 32.0,
+  "end": 42.176
+ },
+ {
+  "text": "Pemphigus: cell to cell. Pemphigoid: cell to base.",
+  "who": null,
+  "start": 42.776,
+  "end": 46.893
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 47.493,
+  "end": 50.288
+ }
+]

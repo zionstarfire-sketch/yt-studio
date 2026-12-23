@@ -1,0 +1,49 @@
+[
+ {
+  "text": "Exam question. A fracture cuts the axons in a nerve, but the nerve's connective-tissue tube stays intact. What grade of injury is it? A: neurapraxia. B: axonotmesis. C: neurotmesis.",
+  "who": null,
+  "start": 0.0,
+  "end": 12.267
+ },
+ {
+  "pause": true,
+  "start": 12.867,
+  "end": 15.867
+ },
+ {
+  "text": "It's B. Axonotmesis. The axon is cut, the tube survives.",
+  "who": null,
+  "start": 15.867,
+  "end": 20.517
+ },
+ {
+  "text": "The part beyond the cut breaks down. Then it regrows along the same tube, at about one millimetre a day.",
+  "who": null,
+  "start": 21.117,
+  "end": 27.816
+ },
+ {
+  "text": "A is neurapraxia. The axon is intact, only the myelin is damaged. Recovery in days to weeks.",
+  "who": null,
+  "start": 28.416,
+  "end": 35.371
+ },
+ {
+  "text": "C is neurotmesis. The whole nerve is cut, and recovery is poor without surgery.",
+  "who": null,
+  "start": 35.971,
+  "end": 41.752
+ },
+ {
+  "text": "Remember: Pause, Axon, Total.",
+  "who": null,
+  "start": 42.352,
+  "end": 45.467
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 46.067,
+  "end": 48.861
+ }
+]

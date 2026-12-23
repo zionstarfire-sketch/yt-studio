@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Exam question. Potassium rises outside a heart cell. What happens to the resting membrane potential? A: it hyperpolarises. B: it depolarises. C: it doesn't change.",
+  "who": null,
+  "start": 0.0,
+  "end": 11.456
+ },
+ {
+  "pause": true,
+  "start": 12.056,
+  "end": 15.056
+ },
+ {
+  "text": "It's B. It depolarises. With a smaller gradient, less potassium leaves, so the inside stays less negative.",
+  "who": null,
+  "start": 15.056,
+  "end": 22.587
+ },
+ {
+  "text": "Double outside potassium from four to eight, and the Nernst potential moves from minus ninety-four to about minus seventy-six.",
+  "who": null,
+  "start": 23.187,
+  "end": 31.272
+ },
+ {
+  "text": "Stay depolarised, and the sodium channels get stuck inactivated. The signal spreads slowly.",
+  "who": null,
+  "start": 31.872,
+  "end": 38.357
+ },
+ {
+  "text": "The ECG shows tall peaked T waves, then a wide QRS, then dangerous rhythms.",
+  "who": null,
+  "start": 38.957,
+  "end": 45.059
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 45.659,
+  "end": 48.453
+ }
+]

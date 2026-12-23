@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Exam question. A neuron rests at minus seventy. Threshold is minus fifty-five. Three EPSPs of five millivolts and one IPSP of minus four arrive together. Does it fire? A: yes, at minus fifty-five. B: yes, at minus fifty-one. C: no, it stops at minus fifty-nine.",
+  "who": null,
+  "start": 0.0,
+  "end": 16.469
+ },
+ {
+  "pause": true,
+  "start": 17.069,
+  "end": 20.069
+ },
+ {
+  "text": "It's C. Fifteen up, four down. Eleven millivolts. Minus fifty-nine. No spike. The numbers are kept simple; real EPSPs are smaller.",
+  "who": null,
+  "start": 20.069,
+  "end": 28.837
+ },
+ {
+  "text": "EPSPs let sodium in, toward threshold. IPSPs let chloride in, or potassium out, away from it.",
+  "who": null,
+  "start": 29.437,
+  "end": 35.987
+ },
+ {
+  "text": "Inputs arriving together add up at the axon hillock. That's spatial summation.",
+  "who": null,
+  "start": 36.587,
+  "end": 41.899
+ },
+ {
+  "text": "One IPSP just vetoed three EPSPs. Add one more EPSP, and it fires.",
+  "who": null,
+  "start": 42.499,
+  "end": 47.363
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 47.963,
+  "end": 50.757
+ }
+]
