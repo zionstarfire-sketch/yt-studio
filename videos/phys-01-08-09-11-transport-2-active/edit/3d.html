@@ -58,7 +58,7 @@ const naM = mat(C.na, { emissive: '#6b4a00', emissiveIntensity: .35, roughness: 
 const kM = mat(C.k, { emissive: '#251552', emissiveIntensity: .3, roughness: .25 });
 const pM = mat(C.p, { emissive: '#ff7a3a', emissiveIntensity: .15, roughness: .3 });
 const gluM = mat(C.glu, { roughness: .3, emissive: '#5a1020', emissiveIntensity: .15 });
-const R_NA = .22, R_K = .29;
+const R_NA = .26, R_K = .34;
 // bilayer slab in a parent's local XZ plane (heads at ±Y), outside = +Y
 function bilayer(parent, X, Z, cx, cz, skip = () => false, D = .5, Y = 1.25) { const ho = [], tl = [];
   for (let i = 0; i < X / D; i++) for (let k = 0; k < Z / D; k++) { const x = cx - X / 2 + i * D + (k % 2) * D / 2, z = cz - Z / 2 + k * D * .9; if (skip(x, z)) continue;
@@ -74,7 +74,7 @@ function carrier(color, { rad = .62, len = 2.0, gap = 1.0, domain = false } = {}
     const b = new THREE.Mesh(new THREE.SphereGeometry(.6, 24, 16), m); b.position.set(.8, -1.55, .3); dom.add(b);
     // small beta subunit on the outside
     const be = new THREE.Mesh(new THREE.CapsuleGeometry(.32, .7, 6, 14), m); be.position.set(1.55, 1.75, -.2); be.rotation.z = -.5; g.add(be); }
-  const set = s => { lobes[0].rotation.z = .3 * s; lobes[1].rotation.z = -.3 * s; if (dom) dom.rotation.z = .1 * s; };
+  const set = s => { lobes[0].rotation.z = .36 * s; lobes[1].rotation.z = -.36 * s; if (dom) dom.rotation.z = .1 * s; };
   set(-1); return { g, set, dom }; }
 const attachLocal = V3(-.55, -1.15, .95); // phosphate spot on the domain (dom-local)
 function glucoseGeo(R = .3) { return new THREE.TorusGeometry(R, R * .32, 8, 6); } // hexagon ring
@@ -96,8 +96,8 @@ if (S === 'A') {
   const L = v => W2(pu.g, v);
   const naSite = [L(V3(-.3, -.22, .75)), L(V3(.3, -.22, .75)), L(V3(0, .3, .75))], kSite = [L(V3(-.32, .02, .8)), L(V3(.32, .02, .8))];
   const mIn = L(V3(-.55, -2.0, 1.0)), mOut = L(V3(0, 2.0, .9));
-  const naHome = [V3(-3.0, -3.3, ZF + .8), V3(-1.6, -4.4, ZF + 1.3), V3(-3.6, -4.8, ZF + .2)], naOut = [V3(-2.6, 4.0, ZF + .6), V3(-.4, 4.9, ZF + 1.2), V3(1.9, 4.1, ZF + .5)];
-  const kHome = [V3(-2.2, 3.7, ZF + 1.0), V3(2.4, 4.3, ZF + .7)], kIn = [V3(-2.4, -3.9, ZF + 1.2), V3(-.9, -4.9, ZF + .5)];
+  const naHome = [V3(-2.8, -2.9, ZF + .8), V3(-1.5, -3.8, ZF + 1.3), V3(-3.4, -4.0, ZF + .2)], naOut = [V3(-2.6, 2.7, ZF + .6), V3(-.6, 3.1, ZF + 1.2), V3(1.8, 2.8, ZF + .5)];
+  const kHome = [V3(-2.2, 3.0, ZF + 1.0), V3(2.3, 3.5, ZF + .7)], kIn = [V3(-2.5, -3.3, ZF + 1.2), V3(-1.0, -4.1, ZF + .5)];
   const naT = [0, 1, 2].map(i => track([{ t: -1, f: bob(naHome[i], i * 2) }, { t: 3.2 + 1.3 * i, d: .6, f: fix(mIn) }, { t: 3.8 + 1.3 * i, d: .7, f: fix(naSite[i]) },
     { t: 13 + .8 * i, d: .6, f: fix(mOut) }, { t: 13.6 + .8 * i, d: 1.5, f: bob(naOut[i], i * 3 + 1) }]));
   const kT = [0, 1].map(i => track([{ t: -1, f: bob(kHome[i], i * 2 + 5) }, { t: 16 + 1.2 * i, d: .7, f: fix(mOut) }, { t: 16.7 + 1.2 * i, d: .6, f: fix(kSite[i]) },
@@ -110,7 +110,7 @@ if (S === 'A') {
   const base = new THREE.Mesh(new THREE.SphereGeometry(.36, 18, 14), mat('#e9cf98')); base.scale.set(1.2, .8, .8); base.position.set(1.95, .5, 0); adp.add(base);
   const piM = pM.clone(); const pi = new THREE.Mesh(new THREE.SphereGeometry(.21, 18, 14), piM); scene.add(pi);
   const spark = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), glass('#ffd27a', .6, { emissive: '#ffb347', emissiveIntensity: 1 })); scene.add(spark);
-  const atpHome = V3(3.6, -4.6, ZF + 1.4);
+  const atpHome = V3(3.0, -3.9, ZF + 1.4);
   Object.assign(anchors, { pump: () => L(V3(-1.0, 1.9, .5)), na: () => naT[2](cur), k: () => kT[0](cur), atp: () => atp.position.clone().add(V3(1.4, .2, 0)), adp: () => atp.position.clone().add(V3(1.4, .2, 0)),
     phosphate: () => pi.position.clone(), outside: () => V3(-5, 3.6, ZF - 1), inside: () => V3(-5, -3.6, ZF - 1), membrane: () => V3(-4.5, 1.25, ZF - .3) });
   let cur = 0;
@@ -120,16 +120,16 @@ if (S === 'A') {
     const att = pu.dom.localToWorld(attachLocal.clone());
     // ATP: drifts in 7-8.3, docks; 8.5 split: Pi stays on the pump, ADP drifts away and shrinks out by 12
     const kd = ease((t - 7) / 1.3), ka = ease((t - 8.7) / 2.2);
-    atp.position.copy(bob(atpHome, 1)(t)).lerp(att, kd).lerp(V3(4.8, -6.2, ZF + 1.6), ka); atp.rotation.set(0, 0, -.3 * (1 - kd) + .6 * ka);
+    atp.position.copy(bob(atpHome, 1)(t)).lerp(att, kd).lerp(V3(4.6, -5.0, ZF + 1.6), ka); atp.rotation.set(0, 0, -.3 * (1 - kd) + .6 * ka);
     atp.scale.setScalar(t < 10.5 ? 1 : 1 - ease((t - 10.5) / 1.5)); atp.visible = t < 12;
     pi.visible = t >= 8.5 && t < 22.5; const kp = ease((t - 19.3) / 1.6);
-    pi.position.copy(t < 8.5 ? att : att.clone().lerp(V3(2.8, -5.2, ZF + 1.5), kp)); pi.scale.setScalar(1 - ease((t - 21.2) / 1.2));
+    pi.position.copy(t < 8.5 ? att : att.clone().lerp(V3(2.6, -4.6, ZF + 1.5), kp)); pi.scale.setScalar(1 - ease((t - 21.2) / 1.2));
     piM.emissiveIntensity = t < 8.5 ? 0 : .15 + 1.1 * Math.exp(-(t - 8.5) * 2.5);
     const sk = (t - 8.4) / .7; spark.visible = sk > 0 && sk < 1; spark.position.copy(att); spark.scale.setScalar(.2 + 1.1 * sk); spark.material.opacity = .6 * (1 - sk);
     // pre-split: show the terminal phosphate as part of ATP
     if (t < 8.5) { pi.visible = true; pi.position.copy(atp.position); piM.emissiveIntensity = .15; }
-    const a = lerp(-.32, .22, t / 30), d = lerp(17, 13.5, ease(t / 30)); const T0 = V3(0, -.6, ZF);
-    cam.position.set(T0.x + Math.sin(a) * d, T0.y + 1.6, T0.z + Math.cos(a) * d); cam.lookAt(T0); cam.setViewOffset(W, H, -W * .15, 0, W, H); };
+    const a = lerp(-.3, .2, t / 30), d = lerp(13, 11.5, ease(t / 30)); const T0 = V3(0, -.25, ZF);
+    cam.position.set(T0.x + Math.sin(a) * d, T0.y + 3.2, T0.z + Math.cos(a) * d); cam.lookAt(T0); cam.setViewOffset(W, H, -W * .15, 0, W, H); };
 }
 
 // ---------------------------------------------------------------- B · the gut cell
@@ -143,8 +143,8 @@ if (S === 'B') {
   bilayer(bl, 2 * TOP, 4.8, 0, ZF - 2.4, (x, z) => Math.hypot(x + g2Pos.y, z - ZF) < 1.6 || Math.hypot(x + pPos.y, z - ZF) < 1.7, .5, YB);
   for (const y of [TOP + .15, -TOP - .15]) { const sl = new THREE.Mesh(new THREE.BoxGeometry(10 + 2 * YB, .3, 4.8), glass(C.head, .4)); sl.position.set(0, y, ZF - 2.4); scene.add(sl); }
   const cyto = new THREE.Mesh(new THREE.BoxGeometry(10 - 2 * YB, 2 * TOP, 4.8), glass('#fbe8dc', .16)); cyto.position.set(0, 0, ZF - 2.4); scene.add(cyto);
-  const nuc = new THREE.Mesh(new THREE.SphereGeometry(1.5, 32, 24), mat('#b9c7d9', { roughness: .6 })); nuc.position.set(-.6, 2.2, -1.4); scene.add(nuc);
-  const mv = []; for (const y of [-3.7, -2.85, -2.0, -1.15, -.3, .55, 1.4, 2.25, 3.1, 3.95]) for (const z of [ZF - .3, ZF - 1.5, ZF - 2.7, ZF - 3.9]) {
+  const nuc = new THREE.Mesh(new THREE.SphereGeometry(1.5, 32, 24), mat('#b9c7d9', { roughness: .6 })); nuc.position.set(-.8, 2.3, -2.0); scene.add(nuc);
+  const mv = []; for (const y of [-3.7, -2.85, -2.0, -1.15, -.3, .55, 1.4, 2.25, 3.1, 3.95]) for (const z of [ZF - .3, ZF - 2.0, ZF - 3.7]) {
     if (Math.abs(y) < 1.6 && z > ZF - 1) continue; mv.push({ p: V3(-5 - YB - .75, y, z), r: [0, 0, Math.PI / 2], sv: V3(1, 1, 1) }); }
   inst(new THREE.CapsuleGeometry(.28, 1.2, 6, 12), glass(C.head, .55), mv);
   const cap = new THREE.Mesh(new THREE.CylinderGeometry(1.7, 1.7, 14, 36, 1, true), glass('#e98c8c', .3)); cap.rotation.x = Math.PI / 2; cap.position.set(10.4, -.4, -2.5); scene.add(cap);
@@ -165,10 +165,10 @@ if (S === 'B') {
   // schedules
   const sgT = n => 4 + 3 * n, NSG = 9;                 // SGLT1 turns
   const g2T = m => 11.5 + 2.6 * m, NG2 = 8;            // GLUT2 turns
-  const pT = k => 9 + 3 * k, NP = 7;                   // pump turns
+  const pT = k => 15 + 3 * k, NP = 5;                   // pump turns
   const sgState = t => { if (t < 4) return 1; const c = ((t - 4) / 3) % 1; return c < .33 ? 1 : c < .5 ? 1 - 2 * ease((c - .33) / .17) : c < .75 ? -1 : -1 + 2 * ease((c - .75) / .25); };
   const g2State = t => { if (t < 11.5) return -1; const c = ((t - 11.5) / 2.6) % 1; return c < .3 ? -1 : c < .5 ? -1 + 2 * ease((c - .3) / .2) : c < .75 ? 1 : 1 - 2 * ease((c - .75) / .25); };
-  const pState = t => { if (t < 9) return -1; const c = ((t - 9) / 3) % 1; return c < .27 ? -1 : c < .4 ? -1 + 2 * ease((c - .27) / .13) : c < .7 ? 1 : c < .82 ? 1 - 2 * ease((c - .7) / .12) : -1; };
+  const pState = t => { if (t < 15) return -1; const c = ((t - 15) / 3) % 1; return c < .27 ? -1 : c < .4 ? -1 + 2 * ease((c - .27) / .13) : c < .7 ? 1 : c < .82 ? 1 - 2 * ease((c - .7) / .12) : -1; };
   // glucose: 7 already inside (inside > lumen), one per SGLT1 turn from the lumen
   const glu = [];
   for (let i = 0; i < 7; i++) { const h = cytoSpot(-1.5, 3.0); glu.push({ st: [{ t: -1, f: bob(h, i * 1.3) }], vis: [-1, 99] }); }
@@ -184,7 +184,7 @@ if (S === 'B') {
   for (let n = 0; n < NSG; n++) for (let j = 0; j < 2; j++) { const t0 = sgT(n);
     na.push({ st: [{ t: -1, f: bob(lumenSpot(), n * 2 + j) }, { t: t0 - .9 + .1 * j, d: .8, f: fix(sgOut) }, { t: t0 + .0 + .12 * j, d: .6, f: fix(sgNa[j]) },
       { t: t0 + 1.55 + .1 * j, d: .45, f: fix(sgIn) }, { t: t0 + 2.0 + .1 * j, d: 1.2, f: bob(cytoSpot(-2.8, 0), n * 3 + j) }], ready: t0 + 3.2 }); }
-  const pre = []; for (let i = 0; i < 9; i++) pre.push({ st: [{ t: -1, f: bob(cytoSpot(-.5, 2.8), i * 2.1) }], ready: -1 });
+  const pre = []; for (let i = 0; i < 6; i++) pre.push({ st: [{ t: -1, f: bob(cytoSpot(-.5, 2.8), i * 2.1) }], ready: -1 });
   const pool = pre.concat(na);
   for (let k = 0; k < NP; k++) for (let j = 0; j < 3; j++) { const o = pool[3 * k + j], t0 = pT(k);
     if (o.ready > t0 - 2.6) console.warn('Na not ready for pump turn', k);
@@ -193,9 +193,9 @@ if (S === 'B') {
   for (let i = 0; i < 10; i++) na.push({ st: [{ t: -1, f: bob(lumenSpot(), 40 + i) }] });
   const allNa = pool.concat(na.slice(NSG * 2)); allNa.forEach(o => o.p = track(o.st));
   const kk = []; for (let k = 0; k < NP; k++) for (let j = 0; j < 2; j++) { const t0 = pT(k);
-    kk.push({ p: track([{ t: -1, f: bob(interSpot(), 60 + k * 2 + j) }, { t: t0 + 1.35 + .12 * j, d: .35, f: fix(pOut) }, { t: t0 + 1.7 + .12 * j, d: .35, f: fix(pK[j]) },
+    kk.push({ v0: t0 - 2.5, p: track([{ t: -1, f: bob(V3(lerp(6.8, 7.6, j), -2.6 + 1.1 * j, ZF + .3), 60 + k * 2 + j) }, { t: t0 + 1.35 + .12 * j, d: .35, f: fix(pOut) }, { t: t0 + 1.7 + .12 * j, d: .35, f: fix(pK[j]) },
       { t: t0 + 2.5 + .1 * j, d: .3, f: fix(pIn) }, { t: t0 + 2.8 + .1 * j, d: 1.4, f: bob(cytoSpot(.5, 2.8), 80 + k * 2 + j) }]) }); }
-  for (let i = 0; i < 4; i++) kk.push({ p: track([{ t: -1, f: bob(cytoSpot(-2, 2.8), 90 + i) }]) });
+  for (let i = 0; i < 5; i++) kk.push({ v0: -9, p: track([{ t: -1, f: bob(cytoSpot(-2, 2.8), 90 + i) }]) });
   const naI = ballSet(naM, R_NA, allNa.length), kI = ballSet(kM, R_K, kk.length);
   const gI = new THREE.InstancedMesh(glucoseGeo(.3), gluM, glu.length); scene.add(gI);
   const piM = pM.clone(); const pi = new THREE.Mesh(new THREE.SphereGeometry(.2, 16, 12), piM); scene.add(pi);
@@ -203,16 +203,16 @@ if (S === 'B') {
     blood: () => V3(10.4, 1.4, ZF - 1.5), glucoseIn: () => glu[3].p(cur), glucoseLumen: () => glu[7 + 3].p(cur), na: () => allNa[allNa.length - 1].p(cur), k: () => kk[kk.length - 1].p(cur),
     microvilli: () => V3(-6.6, 3.1, ZF - .3), nucleus: () => nuc.position.clone() });
   let cur = 0;
-  const WIDE = [[.5, 1.2, 25], [.3, -.2, 0]];
-  const keys = [[0, ...WIDE], [3.5, [.3, 1.2, 24.5], [.3, -.2, 0]], [5, [-4.5, .8, 12.5], [-5.6, 0, ZF]], [9.5, [-4.2, .6, 12], [-5.6, 0, ZF]],
-    [11.2, [.2, 1, 19.5], [.2, -.2, 0]], [15.2, [.2, 1, 19], [.2, -.2, 0]], [16.8, [6.2, 2.6, 12.5], [5.2, 1.9, ZF]], [21.5, [6.0, 2.4, 12], [5.2, 1.9, ZF]],
-    [23, [6.2, -1.3, 12.5], [5.0, -2.2, ZF]], [27.8, [6.0, -1.2, 12], [5.0, -2.2, ZF]], [29.4, [.5, 1.2, 25], [.3, -.2, 0]], [30, [.5, 1.2, 25], [.3, -.2, 0]]];
+  const WIDE = [[1.2, 1.6, 19.5], [.6, -.2, 0]];
+  const keys = [[0, ...WIDE], [3.5, [1.0, 1.5, 19], [.6, -.2, 0]], [5, [-4.5, .8, 12.5], [-5.6, 0, ZF]], [9.5, [-4.2, .6, 12], [-5.6, 0, ZF]],
+    [11.2, [.8, 1.4, 17.5], [.6, -.2, 0]], [15.2, [.8, 1.3, 17], [.6, -.2, 0]], [16.8, [6.8, 2.8, 14.5], [5.0, 1.7, ZF]], [21.5, [6.6, 2.6, 14], [5.0, 1.7, ZF]],
+    [23, [6.8, -.6, 14.5], [4.8, -2.2, ZF]], [27.8, [6.6, -.5, 14], [4.8, -2.2, ZF]], [29.4, ...WIDE], [30, ...WIDE]];
   update = t => { cur = t;
     sg.set(sgState(t)); g2.set(g2State(t)); pu.set(pState(t)); scene.updateMatrixWorld(true);
-    allNa.forEach((o, i) => setAt(naI, i, o.p(t))); kk.forEach((o, i) => setAt(kI, i, o.p(t)));
+    allNa.forEach((o, i) => setAt(naI, i, o.p(t))); kk.forEach((o, i) => setAt(kI, i, o.p(t), ease((t - o.v0) / .8)));
     glu.forEach((o, i) => { const v = t >= o.vis[0]; const p = o.p(t); setAt(gI, i, p, v && p.z > -9 ? 1 : 0, [t * .5 + i, t * .7 + i * 2, 0]); });
     naI.instanceMatrix.needsUpdate = kI.instanceMatrix.needsUpdate = gI.instanceMatrix.needsUpdate = true;
-    const c = t >= 9 ? ((t - 9) / 3) % 1 : -1; pi.visible = c > .2 && c < .76; pi.position.copy(pu.dom.localToWorld(attachLocal.clone()));
+    const c = t >= 15 ? ((t - 15) / 3) % 1 : -1; pi.visible = c > .2 && c < .76; pi.position.copy(pu.dom.localToWorld(attachLocal.clone()));
     piM.emissiveIntensity = .15 + 1.0 * Math.exp(-((c - .2) * 3) * 5);
     rbcs.forEach((r, i) => { const z = ((t * .9 + i * 3.5) % 14) - 9.5; r.position.set(10.4 + .5 * Math.sin(i * 2), -.4 + .6 * Math.cos(i * 3), -z - 2.5); });
     camPath(keys, t); cam.setViewOffset(W, H, -W * .12, 0, W, H); };
@@ -327,9 +327,8 @@ if (S === 'C') {
     coatSet(t, ps);
     // dynamin: 17-17.8 assemble, 18-19.5 tighten, 19.5 pinch flash, 19.5-20.6 falls apart
     const n = neckOf(ps.pr), asm = ease((t - 17) / .8), off = ease((t - 19.6) / 1.0); dyn.visible = t > 17 && t < 20.6;
-    dyn.position.set(0, n[1] - off * .6, 0); tori.forEach((m, i) => { const r = n[0] + h + .2; m.scale.set(r * (1 + off * .8), r * (1 + off * .8), 1); m.material.opacity = 1; });
-    dyn.scale.set(1, 1, 1); tori.forEach(m => m.scale.z = asm * (1 - off)); dyn.children.forEach(m => { m.scale.x *= 1; }); dynM.emissiveIntensity = t > 18 ? .25 + .9 * Math.exp(-Math.abs(t - 19.5) * 4) : 0;
-    tori.forEach(m => { m.visible = asm > .02; m.scale.x *= lerp(1.6, 1, asm); m.scale.y *= lerp(1.6, 1, asm); });
+    dyn.position.set(0, n[1] - off * .6, 0); dynM.emissiveIntensity = t > 18 ? .25 + .9 * Math.exp(-Math.abs(t - 19.5) * 4) : 0;
+    tori.forEach(m => { const r = (n[0] + h + .2) * lerp(1.7, 1, asm) * (1 + off * .8); m.scale.set(r, r, Math.max(.02, asm * (1 - off))); m.visible = asm > .02 && off < .98; });
     const fk = (t - 19.45) / .6; flash.visible = fk > 0 && fk < 1; flash.position.set(0, n[1], 0); flash.scale.setScalar(.3 + 1.3 * fk); flash.material.opacity = .55 * (1 - fk);
     const ly = t < 12 ? -.8 : t < 19 ? lerp(-.8, -2.6, ease((t - 12) / 6)) : t < 24 ? lerp(-2.6, -4.6, ease((t - 19) / 4)) : lerp(-4.6, -2.4, ease((t - 25) / 4));
     const cz = lerp(19, 16.5, ease(t / 14)) + 1.5 * ease((t - 20) / 4) - 1.0 * ease((t - 25) / 4);
