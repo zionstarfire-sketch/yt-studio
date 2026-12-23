@@ -24,6 +24,7 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 ## Hooks and captions (owner's request, 19 Dec 2026)
 - Claude writes them for every video: 3 opening-hook options (first 10 s), 3 title options, thumbnail text, the description (first 2 lines searchable, with NCLEX/USMLE/A-level terms for high-paying audiences), hashtags, pinned comment, and a hook + caption + hashtags for every Short. File: `hooks-and-captions.md` in the video folder.
 - Videos are now ~20 min and cover 2–4 topics (plan in chat: General & Cell Physiology = 7 videos). Footage: Claude's 3D + 2D first, free stock for real-world shots, about 5 Flow hero clips per video. No Wan/Colab.
+- **Search doors (22 Dec 2026):** every topic inside a video gets its own way in from search: title = biggest search phrase (prefer "X vs Y"), chapters written as search phrases, each Short titled with another topic's exact phrase and linked to the long video. See `plans/search-strategy.md`.
 - Scripts: multi-voice skits are supported in voice.py (`<!-- cast: NAME=voice@speed -->`, lines `> [NAME] ...`, `> *(beat)*`). Follow `plans/monetization-checklist.md`.
 
 ## Google Flow is inconsistent: design around it
