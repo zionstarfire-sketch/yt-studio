@@ -1,0 +1,49 @@
+[
+ {
+  "text": "Quick recall first. Three questions.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "One. Osmolarity and osmolality. What's the difference?",
+  "who": null,
+  "start": 2.641,
+  "end": 5.498
+ },
+ {
+  "text": "Two. You drop a red cell into a hypotonic solution. What happens to it?",
+  "who": null,
+  "start": 6.298,
+  "end": 12.012
+ },
+ {
+  "text": "Three. From the diffusion video. Acetylcholine opens its receptor at the nerve–muscle junction. What kind of channel is that?",
+  "who": null,
+  "start": 12.812,
+  "end": 20.567
+ },
+ {
+  "pause": true,
+  "start": 21.367,
+  "end": 24.367
+ },
+ {
+  "text": "One. Osmolarity is per litre of solution. Osmolality is per kilogram of water.",
+  "who": null,
+  "start": 24.367,
+  "end": 29.673
+ },
+ {
+  "text": "Two. Water rushes in, the cell swells, and it can burst. That's haemolysis.",
+  "who": null,
+  "start": 30.273,
+  "end": 35.58
+ },
+ {
+  "text": "Three. Ligand-gated. The chemical is the key. Keep that one in mind, because receptors are today's main event.",
+  "who": null,
+  "start": 36.18,
+  "end": 43.527
+ }
+]

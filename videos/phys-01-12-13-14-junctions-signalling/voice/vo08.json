@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Last, the share. The gap junction.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.449
+ },
+ {
+  "text": "Six proteins called connexins form a ring with a hole in the middle. One ring from each cell lines up across the gap, and together they make a tiny tunnel straight from one cell's cytoplasm into the next.",
+  "who": null,
+  "start": 3.049,
+  "end": 18.559
+ },
+ {
+  "text": "Ions pass through. So do small molecules, like the second messengers we'll meet in part three.",
+  "who": null,
+  "start": 19.159,
+  "end": 25.69
+ },
+ {
+  "text": "Because ions carry charge, an electrical signal in one cell spreads straight into its neighbour. In your heart, gap junctions sit in the intercalated discs, so the muscle cells contract almost as one unit. Physiologists call that an electrical syncytium.",
+  "who": null,
+  "start": 26.29,
+  "end": 42.616
+ },
+ {
+  "text": "What happens if a patch of heart muscle loses its gap junctions, say after a heart attack scar? The signal crawls around the patch, slowly and unevenly. That's a classic set-up for an abnormal rhythm.",
+  "who": null,
+  "start": 43.216,
+  "end": 57.502
+ }
+]

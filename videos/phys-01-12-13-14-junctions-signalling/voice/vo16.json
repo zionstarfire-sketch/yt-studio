@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "Cells lining a blood vessel release nitric oxide. It diffuses a few micrometres into the smooth muscle right next to them, and the vessel relaxes. What type of signalling is this? A: autocrine. B: paracrine. C: endocrine. D: neural.",
+  "who": null,
+  "start": 2.641,
+  "end": 18.559
+ },
+ {
+  "pause": true,
+  "start": 19.159,
+  "end": 22.159
+ },
+ {
+  "text": "It's B, paracrine. The messenger acts on nearby cells, not on the cell that made it, and it never travels in the blood.",
+  "who": null,
+  "start": 22.159,
+  "end": 31.547
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "text": "G-protein coupled receptors are the biggest family, and the one examiners love. Many drugs act on them.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.939
+ },
+ {
+  "text": "The receptor is one protein that weaves through the membrane seven times. On the inside sits the G protein, with three parts: alpha, beta and gamma.",
+  "who": null,
+  "start": 7.539,
+  "end": 18.151
+ },
+ {
+  "text": "At rest, alpha holds a molecule called GDP. That's the off position.",
+  "who": null,
+  "start": 18.751,
+  "end": 23.649
+ },
+ {
+  "text": "When a hormone binds, the receptor makes alpha swap GDP for GTP. Now it's on. Alpha lets go and slides along the membrane to switch on an enzyme.",
+  "who": null,
+  "start": 24.249,
+  "end": 35.678
+ },
+ {
+  "text": "And here's the clever part. Alpha has its own timer. It slowly cuts GTP back to GDP, and switches itself off.",
+  "who": null,
+  "start": 36.278,
+  "end": 44.849
+ },
+ {
+  "text": "In your exam, write: ligand binding causes the alpha subunit to exchange GDP for GTP; its intrinsic GTPase activity terminates the signal.",
+  "who": null,
+  "start": 45.449,
+  "end": 54.429
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "text": "One more thing makes signalling work. Amplification.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.857
+ },
+ {
+  "text": "Many hormones circulate at tiny levels. Some at about one picogram per millilitre. That's a millionth of a millionth of a gram.",
+  "who": null,
+  "start": 3.457,
+  "end": 12.437
+ },
+ {
+  "text": "So the cell multiplies the signal. One active receptor switches on many relay proteins. Each of those switches on an enzyme that makes many messenger molecules. Each messenger activates many more enzymes.",
+  "who": null,
+  "start": 13.037,
+  "end": 26.098
+ },
+ {
+  "text": "In the liver, a single adrenaline molecule at the surface can end with millions of glucose molecules released from glycogen.",
+  "who": null,
+  "start": 26.698,
+  "end": 34.861
+ },
+ {
+  "text": "What happens if you break one step in the middle of that cascade? The whole response fails, even with plenty of hormone outside. Keep that thought for the cholera case.",
+  "who": null,
+  "start": 35.461,
+  "end": 47.706
+ }
+]

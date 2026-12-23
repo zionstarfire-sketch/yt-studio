@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint three. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A toxin locks the alpha subunit of Gq in its active state. What rises first inside the cell? A: cyclic AMP. B: IP3 and calcium. C: insulin receptor phosphorylation. D: transcription of steroid-responsive genes.",
+  "who": null,
+  "start": 2.641,
+  "end": 16.518
+ },
+ {
+  "pause": true,
+  "start": 17.418,
+  "end": 20.418
+ },
+ {
+  "text": "It's B. Gq switches on phospholipase C, which splits PIP2 into IP3 and DAG. IP3 releases calcium from the endoplasmic reticulum. Gq calls calcium.",
+  "who": null,
+  "start": 20.418,
+  "end": 30.214
+ }
+]

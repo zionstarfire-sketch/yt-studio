@@ -1,0 +1,44 @@
+[
+ {
+  "text": "That gives anything crossing an epithelium two routes.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.265
+ },
+ {
+  "text": "Transcellular means through the cell. In one membrane, out the other, using transporters. It's slow, but the cell controls it.",
+  "who": null,
+  "start": 3.865,
+  "end": 12.029
+ },
+ {
+  "text": "Paracellular means between the cells, through the tight junction. No transporters, so it's driven only by gradients.",
+  "who": null,
+  "start": 12.629,
+  "end": 19.567
+ },
+ {
+  "text": "How tight the junction is decides what kind of epithelium you have.",
+  "who": null,
+  "start": 20.167,
+  "end": 25.065
+ },
+ {
+  "text": "The proximal tubule of the kidney is leaky. Water and salt pour between its cells, and it reabsorbs about two thirds of everything filtered.",
+  "who": null,
+  "start": 25.665,
+  "end": 35.461
+ },
+ {
+  "text": "The collecting duct and the bladder are tight. They can hold a big difference between urine and blood. That's what lets your bladder store concentrated urine without it seeping back.",
+  "who": null,
+  "start": 36.061,
+  "end": 48.306
+ },
+ {
+  "text": "What happens if the junctions in a tight epithelium suddenly loosen? The gradients it was holding collapse, because things simply leak back between the cells.",
+  "who": null,
+  "start": 48.906,
+  "end": 59.11
+ }
+]

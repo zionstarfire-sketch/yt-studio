@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Now, back to the case from the start. The bacterium is Vibrio cholerae.",
+  "who": null,
+  "start": 0.0,
+  "end": 5.306
+ },
+ {
+  "text": "Its toxin gets into the gut cells and chemically changes the alpha subunit of Gs. Remember the timer that cuts GTP and switches alpha off? The toxin breaks it.",
+  "who": null,
+  "start": 5.906,
+  "end": 17.743
+ },
+ {
+  "text": "So Gs is stuck on. Adenylyl cyclase never stops. Cyclic AMP climbs and stays high.",
+  "who": null,
+  "start": 18.343,
+  "end": 24.465
+ },
+ {
+  "text": "Protein kinase A then opens a chloride channel you already know. CFTR, the cystic fibrosis channel. Chloride pours into the gut, sodium follows, and water follows the salt.",
+  "who": null,
+  "start": 25.065,
+  "end": 36.494
+ },
+ {
+  "text": "That's the rice-water diarrhoea. In severe cases, up to a litre an hour. The cells aren't damaged, they're just stuck on.",
+  "who": null,
+  "start": 37.094,
+  "end": 45.665
+ },
+ {
+  "text": "And the fix comes from the pumps video. The sodium–glucose carrier in the gut still works, so oral rehydration solution pulls salt and water back in.",
+  "who": null,
+  "start": 46.265,
+  "end": 56.878
+ }
+]

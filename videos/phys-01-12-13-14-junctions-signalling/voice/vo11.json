@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A drug blocks connexins. Which function is most directly affected? A: the seal between gut cells. B: the spread of electrical activity between heart muscle cells. C: attachment of skin cells to each other. D: attachment of the epidermis to its basement membrane.",
+  "who": null,
+  "start": 2.641,
+  "end": 20.192
+ },
+ {
+  "pause": true,
+  "start": 20.792,
+  "end": 23.792
+ },
+ {
+  "text": "It's B. Connexins build gap junctions, and gap junctions let current flow from one heart cell to the next. A is claudins. C is cadherins in desmosomes. D is hemidesmosomes.",
+  "who": null,
+  "start": 23.792,
+  "end": 36.037
+ }
+]

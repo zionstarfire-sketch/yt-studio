@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Third family. Kinase-linked receptors.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.633
+ },
+ {
+  "text": "Here the receptor is the enzyme. The insulin receptor is a pair of units that span the membrane. When insulin binds outside, the parts inside add phosphate groups to each other, on the amino acid tyrosine. That's why it's called a receptor tyrosine kinase.",
+  "who": null,
+  "start": 2.233,
+  "end": 20.192
+ },
+ {
+  "text": "Those phosphates are docking points. Relay proteins latch on and start two main cascades. One moves GLUT4 to the membrane, so glucose gets in. You met that in the diffusion video. The other drives growth.",
+  "who": null,
+  "start": 20.792,
+  "end": 35.078
+ },
+ {
+  "text": "Most growth factor receptors work the same way.",
+  "who": null,
+  "start": 35.978,
+  "end": 39.243
+ }
+]
