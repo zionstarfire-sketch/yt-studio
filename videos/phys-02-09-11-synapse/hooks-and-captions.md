@@ -61,8 +61,7 @@ Say the main phrase early: VO02 says "chemical synapse", "EPSPs and IPSPs" and "
 > 0:00 Checkpoint 3
 > 0:00 Recap and final question
 >
-> Free mnemonic sheet: [link]
-> Free practice questions: [link to the Nerve & Muscle practice exam / web app]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Previous: Nerve conduction · myelin, saltatory conduction & fibre types [link] · Next: Neurotransmitters & the neuromuscular junction (myasthenia gravis, Lambert–Eaton, botulinum).
 >
 > Written & reviewed by an MBBS medical student. Educational content, not medical advice. The tetanus case is a teaching example, not a real patient.
@@ -75,7 +74,7 @@ Say the main phrase early: VO02 says "chemical synapse", "EPSPs and IPSPs" and "
 
 ## Pinned comment
 > Final question 🧠 Tetanus and strychnine both cause convulsions. Which one would still work if you could somehow stop the toxin from entering neurons, and why? Answer below and I'll reply 👇
-> Free mnemonic sheet + practice questions in the description.
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **Strychnine. It blocks glycine receptors on the outside of the motor neuron, so it never needs to get in. Tetanus toxin has to enter the spinal inhibitory neurons to cut synaptobrevin; if it can't, glycine and GABA are still released.**
 

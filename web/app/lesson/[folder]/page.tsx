@@ -68,7 +68,7 @@ export default async function Lesson({ params }: { params: Promise<{ folder: str
       )}
 
       <h2>Practise this lesson</h2>
-      <LessonQuiz folder={v.folder} topics={topics} />
+      <LessonQuiz folder={v.folder} topics={topics} title={v.title} />
       <div className="row">
         {v.questions > 0 && <Link className="btn" href={`/mock/?lesson=${v.folder}`}>Timed mock on this lesson</Link>}
         <Link className="btn ghost" href={`/viva/?lesson=${v.folder}`}>Viva cards</Link>

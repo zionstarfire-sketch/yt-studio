@@ -2,6 +2,8 @@
 
 Title, description (chapters as search phrases, mnemonics, free sheet + practice links, credit line, sources), hashtags and pinned comment: see `hooks-and-captions.md`.
 
+**App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
+
 **Title:** Muscle Contraction Explained: Sliding Filament Theory, Cross-Bridge Cycle & Excitation–Contraction Coupling
 
 **Tags:** muscle contraction, how muscles contract, sliding filament theory, cross bridge cycle, excitation contraction coupling, skeletal muscle physiology, sarcomere, sarcomere bands, A band I band H zone, Z line M line, actin and myosin, troponin and tropomyosin, troponin C, titin, T tubules, triad, sarcoplasmic reticulum, DHP receptor, ryanodine receptor, RyR1, SERCA, calsequestrin, calcium induced calcium release, skeletal vs cardiac muscle, power stroke, role of ATP in muscle contraction, rigor mortis, malignant hyperthermia, dantrolene, succinylcholine, Brody disease, USMLE step 1, MBBS, PLAB, NCLEX, nursing, MCAT, physiotherapy, A level biology, medical student

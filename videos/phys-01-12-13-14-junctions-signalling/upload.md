@@ -2,6 +2,8 @@
 
 Title, description (search-phrase chapters, mnemonics, free sheet + practice links, credit line, sources), hashtags, pinned comment and the 3 Shorts' titles/captions: see `hooks-and-captions.md`.
 
+**App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
+
 **Title:** Gs vs Gi vs Gq: Cell Signalling & Second Messengers Explained | Tight, Gap Junctions & Desmosomes
 
 **Tags:** Gs Gi Gq, second messengers, cell signalling, cell signaling pathways, G protein coupled receptor, GPCR, cAMP, IP3 DAG, phospholipase C, adenylyl cyclase, protein kinase A, receptor tyrosine kinase, insulin receptor, nuclear receptors steroid hormones, types of receptors, autocrine paracrine endocrine, tight junction vs desmosome vs gap junction, cell junctions, connexins, claudins, paracellular vs transcellular, pemphigus vs pemphigoid, cholera toxin mechanism, pertussis toxin, adrenergic receptors G protein, muscarinic receptors, USMLE step 1, MBBS, PLAB, NCLEX, MCAT, A level biology, pharmacology, medical student

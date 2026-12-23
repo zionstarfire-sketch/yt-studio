@@ -2,6 +2,8 @@
 
 Title, description (chapters as search phrases, mnemonics, free sheet, practice questions, credit line, sources), hashtags and pinned comment: see `hooks-and-captions.md`.
 
+**App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
+
 **Title:** Primary vs Secondary Active Transport | Sodium-Potassium Pump, SGLT1, Endocytosis & Exocytosis
 
 **Tags:** primary vs secondary active transport, active transport, sodium potassium pump, Na K ATPase, sodium potassium pump mechanism, electrogenic pump, digoxin mechanism of action, digoxin toxicity hypokalaemia, calcium pump SERCA, proton pump H K ATPase, proton pump inhibitors, secondary active transport, symport vs antiport, SGLT1 GLUT2, glucose absorption small intestine, SGLT2 inhibitors, sodium calcium exchanger, oral rehydration solution cholera, endocytosis vs exocytosis, phagocytosis vs pinocytosis, receptor mediated endocytosis, clathrin coated pits, LDL receptor, familial hypercholesterolemia, SNARE proteins, how botox works, botulinum toxin vs myasthenia gravis, transcytosis, membrane transport, USMLE step 1, MBBS, PLAB, NCLEX, nursing, MCAT, A level biology, medical student

@@ -58,8 +58,7 @@ Say the main phrase early: VO02 must say "pyruvate" / "acetyl coenzyme A" and "K
 > 0:00 Checkpoint 3
 > 0:00 Recap and final question
 >
-> Free mnemonic sheet: [link]
-> Free practice questions: [link to the Bioenergetics practice exam / web app]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Previous: Bioenergetics I · free energy, ATP and redox [link] · Next: Mitochondria, the electron transport chain and ATP synthase.
 >
 > Written & reviewed by an MBBS medical student. Educational content, not medical advice. The patients in this video are invented teaching cases.
@@ -72,7 +71,7 @@ Say the main phrase early: VO02 must say "pyruvate" / "acetyl coenzyme A" and "K
 
 ## Pinned comment
 > Final question 🧠 Glutamate can become glucose, but acetyl CoA from fat can't. Using the roundabout, explain why. Answer below and I'll reply 👇
-> Free mnemonic sheet + practice questions in the description.
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **Acetyl CoA brings 2 carbons on, and 2 leave as CO₂ in the same turn, so there's no net oxaloacetate to make glucose, and PDH can't run backwards to pyruvate. Glutamate enters mid-cycle as α-ketoglutarate: that's a new car on the roundabout, which can go round to oxaloacetate and out to glucose.**
 

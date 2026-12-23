@@ -3,9 +3,11 @@ import '@fontsource/inter/400.css';
 import '@fontsource/inter/600.css';
 import '@fontsource/kalam/400.css';
 import '@fontsource/kalam/700.css';
+import '@fontsource/caveat/latin-700.css';
 import './globals.css';
 import Nav from '@/components/Nav';
 import SWRegister from '@/components/SWRegister';
+import PromoCapture from '@/components/PromoCapture';
 import { CONFIG } from '@/lib/data';
 import { SITE_NAME, CREDIT, NOT_ADVICE } from '@/lib/site';
 import { BASE } from '@/lib/base';
@@ -25,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {CONFIG.showUnreviewed && (
           <div className="banner" role="status">TEST BUILD · <b>some questions are not yet reviewed</b> · do not publish</div>
         )}
+        <PromoCapture />
         <Nav siteName={SITE_NAME} />
         {children}
         <footer className="foot">

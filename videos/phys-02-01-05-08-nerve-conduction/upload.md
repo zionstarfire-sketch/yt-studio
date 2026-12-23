@@ -2,6 +2,8 @@
 
 Title, description (chapters as search phrases, mnemonics, free sheet + practice links, credit line, sources), hashtags and pinned comment: see `hooks-and-captions.md`.
 
+**App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
+
 **Title:** Myelinated vs Unmyelinated Nerve Fibres | Saltatory Conduction, Nerve Fibre Types & Nerve Injury
 
 **Tags:** nerve conduction, myelinated vs unmyelinated nerve fibres, saltatory conduction, nodes of Ranvier, myelin sheath, local circuit currents, length constant, time constant, cable properties of neuron, conduction velocity, axon diameter, types of glial cells, neuroglia, oligodendrocytes vs Schwann cells, parts of a neuron, classification of nerve fibres, A B C nerve fibres, A delta vs C fibres, Erlanger Gasser classification, Lloyd Hunt classification, fast pain vs slow pain, multiple sclerosis vs Guillain Barre, demyelination, conduction block, nerve conduction study, nerve conduction velocity calculation, local anesthetic nerve fibres, foot falling asleep, Wallerian degeneration, nerve regeneration, neurapraxia axonotmesis neurotmesis, Seddon classification, nerve physiology, neurophysiology, USMLE step 1, MBBS, PLAB, NCLEX, nursing, MCAT, physiotherapy, A level biology, medical student

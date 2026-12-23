@@ -2,6 +2,8 @@
 
 Title, description (chapters as search phrases, mnemonics, free sheet + practice links, credit line, sources), hashtags and pinned comment: see `hooks-and-captions.md`.
 
+**App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
+
 **Title:** EPSP vs IPSP | Synaptic Transmission, Summation & Properties of Synapses
 
 **Tags:** synapse, synaptic transmission, chemical synapse, EPSP vs IPSP, excitatory postsynaptic potential, inhibitory postsynaptic potential, neurotransmitter release, calcium and neurotransmitter release, SNARE proteins, synaptobrevin, syntaxin, SNAP-25, synaptotagmin, ionotropic vs metabotropic receptors, temporal and spatial summation, axon hillock trigger zone, presynaptic inhibition, electrical vs chemical synapse, gap junction, synaptic delay, monosynaptic reflex, facilitation, post-tetanic potentiation, synaptic fatigue, convergence and divergence, properties of synapses, tetanus toxin mechanism, botulinum toxin mechanism, strychnine, SSRI mechanism, alkalosis seizures, nerve physiology, neurophysiology, USMLE step 1, MBBS, PLAB, NCLEX, nursing, MCAT, physiotherapy, A level biology, medical student

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import SampleMock from '@/components/SampleMock';
 import WaitlistForm from '@/components/WaitlistForm';
+import InvitePanel from '@/components/InvitePanel';
 import { DOWNLOADS, PUBLIC_VIDEOS, SUBJECTS } from '@/lib/data';
 import { BASE } from '@/lib/base';
 import { CREDIT } from '@/lib/site';
@@ -64,6 +65,9 @@ export default function Home() {
         <li><b>Oral viva drill</b>: the app asks out loud, listens, and marks you against the checked marking points.</li>
         <li><b>Study groups</b>: a shared timer and group mocks with your class.</li>
       </ol>
+
+      <h2 id="invite">Studying with your class?</h2>
+      <InvitePanel />
 
       <h2 id="waitlist">Get told when it opens</h2>
       <WaitlistForm />

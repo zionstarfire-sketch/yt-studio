@@ -61,8 +61,7 @@ Say the main phrase early: VO01–VO02 must say "anatomical position", "planes" 
 > 0:00 Viva: the anatomical position
 > 0:00 Recap and final question
 >
-> Free mnemonic sheet: [link]
-> Free practice questions: [link to the Anatomy practice exam / web app]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Next: Skin, fascia, the skeleton, joints and muscles. Physiology series so far: [link to the Physiology playlist]
 >
 > Written & reviewed by an MBBS medical student. Educational content, not medical advice. The CT report and patients in this video are invented teaching examples.
@@ -75,7 +74,7 @@ Say the main phrase early: VO01–VO02 must say "anatomical position", "planes" 
 
 ## Pinned comment
 > Final question 🧠 You're holding a bowl of soup in your right hand and you tip it onto the floor. Name the movement, the joints where it happens, and the bone that moves. Answer below and I'll reply 👇
-> Free mnemonic sheet + practice questions in the description.
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **Pronation. It happens at the proximal and distal radioulnar joints (not the wrist), and the radius moves: it rotates around the ulna and crosses over it. Soup in the bowl = supination; soup on the floor = pronation.**
 

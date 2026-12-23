@@ -45,8 +45,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors per `p
 > 0:00 Viva: explain the chemiosmotic theory
 > 0:00 Recap and final question
 >
-> Free mnemonic sheet: [link]
-> Free practice questions: [link] (web app once live; until then the Bioenergetics mock exam video)
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Previous: Pyruvate Dehydrogenase & Krebs Cycle [link] · Next: Shuttles, ETC inhibitors and uncouplers (cyanide, oligomycin, brown fat).
 >
 > Sources: Lippincott Illustrated Reviews: Biochemistry, 8th ed., ch. 6 · Harper's Illustrated Biochemistry, 32nd ed., ch. 12–13 · Lehninger Principles of Biochemistry, 8th ed., ch. 19 · Guyton & Hall, Textbook of Medical Physiology, 14th ed., ch. 68.
@@ -59,6 +58,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors per `p
 
 ## Pinned comment
 > Final question 🧠 The inner membrane springs a leak: protons flow back in WITHOUT going through ATP synthase. What happens to oxygen use, and what happens to ATP? Use the dam. Answer below and I'll reply 👇
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **Oxygen use goes up, ATP goes down.** The leak empties the reservoir, so nothing pushes back on the pumps and the chain runs faster, burning more O₂. But the water skips the turbine, so little ATP is made and the energy comes out as heat. That's uncoupling: next video.
 

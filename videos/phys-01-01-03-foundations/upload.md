@@ -2,6 +2,8 @@
 
 Title, description, hashtags and pinned comment: see `hooks-and-captions.md`.
 
+**App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
+
 **Chapters** (from the final edit, 16:56):
 ```
 0:00 Physiology in one sentence + roadmap

@@ -2,6 +2,8 @@
 
 Title, description (chapters as search phrases, mnemonics, free mnemonic sheet, practice questions, credit line, sources), hashtags and pinned comment: see `hooks-and-captions.md`.
 
+**App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
+
 **Title:** Hypotonic vs Hypertonic vs Isotonic Solutions | Osmosis, Osmolarity vs Osmolality & Tonicity Explained
 
 **Tags:** hypotonic vs hypertonic vs isotonic, isotonic hypotonic hypertonic solutions, osmosis, osmolarity vs osmolality, tonicity, osmotic pressure, van't Hoff law, how to calculate osmolarity, calculated plasma osmolality, osmolar gap, normal saline osmolarity, 5% dextrose hypotonic, isosmotic vs isotonic, urea tonicity, red blood cell lysis crenation, reflection coefficient, aquaporins ADH, why can't you drink seawater, cell volume regulation, pump leak mechanism, regulatory volume decrease, cytotoxic edema, hyponatremia, osmotic demyelination syndrome, IV fluids nursing, USMLE step 1, MBBS, PLAB, NCLEX, MCAT, A level biology, medical student

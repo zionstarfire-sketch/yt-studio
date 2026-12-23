@@ -58,7 +58,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors follow
 > 0:00 Checkpoint 3
 > 0:00 Recap and final question
 >
-> Free mnemonic sheet: [link]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Practice questions for this video: [link to the mock exam / web app]
 > Next: Pyruvate dehydrogenase & the Krebs cycle [link]. Physiology on the channel: Membrane Transport II (the Na⁺/K⁺ pump) [link].
 >
@@ -72,6 +72,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors follow
 
 ## Pinned comment
 > Final question 🧠 A reaction has a ΔG°′ of +20 kJ/mol. Give two different ways a cell can still make it run forward. Answer below and I'll reply 👇 (Free mnemonic sheet in the description.)
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **1) Couple it to ATP hydrolysis through one enzyme: +20 − 30.5 = −10.5 kJ/mol, so the pair runs. 2) Change the concentrations: keep the substrate high and remove the product fast (the next enzyme uses it up), so the actual ΔG = ΔG°′ + RT ln([products]/[reactants]) drops below zero. An enzyme on its own can't do it: it changes speed, not ΔG.**
 

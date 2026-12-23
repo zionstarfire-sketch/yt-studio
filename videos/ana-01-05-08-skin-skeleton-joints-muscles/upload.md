@@ -2,6 +2,8 @@
 
 Title, description (chapters as search phrases, mnemonics, free sheet + practice links, credit line, sources), hashtags and pinned comment: see `hooks-and-captions.md`.
 
+**App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
+
 **Title:** Types of Joints and Bones | Axial vs Appendicular Skeleton, Skin, Fascia & Muscle Basics
 
 **Tags:** types of joints, types of synovial joints, fibrous cartilaginous synovial joints, axial vs appendicular skeleton, classification of bones, bone markings, parts of a long bone, diaphysis epiphysis metaphysis, epiphyseal plate, periosteum, nutrient artery, layers of the skin, epidermis dermis hypodermis, Langer's lines, deep fascia, compartments of the leg, compartment syndrome, retinaculum carpal tunnel, Hilton's law, shoulder vs hip stability, muscle shapes, pennate muscle, origin and insertion, agonist antagonist synergist fixator, how muscles are named, introduction to anatomy, musculoskeletal system, anatomy and physiology, MBBS, USMLE step 1, PLAB, NCLEX, nursing, physiotherapy, A level biology, medical student

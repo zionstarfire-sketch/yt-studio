@@ -28,6 +28,7 @@ Written by Claude in the house style (Test A, clear lecture). **Picks are in bol
 >
 > [chapters, filled in after the edit]
 >
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Next: the cell and its membrane.
 > Written & reviewed by an MBBS medical student. Educational content for students, not medical advice.
 > Sources: Guyton & Hall, Textbook of Medical Physiology, 14th ed. (homeostasis, body fluids, gain); American Diabetes Association, Standards of Care (fasting glucose).
@@ -37,6 +38,7 @@ Written by Claude in the house style (Test A, clear lecture). **Picks are in bol
 
 ## Pinned comment
 > Checkpoint challenge 🧠 A patient is shivering and feels cold, but their temperature is 38.5 °C and rising. Has their set point gone UP or DOWN? Comment your answer and I'll reply with the explanation 👇
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **Up.** Pyrogens → PGE₂ raise the hypothalamic set point, so the body heats itself to reach it. That's the chill phase of a fever.
 

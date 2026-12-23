@@ -7,7 +7,7 @@ import { loadIndex, loadBank } from '@/lib/bank';
 import { shuffle } from '@/lib/base';
 import QuizRunner from './QuizRunner';
 
-export default function LessonQuiz({ folder, topics }: { folder: string; topics: { n: number; title: string }[] }) {
+export default function LessonQuiz({ folder, topics, title }: { folder: string; topics: { n: number; title: string }[]; title?: string }) {
   const [all, setAll] = useState<Question[] | null>(null);
   const [err, setErr] = useState('');
   const [topic, setTopic] = useState<number | 0>(0);
@@ -30,7 +30,7 @@ export default function LessonQuiz({ folder, topics }: { folder: string; topics:
   if (!obj.length) return <p className="muted">This lesson&apos;s quiz is being checked and will appear here soon.</p>;
 
   const pool = topic ? obj.filter((q) => q.topic.includes(topic)) : obj;
-  const label = `Quiz: ${topic ? topics.find((t) => t.n === topic)?.title : 'whole lesson'}`;
+  const label = `Quiz: ${topic ? topics.find((t) => t.n === topic)?.title : title || 'whole lesson'}`;
   const start = () => { setRun(shuffle(pool).slice(0, n)); setKey((k) => k + 1); };
 
   if (run) return <QuizRunner key={key} questions={run} label={label} href={`/lesson/${folder}/`} onRetry={() => setRun(null)} />;

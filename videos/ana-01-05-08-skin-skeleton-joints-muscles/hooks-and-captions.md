@@ -63,8 +63,7 @@ Say the main phrase early: the search phrase is "types of joints" / "axial vs ap
 > 0:00 Checkpoint 4
 > 0:00 Recap, 60-term bank and final question
 >
-> Free mnemonic sheet: [link]
-> Free practice questions: [link to the Anatomy practice exam / web app]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Previous: Anatomical terminology (planes, positions and movements) [link] · Next: Cardiovascular, lymphatic and nervous systems overview.
 >
 > Written & reviewed by an MBBS medical student. Educational content, not medical advice. The patients in this video are invented teaching cases.
@@ -77,7 +76,7 @@ Say the main phrase early: the search phrase is "types of joints" / "axial vs ap
 
 ## Pinned comment
 > Final question 🧠 One person's shoulder has dislocated three times, but their hip never has. Using bone shape, ligaments and muscles, explain why. Answer below and I'll reply 👇
-> Free mnemonic sheet + practice questions in the description.
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **More mobility, less stability. The shoulder's socket is shallow, like a golf ball on a tee, so bone shape gives little hold and it leans on muscles: it moves the most and dislocates most often, usually forwards. The hip has a deep socket and very strong ligaments, so it usually takes a car crash to dislocate it.**
 

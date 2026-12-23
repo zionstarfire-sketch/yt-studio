@@ -1,0 +1,4 @@
+{
+  "site": "https://YOUR-DOMAIN",
+  "_note": "Put the web app's real address in site (no trailing slash), then run: python3 tools/promo/links.py"
+}

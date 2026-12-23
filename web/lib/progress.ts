@@ -1,5 +1,5 @@
 'use client';
-// Progress saved on this device only (localStorage). Nothing is sent anywhere.
+// Progress saved on this device only (localStorage). Scores are never sent anywhere (lib/promo.ts sends only anonymous invite counts).
 import type { Question } from './types';
 import type { Grade } from './grade';
 

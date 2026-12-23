@@ -49,6 +49,7 @@ Written by Claude in the house style. **Picks are in bold.**
 > 13:42 Checkpoint 3
 > 14:17 Recap and final question
 >
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Previous: The Cell and Its Membrane [link] · Next: Transport II, pumps, cotransport and vesicles.
 > Written & reviewed by an MBBS medical student. Educational content for students, not medical advice. The patients in this video are invented teaching cases.
 > Sources: Guyton & Hall, Textbook of Medical Physiology, 14th ed., ch. 4 and 40; Boron & Boulpaep, Medical Physiology, 3rd ed.; Farrell et al., CF diagnosis consensus guidelines, J Pediatr 2017.
@@ -58,6 +59,7 @@ Written by Claude in the house style. **Picks are in bold.**
 
 ## Pinned comment
 > Final question 🧠 Why can a patient with mild lung fibrosis have a normal oxygen level at rest, but not during exercise? Answer below and I'll reply 👇
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **Transit time.** At rest, blood spends ~0.75 s in a lung capillary and O₂ normally loads in the first ~0.25 s, so even a thickened barrier has time to finish. In exercise, blood rushes through in ~0.25 s; with a thick barrier (slower diffusion, Fick's law) oxygen can't equilibrate in time, so the level falls.
 

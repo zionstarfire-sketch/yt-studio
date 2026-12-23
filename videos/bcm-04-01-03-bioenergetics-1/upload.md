@@ -2,6 +2,8 @@
 
 Title, description (chapters as search phrases, mnemonics, free sheet, practice questions, credit line, sources), hashtags and pinned comment: see `hooks-and-captions.md`.
 
+**App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
+
 **Title:** Exergonic vs Endergonic Reactions, ATP & Redox | Bioenergetics Explained (Biochemistry)
 
 **Tags:** exergonic vs endergonic, exergonic and endergonic reactions, bioenergetics, Gibbs free energy, delta G, free energy change, standard free energy change, delta G and equilibrium constant, coupled reactions, ATP hydrolysis, why ATP hydrolysis releases energy, ATP structure, phosphoanhydride bond, ATP energy currency, ATP ADP cycle, high energy compounds, high energy phosphate compounds, phosphoenolpyruvate, 1,3 bisphosphoglycerate, creatine phosphate, creatine kinase, substrate level phosphorylation, biological oxidation, oxidation vs reduction, OIL RIG, oxidizing agent vs reducing agent, NAD vs FAD, NADH NADPH, FADH2, niacin pellagra, riboflavin, dehydrogenase vs oxidase, redox potential, biochemistry lecture, USMLE step 1, MBBS, PLAB, NCLEX, nursing, pharmacy, MCAT, A level chemistry, A level biology, medical student

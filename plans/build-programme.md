@@ -44,6 +44,7 @@ Per video, "done" means:
 - [ ] Mock exam: General & Cell Physiology (~50 Qs from videos 1–7 banks), voice B, after the banks are reviewed.
 - [x] Web app v0 (waitlist + free sample mock + free PDF downloads) and v1 (course map, lessons, quizzes, timed mock, progress on device) in `web/`. Built 23 Dec: see web/README.md for going live (Cloudflare Pages, domain, form endpoint).
 - [x] Owner hand-off list (below).
+- [x] Web app promotion pack (23 Dec): invite-a-classmate links + bonus-mock reward, tracked links per video (`tools/promo/links.py` → `videos/<folder>/promo-links.md`, `{{APP_LINK:…}}` in descriptions and pinned comments), share-my-score cards, owner `/stats` page, welcome emails and class-group posts (`web/promo/`). Counting needs the Cloudflare KV binding `PROMO` + `STATS_KEY` (web/README.md → Going live).
 
 ## Owner hand-off (what only you can do)
 1. **Record** each video from `videos/<folder>/voice/RECORD.md` (upload `voice/raw/vo01.m4a`… or `take1.m4a`… to Drive or GitHub). Then Claude runs `align.py` and the final render. Optional before recording:
@@ -52,7 +53,7 @@ Per video, "done" means:
 3. **Flow clips**: 40 arrived on 23 Dec (8 videos). Still missing: 17, listed with full prompts in `plans/flow-missing.md` (PDH ×5, Synapse ×5, Anatomy 1 ×3, Anatomy 2 ×3, ETC shot 02). When they land, Claude extracts frames (`tools/clipframes.sh`, landscape is detected), sets the 3 or 4 guessed circle positions (AP syringe, muscle biceps, nerve monofilament, Anatomy 2 jumper) and renders the AI-voice Shorts.
 4. **Question banks**: tick `reviewed: true` on each question you have checked. Only reviewed questions appear in the web app, and the General & Cell Physiology mock exam (~50 Qs, voice B) is built from reviewed questions.
 5. **Theo**: scrubs only, no coat, no stethoscope (owner, 23 Dec). New poses from `characters/theo/RESTYLE.md`.
-6. **Web app online** (`web/README.md`): Cloudflare Pages (root `web`, build `npm install && npm run build`, output `out`), a domain, a form endpoint for the waitlist, and the site name / YouTube URL / corrections email variables.
+6. **Web app online** (`web/README.md`): Cloudflare Pages (root `web`, build `npm install && npm run build`, output `out`), a domain, a form endpoint for the waitlist, and the site name / YouTube URL / corrections email variables. For the promotion pack: a KV namespace bound as `PROMO`, a secret `STATS_KEY`, the domain in `plans/promo.json` (then `python3 tools/promo/links.py`), and the welcome emails in MailerLite or Buttondown (`web/promo/welcome-emails.md`).
 
 ## Log
 - 23 Dec: programme started. Scripts, banks, PDFs, packages, 3D (14/14), 2D edits (14/14) and web app v0+v1 done the same day. Water and Transport II AI Shorts rendered; the rest wait for Flow clips.

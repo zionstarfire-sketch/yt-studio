@@ -49,8 +49,7 @@ Written by Claude in the house style. **Picks are in bold.** The main video is t
 > 0:00 Checkpoint 3
 > 0:00 Recap and final question
 >
-> 📄 Free mnemonic sheet: [link]
-> 📝 Free practice questions: General & Cell Physiology mock exam (~50 questions) [link]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Previous: Junctions and cell signalling [link] · Next: Nerve & Muscle 1, the action potential [link]
 >
 > Sources: Guyton & Hall, Textbook of Medical Physiology, 14th ed., ch. 4–5; Ganong's Review of Medical Physiology, 26th ed., ch. 2 and 4; Boron & Boulpaep, Medical Physiology, 3rd ed., ch. 5–6; UK Kidney Association, Treatment of Acute Hyperkalaemia in Adults (2020).
@@ -61,6 +60,7 @@ Written by Claude in the house style. **Picks are in bold.** The main video is t
 
 ## Pinned comment
 > Final question 🧠 A patient's blood potassium falls to 2.5 mmol/L. Does the resting membrane potential get more negative or less negative, and why? Answer below and I'll reply 👇
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **More negative (hyperpolarised).** Less K⁺ outside means a steeper gradient, so E_K moves further from zero (61 × log(2.5/140) ≈ −107 mV) and more K⁺ leaves. The resting potential follows potassium, so the cell hyperpolarises: the mirror image of hyperkalaemia.
 

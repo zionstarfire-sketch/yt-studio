@@ -2,6 +2,8 @@
 
 Title, description (chapters as search phrases, mnemonics, free sheet + practice links, credit line, sources), hashtags and pinned comment: see `hooks-and-captions.md`.
 
+**App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
+
 **Title:** Neuromuscular Junction Physiology | Myasthenia Gravis vs Lambert-Eaton, End-Plate Potential & Neurotransmitters
 
 **Tags:** neuromuscular junction, neuromuscular junction physiology, neuromuscular transmission, motor end plate, end plate potential, miniature end plate potential, safety factor neuromuscular junction, nicotinic acetylcholine receptor, acetylcholine release, acetylcholinesterase, myasthenia gravis, Lambert-Eaton syndrome, myasthenia gravis vs Lambert-Eaton, botulinum toxin, how botox works, tetanus toxin, organophosphate poisoning, DUMBELS, SLUDGE, atropine pralidoxime, neostigmine, curare vs succinylcholine, depolarizing vs nondepolarizing neuromuscular blockers, neurotransmitters, types of neurotransmitters, excitatory vs inhibitory neurotransmitters, neuropeptides, catecholamine synthesis, nerve and muscle physiology, USMLE step 1, MBBS, PLAB, NCLEX, nursing, MCAT, pharmacy, physiotherapy, A level biology, medical student

@@ -4,6 +4,7 @@ import type { DataIndex, Question } from '@/lib/types';
 import { isObjective } from '@/lib/types';
 import { loadIndex, loadBanks, queryParam } from '@/lib/bank';
 import { shuffle, fmtTime } from '@/lib/base';
+import { loadPromo, BONUS_N } from '@/lib/promo';
 import ExamRunner from './ExamRunner';
 import QuizRunner from './QuizRunner';
 
@@ -29,6 +30,7 @@ export default function MockSetup() {
   const [pool, setPool] = useState<Question[][]>([]);
   const [run, setRun] = useState<Run | null>(null);
   const [key, setKey] = useState(0);
+  const [bonus, setBonus] = useState(false);
 
   useEffect(() => {
     loadIndex().then((d) => {
@@ -39,6 +41,7 @@ export default function MockSetup() {
       if (l && banks.some((b) => b.video === l)) { setScope('lessons'); setLessons([l]); }
       const first = banks[0] ? `${banks[0].subject}/${banks[0].sub}` : '';
       setSub(s && d.subcourses[s] ? s : first);
+      try { setBonus(!!loadPromo().unlocked); } catch { /* storage blocked */ }
     }).catch((e) => setErr(String(e.message || e)));
   }, []);
 
@@ -60,6 +63,15 @@ export default function MockSetup() {
   const avg = total ? pool.flat().reduce((a, q) => a + (q.time_s || 60), 0) / total : 60;
   const subs = Array.from(new Set(banks.map((b) => `${b.subject}/${b.sub}`)));
 
+  /** Classmate bonus: a fresh mixed set from every published lesson (same checked questions, new mix). */
+  async function startBonus() {
+    const all = await Promise.all(banks.map((b) => loadBanks([b])));
+    const qs = pick(all.map((x) => x.filter(isObjective)), BONUS_N);
+    setRun({ qs, time: qs.reduce((a, q) => a + (q.time_s || 60), 0), label: 'Bonus mock: every lesson mixed', mode: 'exam', neg: false });
+    setKey((k) => k + 1);
+    window.scrollTo({ top: 0 });
+  }
+
   function start() {
     const qs = pick(pool, count);
     const label = scope === 'sub' ? `Mock: ${ix!.subcourses[sub] || sub}` : `Mock: ${chosen.map((b) => b.title).join(' + ')}`;
@@ -76,6 +88,14 @@ export default function MockSetup() {
   }
 
   return (
+    <>
+    {bonus && (
+      <div className="card">
+        <p className="head" style={{ fontSize: '1.4rem', marginBottom: 4 }}>Your bonus mock ✓</p>
+        <p>Unlocked because a classmate joined through your link. {BONUS_N} questions mixed from every lesson, exam mode. A new mix every time.</p>
+        <button className="btn primary" onClick={startBonus}>Start the bonus mock</button>
+      </div>
+    )}
     <div className="card">
       <p className="f" style={{ fontWeight: 700, margin: '0 0 6px' }}>1. What to cover</p>
       <div className="row" style={{ marginBottom: 10 }}>
@@ -119,5 +139,6 @@ export default function MockSetup() {
       </div>
       <button className="btn primary block" disabled={!count} onClick={start}>Start the mock</button>
     </div>
+    </>
   );
 }

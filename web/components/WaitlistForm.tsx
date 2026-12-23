@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { creditInviter } from '@/lib/promo';
 import { WAITLIST_URL, WAITLIST_MODE, WAITLIST_FORMAT, YOUTUBE_URL } from '@/lib/site';
 
 const YEARS = ['A-level / pre-university', 'Year 1', 'Year 2', 'Year 3', 'Year 4', 'Year 5', 'Year 6 / final year', 'Graduate / exam prep (USMLE, NCLEX…)', 'Teacher / tutor', 'Other'];
@@ -58,6 +59,7 @@ export default function WaitlistForm() {
       // no-cors gives an opaque response: the request was sent, we can't read the result
       if (WAITLIST_MODE !== 'no-cors' && !res.ok) throw new Error(`The sign-up server answered ${res.status}.`);
       try { localStorage.removeItem(PENDING); localStorage.setItem(DONE, '1'); } catch { /* ignore */ }
+      creditInviter('waitlist');
       setState('ok');
     } catch (err) {
       setState('error');

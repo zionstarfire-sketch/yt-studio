@@ -55,8 +55,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors follow
 > 0:00 Checkpoint 3
 > 0:00 Recap and final question
 >
-> Free mnemonic sheet: [link]
-> Free practice questions: [link to the General & Cell Physiology mock exam / web app]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Previous: Transport II, pumps, cotransport and vesicles [link] · Next: Junctions and cell signalling.
 >
 > Sources: Guyton & Hall, Textbook of Medical Physiology, 14th ed., ch. 4 and 25; Boron & Boulpaep, Medical Physiology, 3rd ed., ch. 5; Ganong's Review of Medical Physiology, 26th ed., ch. 1; Spasovski G et al., Clinical practice guideline on hyponatraemia, Eur J Endocrinol 2014;170:G1–G47; Verbalis JG et al., Hyponatremia expert panel recommendations, Am J Med 2013;126(10 Suppl 1):S1–S42.
@@ -69,6 +68,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors follow
 
 ## Pinned comment
 > Final question 🧠 A patient already has a low sodium. Why could a lot of 5% dextrose make their brain swelling worse, even though the bag is isosmotic? Answer below and I'll reply 👇 · Free mnemonic sheet in the description.
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **The glucose doesn't stay.** Cells take it up and burn it, which leaves plain water. Free water is hypotonic, so it spreads into every cell, brain cells included, and drops the sodium further. Isosmotic in the bag, hypotonic in the body.
 

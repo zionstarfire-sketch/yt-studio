@@ -6,6 +6,9 @@ import type { Grade } from '@/lib/grade';
 import { tallies, type Tally } from '@/lib/progress';
 import { getJSON, fmtTime } from '@/lib/base';
 import QuestionView from './QuestionView';
+import ShareScore from './ShareScore';
+import InvitePanel from './InvitePanel';
+import { creditInviter } from '@/lib/promo';
 
 export interface Item { q: Question; r: Response; g: Grade; answered: boolean }
 
@@ -30,6 +33,7 @@ export default function Results({ items, durationS, title, onRetry, negativeMtf 
 }) {
   const [names, setNames] = useState<Record<string, string>>({});
   useEffect(() => { getJSON<Record<string, string>>('data/topic-names.json').then(setNames).catch(() => {}); }, []);
+  useEffect(() => { creditInviter('quiz'); }, []); // a finished quiz counts for the classmate who invited this device
   const score = items.reduce((a, x) => a + x.g.score, 0);
   const max = items.reduce((a, x) => a + x.g.max, 0);
   const p = max ? Math.round((score / max) * 100) : 0;
@@ -51,6 +55,8 @@ export default function Results({ items, durationS, title, onRetry, negativeMtf 
           {skipped ? ` · ${skipped} skipped` : ''} · {fmtTime(durationS)}{negativeMtf ? ' · negative marking on' : ''}
         </p>
       </div>
+      <ShareScore topic={title} pct={p} detail={`${right}/${items.length} fully right · ${fmtTime(durationS)}`} />
+      <InvitePanel compact />
       {weakest && topicRows.length > 1 && pct(weakest.t) < 80 && (
         <div className="sticky"><span className="head">Fix this first</span>{weakest.label}: {pct(weakest.t)}%. Rewatch that part of the lesson, then try its topic quiz.</div>
       )}

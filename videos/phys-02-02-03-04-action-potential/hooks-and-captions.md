@@ -52,8 +52,7 @@ Say the main phrase early: VO02 must say "action potential" and "graded potentia
 > 0:00 Checkpoint 3
 > 0:00 Recap and final question
 >
-> Free mnemonic sheet: [link]
-> Free practice questions: [link to the Nerve & Muscle practice exam / web app]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Previous: Membrane potentials · resting membrane potential [link] · Next: Nerve conduction · myelin, saltatory conduction & fibre types.
 >
 > Written & reviewed by an MBBS medical student. Educational content, not medical advice.
@@ -66,7 +65,7 @@ Say the main phrase early: VO02 must say "action potential" and "graded potentia
 
 ## Pinned comment
 > Final question 🧠 A patient's serum potassium rises sharply. Their muscles get weaker, not twitchier. Using the sodium channel's inactivation gate, explain why. Answer below and I'll reply 👇
-> Free mnemonic sheet + practice questions in the description.
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **Raised ECF K⁺ makes the resting potential less negative. Sitting partly depolarised slowly closes the Na⁺ inactivation gates, so fewer Na⁺ channels are ready to fire. Excitability falls → weakness and dangerous heart rhythms.**
 

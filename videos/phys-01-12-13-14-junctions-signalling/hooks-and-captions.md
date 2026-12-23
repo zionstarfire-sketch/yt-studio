@@ -55,8 +55,7 @@ Written by Claude in the house style, with the search doors from `plans/search-s
 > 0:00 Checkpoint 3
 > 0:00 Recap and final question
 >
-> 📄 Free mnemonic sheet: [link]
-> ✍️ Free practice questions: [link to the General & Cell Physiology mock exam, or the web app once it's live]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 >
 > Previous: Osmosis, Osmolarity & Tonicity [link] · Next: Membrane potentials, Nernst equation and the resting membrane potential.
 > Written & reviewed by an MBBS medical student. Educational content, not medical advice. The patients in this video are invented teaching cases.
@@ -69,7 +68,7 @@ Written by Claude in the house style, with the search doors from `plans/search-s
 
 ## Pinned comment
 > Final question 🧠 Adrenaline works in seconds. Cortisol takes hours. Explain why, using where each receptor is. Answer below and I'll reply 👇
-> 📄 Free mnemonic sheet for this video: [link]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **Location decides the family, and the family decides the speed.** Adrenaline is water-soluble, can't cross the membrane, and binds a surface G-protein receptor; second messengers like cAMP change proteins the cell already has, in seconds. Cortisol is a fat-soluble steroid, crosses the membrane and binds a receptor inside the cell; it changes which genes are read, and new proteins take hours to make.
 

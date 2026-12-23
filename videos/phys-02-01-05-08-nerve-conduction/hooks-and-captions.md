@@ -58,8 +58,7 @@ Say the main phrase early: VO01/VO02 should say "myelin" and "nerve fibre" withi
 > 0:00 Checkpoint 5
 > 0:00 Recap and final question
 >
-> Free mnemonic sheet: [link]
-> Free practice questions: [link to the Nerve & Muscle practice exam / web app]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Previous: Graded potential vs action potential [link] · Next: The synapse · how neurons talk.
 >
 > Written & reviewed by an MBBS medical student. Educational content, not medical advice.
@@ -72,7 +71,7 @@ Say the main phrase early: VO01/VO02 should say "myelin" and "nerve fibre" withi
 
 ## Pinned comment
 > Final question 🧠 A patient with Guillain-Barré has a median nerve conduction velocity of 25 m/s. Using length constant and capacitance, explain why the nerve got slower. Answer below and I'll reply 👇
-> Free mnemonic sheet + practice questions in the description.
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **Losing Schwann cell myelin drops membrane resistance (current leaks out, length constant shortens) and raises capacitance (more charge needed to change the voltage). So less current reaches the next node and it takes longer to reach threshold; each node fires late, velocity falls (≈ half the normal ≳ 50 m/s). Too much leak and the node doesn't fire at all: conduction block.**
 

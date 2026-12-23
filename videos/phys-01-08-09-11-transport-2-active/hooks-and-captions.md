@@ -54,7 +54,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors follow
 > 0:00 Checkpoint 3
 > 0:00 Recap and final question
 >
-> Free mnemonic sheet: [link]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Practice questions for this video: [link to the mock exam / web app]
 > Previous: Simple vs Facilitated Diffusion & Fick's Law [link] · Next: Osmosis, tonicity and cell volume.
 >
@@ -68,6 +68,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors follow
 
 ## Pinned comment
 > Final question 🧠 If every sodium–potassium pump in a cell stopped, why would the cell slowly swell? Answer below and I'll reply 👇 (Free mnemonic sheet in the description.)
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **Sodium leaks in all the time; the pump normally throws it out as fast as it enters, so it acts as if it can't get in. Stop the pump, sodium builds up inside, water follows it by osmosis, and the cell swells. That's the next video: osmosis and tonicity.**
 

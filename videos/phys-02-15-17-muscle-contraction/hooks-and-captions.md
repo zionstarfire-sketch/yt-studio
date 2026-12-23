@@ -59,8 +59,7 @@ Say the main phrase early: the hook and VO02 should say "muscle contraction" or 
 > 0:00 Viva: from action potential to power stroke
 > 0:00 Recap and final question
 >
-> Free mnemonic sheet: [link]
-> Free practice questions: [link to the Nerve & Muscle practice exam / web app]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Previous: Neurotransmitters and the neuromuscular junction [link] · Next: Muscle mechanics · length–tension, twitch, summation & tetanus.
 >
 > Written & reviewed by an MBBS medical student. Educational content, not medical advice. The patient in this video is an invented teaching case.
@@ -73,7 +72,7 @@ Say the main phrase early: the hook and VO02 should say "muscle contraction" or 
 
 ## Pinned comment
 > Final question 🧠 Dantrolene treats malignant hyperthermia. Would it also stop the rigidity of rigor mortis? Explain why, from the mechanism. Answer below and I'll reply 👇
-> Free mnemonic sheet + practice questions in the description.
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **No. Dantrolene blocks Ca²⁺ release through RyR1, which fixes the calcium leak in malignant hyperthermia. Rigor mortis is a lack of ATP: the myosin heads finish the power stroke and can't let go, because ATP binding is what detaches them. Blocking calcium release can't free a head that's already stuck.**
 

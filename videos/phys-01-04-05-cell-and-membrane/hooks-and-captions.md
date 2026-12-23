@@ -49,6 +49,7 @@ Written by Claude in the house style. **Picks are in bold.**
 > 15:38 Checkpoint 3
 > 16:09 Recap and final question
 >
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Previous: Physiology Foundations [link] · Next: Transport I, diffusion and Fick's law.
 > Written & reviewed by an MBBS medical student. Educational content for students, not medical advice.
 > Sources: Guyton & Hall, Textbook of Medical Physiology, 14th ed., ch. 2; Alberts et al., Molecular Biology of the Cell, 6th ed.; Robbins & Cotran Pathologic Basis of Disease, 10th ed.
@@ -58,6 +59,7 @@ Written by Claude in the house style. **Picks are in bold.**
 
 ## Pinned comment
 > Final question 🧠 A drug stops microtubules from forming. Why does that stop a cancer cell from dividing? Answer below and I'll reply 👇
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **No microtubules, no mitotic spindle.** The chromosomes can't be pulled apart, so the cell gets stuck in mitosis (metaphase) and dies. That's how vincristine works; colchicine uses the same mechanism to calm gout inflammation.
 

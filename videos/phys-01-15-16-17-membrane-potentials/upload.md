@@ -2,6 +2,8 @@
 
 Title, description (search-phrase chapters, mnemonics, free sheet and practice-question lines, sources, credit line), hashtags and pinned comment: see `hooks-and-captions.md`.
 
+**App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
+
 **Title:** Resting Membrane Potential & Nernst Equation Explained | Gibbs-Donnan | Physiology
 
 **Tags:** resting membrane potential, nernst equation, equilibrium potential, nernst potential, diffusion potential, potassium equilibrium potential, sodium equilibrium potential, goldman equation, goldman hodgkin katz, sodium potassium pump electrogenic, membrane potential physiology, hyperkalemia, hyperkalaemia ECG, peaked T waves, gibbs donnan equilibrium, donnan effect, cytotoxic edema, cell physiology, USMLE step 1, MBBS, PLAB, NCLEX, nursing, MCAT, A level biology, medical student

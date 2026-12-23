@@ -56,8 +56,7 @@ Say the main phrase early: VO02 says "neuromuscular junction" and VO04 "neurotra
 > 0:00 Checkpoint 3: Lambert-Eaton case
 > 0:00 Recap and final question
 >
-> Free mnemonic sheet: [link]
-> Free practice questions: [link to the Nerve & Muscle practice exam / web app]
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Previous: The synapse [link] · Next: How muscle contracts: the sarcomere and the cross-bridge cycle.
 >
 > Written & reviewed by an MBBS medical student. Educational content, not medical advice. The patients in this video are invented teaching cases.
@@ -70,7 +69,7 @@ Say the main phrase early: VO02 says "neuromuscular junction" and VO04 "neurotra
 
 ## Pinned comment
 > Final question 🧠 Neostigmine reverses curare, but it can deepen a succinylcholine block. Using the receptor and the sodium channel, explain why. Answer below and I'll reply 👇
-> Free mnemonic sheet + practice questions in the description.
+> Free practice questions + mnemonic sheet for this video: {{APP_LINK:pinned}}
 
 Your reply: **Curare competes with ACh for the receptor, so more ACh (AChE blocked) pushes it off and the block reverses. Succinylcholine is an agonist that already holds the end plate depolarised; the Na⁺ channels around it are stuck inactivated. More ACh just adds more depolarisation, so the block deepens. Curare Competes, Sux Stays.**
 
