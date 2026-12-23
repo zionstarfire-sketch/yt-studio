@@ -1,0 +1,1166 @@
+{
+ "meta": {
+  "course": "anatomy",
+  "subcourse": "01-introduction-and-terminology",
+  "video": "ana-01-01-04-terminology",
+  "title": "Anatomical Terminology: position, planes, directions and movements",
+  "status": "36-question bank: 17 MCQ, 4 MTF, 3 SATA, 4 gap, 3 TF, 2 essay, 3 viva (viva ana-0101-034 = the video's spoken viva, VO26); recall-heavy (name the term, labelling gaps, term-matching MTF); answers need the owner's review"
+ },
+ "questions": [
+  {
+   "id": "ana-0101-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "A-level",
+    "NCLEX"
+   ],
+   "stem": "The word 'anatomy' comes from Greek. What does it literally mean?",
+   "options": [
+    "Study of function",
+    "Cutting up",
+    "Structure of cells",
+    "Naming of parts"
+   ],
+   "answer": 1,
+   "explanation": "Ana + tomē = cutting up: anatomy began as dissection.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-002",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Which statement defines systemic anatomy?",
+   "options": [
+    "Studying all the structures of one body region together",
+    "Studying one organ system throughout the whole body",
+    "Studying structures that can be seen and felt through the skin",
+    "Studying tissues under a microscope"
+   ],
+   "answer": 1,
+   "explanation": "Systemic = one system end to end (one bus line); regional = one region at a time (one district).",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-003",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "A-level",
+    "NCLEX"
+   ],
+   "stem": "Feeling the radial pulse at the wrist is an example of which approach to anatomy?",
+   "options": [
+    "Microscopic anatomy",
+    "Systemic anatomy",
+    "Surface anatomy",
+    "Regional anatomy"
+   ],
+   "answer": 2,
+   "explanation": "Surface anatomy is what you can see and feel through the skin.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-004",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "In the anatomical position, which way do the palms face?",
+   "options": [
+    "Against the thighs",
+    "Backwards",
+    "Forwards (anteriorly)",
+    "Towards each other"
+   ],
+   "answer": 2,
+   "explanation": "Everything faces you: face, palms and toes point forward. Palms forward keeps the radius and ulna parallel and the thumb lateral.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-005",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "An MRI slice divides the body into front and back parts. Which plane is it?",
+   "options": [
+    "Median",
+    "Sagittal",
+    "Coronal",
+    "Transverse"
+   ],
+   "answer": 2,
+   "explanation": "Crown, ear to ear, splits front from back. Median/sagittal split left from right; transverse splits top from bottom.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-006",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "On CT scans, the transverse plane is usually called the…",
+   "options": [
+    "Coronal plane",
+    "Axial plane",
+    "Frontal plane",
+    "Parasagittal plane"
+   ],
+   "answer": 1,
+   "explanation": "CT acquires axial (transverse) slices and rebuilds sagittal and coronal views from them.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-007",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "A-level",
+    "NCLEX"
+   ],
+   "stem": "A vertical plane parallel to the median plane but passing through one eye is called…",
+   "options": [
+    "Coronal",
+    "Frontal",
+    "Parasagittal",
+    "Transverse"
+   ],
+   "answer": 2,
+   "explanation": "Any vertical plane parallel to the median is sagittal; off the midline it is parasagittal.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-008",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    2,
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "In the anatomical position, how is the radius related to the ulna, and the wrist to the elbow?",
+   "options": [
+    "Lateral, and distal",
+    "Medial, and distal",
+    "Lateral, and proximal",
+    "Medial, and proximal"
+   ],
+   "answer": 0,
+   "explanation": "Palms forward put the thumb lateral and the radius is on the thumb side; the wrist is farther from the root of the limb, so distal.",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-009",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Which sentence uses the terms of relationship correctly?",
+   "options": [
+    "The head is proximal to the chest",
+    "The knee is superior to the ankle, so it is distal",
+    "The head is superior to the chest",
+    "The ankle is proximal to the knee"
+   ],
+   "answer": 2,
+   "explanation": "Proximal/distal are for limbs and branching or tube-like structures; on the head and trunk use superior/inferior. The knee is proximal to the ankle.",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-010",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "A stroke in the left cerebral hemisphere weakens the right arm and leg. Which term describes the side of the weakness relative to the lesion?",
+   "options": [
+    "Ipsilateral",
+    "Contralateral",
+    "Bilateral",
+    "Medial"
+   ],
+   "answer": 1,
+   "explanation": "The main motor pathway crosses over in the lower brainstem, so the weakness is on the opposite (contralateral) side.",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-011",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "In which plane do flexion and extension take place?",
+   "options": [
+    "Sagittal",
+    "Coronal",
+    "Transverse",
+    "Axial"
+   ],
+   "answer": 0,
+   "explanation": "Fold in the arrow plane: flexion and extension occur in sagittal planes; abduction/adduction in the coronal; rotation in the transverse.",
+   "source_vo": "VO17-VO18",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-012",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "At which joints do pronation and supination occur?",
+   "options": [
+    "The wrist (radiocarpal) joint",
+    "The elbow (humeroulnar) joint only",
+    "The proximal and distal radioulnar joints",
+    "The carpometacarpal joints"
+   ],
+   "answer": 2,
+   "explanation": "The radius rotates around the ulna at the radioulnar joints at the top and bottom of the forearm; the hand just comes along.",
+   "source_vo": "VO19-VO20",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-013",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "A patient was hit on the outer side of the leg just below the knee. Now their toes drag when they walk. Which movement has been lost?",
+   "options": [
+    "Plantarflexion",
+    "Dorsiflexion",
+    "Inversion",
+    "Adduction"
+   ],
+   "answer": 1,
+   "explanation": "The common fibular nerve wraps around the neck of the fibula; injury there loses dorsiflexion (foot drop). Eversion weakens too; plantarflexion (calf, tibial nerve) is spared.",
+   "source_vo": "VO24",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-014",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "An injury to the accessory nerve in the neck would most weaken which movement?",
+   "options": [
+    "Protraction of the mandible",
+    "Elevation of the scapula (shrugging)",
+    "Supination of the forearm",
+    "Inversion of the foot"
+   ],
+   "answer": 1,
+   "explanation": "The accessory nerve supplies trapezius, which lifts the shoulder; injury gives a weak shrug.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-015",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    4
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "With the hand flat, a student moves the thumb away from the index finger, staying in the plane of the palm. What is this movement?",
+   "options": [
+    "Abduction of the thumb",
+    "Extension of the thumb",
+    "Opposition",
+    "Lateral rotation of the thumb"
+   ],
+   "answer": 1,
+   "explanation": "The thumb is turned about 90° relative to the fingers, so flexion/extension happen in the plane of the palm; abduction lifts it forward out of the palm at right angles.",
+   "source_vo": "VO23",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-016",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Most ankle sprains are inversion injuries. Which structures are usually stretched or torn?",
+   "options": [
+    "Ligaments on the medial side of the ankle",
+    "Ligaments on the lateral side of the ankle",
+    "The Achilles tendon",
+    "The plantar fascia"
+   ],
+   "answer": 1,
+   "explanation": "In inversion the sole turns in and the foot rolls in, which stretches the ligaments on the outer (lateral) side of the ankle.",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-017",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "A-level",
+    "NCLEX"
+   ],
+   "stem": "Which movement is described as 'the limb traces a cone, combining flexion, abduction, extension and adduction'?",
+   "options": [
+    "Rotation",
+    "Circumduction",
+    "Protraction",
+    "Elevation"
+   ],
+   "answer": 1,
+   "explanation": "Circumduction strings the other movements together; the hand draws a circle and the limb traces a cone, best at the shoulder and hip.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-018",
+   "type": "mtf",
+   "bloom": 1,
+   "topic": [
+    2,
+    3
+   ],
+   "difficulty": 1,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Term matching. Each line pairs a term with its synonym or meaning. Which pairs are correct?",
+   "statements": [
+    {
+     "text": "Coronal plane = frontal plane",
+     "answer": true,
+     "why": "Corona = crown; also called frontal."
+    },
+    {
+     "text": "Transverse plane = axial plane (on CT)",
+     "answer": true,
+     "why": "Belt plane; axial on CT and MRI."
+    },
+    {
+     "text": "Ventral = posterior",
+     "answer": false,
+     "why": "Ventral (venter = belly) = anterior; dorsal = posterior."
+    },
+    {
+     "text": "Caudal = toward the tail",
+     "answer": true,
+     "why": "Cauda = tail; cranial = toward the skull."
+    },
+    {
+     "text": "Median plane = parasagittal plane",
+     "answer": false,
+     "why": "The median is the exact midline; parasagittal planes are off the midline."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO06, VO11",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-019",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Concerning the anatomical position and the planes:",
+   "statements": [
+    {
+     "text": "A patient lying face up is supine.",
+     "answer": true,
+     "why": "sUPine = face up."
+    },
+    {
+     "text": "Left and right refer to the observer's left and right.",
+     "answer": false,
+     "why": "Always the patient's own left and right."
+    },
+    {
+     "text": "The median plane divides the body into equal right and left halves.",
+     "answer": true,
+     "why": "It runs straight down the midline."
+    },
+    {
+     "text": "A sagittal plane divides the body into superior and inferior parts.",
+     "answer": false,
+     "why": "Sagittal splits right from left; transverse splits top from bottom."
+    },
+    {
+     "text": "The transverse plane is horizontal.",
+     "answer": true,
+     "why": "Belt plane."
+    }
+   ],
+   "explanation": "True: a, c, e. False: b, d.",
+   "source_vo": "VO05-VO06",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-020",
+   "type": "mtf",
+   "bloom": 1,
+   "topic": [
+    3
+   ],
+   "difficulty": 1,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Term matching. Is each term correctly matched to its meaning?",
+   "statements": [
+    {
+     "text": "Medial: nearer the midline",
+     "answer": true,
+     "why": "Latus = side; lateral is farther from the midline."
+    },
+    {
+     "text": "Proximal: nearer the root of a limb",
+     "answer": true,
+     "why": "Proximal like proximity."
+    },
+    {
+     "text": "Plantar: the back of the hand",
+     "answer": false,
+     "why": "Plantar = sole of the foot (planta); the back of the hand is the dorsum."
+    },
+    {
+     "text": "Ipsilateral: on the opposite side",
+     "answer": false,
+     "why": "Ipsi = same; contralateral is opposite."
+    },
+    {
+     "text": "Deep: farther from the surface",
+     "answer": true,
+     "why": "Bone is deep to muscle."
+    }
+   ],
+   "explanation": "True: a, b, e. False: c, d.",
+   "source_vo": "VO11-VO12",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-021",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Term matching for movements. Is each movement correctly described?",
+   "statements": [
+    {
+     "text": "Abduction moves a limb away from the midline.",
+     "answer": true,
+     "why": "To abduct is to take away."
+    },
+    {
+     "text": "Finger abduction is measured from the index finger.",
+     "answer": false,
+     "why": "The midline for the fingers is the middle finger; for the toes, the second toe."
+    },
+    {
+     "text": "Opening the mouth is depression of the mandible.",
+     "answer": true,
+     "why": "Elevation lifts, depression lowers."
+    },
+    {
+     "text": "Dorsiflexion points the toes down, as in standing on tiptoe.",
+     "answer": false,
+     "why": "That's plantarflexion; dorsiflexion lifts the toes toward the shin."
+    },
+    {
+     "text": "Protraction of the scapula slides it forward around the chest wall.",
+     "answer": true,
+     "why": "Retraction pulls it back."
+    }
+   ],
+   "explanation": "True: a, c, e. False: b, d.",
+   "source_vo": "VO17-VO22",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-022",
+   "type": "sata",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Which are features of the anatomical position? Select all that apply.",
+   "options": [
+    "Standing upright",
+    "Palms facing forward",
+    "Palms against the thighs",
+    "Head, eyes and toes facing forward",
+    "Lower limbs together",
+    "Lying supine"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "explanation": "Everything faces you: upright, face, palms and toes forward, upper limbs by the sides, lower limbs together. The description stays the same whatever the patient's real position.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-023",
+   "type": "sata",
+   "bloom": 1,
+   "topic": [
+    3
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "A-level",
+    "NCLEX"
+   ],
+   "stem": "Which of these are among the six pairs of terms of relationship (Silly Ants March Past Sleeping Insects)? Select all that apply.",
+   "options": [
+    "Superior / inferior",
+    "Proximal / distal",
+    "Flexion / extension",
+    "Superficial / deep",
+    "Supine / prone",
+    "Ipsilateral / contralateral"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "explanation": "Superior, Anterior, Medial, Proximal, Superficial, Ipsilateral, each with its opposite. Flexion/extension are movements; supine/prone are body positions.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-024",
+   "type": "sata",
+   "bloom": 4,
+   "topic": [
+    4
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The common fibular nerve is injured at the neck of the fibula. Which are expected? Select all that apply.",
+   "options": [
+    "Loss of dorsiflexion",
+    "Toes drag when walking (foot drop)",
+    "Weak eversion",
+    "Loss of plantarflexion"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Dorsiflexion is lost (foot drop) and eversion weakens. Plantarflexion is the calf, supplied by the tibial nerve, which is fine.",
+   "source_vo": "VO21, VO24",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-025",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 3,
+   "time_s": 70,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Label the planes. Arrow = the ___ plane (splits left from right). Crown = the ___ plane (splits front from back). Belt = the ___ plane (splits top from bottom).",
+   "answers": [
+    [
+     "sagittal",
+     "median",
+     "midsagittal"
+    ],
+    [
+     "coronal",
+     "frontal"
+    ],
+    [
+     "transverse",
+     "axial",
+     "horizontal"
+    ]
+   ],
+   "explanation": "Sagitta = arrow, corona = crown; the belt is horizontal (axial on CT).",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-026",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    3
+   ],
+   "difficulty": 1,
+   "marks": 3,
+   "time_s": 70,
+   "tags": [
+    "MBBS",
+    "A-level",
+    "NCLEX"
+   ],
+   "stem": "Silly Ants March Past Sleeping Insects: Superior, Anterior, ___, ___, Superficial, ___.",
+   "answers": [
+    [
+     "medial"
+    ],
+    [
+     "proximal"
+    ],
+    [
+     "ipsilateral"
+    ]
+   ],
+   "explanation": "The six pairs: superior/inferior, anterior/posterior, medial/lateral, proximal/distal, superficial/deep, ipsilateral/contralateral.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-027",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    3
+   ],
+   "difficulty": 1,
+   "marks": 3,
+   "time_s": 70,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Label the surfaces. The palm of the hand is the ___ surface. The sole of the foot is the ___ surface. The top of the foot is called the ___.",
+   "answers": [
+    [
+     "palmar"
+    ],
+    [
+     "plantar"
+    ],
+    [
+     "dorsum",
+     "dorsal surface",
+     "dorsum of the foot"
+    ]
+   ],
+   "explanation": "Planta = sole. The dorsum is the back of the hand and the top of the foot (picture a dog on four legs).",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-028",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 4,
+   "time_s": 80,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Name the movement words. Fold = flexion / ___. Fly = abduction / ___. Flip = pronation / ___. Point = dorsiflexion / ___.",
+   "answers": [
+    [
+     "extension"
+    ],
+    [
+     "adduction"
+    ],
+    [
+     "supination"
+    ],
+    [
+     "plantarflexion",
+     "plantar flexion"
+    ]
+   ],
+   "explanation": "Fold, Fly, Twist, Cone, Flip, Tilt, Point, Slide, Shrug: each word carries a pair of opposite movements (rotation and circumduction are the exceptions).",
+   "source_vo": "VO16-VO21",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-029",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "Supination happens at the wrist joint.",
+   "answer": false,
+   "explanation": "It happens at the proximal and distal radioulnar joints; the hand comes along for the ride.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-030",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX",
+    "A-level"
+   ],
+   "stem": "The supinated forearm (palm forward) is the position of the forearm in the anatomical position.",
+   "answer": true,
+   "explanation": "Supinated = palm forward = anatomical position: soup in the bowl. Pronated = palm back.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-031",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Proximal and distal can be used for arteries, nerves and the gut, measured from where they start.",
+   "answer": true,
+   "explanation": "They are used for limbs and for structures that branch or run like a tube, measured from their origin.",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-032",
+   "type": "essay",
+   "bloom": 3,
+   "topic": [
+    2
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Describe the anatomical position and the four anatomical planes. Explain how the planes are used in CT and MRI.",
+   "model_answer": "The anatomical position is standing erect with the head, eyes and toes directed forward, the upper limbs by the sides with the palms facing anteriorly, and the lower limbs together. Every description refers to it whatever the patient's real position, and left and right are the patient's own. The median plane is vertical and passes through the midline, dividing the body into equal right and left halves. Any vertical plane parallel to it is a sagittal plane (parasagittal when off the midline); sagittal planes divide the body into right and left parts. The coronal (frontal) plane is vertical and at right angles to the median, dividing the body into anterior and posterior parts. The transverse (horizontal) plane divides it into superior and inferior parts. CT acquires transverse slices, called axial, and a computer rebuilds them into sagittal and coronal views; a median sagittal view shows the spine top to bottom in one picture. Axial images are viewed from the feet, so the patient's right is on the viewer's left.",
+   "marking_points": [
+    {
+     "point": "Correct definition of the anatomical position (upright; head, eyes, toes forward; palms anterior; lower limbs together)",
+     "marks": 2
+    },
+    {
+     "point": "All descriptions refer to it; patient's own left and right",
+     "marks": 1
+    },
+    {
+     "point": "Median and sagittal/parasagittal planes: right and left parts",
+     "marks": 2
+    },
+    {
+     "point": "Coronal (frontal) plane: anterior and posterior parts",
+     "marks": 2
+    },
+    {
+     "point": "Transverse (horizontal) plane: superior and inferior parts; = axial on CT",
+     "marks": 2
+    },
+    {
+     "point": "Imaging use: axial slices rebuilt into sagittal and coronal views",
+     "marks": 1
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO05-VO07",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-033",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    4
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Describe the movements of the forearm and of the foot and ankle, naming the joints or planes involved, and relate them to two common injuries.",
+   "model_answer": "Pronation and supination are forearm movements. Supination turns the palm forward (or up with the elbow bent), which is the anatomical position; pronation turns it backward (or down). They happen at the proximal and distal radioulnar joints as the radius rotates around the ulna, crossing it in pronation and lying parallel in supination; they do not happen at the wrist. Biceps is a strong supinator with the elbow bent. At the ankle, dorsiflexion lifts the foot toward its dorsum (toes toward the shin) and plantarflexion points the toes toward the sole, as in standing on tiptoe. Inversion turns the sole inward to face the other foot and eversion turns it outward. Most ankle sprains are inversion injuries that stretch or tear the ligaments on the lateral side of the ankle. Injury to the common fibular nerve at the neck of the fibula loses dorsiflexion, so the toes drag (foot drop), and eversion weakens; plantarflexion is spared.",
+   "marking_points": [
+    {
+     "point": "Pronation and supination defined correctly (palm back/down vs forward/up)",
+     "marks": 2
+    },
+    {
+     "point": "Occur at the proximal and distal radioulnar joints; radius rotates around the ulna (not the wrist)",
+     "marks": 2
+    },
+    {
+     "point": "Dorsiflexion and plantarflexion defined",
+     "marks": 2
+    },
+    {
+     "point": "Inversion and eversion defined",
+     "marks": 1
+    },
+    {
+     "point": "Inversion sprain → lateral ankle ligaments",
+     "marks": 1
+    },
+    {
+     "point": "Common fibular nerve at fibular neck → loss of dorsiflexion → foot drop",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO19-VO24",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-034",
+   "type": "viva",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "What is the anatomical position, and why does every anatomical description refer to it?",
+   "model_answer": "The anatomical position is standing upright with the head, eyes and toes facing forward, the upper limbs by the sides with the palms facing forward, and the lower limbs together. Every term of position and movement refers to this pose, whatever the patient's real position (supine, prone or sitting), so descriptions don't change with the bed. Left and right are always the patient's own.",
+   "marking_points": [
+    {
+     "point": "Standing upright; head, eyes and toes forward; upper limbs by the sides, palms forward; lower limbs together",
+     "marks": 1
+    },
+    {
+     "point": "All terms of position and movement refer to it, whatever the patient's real position (supine, prone, sitting)",
+     "marks": 1
+    },
+    {
+     "point": "Left and right are always the patient's own",
+     "marks": 1
+    }
+   ],
+   "explanation": "Three marking points, said out loud.",
+   "source_vo": "VO26",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-035",
+   "type": "viva",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Define pronation and supination. Where do they happen, and what moves?",
+   "model_answer": "Supination turns the palm forward, or up with the elbow bent; it is the forearm's position in the anatomical position. Pronation turns the palm backward, or down. They happen at the proximal and distal radioulnar joints, not at the wrist: the radius rotates around the ulna, crossing over it in pronation and lying parallel in supination.",
+   "marking_points": [
+    {
+     "point": "Supination = palm forward/up (anatomical position); pronation = palm back/down",
+     "marks": 1
+    },
+    {
+     "point": "At the proximal and distal radioulnar joints, not the wrist",
+     "marks": 1
+    },
+    {
+     "point": "The radius rotates around the ulna, crossing it in pronation",
+     "marks": 1
+    }
+   ],
+   "explanation": "Three marking points, said out loud.",
+   "source_vo": "VO19-VO20",
+   "reviewed": false
+  },
+  {
+   "id": "ana-0101-036",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "A patient has foot drop after a blow to the outer side of the leg below the knee. Explain it.",
+   "model_answer": "The common fibular nerve wraps around the neck of the fibula, on the outer side just below the knee, so it is easily injured there. Injury loses dorsiflexion, so the toes can't be lifted toward the shin and they drag when walking: foot drop. Eversion is weakened too, but plantarflexion is spared because the calf is supplied by the tibial nerve.",
+   "marking_points": [
+    {
+     "point": "Common fibular nerve injured at the neck of the fibula",
+     "marks": 1
+    },
+    {
+     "point": "Loss of dorsiflexion → toes drag = foot drop",
+     "marks": 1
+    },
+    {
+     "point": "Eversion weak; plantarflexion spared (tibial nerve)",
+     "marks": 1
+    }
+   ],
+   "explanation": "Three marking points, said out loud.",
+   "source_vo": "VO21, VO24",
+   "reviewed": false
+  }
+ ]
+}

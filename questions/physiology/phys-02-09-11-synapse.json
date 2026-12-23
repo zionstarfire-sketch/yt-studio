@@ -1,0 +1,1181 @@
+{
+  "meta": {
+    "course": "physiology",
+    "subcourse": "02-nerve-and-muscle",
+    "video": "phys-02-09-11-synapse",
+    "title": "The synapse: chemical synapse and transmitter release, EPSPs and IPSPs, summation, presynaptic inhibition and the properties of synapses",
+    "status": "39-question practice bank: 22 MCQ, 3 MTF, 3 SATA, 3 GAP, 3 TF, 2 ESSAY, 3 VIVA; answers need the owner's review. phys-0209-037 is the video's spoken viva (VO26)."
+  },
+  "questions": [
+    {
+      "id": "phys-0209-001",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        9
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "NCLEX"
+      ],
+      "stem": "Which ion entering the presynaptic terminal directly triggers neurotransmitter release?",
+      "options": [
+        "Sodium",
+        "Potassium",
+        "Calcium",
+        "Chloride"
+      ],
+      "answer": 2,
+      "explanation": "Depolarisation opens voltage-gated Ca²⁺ channels at the active zones; Ca²⁺ entry triggers vesicle fusion. No Ca²⁺, no release.",
+      "source_vo": "VO05",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-002",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        9
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "MCAT"
+      ],
+      "stem": "How wide is the synaptic cleft of a chemical synapse, approximately?",
+      "options": [
+        "0.2–0.4 nm",
+        "2–4 nm",
+        "20–30 nm",
+        "2–3 µm"
+      ],
+      "answer": 2,
+      "explanation": "The cleft is about 20–30 nm, too wide for current to jump, so the message is converted into a chemical. 2–4 nm is the gap-junction gap.",
+      "source_vo": "VO04",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-003",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        9
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Extracellular Ca²⁺ is lowered (or Mg²⁺ raised) around a synapse. What happens to transmission?",
+      "options": [
+        "It increases, because the terminal depolarises more easily",
+        "It weakens, because less Ca²⁺ enters and fewer vesicles fuse",
+        "It is unchanged, because Ca²⁺ only acts postsynaptically",
+        "It stops completely, because the action potential cannot reach the terminal"
+      ],
+      "answer": 1,
+      "explanation": "Less Ca²⁺ outside means less Ca²⁺ entry and fewer vesicles fusing; Mg²⁺ competes with Ca²⁺ at the channels, giving the same result. The action potential still arrives.",
+      "source_vo": "VO05",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-004",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        9
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS",
+        "MCAT"
+      ],
+      "stem": "Which protein acts as the calcium sensor that triggers vesicle fusion?",
+      "options": [
+        "Synaptobrevin (VAMP)",
+        "Syntaxin",
+        "Synaptotagmin",
+        "SNAP-25"
+      ],
+      "answer": 2,
+      "explanation": "Ca²⁺ binds synaptotagmin on the vesicle; the SNARE zip then closes fully and the membranes fuse. The other three are SNAREs.",
+      "source_vo": "VO06",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-005",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        9
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS",
+        "PLAB"
+      ],
+      "stem": "A toxin cleaves SNAP-25 in a nerve terminal. What is the direct effect?",
+      "options": [
+        "Ca²⁺ can no longer enter the terminal",
+        "Vesicles cannot fuse, so transmitter is not released",
+        "Postsynaptic receptors are blocked",
+        "Transmitter is not broken down in the cleft"
+      ],
+      "answer": 1,
+      "explanation": "SNAP-25 is a surface SNARE. Ca²⁺ still enters, but the zip cannot close, so the vesicle never fuses. (Checkpoint 1.)",
+      "source_vo": "VO12",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-006",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        9
+      ],
+      "difficulty": 3,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS",
+        "PLAB",
+        "NCLEX"
+      ],
+      "stem": "A man develops lockjaw and spasms days after an infected wound. In which cells does tetanus toxin cause the key defect?",
+      "options": [
+        "Skeletal muscle fibres, by blocking ACh receptors",
+        "Motor nerve terminals at the muscle, by blocking ACh release",
+        "Inhibitory neurons in the spinal cord, by stopping glycine and GABA release",
+        "Sensory neurons, by blocking voltage-gated Na⁺ channels"
+      ],
+      "answer": 2,
+      "explanation": "The toxin travels up the motor nerve into the spinal cord, cuts synaptobrevin in inhibitory neurons, so glycine and GABA are not released and motor neurons fire nonstop (spastic). Option B describes botulinum (flaccid).",
+      "source_vo": "VO07",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-007",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        9
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS",
+        "PLAB"
+      ],
+      "stem": "Why does botulinum toxin cause flaccid paralysis while tetanus toxin causes spastic paralysis?",
+      "options": [
+        "Botulinum blocks ACh receptors; tetanus blocks AChE",
+        "Botulinum cuts SNAREs at ACh-releasing terminals including those on muscle; tetanus cuts them in spinal inhibitory neurons",
+        "Botulinum acts on glycine receptors; tetanus on GABA receptors",
+        "Botulinum stops Ca²⁺ entry; tetanus increases it"
+      ],
+      "answer": 1,
+      "explanation": "Same kind of scissors, different place. Botulinum stays at cholinergic terminals, so no ACh reaches the muscle (accelerator cut). Tetanus silences the spinal brakes.",
+      "source_vo": "VO07",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-008",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        9
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "MCAT"
+      ],
+      "stem": "Which is a metabotropic receptor?",
+      "options": [
+        "Nicotinic acetylcholine receptor",
+        "GABA-A receptor",
+        "AMPA receptor",
+        "Muscarinic acetylcholine receptor"
+      ],
+      "answer": 3,
+      "explanation": "Muscarinic receptors are G-protein coupled (metabotropic). Nicotinic, GABA-A and AMPA receptors are ligand-gated ion channels (ionotropic).",
+      "source_vo": "VO08",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-009",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        9
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "NCLEX"
+      ],
+      "stem": "How do SSRI antidepressants increase serotonin's effect at the synapse?",
+      "options": [
+        "They inhibit the enzyme that breaks serotonin down in the cleft",
+        "They block reuptake of serotonin into the presynaptic terminal",
+        "They increase Ca²⁺ entry into serotonin terminals",
+        "They block postsynaptic serotonin receptors"
+      ],
+      "answer": 1,
+      "explanation": "Serotonin is cleared mainly by uptake (the U in DUE). Blocking uptake keeps it in the cleft longer.",
+      "source_vo": "VO09",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-010",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        9
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "NCLEX"
+      ],
+      "stem": "How is acetylcholine mainly removed from the synaptic cleft?",
+      "options": [
+        "Reuptake into the terminal unchanged",
+        "Splitting by acetylcholinesterase in the cleft",
+        "Uptake into the postsynaptic cell",
+        "Breakdown in the blood"
+      ],
+      "answer": 1,
+      "explanation": "E for enzymes in DUE: acetylcholinesterase splits ACh within milliseconds. Noradrenaline, dopamine and serotonin rely on uptake.",
+      "source_vo": "VO09",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-011",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        9
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "A-level",
+        "USMLE"
+      ],
+      "stem": "Which is true of an electrical synapse compared with a chemical synapse?",
+      "options": [
+        "It has a longer synaptic delay",
+        "It can easily convert a signal into inhibition",
+        "It has almost no delay and usually conducts both ways",
+        "It amplifies the signal more"
+      ],
+      "answer": 2,
+      "explanation": "Gap junctions (connexons, gap ≈ 2–4 nm) pass current directly: almost no delay, usually two-way, but no amplification and not easily inhibitory.",
+      "source_vo": "VO10",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-012",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        10
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "A-level"
+      ],
+      "stem": "Glutamate binds an ionotropic receptor and the postsynaptic membrane depolarises slightly, then recovers. Which ion movement mainly causes this EPSP?",
+      "options": [
+        "Cl⁻ entry",
+        "K⁺ exit",
+        "Na⁺ entry",
+        "Ca²⁺ exit"
+      ],
+      "answer": 2,
+      "explanation": "Excitatory transmitters open channels that let Na⁺ in, giving a small local depolarisation (EPSP). Cl⁻ entry and K⁺ exit give IPSPs.",
+      "source_vo": "VO13",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-013",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        10
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "A-level"
+      ],
+      "stem": "Where in the neuron are EPSPs and IPSPs summed to decide whether an action potential fires?",
+      "options": [
+        "Dendritic tips",
+        "Axon hillock (initial segment)",
+        "Nucleus",
+        "Axon terminal"
+      ],
+      "answer": 1,
+      "explanation": "The axon hillock has the highest density of voltage-gated Na⁺ channels, so it has the lowest threshold: the trigger zone.",
+      "source_vo": "VO15",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-014",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        10
+      ],
+      "difficulty": 2,
+      "marks": 2,
+      "time_s": 90,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "A-level"
+      ],
+      "stem": "Rest −70 mV, threshold −55 mV. Three EPSPs of +5 mV each and one IPSP of −4 mV arrive together at the hillock. What happens?",
+      "options": [
+        "It fires: the membrane reaches −55 mV",
+        "It fires: the membrane reaches −51 mV",
+        "It does not fire: the membrane reaches −59 mV",
+        "It does not fire: the membrane reaches −66 mV"
+      ],
+      "answer": 2,
+      "explanation": "+15 − 4 = +11 mV, so −70 + 11 = −59 mV, below threshold. One IPSP vetoed three EPSPs; one more EPSP would fire it. (Illustrative values.)",
+      "source_vo": "VO16",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-015",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        10
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "One EPSP brings a neuron to −65 mV. A second identical EPSP from the same synapse arrives 2 ms later. Best description?",
+      "options": [
+        "Spatial summation",
+        "Temporal summation",
+        "Presynaptic inhibition",
+        "No summation, because the neuron is refractory"
+      ],
+      "answer": 1,
+      "explanation": "Same synapse, quick succession = temporal. An EPSP lasts about 15 ms, so the second lands on the first. Graded potentials have no refractory period. (Checkpoint 2.)",
+      "source_vo": "VO19",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-016",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        10
+      ],
+      "difficulty": 3,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS"
+      ],
+      "stem": "Which describes presynaptic inhibition?",
+      "options": [
+        "GABA acting on the postsynaptic soma hyperpolarises the whole neuron",
+        "An axo-axonic synapse releases GABA onto one excitatory terminal, reducing its transmitter release",
+        "Acetylcholinesterase breaks down transmitter before it reaches receptors",
+        "Fatigue of the presynaptic terminal after repeated stimulation"
+      ],
+      "answer": 1,
+      "explanation": "GABA opens Cl⁻ channels in the terminal → smaller action potential → less Ca²⁺ in → less transmitter. Only that input is turned down; the postsynaptic neuron's excitability is unchanged.",
+      "source_vo": "VO17",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-017",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        11
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Why is conduction across a chemical synapse one-way?",
+      "options": [
+        "The cleft only allows diffusion in one direction",
+        "Vesicles are only presynaptic and receptors only postsynaptic",
+        "The postsynaptic cell is refractory",
+        "Axons can only conduct in one direction"
+      ],
+      "answer": 1,
+      "explanation": "Only the presynaptic side releases transmitter and only the postsynaptic side has receptors (law of forward conduction). An axon stimulated in the middle conducts both ways.",
+      "source_vo": "VO20",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-018",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        11
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "MCAT"
+      ],
+      "stem": "Most of the ≥ 0.5 ms synaptic delay is taken up by…",
+      "options": [
+        "Diffusion of transmitter across the cleft",
+        "Ca²⁺ channel opening, Ca²⁺ entry and vesicle fusion",
+        "Breakdown of transmitter by enzymes",
+        "Propagation of the postsynaptic action potential"
+      ],
+      "answer": 1,
+      "explanation": "Crossing 20–30 nm is very fast; the time goes on Ca²⁺ channels opening, Ca²⁺ coming in and exocytosis.",
+      "source_vo": "VO21",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-019",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        11
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "A synapse is stimulated at high frequency for 10 s. Afterwards, single stimuli give larger responses than before for about a minute. What is this?",
+      "options": [
+        "Fatigue",
+        "Facilitation by two closely spaced spikes",
+        "Post-tetanic potentiation",
+        "Spatial summation"
+      ],
+      "answer": 2,
+      "explanation": "After a long high-frequency (tetanic) burst Ca²⁺ has loaded the terminal and leaks out slowly, so release stays higher for seconds to minutes. (Checkpoint 3.)",
+      "source_vo": "VO27",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-020",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        11
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "NCLEX"
+      ],
+      "stem": "A person with epilepsy hyperventilates and has a seizure. What links the two?",
+      "options": [
+        "Respiratory acidosis increases neuronal excitability",
+        "Alkalosis from blowing off CO₂ increases neuronal excitability",
+        "Hypoxia from hyperventilation depresses inhibitory neurons",
+        "Raised blood CO₂ blocks glycine receptors"
+      ],
+      "answer": 1,
+      "explanation": "Overbreathing blows off CO₂ → alkalosis → more excitable neurons. Alkalosis = Alert (seizures); acidosis = Asleep (coma).",
+      "source_vo": "VO23",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-021",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        11
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "PLAB"
+      ],
+      "stem": "Strychnine and tetanus toxin both cause convulsions. How does strychnine act?",
+      "options": [
+        "It cleaves synaptobrevin in inhibitory neurons",
+        "It blocks glycine receptors",
+        "It blocks acetylcholinesterase",
+        "It opens voltage-gated Ca²⁺ channels"
+      ],
+      "answer": 1,
+      "explanation": "Strychnine blocks glycine receptors (glycine can't work); tetanus stops glycine being released. Both remove spinal inhibition.",
+      "source_vo": "VO23",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-022",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        11
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "A-level"
+      ],
+      "stem": "Thousands of synaptic knobs from many neurons end on one spinal motor neuron. This arrangement is called…",
+      "options": [
+        "Divergence, and it amplifies a signal",
+        "Convergence, and it makes spatial summation possible",
+        "Facilitation",
+        "Presynaptic inhibition"
+      ],
+      "answer": 1,
+      "explanation": "Converge to Collect: many into one, the basis of spatial summation. Diverge to Distribute: one into many, amplification.",
+      "source_vo": "VO24",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-023",
+      "type": "mtf",
+      "bloom": 2,
+      "topic": [
+        9
+      ],
+      "difficulty": 2,
+      "marks": 5,
+      "time_s": 90,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "About transmitter release and its control:",
+      "statements": [
+        {
+          "text": "Voltage-gated Ca²⁺ channels are clustered at active zones next to docked vesicles.",
+          "answer": true,
+          "why": "Ca²⁺ enters exactly where the vesicles wait."
+        },
+        {
+          "text": "Extracellular Ca²⁺ is roughly 10 times intracellular Ca²⁺.",
+          "answer": false,
+          "why": "It is about 10,000 times higher outside, a huge driving force."
+        },
+        {
+          "text": "Synaptobrevin is a v-SNARE; syntaxin and SNAP-25 are t-SNAREs.",
+          "answer": true,
+          "why": "V for vesicle (VAMP), S for surface."
+        },
+        {
+          "text": "Na⁺ entry into the terminal is the direct trigger for exocytosis.",
+          "answer": false,
+          "why": "Na⁺ carries the action potential in; Ca²⁺ is the trigger."
+        },
+        {
+          "text": "Tetanus toxin cuts synaptobrevin.",
+          "answer": true,
+          "why": "No synaptobrevin, no zip, no fusion."
+        }
+      ],
+      "explanation": "True: a, c, e. False: b, d.",
+      "source_vo": "VO05-VO07, VO11",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-024",
+      "type": "mtf",
+      "bloom": 2,
+      "topic": [
+        10
+      ],
+      "difficulty": 2,
+      "marks": 5,
+      "time_s": 90,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "A-level"
+      ],
+      "stem": "About EPSPs and IPSPs:",
+      "statements": [
+        {
+          "text": "A single EPSP is often less than 1 mV.",
+          "answer": true,
+          "why": "That is why many inputs must cooperate."
+        },
+        {
+          "text": "An EPSP lasts about 1 ms, like an action potential.",
+          "answer": false,
+          "why": "It lasts about 15 ms, long enough for the next one to land on it."
+        },
+        {
+          "text": "EPSPs and IPSPs are graded potentials and fade with distance.",
+          "answer": true,
+          "why": "FADS: fade, add up, depend on stimulus, short range."
+        },
+        {
+          "text": "An IPSP can be produced by K⁺ leaving the cell.",
+          "answer": true,
+          "why": "Cl⁻ in or K⁺ out both move the membrane away from threshold."
+        },
+        {
+          "text": "An EPSP on a distant dendrite has more effect at the hillock than one on the soma.",
+          "answer": false,
+          "why": "It fades before arriving: location matters."
+        }
+      ],
+      "explanation": "True: a, c, d. False: b, e.",
+      "source_vo": "VO13-VO15",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-025",
+      "type": "mtf",
+      "bloom": 2,
+      "topic": [
+        11
+      ],
+      "difficulty": 2,
+      "marks": 5,
+      "time_s": 90,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "About the properties of synapses:",
+      "statements": [
+        {
+          "text": "Facilitation is due to residual Ca²⁺ in the terminal from the previous spike.",
+          "answer": true,
+          "why": "The second spike adds to leftover Ca²⁺, so more vesicles fuse."
+        },
+        {
+          "text": "Synaptic fatigue is caused by the terminal running low on ready vesicles.",
+          "answer": true,
+          "why": "It uses them faster than it can refill them."
+        },
+        {
+          "text": "Fatigue is always harmful.",
+          "answer": false,
+          "why": "It is protective: it helps an overexcited circuit, as in a seizure, eventually stop."
+        },
+        {
+          "text": "Acidosis depresses neuronal activity and can cause coma.",
+          "answer": true,
+          "why": "E.g. severe diabetic ketoacidosis. Acidosis = Asleep."
+        },
+        {
+          "text": "Caffeine makes neurons harder to excite.",
+          "answer": false,
+          "why": "Caffeine increases excitability."
+        }
+      ],
+      "explanation": "True: a, b, d. False: c, e.",
+      "source_vo": "VO22-VO23",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-026",
+      "type": "sata",
+      "bloom": 2,
+      "topic": [
+        9
+      ],
+      "difficulty": 2,
+      "marks": 2,
+      "time_s": 75,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "NCLEX"
+      ],
+      "stem": "Which are ways a transmitter's action in the cleft is ended? Select all that apply.",
+      "options": [
+        "Diffusion out of the cleft",
+        "Uptake into the presynaptic terminal",
+        "Enzymatic breakdown",
+        "Return of the vesicle's SNAREs",
+        "Closure of presynaptic Ca²⁺ channels"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The signal is DUE to end: Diffusion, Uptake, Enzymes.",
+      "source_vo": "VO09",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-027",
+      "type": "sata",
+      "bloom": 2,
+      "topic": [
+        9
+      ],
+      "difficulty": 2,
+      "marks": 2,
+      "time_s": 75,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "MCAT"
+      ],
+      "stem": "Which receptors are ionotropic (ligand-gated ion channels)? Select all that apply.",
+      "options": [
+        "Nicotinic ACh receptor",
+        "GABA-A receptor",
+        "AMPA receptor",
+        "Muscarinic ACh receptor",
+        "GABA-B receptor"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Nicotinic, GABA-A and AMPA are ionotropic. Muscarinic and GABA-B are metabotropic (G-protein coupled).",
+      "source_vo": "VO08",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-028",
+      "type": "sata",
+      "bloom": 2,
+      "topic": [
+        9,
+        11
+      ],
+      "difficulty": 2,
+      "marks": 2,
+      "time_s": 75,
+      "tags": [
+        "MBBS",
+        "A-level",
+        "USMLE"
+      ],
+      "stem": "Which are features of electrical (gap-junction) synapses? Select all that apply.",
+      "options": [
+        "Almost no synaptic delay",
+        "Usually conduct in both directions",
+        "Found in heart and smooth muscle",
+        "Amplify the signal",
+        "Easily convert excitation into inhibition"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Current flows straight through connexons: fast, two-way, used where cells must act together. They can't amplify and can't easily invert a signal; chemical synapses can.",
+      "source_vo": "VO10",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-029",
+      "type": "gap",
+      "bloom": 1,
+      "topic": [
+        11
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 30,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "A-level"
+      ],
+      "stem": "The minimum synaptic delay at a chemical synapse is about ___ ms.",
+      "answers": [
+        [
+          "0.5",
+          "0·5",
+          ".5",
+          "half"
+        ]
+      ],
+      "tolerance": 0.1,
+      "explanation": "At least about 0.5 ms per synapse, mostly Ca²⁺ entry and vesicle fusion.",
+      "source_vo": "VO21",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-030",
+      "type": "gap",
+      "bloom": 1,
+      "topic": [
+        9
+      ],
+      "difficulty": 1,
+      "marks": 2,
+      "time_s": 45,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "The v-SNARE on the vesicle is ___ (also called VAMP), and the calcium sensor on the vesicle is ___.",
+      "answers": [
+        [
+          "synaptobrevin"
+        ],
+        [
+          "synaptotagmin"
+        ]
+      ],
+      "explanation": "V for vesicle: VAMP = synaptobrevin. Ca²⁺ binds synaptotagmin to complete the zip.",
+      "source_vo": "VO06",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-031",
+      "type": "gap",
+      "bloom": 3,
+      "topic": [
+        10
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 45,
+      "tags": [
+        "MBBS",
+        "A-level"
+      ],
+      "stem": "Rest is −70 mV and threshold −55 mV. The hillock needs ___ mV of net depolarisation to fire.",
+      "answers": [
+        [
+          "15",
+          "+15"
+        ]
+      ],
+      "tolerance": 0,
+      "explanation": "−55 − (−70) = 15 mV.",
+      "source_vo": "VO16",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-032",
+      "type": "tf",
+      "bloom": 2,
+      "topic": [
+        10
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 15,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "An IPSP must always hyperpolarise the membrane to be inhibitory.",
+      "answer": false,
+      "explanation": "If E_Cl is close to rest, opening Cl⁻ channels barely moves the voltage but clamps it near rest and cancels coincident EPSPs. Inhibitory = keeps the membrane away from threshold.",
+      "source_vo": "VO18",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-033",
+      "type": "tf",
+      "bloom": 2,
+      "topic": [
+        11
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 15,
+      "tags": [
+        "MBBS",
+        "NCLEX"
+      ],
+      "stem": "Acidosis makes neurons more excitable.",
+      "answer": false,
+      "explanation": "It's backwards: acidosis depresses (coma), alkalosis excites (seizures). Alkalosis = Alert, Acidosis = Asleep.",
+      "source_vo": "VO25",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-034",
+      "type": "tf",
+      "bloom": 1,
+      "topic": [
+        11
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 15,
+      "tags": [
+        "MBBS",
+        "A-level"
+      ],
+      "stem": "The knee-jerk reflex is monosynaptic.",
+      "answer": true,
+      "explanation": "Its central delay is about one synaptic delay: one synapse in the cord.",
+      "source_vo": "VO21",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-035",
+      "type": "essay",
+      "bloom": 4,
+      "topic": [
+        9
+      ],
+      "difficulty": 3,
+      "marks": 10,
+      "time_s": 900,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Describe the sequence of events in transmission across a chemical synapse, from the arrival of the action potential to the termination of the signal. Use tetanus toxin to illustrate one step.",
+      "model_answer": "The action potential spreads into the presynaptic terminal and depolarises it, opening voltage-gated Ca²⁺ channels clustered at the active zones. Extracellular Ca²⁺ is about 10,000 times intracellular, so Ca²⁺ floods in (no Ca²⁺, no release; low Ca²⁺ or high Mg²⁺ reduces release). Vesicles are docked by SNARE proteins: synaptobrevin (VAMP) on the vesicle and syntaxin and SNAP-25 on the plasma membrane. Ca²⁺ binds synaptotagmin, the SNAREs zip fully, the membranes fuse and transmitter is released by exocytosis. It diffuses across the 20–30 nm cleft and binds postsynaptic receptors: ionotropic (the receptor is the channel, ≈ 1 ms) or metabotropic (G-protein coupled, slower and longer-lasting). The signal is ended by diffusion, uptake into the terminal (e.g. noradrenaline, dopamine, serotonin; SSRIs block this) and enzymes (acetylcholinesterase). Tetanus toxin travels up the motor nerve into spinal inhibitory neurons and cleaves synaptobrevin, so the vesicles cannot fuse; glycine and GABA are not released, motor neurons are disinhibited, giving rigidity, lockjaw and spasms.",
+      "marking_points": [
+        {
+          "point": "AP depolarises terminal → voltage-gated Ca²⁺ channels at active zones open",
+          "marks": 1
+        },
+        {
+          "point": "Ca²⁺ influx (≈ 10,000:1 gradient); no Ca²⁺, no release",
+          "marks": 1
+        },
+        {
+          "point": "SNAREs named correctly: synaptobrevin/VAMP (vesicle), syntaxin + SNAP-25 (membrane)",
+          "marks": 2
+        },
+        {
+          "point": "Synaptotagmin = Ca²⁺ sensor → fusion → exocytosis",
+          "marks": 1
+        },
+        {
+          "point": "Diffusion across cleft; ionotropic vs metabotropic receptors",
+          "marks": 2
+        },
+        {
+          "point": "Termination: diffusion, uptake, enzymes (AChE) with an example",
+          "marks": 1
+        },
+        {
+          "point": "Tetanus: retrograde to spinal inhibitory neurons, cleaves synaptobrevin → no glycine/GABA → spastic paralysis",
+          "marks": 2
+        }
+      ],
+      "explanation": "See the marking points.",
+      "source_vo": "VO04-VO09",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-036",
+      "type": "essay",
+      "bloom": 4,
+      "topic": [
+        10
+      ],
+      "difficulty": 3,
+      "marks": 10,
+      "time_s": 900,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Explain how a motor neuron integrates its synaptic inputs to decide whether to fire. Include EPSPs and IPSPs, temporal and spatial summation, the role of the axon hillock, and presynaptic inhibition.",
+      "model_answer": "Excitatory transmitters such as glutamate open cation channels, mainly letting Na⁺ in, producing a small local depolarisation (EPSP, often < 1 mV, lasting ≈ 15 ms). Inhibitory transmitters such as GABA and glycine open Cl⁻ channels (Cl⁻ in) or K⁺ channels (K⁺ out), producing an IPSP that moves the membrane away from threshold or clamps it near rest. These are graded potentials: they fade with distance, have no refractory period and add up. Temporal summation is one input firing repeatedly, each EPSP landing on the tail of the last; spatial summation is many inputs firing together from different sites, made possible by convergence of thousands of knobs. The sum is read at the axon hillock (initial segment), which has the highest density of voltage-gated Na⁺ channels and the lowest threshold: the trigger zone. If the net potential reaches threshold (≈ −55 mV from rest ≈ −70 mV) an all-or-none action potential fires; IPSPs can veto EPSPs (e.g. 3 × 5 mV − 4 mV = 11 mV → −59 mV, no spike). Postsynaptic inhibition damps all inputs, whereas presynaptic inhibition, via an axo-axonic GABA synapse onto one excitatory terminal, makes the action potential there smaller, so less Ca²⁺ enters and less transmitter is released, turning down that one input without changing the postsynaptic neuron's excitability.",
+      "marking_points": [
+        {
+          "point": "EPSP: Na⁺ entry, local depolarisation, small (< 1 mV), ≈ 15 ms",
+          "marks": 1
+        },
+        {
+          "point": "IPSP: Cl⁻ in or K⁺ out; away from threshold / clamp near rest",
+          "marks": 1
+        },
+        {
+          "point": "Graded: decremental, no refractory period, summate",
+          "marks": 1
+        },
+        {
+          "point": "Temporal vs spatial summation correctly defined",
+          "marks": 2
+        },
+        {
+          "point": "Axon hillock = trigger zone: most voltage-gated Na⁺ channels, lowest threshold",
+          "marks": 2
+        },
+        {
+          "point": "Threshold logic with numbers (−70 → −55 mV), IPSP can veto EPSPs",
+          "marks": 1
+        },
+        {
+          "point": "Presynaptic inhibition: axo-axonic GABA → smaller terminal AP → less Ca²⁺ → less release; one input only",
+          "marks": 2
+        }
+      ],
+      "explanation": "See the marking points.",
+      "source_vo": "VO13-VO18",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-037",
+      "type": "viva",
+      "bloom": 2,
+      "topic": [
+        11
+      ],
+      "difficulty": 2,
+      "marks": 3,
+      "time_s": 60,
+      "tags": [
+        "MBBS"
+      ],
+      "stem": "What is synaptic delay, what causes it, and how is it used?",
+      "model_answer": "Synaptic delay is the minimum time for a signal to cross a chemical synapse, about 0.5 ms. Most of it is the time for Ca²⁺ channels to open, Ca²⁺ to enter and vesicles to fuse, not diffusion across the cleft. Measuring the central delay of a reflex tells you roughly how many synapses it contains: the knee jerk has about one delay, so it is monosynaptic.",
+      "marking_points": [
+        {
+          "point": "Minimum time to cross a chemical synapse, ≈ 0.5 ms",
+          "marks": 1
+        },
+        {
+          "point": "Mostly Ca²⁺ entry + vesicle fusion (exocytosis), not diffusion",
+          "marks": 1
+        },
+        {
+          "point": "Central reflex delay ÷ 0.5 ms ≈ number of synapses; knee jerk = monosynaptic",
+          "marks": 1
+        }
+      ],
+      "explanation": "This video's spoken viva moment (VO26).",
+      "source_vo": "VO26",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-038",
+      "type": "viva",
+      "bloom": 3,
+      "topic": [
+        10
+      ],
+      "difficulty": 3,
+      "marks": 3,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Compare presynaptic and postsynaptic inhibition.",
+      "model_answer": "Postsynaptic inhibition puts an IPSP on the neuron itself (Cl⁻ in or K⁺ out), so every input to that neuron is damped. Presynaptic inhibition uses an axo-axonic synapse: an inhibitory neuron releases GABA onto the terminal of one excitatory neuron, opening Cl⁻ channels there, so the next action potential arriving is smaller, less Ca²⁺ enters and less transmitter is released. It turns down one specific input without changing the postsynaptic neuron's excitability.",
+      "marking_points": [
+        {
+          "point": "Postsynaptic: IPSP on the neuron itself, damps all inputs",
+          "marks": 1
+        },
+        {
+          "point": "Presynaptic: axo-axonic GABA → Cl⁻ channels in terminal → smaller AP → less Ca²⁺ → less release",
+          "marks": 1
+        },
+        {
+          "point": "Presynaptic is selective (one input); postsynaptic excitability unchanged",
+          "marks": 1
+        }
+      ],
+      "explanation": "'A favourite in vivas' (VO17).",
+      "source_vo": "VO17",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0209-039",
+      "type": "viva",
+      "bloom": 4,
+      "topic": [
+        9,
+        11
+      ],
+      "difficulty": 3,
+      "marks": 3,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "PLAB"
+      ],
+      "stem": "Tetanus and strychnine both cause convulsions. Explain each mechanism. Which would still work if the toxin could not enter neurons, and why?",
+      "model_answer": "Tetanus toxin travels up motor nerves into spinal inhibitory neurons and cleaves synaptobrevin, so glycine and GABA are never released: it stops glycine release. Strychnine blocks postsynaptic glycine receptors: glycine is released but cannot work. Either way motor neurons lose their inhibition and fire nonstop. Strychnine would still work, because it acts on glycine receptors on the outside of the motor neuron; tetanus toxin must get inside inhibitory neurons to cut synaptobrevin.",
+      "marking_points": [
+        {
+          "point": "Tetanus: cleaves synaptobrevin in spinal inhibitory neurons → no glycine/GABA release",
+          "marks": 1
+        },
+        {
+          "point": "Strychnine: blocks glycine receptors → glycine can't act; both → disinhibited motor neurons, convulsions",
+          "marks": 1
+        },
+        {
+          "point": "Strychnine still works: acts on receptors outside the neuron; tetanus needs to enter",
+          "marks": 1
+        }
+      ],
+      "explanation": "The video's final question (VO28), answer from the owner's fact-check notes.",
+      "source_vo": "VO07, VO23, VO28",
+      "reviewed": false
+    }
+  ]
+}

@@ -10,7 +10,7 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 
 ## VO02
 
-1. By the end of this video you'll be able to do three things.
+1. By the end of this video on muscle contraction, you'll be able to do three things.
 2. Draw a sarcomere and say which bands shorten when it contracts.
 3. Explain how one action potential releases calcium inside the fibre.
 4. And run the cross-bridge cycle in four steps, including why a muscle without ATP gets stuck.

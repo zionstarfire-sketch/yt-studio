@@ -1,0 +1,1078 @@
+{
+ "meta": {
+  "course": "biochemistry",
+  "subcourse": "04-bioenergetics-oxidative-phosphorylation",
+  "video": "bcm-04-07-09-etc-atp-synthase",
+  "title": "Mitochondria, the Electron Transport Chain and ATP Synthase",
+  "topics": [
+   7,
+   8,
+   9
+  ],
+  "status": "34-question bank: 15 MCQ, 3 MTF, 3 SATA, 4 gap, 4 TF, 2 essay, 3 viva; feeds the Bioenergetics mock exam and the web app; answers need the owner's review"
+ },
+ "questions": [
+  {
+   "id": "bcm-0407-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MCAT",
+    "MBBS"
+   ],
+   "stem": "Which order lists the parts of a mitochondrion from the outside in?",
+   "options": [
+    "Inner membrane, intermembrane space, outer membrane, matrix",
+    "Outer membrane, matrix, inner membrane, intermembrane space",
+    "Outer membrane, intermembrane space, inner membrane, matrix",
+    "Outer membrane, inner membrane, intermembrane space, matrix"
+   ],
+   "answer": 2,
+   "explanation": "Outside in: outer membrane, intermembrane space (between the two membranes), inner membrane, matrix.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-002",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Which lipid is characteristically rich in the inner mitochondrial membrane and helps make it impermeable?",
+   "options": [
+    "Cholesterol",
+    "Cardiolipin",
+    "Sphingomyelin",
+    "Phosphatidylcholine"
+   ],
+   "answer": 1,
+   "explanation": "The inner membrane is rich in cardiolipin, which helps keep it tight to protons and most ions.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-003",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "Which statement about the inner mitochondrial membrane is correct?",
+   "options": [
+    "It is freely permeable to small ions through porins",
+    "It is impermeable to protons, except through specific proteins such as ATP synthase",
+    "It contains all the Krebs cycle enzymes",
+    "It has fewer folds in heart muscle than in less active cells"
+   ],
+   "answer": 1,
+   "explanation": "A describes the outer membrane; the Krebs enzymes are in the matrix (only succinate dehydrogenase is in the membrane); busy cells have more cristae.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-004",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    7,
+    8
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Which Krebs cycle enzyme is bound to the inner mitochondrial membrane and is also complex II of the electron transport chain?",
+   "options": [
+    "Citrate synthase",
+    "Isocitrate dehydrogenase",
+    "Succinate dehydrogenase",
+    "Malate dehydrogenase"
+   ],
+   "answer": 2,
+   "explanation": "Succinate dehydrogenase is the only Krebs enzyme in the inner membrane; it is complex II.",
+   "source_vo": "VO03, VO12",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-005",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "A man has a disorder caused by a mutation in his mitochondrial DNA. Which of his children would be expected to inherit it?",
+   "options": [
+    "All of his children",
+    "Only his sons",
+    "Only his daughters",
+    "None of his children"
+   ],
+   "answer": 3,
+   "explanation": "mtDNA is inherited from the mother because the egg supplies the mitochondria; an affected father does not pass it on.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-006",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Mitochondrial DNA is best described as:",
+   "options": [
+    "Linear, coding all the proteins of the electron transport chain",
+    "Circular, coding 13 proteins of the chain and ATP synthase",
+    "Circular, coding the Krebs cycle enzymes",
+    "Linear, inherited from both parents"
+   ],
+   "answer": 1,
+   "explanation": "mtDNA is a small circle that codes 13 proteins of the chain and ATP synthase; the rest come from nuclear genes.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-007",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Complex I (NADH dehydrogenase) carries electrons using which prosthetic groups?",
+   "options": [
+    "FAD and haem a",
+    "FMN and iron–sulphur clusters",
+    "Copper and haem a₃",
+    "Cytochrome b and c₁"
+   ],
+   "answer": 1,
+   "explanation": "Complex I takes NADH's electron pair onto FMN and then iron–sulphur clusters, and pumps 4 H⁺.",
+   "source_vo": "VO11",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-008",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Ubiquinone (coenzyme Q) and cytochrome c are both mobile electron carriers. Where does each move?",
+   "options": [
+    "Q in the matrix; cytochrome c inside the lipid bilayer",
+    "Q inside the lipid of the inner membrane; cytochrome c on the intermembrane-space face",
+    "Both inside the lipid of the inner membrane",
+    "Q in the intermembrane space; cytochrome c in the matrix"
+   ],
+   "answer": 1,
+   "explanation": "Q is small and fat-soluble, so it moves within the bilayer; cytochrome c is a water-soluble protein on the outer face of the inner membrane. Q in the lipid, C in the space.",
+   "source_vo": "VO11, VO13",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-009",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Electrons from succinate enter the chain where, and how many protons do they pump per pair?",
+   "options": [
+    "At complex I; 10",
+    "At ubiquinone, through complex II; 6",
+    "At cytochrome c; 2",
+    "At complex IV; 4"
+   ],
+   "answer": 1,
+   "explanation": "Complex II hands the electrons to Q, skipping complex I's 4 protons: complex III's 4 + complex IV's 2 = 6.",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-010",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "What is the final electron acceptor of the electron transport chain, and what does it become?",
+   "options": [
+    "NAD⁺, becoming NADH",
+    "Oxygen, becoming water",
+    "Cytochrome c, becoming reduced cytochrome c",
+    "Carbon dioxide, becoming glucose"
+   ],
+   "answer": 1,
+   "explanation": "Complex IV (cytochrome c oxidase) puts 4 e⁻ and 4 H⁺ on O₂ to make 2 H₂O, the water of metabolism.",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-011",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    8
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 90,
+   "tags": [
+    "USMLE",
+    "MCAT",
+    "MBBS"
+   ],
+   "stem": "E0′ of NAD⁺/NADH is −0.32 V and of O₂/H₂O is +0.82 V. Using ΔG0′ = −nFΔE0′ (F = 96.5 kJ/mol/V), about how much free energy is released when a pair of electrons passes from NADH to oxygen?",
+   "options": [
+    "−30.5 kJ/mol",
+    "−110 kJ/mol",
+    "−220 kJ/mol",
+    "−440 kJ/mol"
+   ],
+   "answer": 2,
+   "explanation": "ΔE0′ = 0.82 − (−0.32) = 1.14 V; ΔG0′ = −2 × 96.5 × 1.14 ≈ −220 kJ/mol, enough for a few ATP (≈ 30.5 kJ/mol each), the rest lost as heat.",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-012",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    8,
+    9
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "While the electron transport chain is running, the mitochondrial matrix compared with the intermembrane space is:",
+   "options": [
+    "Acidic and positive",
+    "Alkaline and negative",
+    "Acidic and negative",
+    "Alkaline and positive"
+   ],
+   "answer": 1,
+   "explanation": "Protons are pumped out of the matrix, so the matrix has fewer protons (alkaline) and is negative inside.",
+   "source_vo": "VO16, VO18",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-013",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "In ATP synthase, which parts rotate when protons flow through?",
+   "options": [
+    "The α₃β₃ head only",
+    "The c-ring and the central (γ) stalk",
+    "The whole enzyme, including the head",
+    "Only the β subunits"
+   ],
+   "answer": 1,
+   "explanation": "The c-ring in F₀ and the central stalk turn; the α₃β₃ head stays still, and the bent stalk squeezes each β subunit in turn.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-014",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    9
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "In the binding-change mechanism of ATP synthase, most of the energy from proton flow is used to:",
+   "options": [
+    "Form the bond between ADP and phosphate in the tight site",
+    "Open the site and release the tightly bound ATP",
+    "Pump protons back out of the matrix",
+    "Bind ADP to the α subunits"
+   ],
+   "answer": 1,
+   "explanation": "Making the ATP bond in the tight site is easy; most of the energy goes into opening the site to let ATP go.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-015",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "A substrate is oxidised and sends two NADH and one FADH₂ into the chain. Using modern P/O ratios, how many ATP are made?",
+   "options": [
+    "5.5",
+    "6.5",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "2 × 2.5 + 1 × 1.5 = 6.5. Eight is the answer with the old ratios of 3 and 2.",
+   "source_vo": "VO25",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-016",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning mitochondrial structure:",
+   "statements": [
+    {
+     "text": "The outer membrane contains porins that let small molecules and ions pass freely.",
+     "answer": true,
+     "why": "Outer is open."
+    },
+    {
+     "text": "Cristae are folds of the outer membrane.",
+     "answer": false,
+     "why": "Cristae are folds of the inner membrane."
+    },
+    {
+     "text": "ATP leaves the matrix in exchange for ADP on the ATP–ADP translocase.",
+     "answer": true,
+     "why": "Anything crossing the inner membrane needs its own transporter."
+    },
+    {
+     "text": "The matrix contains the enzymes of beta-oxidation and the first steps of the urea cycle.",
+     "answer": true,
+     "why": "Please Keep Bringing Up DNA."
+    },
+    {
+     "text": "Heart muscle has sparse cristae because it relies on glycolysis.",
+     "answer": false,
+     "why": "Heart muscle has dense cristae: more folds, more machines."
+    }
+   ],
+   "explanation": "True: a, c, d. False: b, e.",
+   "source_vo": "VO06-VO07",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-017",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Concerning the complexes of the electron transport chain:",
+   "statements": [
+    {
+     "text": "Complex I pumps 4 protons per pair of electrons.",
+     "answer": true,
+     "why": "4-0-4-2."
+    },
+    {
+     "text": "Complex II pumps 2 protons per pair of electrons.",
+     "answer": false,
+     "why": "Complex II pumps none: the drop from succinate to Q is too small."
+    },
+    {
+     "text": "Complex III is cytochrome bc₁.",
+     "answer": true,
+     "why": "It takes electrons from Q and passes them to cytochrome c."
+    },
+    {
+     "text": "Complex IV contains copper and haem iron (cytochromes a and a₃).",
+     "answer": true,
+     "why": "Cytochrome c oxidase uses Cu and haem a, a₃."
+    },
+    {
+     "text": "Ubiquinone is a protein fixed inside complex III.",
+     "answer": false,
+     "why": "Q is a small fat-soluble carrier that moves freely in the membrane."
+    }
+   ],
+   "explanation": "True: a, c, d. False: b, e.",
+   "source_vo": "VO11-VO15",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-018",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Concerning ATP synthase:",
+   "statements": [
+    {
+     "text": "F₀ sits in the inner membrane and is the proton channel.",
+     "answer": true,
+     "why": "Zero spins in the wall."
+    },
+    {
+     "text": "F₁ projects into the intermembrane space.",
+     "answer": false,
+     "why": "F₁ is the knob in the matrix."
+    },
+    {
+     "text": "The catalytic sites that make ATP are on the α subunits.",
+     "answer": false,
+     "why": "ATP is made on the β subunits."
+    },
+    {
+     "text": "One full turn of the rotor makes 3 ATP.",
+     "answer": true,
+     "why": "Three β subunits, each through Loose, Tight, Open once per turn."
+    },
+    {
+     "text": "The 'o' in F₀ is the letter o, from oligomycin, which blocks it.",
+     "answer": true,
+     "why": "Most people say 'zero' anyway."
+    }
+   ],
+   "explanation": "True: a, d, e. False: b, c.",
+   "source_vo": "VO19-VO20",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-019",
+   "type": "sata",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "Which of these are found in the mitochondrial matrix? Select all that apply.",
+   "options": [
+    "Pyruvate dehydrogenase",
+    "Krebs cycle enzymes (except succinate dehydrogenase)",
+    "Beta-oxidation enzymes",
+    "Mitochondrial DNA",
+    "Glycolysis enzymes",
+    "Porins"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "explanation": "Please Keep Bringing Up DNA: PDH, Krebs, Beta-oxidation, Urea cycle start, DNA. Glycolysis is cytoplasmic; porins are in the outer membrane.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-020",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Which complexes pump protons out of the matrix? Select all that apply.",
+   "options": [
+    "Complex I",
+    "Complex II",
+    "Complex III",
+    "Complex IV",
+    "ATP synthase"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "explanation": "4-0-4-2: complexes I, III and IV pump; complex II pumps none; ATP synthase lets protons back in.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-021",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Which statements about the proton-motive force are correct? Select all that apply.",
+   "options": [
+    "It includes a pH gradient across the inner membrane",
+    "It includes a membrane potential, matrix negative",
+    "Most of it is in the form of voltage",
+    "It sits across the outer membrane",
+    "It pushes protons out of the matrix"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "pmf = ΔpH + Δψ (≈ 200 mV, mostly voltage) across the inner membrane; both parts push protons back INTO the matrix.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-022",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 4,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Protons pumped per pair of electrons: complex I ___, complex II ___, complex III ___, complex IV ___.",
+   "answers": [
+    [
+     "4",
+     "four"
+    ],
+    [
+     "0",
+     "zero",
+     "none"
+    ],
+    [
+     "4",
+     "four"
+    ],
+    [
+     "2",
+     "two"
+    ]
+   ],
+   "explanation": "4-0-4-2: 'For nothing? For two.' 10 per NADH, 6 per FADH₂.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-023",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 40,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "At complex IV: O₂ + 4e⁻ + ___H⁺ → 2 ___.",
+   "answers": [
+    [
+     "4",
+     "four"
+    ],
+    [
+     "H2O",
+     "H₂O",
+     "water"
+    ]
+   ],
+   "explanation": "O₂ + 4e⁻ + 4H⁺ → 2H₂O; the protons come from the matrix.",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-024",
+   "type": "gap",
+   "bloom": 3,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "With about 4 H⁺ per ATP, the P/O ratio is ___ for NADH (10 H⁺) and ___ for FADH₂ (6 H⁺).",
+   "answers": [
+    [
+     "2.5",
+     "2½"
+    ],
+    [
+     "1.5",
+     "1½"
+    ]
+   ],
+   "tolerance": 0.05,
+   "explanation": "10 ÷ 4 = 2.5; 6 ÷ 4 = 1.5.",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-025",
+   "type": "gap",
+   "bloom": 3,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Using modern P/O ratios, one acetyl-CoA through the Krebs cycle and the chain makes ___ ATP, and one glucose makes ___ ATP (with the malate–aspartate shuttle).",
+   "answers": [
+    [
+     "10",
+     "ten"
+    ],
+    [
+     "32",
+     "thirty-two"
+    ]
+   ],
+   "explanation": "Acetyl-CoA: 3 × 2.5 + 1 × 1.5 + 1 GTP = 10. Glucose: 10 NADH × 2.5 + 2 FADH₂ × 1.5 + 4 direct = 32 (30 if cytosolic NADH uses the glycerol-3-phosphate shuttle).",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-026",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "A-level"
+   ],
+   "stem": "The proton gradient of oxidative phosphorylation is held across the outer mitochondrial membrane.",
+   "answer": false,
+   "explanation": "The outer membrane has porins; the gradient is across the inner membrane. Outer is open, inner is impermeable.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-027",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The electron transport chain pumps protons into the matrix.",
+   "answer": false,
+   "explanation": "Protons go out of the matrix into the intermembrane space; they flow back in through ATP synthase.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-028",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 20,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Complex II pumps no protons because succinate's electrons start very close to ubiquinone's redox potential, so the energy drop is too small.",
+   "answer": true,
+   "explanation": "That is why FADH₂ electrons give less ATP than NADH electrons.",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-029",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 20,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Current textbooks give 38 ATP per glucose, with P/O ratios of 3 for NADH and 2 for FADH₂.",
+   "answer": false,
+   "explanation": "Those are the old values. Current: 2.5 and 1.5, 30–32 per glucose (they count the proton spent importing phosphate). Use a question's ratios if it gives them.",
+   "source_vo": "VO23",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-030",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    8
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Describe the electron transport chain: its complexes, mobile carriers, proton pumping and final electron acceptor. Explain why FADH₂ yields less ATP than NADH.",
+   "model_answer": "The chain sits in the inner mitochondrial membrane, which is impermeable to protons. NADH gives two electrons to complex I (NADH dehydrogenase, FMN and Fe–S), which pumps 4 H⁺ out of the matrix. The electrons pass to ubiquinone (coenzyme Q), a small fat-soluble carrier that moves within the bilayer. Complex II (succinate dehydrogenase) oxidises succinate to fumarate and passes electrons via FAD directly to Q, pumping no protons. Q carries electrons to complex III (cytochrome bc₁), which pumps 4 H⁺. Cytochrome c, a water-soluble protein on the intermembrane-space face, carries them to complex IV (cytochrome c oxidase, Cu and haem a, a₃), which pumps 2 H⁺ and reduces O₂, the final acceptor, to water (O₂ + 4e⁻ + 4H⁺ → 2H₂O). Electrons fall from NADH (−0.32 V) to O₂ (+0.82 V), ΔG0′ ≈ −220 kJ/mol. NADH pumps 10 H⁺; FADH₂ electrons enter at Q, skip complex I and pump only 6 H⁺, so with about 4 H⁺ per ATP the P/O is 2.5 for NADH and 1.5 for FADH₂.",
+   "marking_points": [
+    {
+     "point": "Location: inner membrane, impermeable to H⁺",
+     "marks": 1
+    },
+    {
+     "point": "Complex I (NADH dehydrogenase, FMN/Fe–S) pumps 4 H⁺",
+     "marks": 1
+    },
+    {
+     "point": "Complex II (succinate dehydrogenase, FAD) pumps 0 H⁺, feeds Q",
+     "marks": 1
+    },
+    {
+     "point": "Ubiquinone mobile in the lipid; cytochrome c mobile on the intermembrane-space face",
+     "marks": 2
+    },
+    {
+     "point": "Complex III (cytochrome bc₁) pumps 4 H⁺; complex IV (cytochrome c oxidase, Cu, haem a/a₃) pumps 2 H⁺",
+     "marks": 1
+    },
+    {
+     "point": "O₂ is the final acceptor: O₂ + 4e⁻ + 4H⁺ → 2H₂O",
+     "marks": 1
+    },
+    {
+     "point": "Protons pumped out of the matrix into the intermembrane space; 10 per NADH, 6 per FADH₂",
+     "marks": 1
+    },
+    {
+     "point": "FADH₂ enters at Q and skips complex I → fewer H⁺ → P/O 1.5 vs 2.5",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO10-VO17, VO21",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-031",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    9
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Explain how the P/O ratios of NADH and FADH₂ are derived, and use them to calculate the ATP yield from the complete oxidation of one glucose. Explain why older textbooks give 38.",
+   "model_answer": "About 3 H⁺ flowing through F₀ turn the rotor enough to make one ATP, and one more H⁺ is spent importing phosphate into the matrix, so about 4 H⁺ are needed per ATP. NADH pumps 10 H⁺ (4 + 4 + 2): 10 ÷ 4 = 2.5. FADH₂ pumps 6 (4 + 2): 6 ÷ 4 = 1.5. Per glucose: glycolysis gives 2 ATP and 2 NADH; pyruvate dehydrogenase 2 NADH; two turns of the Krebs cycle 6 NADH, 2 FADH₂ and 2 GTP. Total 10 NADH × 2.5 = 25, 2 FADH₂ × 1.5 = 3, plus 4 ATP/GTP made directly = 32. The 2 glycolytic NADH are cytosolic; depending on the shuttle that brings their electrons in, the total is 30–32. Older books used whole-number P/O ratios of 3 and 2 and ignored the proton spent on phosphate import, giving 36–38.",
+   "marking_points": [
+    {
+     "point": "≈ 3 H⁺ to turn the rotor + 1 H⁺ for phosphate import ≈ 4 H⁺ per ATP",
+     "marks": 2
+    },
+    {
+     "point": "NADH: 10 ÷ 4 = 2.5; FADH₂: 6 ÷ 4 = 1.5",
+     "marks": 2
+    },
+    {
+     "point": "Correct tally: glycolysis 2 ATP + 2 NADH; PDH 2 NADH; Krebs ×2: 6 NADH, 2 FADH₂, 2 GTP",
+     "marks": 2
+    },
+    {
+     "point": "25 + 3 + 4 = 32",
+     "marks": 2
+    },
+    {
+     "point": "Cytosolic NADH shuttle → 30–32",
+     "marks": 1
+    },
+    {
+     "point": "Old 3 and 2 (38) ignored phosphate import and assumed whole numbers",
+     "marks": 1
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO21-VO23",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-032",
+   "type": "viva",
+   "bloom": 2,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Explain the chemiosmotic theory.",
+   "model_answer": "Electron flow down the chain releases energy, which complexes I, III and IV use to pump protons out of the matrix across the proton-impermeable inner membrane. That creates a proton-motive force, made of a pH gradient and a membrane potential, with the matrix alkaline and negative. Protons flow back through ATP synthase, turning F₀, which drives F₁ to make ATP from ADP and phosphate. So oxidation and phosphorylation are coupled by the gradient (Peter Mitchell).",
+   "marking_points": [
+    {
+     "point": "Electron flow powers complexes I, III, IV to pump H⁺ out of the matrix across the impermeable inner membrane",
+     "marks": 1
+    },
+    {
+     "point": "Proton-motive force = pH gradient + membrane potential; matrix alkaline and negative",
+     "marks": 1
+    },
+    {
+     "point": "H⁺ flow back through ATP synthase (F₀ turns, F₁ makes ATP from ADP + Pi): oxidation and phosphorylation coupled by the gradient",
+     "marks": 1
+    }
+   ],
+   "explanation": "The video's viva moment: the gradient itself is the link between the chain and ATP synthesis.",
+   "source_vo": "VO24",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-033",
+   "type": "viva",
+   "bloom": 4,
+   "topic": [
+    8,
+    9
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Why does FADH₂ yield less ATP than NADH?",
+   "model_answer": "FADH₂ (from succinate dehydrogenase, complex II) hands its electrons straight to ubiquinone, so they skip complex I. Complex II pumps no protons because succinate's electrons start close to Q's redox potential and the drop is too small. So a pair of electrons from FADH₂ pumps only 6 protons (complexes III and IV) instead of 10 from NADH. At about 4 protons per ATP that is a P/O of 1.5 instead of 2.5.",
+   "marking_points": [
+    {
+     "point": "Electrons enter at Q via complex II and skip complex I",
+     "marks": 1
+    },
+    {
+     "point": "Complex II pumps none (energy drop too small) → 6 H⁺ vs 10 H⁺",
+     "marks": 1
+    },
+    {
+     "point": "≈ 4 H⁺ per ATP → P/O 1.5 vs 2.5",
+     "marks": 1
+    }
+   ],
+   "explanation": "In the dam picture, FADH₂ water joins the staircase below the first pump.",
+   "source_vo": "VO12, VO15, VO21",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0407-034",
+   "type": "viva",
+   "bloom": 2,
+   "topic": [
+    9
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Describe how ATP synthase makes ATP.",
+   "model_answer": "ATP synthase has two parts. F₀ sits in the inner membrane: protons from the intermembrane space pass through it and turn its ring of c subunits and the central stalk, while the α₃β₃ head of F₁ in the matrix stays still. The bent stalk turns inside the head and changes the shape of each β subunit in turn: Loose binds ADP and phosphate, Tight makes ATP, Open releases it. Most energy goes into releasing ATP. One full turn makes 3 ATP. This is the binding-change mechanism (rotary catalysis).",
+   "marking_points": [
+    {
+     "point": "F₀ in the membrane: H⁺ flow rotates the c-ring and central stalk; F₁ head (α₃β₃) in the matrix stays still",
+     "marks": 1
+    },
+    {
+     "point": "Each β subunit cycles Loose (ADP + Pi bind) → Tight (ATP forms) → Open (ATP released)",
+     "marks": 1
+    },
+    {
+     "point": "Energy mainly used to release ATP; 3 ATP per turn: binding-change mechanism / rotary catalysis",
+     "marks": 1
+    }
+   ],
+   "explanation": "Let Them Out: Loose, Tight, Open.",
+   "source_vo": "VO19-VO20",
+   "reviewed": false
+  }
+ ]
+}

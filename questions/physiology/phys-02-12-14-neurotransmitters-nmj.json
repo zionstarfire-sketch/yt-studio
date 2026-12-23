@@ -1,0 +1,1083 @@
+{
+  "meta": {
+    "course": "physiology",
+    "subcourse": "02-nerve-and-muscle",
+    "video": "phys-02-12-14-neurotransmitters-nmj",
+    "title": "Neurotransmitters and the neuromuscular junction: classes, the end-plate potential, safety factor, myasthenia gravis vs Lambert-Eaton, botulinum, organophosphates and blockers",
+    "status": "36-question practice bank: 19 MCQ, 3 MTF, 3 SATA, 3 GAP, 3 TF, 2 ESSAY, 3 VIVA; answers need the owner's review. phys-0212-034 is the video's spoken viva (VO21)."
+  },
+  "questions": [
+    {
+      "id": "phys-0212-001",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        12
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "MCAT"
+      ],
+      "stem": "Which of these is NOT one of the five neurotransmitter families taught in this video (All Anxious Applicants Need Practice)?",
+      "options": [
+        "Amino acids",
+        "Amines",
+        "Steroids",
+        "Peptides"
+      ],
+      "answer": 2,
+      "explanation": "The five families are acetylcholine, amines, amino acids, nitric oxide and peptides. Steroids are not one of them.",
+      "source_vo": "VO04",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-002",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        12
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "MCAT"
+      ],
+      "stem": "Which group lists only amine transmitters?",
+      "options": [
+        "Dopamine, noradrenaline, serotonin",
+        "Glutamate, GABA, glycine",
+        "Substance P, endorphins, dopamine",
+        "Acetylcholine, histamine, glycine"
+      ],
+      "answer": 0,
+      "explanation": "Amines: Don't Nap, Eat Something Healthy = dopamine, noradrenaline, epinephrine, serotonin, histamine. Glutamate, GABA and glycine are amino acids.",
+      "source_vo": "VO04",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-003",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        12
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS",
+        "MCAT"
+      ],
+      "stem": "Which enzyme is the rate-limiting step in catecholamine synthesis?",
+      "options": [
+        "DOPA decarboxylase",
+        "Tyrosine hydroxylase",
+        "Dopamine β-hydroxylase",
+        "Choline acetyltransferase"
+      ],
+      "answer": 1,
+      "explanation": "Tyrosine → DOPA by tyrosine hydroxylase is the first and rate-limiting step (Tiny Dogs Don't Nibble Erasers).",
+      "source_vo": "VO06",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-004",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        12
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "MCAT"
+      ],
+      "stem": "Acetylcholine is synthesised from:",
+      "options": [
+        "Tyrosine and acetyl-CoA",
+        "Choline and acetyl-CoA",
+        "Glutamate and choline",
+        "Tryptophan and acetate"
+      ],
+      "answer": 1,
+      "explanation": "Choline acetyltransferase joins choline and acetyl coenzyme A in the nerve terminal.",
+      "source_vo": "VO06",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-005",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        12
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS",
+        "MCAT"
+      ],
+      "stem": "Which statement about nitric oxide as a transmitter is correct?",
+      "options": [
+        "It is stored in large dense-core vesicles",
+        "It is made on demand and diffuses through membranes",
+        "It is removed by reuptake into the terminal",
+        "It is made on ribosomes in the cell body"
+      ],
+      "answer": 1,
+      "explanation": "NO is a gas: not stored at all, made on demand and simply diffuses through membranes (cleared by Drift).",
+      "source_vo": "VO05",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-006",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        12
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "MCAT"
+      ],
+      "stem": "What is the main inhibitory neurotransmitter in the spinal cord?",
+      "options": [
+        "GABA",
+        "Glutamate",
+        "Glycine",
+        "Dopamine"
+      ],
+      "answer": 2,
+      "explanation": "GABA is the main inhibitory transmitter in the brain; glycine does most of the inhibiting in the spinal cord.",
+      "source_vo": "VO07",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-007",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        12
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS"
+      ],
+      "stem": "Strychnine blocks glycine receptors in the spinal cord. What is the expected result?",
+      "options": [
+        "Flaccid paralysis",
+        "Muscle spasms and convulsions",
+        "Loss of pain sensation",
+        "Slowing of the heart"
+      ],
+      "answer": 1,
+      "explanation": "Glycine is the spinal brake on motor neurons. Remove the brake and motor neurons fire too much: spasm and convulsions.",
+      "source_vo": "VO07",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-008",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        12
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS",
+        "NCLEX"
+      ],
+      "stem": "SSRIs increase the effect of serotonin because they:",
+      "options": [
+        "Increase serotonin synthesis from tryptophan",
+        "Block the enzyme that destroys serotonin in the cleft",
+        "Block the reuptake transporter so serotonin stays in the cleft longer",
+        "Open chloride channels"
+      ],
+      "answer": 2,
+      "explanation": "Amines are cleared by Catch (reuptake). Block the serotonin transporter and serotonin lingers: stronger, longer effect.",
+      "source_vo": "VO07",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-009",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        13
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "A-level"
+      ],
+      "stem": "How wide is the synaptic cleft at the neuromuscular junction?",
+      "options": [
+        "2–3 nm",
+        "20–30 nm",
+        "200–300 nm",
+        "2–3 µm"
+      ],
+      "answer": 1,
+      "explanation": "Guyton gives 20–30 nanometres.",
+      "source_vo": "VO10",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-010",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        13
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS"
+      ],
+      "stem": "Where are the nicotinic ACh receptors concentrated on the motor end plate?",
+      "options": [
+        "In the basal lamina of the cleft",
+        "On the crests of the junctional folds",
+        "On the presynaptic membrane at active zones",
+        "Inside the T-tubules"
+      ],
+      "answer": 1,
+      "explanation": "The folds add membrane; receptors pack the crests, facing the release sites. AChE is anchored in the basal lamina.",
+      "source_vo": "VO10",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-011",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        13
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Roughly how many acetylcholine molecules are in one vesicle (one quantum)?",
+      "options": [
+        "About 100",
+        "About 1,000",
+        "About 10,000",
+        "About 1,000,000"
+      ],
+      "answer": 2,
+      "explanation": "One quantum ≈ 10,000 ACh molecules. About 125 vesicles per impulse ≈ 1.25 million molecules.",
+      "source_vo": "VO11",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-012",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        13
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS"
+      ],
+      "stem": "A miniature end-plate potential (MEPP) is best described as:",
+      "options": [
+        "A ~0.5 mV blip from the spontaneous release of a single vesicle at rest",
+        "A full muscle action potential without nerve stimulation",
+        "The EPP produced by one nerve impulse",
+        "A hyperpolarisation caused by K⁺ efflux"
+      ],
+      "answer": 0,
+      "explanation": "Single vesicles leak out at rest; each gives a blip of about half a millivolt.",
+      "source_vo": "VO11",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-013",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        13
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS",
+        "MCAT"
+      ],
+      "stem": "When the nicotinic receptor opens, why is the net current inward sodium rather than outward potassium?",
+      "options": [
+        "The channel is impermeable to K⁺",
+        "At about −90 mV Na⁺ has a large driving force while K⁺ is near its equilibrium potential",
+        "The Na⁺/K⁺ pump stops during the EPP",
+        "K⁺ channels are blocked by ACh"
+      ],
+      "answer": 1,
+      "explanation": "It's a non-selective cation channel. Muscle rests near −90 mV: Na⁺ is pulled hard toward +60, K⁺ is almost at its own equilibrium so little leaves.",
+      "source_vo": "VO13",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-014",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        13
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS"
+      ],
+      "stem": "The NMJ safety factor of about 3 means that:",
+      "options": [
+        "Three nerve impulses are needed for one muscle action potential",
+        "The end-plate potential is about three times the depolarisation needed to reach threshold",
+        "Three ACh molecules are needed to open each receptor",
+        "Release triples with repeated firing"
+      ],
+      "answer": 1,
+      "explanation": "Safety factor = EPP ÷ depolarisation needed ≈ 3, so the normal fall in release with repeated firing doesn't matter.",
+      "source_vo": "VO14",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-015",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        13
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS"
+      ],
+      "stem": "An NMJ preparation is bathed in fluid with a high magnesium concentration. What happens to the end-plate potential?",
+      "options": [
+        "It gets bigger, because Mg²⁺ opens nicotinic receptors",
+        "It gets smaller, because less Ca²⁺ enters and fewer vesicles fuse",
+        "It lasts longer, because AChE is blocked",
+        "Nothing changes"
+      ],
+      "answer": 1,
+      "explanation": "Low Ca²⁺ or high Mg²⁺ means less Ca²⁺ entry, fewer vesicles fuse, smaller EPP: the margin is eaten.",
+      "source_vo": "VO14",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-016",
+      "type": "mcq",
+      "bloom": 1,
+      "topic": [
+        14
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS",
+        "NCLEX"
+      ],
+      "stem": "In most patients with generalised myasthenia gravis, the antibodies target:",
+      "options": [
+        "Presynaptic voltage-gated Ca²⁺ channels",
+        "The nicotinic acetylcholine receptor",
+        "Acetylcholinesterase",
+        "SNARE proteins"
+      ],
+      "answer": 1,
+      "explanation": "About 85% have antibodies against the nicotinic AChR itself (post-synaptic).",
+      "source_vo": "VO19",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-017",
+      "type": "mcq",
+      "bloom": 2,
+      "topic": [
+        14
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS"
+      ],
+      "stem": "Botulinum toxin causes paralysis because it:",
+      "options": [
+        "Blocks nicotinic receptors competitively",
+        "Cleaves SNARE proteins inside the nerve terminal so vesicles cannot fuse",
+        "Irreversibly inhibits acetylcholinesterase",
+        "Blocks glycine release in the spinal cord"
+      ],
+      "answer": 1,
+      "explanation": "No SNAREs, no fusion, no ACh release: descending flaccid paralysis. Blocking glycine release is tetanus toxin.",
+      "source_vo": "VO22",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-018",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        14
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS",
+        "NCLEX"
+      ],
+      "stem": "A farm worker exposed to an organophosphate insecticide has pinpoint pupils, wheeze, drooling and diarrhoea. The mechanism is:",
+      "options": [
+        "Blockade of muscarinic receptors",
+        "Irreversible inhibition of acetylcholinesterase, so ACh accumulates",
+        "Cleavage of SNARE proteins",
+        "Antibodies to calcium channels"
+      ],
+      "answer": 1,
+      "explanation": "ACh piles up at muscarinic synapses: DUMBELS (miosis, bronchospasm/bronchorrhoea, salivation, diarrhoea…).",
+      "source_vo": "VO23",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-019",
+      "type": "mcq",
+      "bloom": 3,
+      "topic": [
+        14
+      ],
+      "difficulty": 3,
+      "marks": 1,
+      "time_s": 60,
+      "tags": [
+        "USMLE",
+        "MBBS"
+      ],
+      "stem": "Why does succinylcholine cause flaccid paralysis after an initial burst of twitching?",
+      "options": [
+        "It is a competitive antagonist at the ACh binding site",
+        "It keeps the end plate depolarised, so the surrounding Na⁺ channels stay inactivated and no new action potentials fire",
+        "It blocks Ca²⁺ entry into the terminal",
+        "It is rapidly broken down by AChE"
+      ],
+      "answer": 1,
+      "explanation": "Sux Stays: an agonist AChE can't break down. Persistent depolarisation leaves perijunctional Na⁺ channels inactivated.",
+      "source_vo": "VO24",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-020",
+      "type": "mtf",
+      "bloom": 2,
+      "topic": [
+        12
+      ],
+      "difficulty": 2,
+      "marks": 5,
+      "time_s": 90,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Concerning small-molecule transmitters and neuropeptides:",
+      "statements": [
+        {
+          "text": "Small-molecule transmitters are made in the nerve terminal.",
+          "answer": true,
+          "why": "Bread from the bakery inside the terminal."
+        },
+        {
+          "text": "Neuropeptides are stored in small clear vesicles.",
+          "answer": false,
+          "why": "Large dense-core vesicles; small molecules use small clear vesicles."
+        },
+        {
+          "text": "Neuropeptides reach the terminal by fast axonal transport.",
+          "answer": true,
+          "why": "Made on ribosomes in the cell body, then shipped (Posted)."
+        },
+        {
+          "text": "Neuropeptides act faster than small-molecule transmitters.",
+          "answer": false,
+          "why": "Slow and prolonged; small molecules act in milliseconds."
+        },
+        {
+          "text": "Neuropeptides are cleared by peptidases.",
+          "answer": true,
+          "why": "Posted, Prolonged, Peptidases."
+        }
+      ],
+      "explanation": "True: a, c, e. False: b, d.",
+      "source_vo": "VO05",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-021",
+      "type": "mtf",
+      "bloom": 2,
+      "topic": [
+        13
+      ],
+      "difficulty": 2,
+      "marks": 5,
+      "time_s": 90,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Concerning the nicotinic receptor and the end-plate potential:",
+      "statements": [
+        {
+          "text": "The receptor has five subunits around a central pore.",
+          "answer": true,
+          "why": "Adult: α, β, α, δ, ε."
+        },
+        {
+          "text": "One ACh molecule is enough to open the channel.",
+          "answer": false,
+          "why": "Two are needed, one on each α subunit."
+        },
+        {
+          "text": "It is a ligand-gated cation channel.",
+          "answer": true,
+          "why": "Opened by ACh, passes Na⁺ and K⁺."
+        },
+        {
+          "text": "The end-plate potential is an all-or-none action potential.",
+          "answer": false,
+          "why": "It is graded and local; it triggers the muscle AP."
+        },
+        {
+          "text": "The EPP can rise by 50–75 mV.",
+          "answer": true,
+          "why": "Huge for a graded potential."
+        }
+      ],
+      "explanation": "True: a, c, e. False: b, d.",
+      "source_vo": "VO13",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-022",
+      "type": "mtf",
+      "bloom": 3,
+      "topic": [
+        14
+      ],
+      "difficulty": 3,
+      "marks": 5,
+      "time_s": 90,
+      "tags": [
+        "MBBS",
+        "USMLE",
+        "NCLEX"
+      ],
+      "stem": "Comparing myasthenia gravis (MG) and Lambert-Eaton syndrome (LEMS):",
+      "statements": [
+        {
+          "text": "In MG, weakness gets worse with repeated use.",
+          "answer": true,
+          "why": "Fatigable weakness."
+        },
+        {
+          "text": "In LEMS, strength may improve briefly with repeated effort.",
+          "answer": true,
+          "why": "Ca²⁺ builds up in the terminal and release recovers."
+        },
+        {
+          "text": "LEMS antibodies target the nicotinic receptor.",
+          "answer": false,
+          "why": "They target presynaptic voltage-gated Ca²⁺ channels."
+        },
+        {
+          "text": "Dry mouth is a typical feature of MG.",
+          "answer": false,
+          "why": "Autonomic features (dry mouth) point to LEMS."
+        },
+        {
+          "text": "About half of LEMS patients have small-cell lung cancer.",
+          "answer": true,
+          "why": "Lung, Legs, Lifts with use."
+        }
+      ],
+      "explanation": "True: a, b, e. False: c, d.",
+      "source_vo": "VO19-VO20",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-023",
+      "type": "sata",
+      "bloom": 2,
+      "topic": [
+        12
+      ],
+      "difficulty": 2,
+      "marks": 2,
+      "time_s": 75,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Which transmitters are cleared mainly by reuptake (Catch)? Select all that apply.",
+      "options": [
+        "Noradrenaline",
+        "Serotonin",
+        "Glutamate",
+        "Acetylcholine",
+        "Nitric oxide"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Catch = reuptake for the amines and glutamate. ACh is chopped by AChE; NO drifts away.",
+      "source_vo": "VO06",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-024",
+      "type": "sata",
+      "bloom": 2,
+      "topic": [
+        13
+      ],
+      "difficulty": 2,
+      "marks": 2,
+      "time_s": 75,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Which of these are steps in the chain of neuromuscular transmission? Select all that apply.",
+      "options": [
+        "Ca²⁺ enters the terminal through voltage-gated channels",
+        "Vesicles fuse using SNARE proteins",
+        "ACh is taken back up into the terminal intact",
+        "Nicotinic receptors open and Na⁺ floods in",
+        "AChE splits ACh into choline and acetate"
+      ],
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "All Cats Value Naps, Even After Coffee. ACh is not taken back up; only choline is.",
+      "source_vo": "VO12",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-025",
+      "type": "sata",
+      "bloom": 2,
+      "topic": [
+        14
+      ],
+      "difficulty": 2,
+      "marks": 2,
+      "time_s": 75,
+      "tags": [
+        "NCLEX",
+        "USMLE",
+        "MBBS"
+      ],
+      "stem": "Organophosphate poisoning (cholinergic crisis). Which features fit DUMBELS? Select all that apply.",
+      "options": [
+        "Miosis",
+        "Bradycardia",
+        "Dry mouth",
+        "Lacrimation",
+        "Diarrhoea"
+      ],
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "DUMBELS: Diarrhoea, Urination, Miosis, Bronchospasm/bronchorrhoea/bradycardia, Emesis, Lacrimation, Salivation/sweating. Dry mouth is the opposite (and a LEMS feature).",
+      "source_vo": "VO23",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-026",
+      "type": "gap",
+      "bloom": 1,
+      "topic": [
+        12
+      ],
+      "difficulty": 1,
+      "marks": 2,
+      "time_s": 40,
+      "tags": [
+        "A-level",
+        "MBBS",
+        "MCAT"
+      ],
+      "stem": "Catecholamine synthesis: tyrosine → ___ → dopamine → noradrenaline → ___.",
+      "answers": [
+        [
+          "DOPA",
+          "L-DOPA",
+          "levodopa"
+        ],
+        [
+          "adrenaline",
+          "epinephrine"
+        ]
+      ],
+      "explanation": "Tiny Dogs Don't Nibble Erasers: Tyrosine, DOPA, Dopamine, Noradrenaline, Epinephrine.",
+      "source_vo": "VO06",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-027",
+      "type": "gap",
+      "bloom": 1,
+      "topic": [
+        13
+      ],
+      "difficulty": 1,
+      "marks": 1,
+      "time_s": 30,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "___ molecules of acetylcholine must bind to open one nicotinic receptor.",
+      "answers": [
+        [
+          "2",
+          "two"
+        ]
+      ],
+      "explanation": "One on each α subunit. One isn't enough.",
+      "source_vo": "VO13",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-028",
+      "type": "gap",
+      "bloom": 1,
+      "topic": [
+        13
+      ],
+      "difficulty": 2,
+      "marks": 2,
+      "time_s": 40,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "A nerve impulse releases about ___ vesicles, and a single spontaneous vesicle gives a MEPP of about ___ mV.",
+      "answers": [
+        [
+          "125"
+        ],
+        [
+          "0.5",
+          "0,5",
+          "half"
+        ]
+      ],
+      "explanation": "≈125 vesicles per impulse (~1.25 million ACh); MEPP ≈ 0.5 mV.",
+      "source_vo": "VO11",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-029",
+      "type": "tf",
+      "bloom": 2,
+      "topic": [
+        12
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 15,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Acetylcholine is always an excitatory neurotransmitter.",
+      "answer": false,
+      "explanation": "Excitatory at skeletal muscle (nicotinic), inhibitory at the heart (M2 opens K⁺ channels). The receptor decides.",
+      "source_vo": "VO08",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-030",
+      "type": "tf",
+      "bloom": 2,
+      "topic": [
+        13
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 15,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "After release, acetylcholine is taken back up into the motor nerve terminal and reused.",
+      "answer": false,
+      "explanation": "ACh is hydrolysed by AChE in the cleft; choline is taken back up. Chop for ACh, Catch for amines.",
+      "source_vo": "VO16",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-031",
+      "type": "tf",
+      "bloom": 2,
+      "topic": [
+        14
+      ],
+      "difficulty": 2,
+      "marks": 1,
+      "time_s": 15,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Neostigmine reverses a non-depolarising block but can deepen a phase I succinylcholine block.",
+      "answer": true,
+      "explanation": "More ACh outcompetes curare, but adds more depolarisation to an end plate succinylcholine already holds depolarised.",
+      "source_vo": "VO25",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-032",
+      "type": "essay",
+      "bloom": 4,
+      "topic": [
+        13
+      ],
+      "difficulty": 3,
+      "marks": 10,
+      "time_s": 900,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Describe the sequence of events in neuromuscular transmission, from the arrival of the nerve action potential to the removal of acetylcholine, and explain the safety factor.",
+      "model_answer": "The motor nerve action potential arrives at the terminal and opens voltage-gated Ca²⁺ channels; Ca²⁺ enters. Ca²⁺ triggers SNARE-mediated fusion of ACh vesicles (about 125 vesicles of ~10,000 ACh each per impulse), releasing ACh into the 20–30 nm cleft. Two ACh molecules bind the two α subunits of each nicotinic receptor (a ligand-gated cation channel) on the crests of the junctional folds. Net Na⁺ influx (Na⁺ has a large driving force at −90 mV; K⁺ is near equilibrium) produces the end-plate potential, a graded local potential of 50–75 mV, which triggers an action potential in the adjacent muscle membrane. AChE in the basal lamina hydrolyses ACh to choline and acetate; choline is taken back up and reused. The EPP is about three times the depolarisation needed for threshold (safety factor ≈ 3), so the normal fall in release with repeated firing does not cause failure: one nerve AP gives one muscle AP.",
+      "marking_points": [
+        {
+          "point": "AP → voltage-gated Ca²⁺ channels open → Ca²⁺ entry",
+          "marks": 2
+        },
+        {
+          "point": "SNARE-mediated vesicle fusion, quantal ACh release (≈125 vesicles × ≈10,000)",
+          "marks": 2
+        },
+        {
+          "point": "2 ACh open nicotinic ligand-gated cation channel → net Na⁺ in → graded EPP (50–75 mV) → muscle AP",
+          "marks": 2
+        },
+        {
+          "point": "AChE hydrolyses ACh → choline (taken back up) + acetate",
+          "marks": 2
+        },
+        {
+          "point": "Safety factor: EPP ≈ 3× needed; protects against rundown with repeated firing",
+          "marks": 2
+        }
+      ],
+      "explanation": "See the marking points. Mnemonic: All Cats Value Naps, Even After Coffee.",
+      "source_vo": "VO10-VO14",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-033",
+      "type": "essay",
+      "bloom": 4,
+      "topic": [
+        14
+      ],
+      "difficulty": 3,
+      "marks": 10,
+      "time_s": 900,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Compare non-depolarising (curare) and depolarising (succinylcholine) neuromuscular blockers: mechanism, fasciculations and the effect of neostigmine.",
+      "model_answer": "Curare is a non-depolarising blocker: a competitive antagonist that occupies the ACh binding site on the nicotinic receptor without opening it. The EPP shrinks below threshold and a flaccid paralysis follows, with no fasciculations. Because it competes, raising ACh with an anticholinesterase such as neostigmine outcompetes it and reverses the block. Succinylcholine is a depolarising blocker: two ACh molecules joined, an agonist that opens the receptor. AChE cannot hydrolyse it; it is cleared slowly by plasma cholinesterase. The end plate stays depolarised: a brief burst of fasciculations, then the perijunctional voltage-gated Na⁺ channels remain inactivated so no new action potentials can fire: flaccid paralysis (phase I). Neostigmine does not reverse phase I block; the extra ACh adds depolarisation and can deepen it.",
+      "marking_points": [
+        {
+          "point": "Curare: competitive antagonist at the ACh site, receptor stays shut, EPP falls",
+          "marks": 2
+        },
+        {
+          "point": "Curare reversed by anticholinesterase (more ACh outcompetes)",
+          "marks": 2
+        },
+        {
+          "point": "Succinylcholine: agonist (2 ACh joined), not broken by AChE, cleared by plasma cholinesterase",
+          "marks": 2
+        },
+        {
+          "point": "Persistent depolarisation → fasciculations then Na⁺ channels inactivated → flaccid paralysis",
+          "marks": 2
+        },
+        {
+          "point": "Neostigmine does not reverse and can deepen phase I depolarising block",
+          "marks": 2
+        }
+      ],
+      "explanation": "See the marking points. Curare Competes · Sux Stays.",
+      "source_vo": "VO24-VO25",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-034",
+      "type": "viva",
+      "bloom": 4,
+      "topic": [
+        13,
+        14
+      ],
+      "difficulty": 2,
+      "marks": 3,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Why does weakness in myasthenia gravis get worse with repeated use?",
+      "model_answer": "Antibodies reduce the number of functional nicotinic receptors, so each end-plate potential is smaller and the safety factor is lost. With repeated nerve impulses, acetylcholine release per impulse normally falls. In myasthenia that normal fall pushes the end-plate potential below threshold in more and more fibres, so fewer fibres contract: fatigable weakness.",
+      "marking_points": [
+        {
+          "point": "Fewer functional nicotinic receptors → smaller EPP → safety factor lost",
+          "marks": 1
+        },
+        {
+          "point": "ACh release per impulse normally falls with repeated firing",
+          "marks": 1
+        },
+        {
+          "point": "That fall drops the EPP below threshold in more fibres → fewer fibres contract (fatigable weakness)",
+          "marks": 1
+        }
+      ],
+      "explanation": "This is the video's spoken viva moment (VO21).",
+      "source_vo": "VO21",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-035",
+      "type": "viva",
+      "bloom": 3,
+      "topic": [
+        14
+      ],
+      "difficulty": 3,
+      "marks": 3,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "Neostigmine reverses curare, but it can deepen a succinylcholine block. Using the receptor and the sodium channel, explain why.",
+      "model_answer": "Curare competes with ACh for the nicotinic binding site; neostigmine inhibits AChE, ACh builds up and outcompetes curare, so the EPP recovers. Succinylcholine is an agonist that already holds the end plate depolarised and is not broken down by AChE. The surrounding Na⁺ channels are stuck inactivated; more ACh only adds more depolarisation, keeping them inactivated, so the phase I block gets deeper.",
+      "marking_points": [
+        {
+          "point": "Curare is competitive: more ACh (AChE inhibited) displaces it → reversal",
+          "marks": 1
+        },
+        {
+          "point": "Succinylcholine is an agonist holding the end plate depolarised; not cleared by AChE",
+          "marks": 1
+        },
+        {
+          "point": "Perijunctional Na⁺ channels inactivated; extra ACh adds depolarisation → block deepens",
+          "marks": 1
+        }
+      ],
+      "explanation": "The video's final question (VO27). Curare Competes · Sux Stays.",
+      "source_vo": "VO24-VO27",
+      "reviewed": false
+    },
+    {
+      "id": "phys-0212-036",
+      "type": "viva",
+      "bloom": 4,
+      "topic": [
+        14
+      ],
+      "difficulty": 3,
+      "marks": 3,
+      "time_s": 60,
+      "tags": [
+        "MBBS",
+        "USMLE"
+      ],
+      "stem": "How would you tell myasthenia gravis from Lambert-Eaton syndrome at the bedside, and what is the mechanism behind the difference?",
+      "model_answer": "MG is post-synaptic (antibodies to the nicotinic receptor): weakness worsens with use, eye muscles first (ptosis, diplopia), reflexes normal, linked to the thymus. LEMS is presynaptic (antibodies to voltage-gated Ca²⁺ channels): proximal leg weakness, reduced reflexes that may return after effort, dry mouth, about half with small-cell lung cancer. The difference with use comes from calcium: in LEMS repeated firing builds up Ca²⁺ in the terminal so release improves (increment); in MG release falls normally with repeated firing and the lost safety factor makes fibres drop out (decrement).",
+      "marking_points": [
+        {
+          "point": "MG post-synaptic AChR vs LEMS presynaptic voltage-gated Ca²⁺ channels",
+          "marks": 1
+        },
+        {
+          "point": "Clinical: MG ocular, fatigable, thymus · LEMS proximal legs, reduced reflexes, dry mouth, small-cell lung cancer",
+          "marks": 1
+        },
+        {
+          "point": "With use: LEMS Ca²⁺ builds up → release improves (increment); MG rundown + lost safety factor → decrement",
+          "marks": 1
+        }
+      ],
+      "explanation": "Lung, Legs, Lifts with use.",
+      "source_vo": "VO19-VO20",
+      "reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,1042 @@
+{
+ "meta": {
+  "course": "biochemistry",
+  "subcourse": "04-bioenergetics-oxidative-phosphorylation",
+  "video": "bcm-04-01-03-bioenergetics-1",
+  "title": "Bioenergetics I: free energy (ΔG) and coupled reactions, ATP and high-energy compounds, biological oxidation and redox",
+  "status": "34-question bank: 17 MCQ, 3 MTF, 3 SATA, 3 GAP, 3 TF, 2 ESSAY, 3 viva; viva 1 is the script's spoken viva (VO19), viva 2 its final comments question (VO28); answers need the owner's review"
+ },
+ "questions": [
+  {
+   "id": "bcm-0401-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MCAT",
+    "MBBS"
+   ],
+   "stem": "A reaction has a ΔG of −20 kJ/mol. Which term describes it?",
+   "options": [
+    "Endergonic",
+    "Exergonic",
+    "At equilibrium",
+    "Non-spontaneous"
+   ],
+   "answer": 1,
+   "explanation": "Negative ΔG = products lower than reactants, energy released: exergonic (EX = energy EXits) and able to run on its own.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-002",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MCAT",
+    "MBBS"
+   ],
+   "stem": "What is true of a reaction whose ΔG is exactly zero?",
+   "options": [
+    "It runs rapidly forward",
+    "It needs ATP to proceed",
+    "It is at equilibrium, with no net change",
+    "Its K′eq is zero"
+   ],
+   "answer": 2,
+   "explanation": "ΔG = 0 means nothing is changing overall: the reaction is at equilibrium (and if ΔG°′ = 0, K′eq = 1).",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-003",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MCAT",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which set of conditions defines the biochemical standard free-energy change, ΔG°′?",
+   "options": [
+    "1 M of each reactant and product, 25 °C (298 K), pH 7",
+    "1 mM of each, 37 °C, pH 7.4",
+    "1 M of each, 0 °C, pH 0",
+    "Cell concentrations, 37 °C, pH 7"
+   ],
+   "answer": 0,
+   "explanation": "ΔG°′ compares reactions fairly at 1 M, 25 °C (298 K) and pH 7; the prime means pH 7.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-004",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    1
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MCAT",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "At 25 °C a reaction has K′eq = 1000. Its ΔG°′ is closest to:",
+   "options": [
+    "+17.1 kJ/mol",
+    "−5.7 kJ/mol",
+    "−17.1 kJ/mol",
+    "−57 kJ/mol"
+   ],
+   "answer": 2,
+   "explanation": "Each tenfold in K′eq is worth ≈ 5.7 kJ/mol. 1000 = three tenfolds → 3 × −5.7 ≈ −17.1 kJ/mol (ΔG°′ = −RT ln K′eq).",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-005",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    1
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Glucose in air has a very large negative ΔG for combustion, yet sugar in a bowl does not burn. What is the best explanation?",
+   "options": [
+    "Its ΔG is really positive at room temperature",
+    "ΔG says whether a reaction can go, not how fast; it still needs to cross the activation energy",
+    "Combustion is endergonic",
+    "Oxygen in air is at equilibrium with glucose"
+   ],
+   "answer": 1,
+   "explanation": "A big negative ΔG means 'can go and releases a lot'. Rate depends on activation energy; in cells, enzymes give that push.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-006",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    1
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Glucose + Pᵢ → glucose 6-phosphate has ΔG°′ = +13.8 kJ/mol; ATP → ADP + Pᵢ has ΔG°′ = −30.5 kJ/mol. What is ΔG°′ for glucose + ATP → glucose 6-phosphate + ADP?",
+   "options": [
+    "+44.3 kJ/mol",
+    "−44.3 kJ/mol",
+    "−16.7 kJ/mol",
+    "+16.7 kJ/mol"
+   ],
+   "answer": 2,
+   "explanation": "Coupled ΔG values add: +13.8 + (−30.5) = −16.7 kJ/mol, so the coupled reaction runs.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-007",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MCAT",
+    "MBBS"
+   ],
+   "stem": "Which bond joins the alpha phosphate of ATP to ribose?",
+   "options": [
+    "Phosphoanhydride bond",
+    "Phosphoester bond",
+    "Glycosidic bond",
+    "Thioester bond"
+   ],
+   "answer": 1,
+   "explanation": "Ribose–α is a phosphoester bond; α–β and β–γ are the two phosphoanhydride bonds.",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-008",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "ATP + H₂O → ADP + Pᵢ has ΔG°′ = −30.5 kJ/mol, but in a working cell ΔG is about −50 kJ/mol or more. Why?",
+   "options": [
+    "Body temperature is much higher than 25 °C",
+    "Magnesium makes ATP hydrolysis more exergonic than any concentration effect",
+    "Cells keep [ATP] high and [ADP] and [Pᵢ] low, so the actual ΔG is more negative",
+    "Enzymes make ΔG more negative"
+   ],
+   "answer": 2,
+   "explanation": "ΔG = ΔG°′ + RT ln([products]/[reactants]); with ATP high and ADP low, the log term is negative and ΔG becomes more negative.",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-009",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "Which statement best describes ATP's role in the body?",
+   "options": [
+    "The main long-term energy store",
+    "An energy currency: a small amount, constantly spent and regenerated from ADP and Pᵢ",
+    "A structural molecule of membranes",
+    "A store held mainly in fat tissue"
+   ],
+   "answer": 1,
+   "explanation": "ATP is cash, not savings: the stock is small but a resting adult recycles roughly their own body weight of ATP a day. Fat and glycogen are the stores.",
+   "source_vo": "VO11, VO14",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-010",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "During fatty acid activation, ATP is split to AMP + PPᵢ and the PPᵢ is then hydrolysed. What is the main consequence?",
+   "options": [
+    "Only one high-energy bond is spent and the reaction is easily reversible",
+    "Two high-energy bonds are spent, making the reaction practically irreversible",
+    "No energy is released",
+    "ATP is regenerated directly"
+   ],
+   "answer": 1,
+   "explanation": "ATP → AMP + PPᵢ, then PPᵢ → 2 Pᵢ: two phosphoanhydride bonds spent, pulling the reaction one way (also used in DNA synthesis).",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-011",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Which pair of compounds can make ATP from ADP by substrate-level phosphorylation in glycolysis?",
+   "options": [
+    "Glucose 6-phosphate and glycerol 3-phosphate",
+    "Phosphoenolpyruvate and 1,3-bisphosphoglycerate",
+    "Acetyl-CoA and AMP",
+    "NADH and FADH₂"
+   ],
+   "answer": 1,
+   "explanation": "PEP (−61.9) and 1,3-BPG (−49.3) sit above ATP (−30.5) on the ladder, so handing their phosphate to ADP is downhill; no oxygen needed.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-012",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "In the first seconds of a 100 m sprint, which reaction rapidly regenerates ATP once the stored ATP (≈ 3 s) is used up?",
+   "options": [
+    "Glucose + ATP → glucose 6-phosphate + ADP",
+    "Creatine phosphate + ADP → creatine + ATP, by creatine kinase",
+    "Pyruvate → lactate",
+    "NADH → NAD⁺ at complex I"
+   ],
+   "answer": 1,
+   "explanation": "Creatine kinase transfers the phosphate from creatine phosphate to ADP; ATP + creatine phosphate cover roughly the first 8–10 s.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-013",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "USMLE"
+   ],
+   "stem": "Why is serum creatinine used to estimate kidney function?",
+   "options": [
+    "It is made by the kidney in proportion to filtration",
+    "Creatine breaks down to creatinine at a steady rate and the kidneys clear it",
+    "It leaks from damaged muscle",
+    "It is the main form of stored muscle energy"
+   ],
+   "answer": 1,
+   "explanation": "Creatinine is produced steadily from creatine/creatine phosphate and cleared by the kidneys, so its level reflects clearance. CK, not creatinine, leaks from damaged muscle.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-014",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT",
+    "A-level"
+   ],
+   "stem": "In succinate + FAD → fumarate + FADH₂, which statement is correct?",
+   "options": [
+    "Succinate is reduced and FAD is the reducing agent",
+    "Succinate is oxidised and FAD is the oxidising agent",
+    "FAD is oxidised",
+    "No redox change occurs because oxygen is not involved"
+   ],
+   "answer": 1,
+   "explanation": "Succinate loses two hydrogens (electrons): oxidised. FAD takes them, is reduced, and so is the oxidising agent. Oxidation does not need oxygen.",
+   "source_vo": "VO21, VO23, VO25",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-015",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "How does NAD⁺ accept electrons from a substrate?",
+   "options": [
+    "As two hydrogen atoms, becoming NADH₂",
+    "As a hydride ion (2 e⁻ + 1 H), with the second H released as H⁺",
+    "As a single electron",
+    "Directly from oxygen"
+   ],
+   "answer": 1,
+   "explanation": "NAD⁺ takes a hydride onto its nicotinamide ring; the other hydrogen goes into solution as a proton: NADH + H⁺.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-016",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "A patient with a diet very low in niacin develops dermatitis, diarrhoea and dementia. Which coenzyme is mainly lacking?",
+   "options": [
+    "FAD",
+    "NAD⁺ (and NADP⁺)",
+    "Coenzyme A",
+    "Thiamine pyrophosphate"
+   ],
+   "answer": 1,
+   "explanation": "Niacin (B3) builds NAD⁺ and NADP⁺. Deficiency = pellagra: the three Ds. FAD and FMN come from riboflavin (B2).",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-017",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "E°′ of NAD⁺/NADH is −0.32 V and of ½O₂/H₂O is +0.82 V. Which way do electrons flow spontaneously, and why?",
+   "options": [
+    "From O₂ to NADH, because O₂ has the more positive E°′",
+    "From NADH to O₂, because electrons move toward the more positive E°′",
+    "Neither: the potentials cancel",
+    "From NADH to O₂, because NADH has the more positive E°′"
+   ],
+   "answer": 1,
+   "explanation": "More negative E°′ gives electrons away; more positive pulls them in. Electrons fall from NADH (−0.32 V) to O₂ (+0.82 V).",
+   "source_vo": "VO24",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-018",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    1
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Concerning free energy (ΔG):",
+   "statements": [
+    {
+     "text": "Free energy is the part of a reaction's energy that can do work.",
+     "answer": true,
+     "why": "That is the definition used in the video."
+    },
+    {
+     "text": "An endergonic reaction has a positive ΔG.",
+     "answer": true,
+     "why": "EN = energy ENters; products sit higher."
+    },
+    {
+     "text": "ΔG°′ = −RT ln K′eq.",
+     "answer": true,
+     "why": "Links the standard free-energy change to the equilibrium constant."
+    },
+    {
+     "text": "A reaction with a positive ΔG°′ can never run forward in a cell.",
+     "answer": false,
+     "why": "If products are removed fast, actual ΔG can still be negative."
+    },
+    {
+     "text": "A very negative ΔG means the reaction is fast.",
+     "answer": false,
+     "why": "ΔG says if and how much, not how fast."
+    }
+   ],
+   "explanation": "True: a, b, c. False: d, e.",
+   "source_vo": "VO05-VO09",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-019",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning ATP and high-energy compounds:",
+   "statements": [
+    {
+     "text": "ATP contains two phosphoanhydride bonds.",
+     "answer": true,
+     "why": "α–β and β–γ."
+    },
+    {
+     "text": "At pH 7 the triphosphate tail carries about four negative charges.",
+     "answer": true,
+     "why": "Crowded charges repel; hydrolysis relieves this."
+    },
+    {
+     "text": "The energy of ATP hydrolysis is released because breaking the terminal bond releases energy.",
+     "answer": false,
+     "why": "Breaking any bond costs energy; the energy is the difference between reactants and products."
+    },
+    {
+     "text": "Creatine phosphate has a more negative ΔG°′ of hydrolysis than ATP.",
+     "answer": true,
+     "why": "About −43 vs −30.5 kJ/mol."
+    },
+    {
+     "text": "Glucose 6-phosphate can transfer its phosphate to ADP to make ATP.",
+     "answer": false,
+     "why": "It sits below ATP (−13.8 kJ/mol): uphill."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO12-VO17",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-020",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning biological oxidation and electron carriers:",
+   "statements": [
+    {
+     "text": "Oxidation is the loss of electrons.",
+     "answer": true,
+     "why": "OIL RIG."
+    },
+    {
+     "text": "The reducing agent in a redox pair is itself reduced.",
+     "answer": false,
+     "why": "The reducing agent gives electrons, so it is oxidised."
+    },
+    {
+     "text": "FAD accepts two electrons and two hydrogens to become FADH₂.",
+     "answer": true,
+     "why": "Unlike NAD⁺, which takes a hydride."
+    },
+    {
+     "text": "FAD and FMN usually stay bound to their enzyme.",
+     "answer": true,
+     "why": "A van that never leaves its depot."
+    },
+    {
+     "text": "NADPH is used mainly to make ATP in the mitochondria.",
+     "answer": false,
+     "why": "NADPH is for building molecules and antioxidant defence (P = production); NADH feeds ATP production."
+    }
+   ],
+   "explanation": "True: a, c, d. False: b, e.",
+   "source_vo": "VO21-VO22",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-021",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which factors explain why ATP hydrolysis has a large negative ΔG°′? Select all that apply.",
+   "options": [
+    "Relief of repulsion between crowded negative charges",
+    "Resonance stabilisation of free phosphate",
+    "Better hydration of the products",
+    "Release of energy stored in the β–γ bond as it breaks",
+    "Mg²⁺ making ATP more negatively charged"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Crowded before, calmer (resonance) and wetter (hydration) after. Breaking a bond never releases energy.",
+   "source_vo": "VO13, VO17",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-022",
+   "type": "sata",
+   "bloom": 1,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Which compounds have a ΔG°′ of hydrolysis more negative than (or about equal to) ATP's, so they count as high-energy compounds? Select all that apply.",
+   "options": [
+    "Phosphoenolpyruvate",
+    "1,3-Bisphosphoglycerate",
+    "Creatine phosphate",
+    "Acetyl-CoA",
+    "Glucose 6-phosphate",
+    "Glycerol 3-phosphate"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "explanation": "Pretty Big Cash Tips: PEP, 1,3-BPG, creatine phosphate, thioesters. G6P and glycerol 3-P are low-energy.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-023",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "Which statements about the vitamin origins of electron carriers are correct? Select all that apply.",
+   "options": [
+    "NAD⁺ is made from niacin (B3)",
+    "NADP⁺ is made from niacin (B3)",
+    "FAD is made from riboflavin (B2)",
+    "FMN is made from riboflavin (B2)",
+    "FAD is made from niacin (B3)"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "explanation": "N for Niacin → NAD, NADP. F for Flavin (riboflavin, B2) → FAD, FMN.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-024",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 30,
+   "tags": [
+    "MCAT",
+    "MBBS"
+   ],
+   "stem": "At 25 °C, every tenfold change in K′eq changes ΔG°′ by about ___ kJ/mol.",
+   "answers": [
+    [
+     "5.7",
+     "5.71",
+     "5.69"
+    ]
+   ],
+   "tolerance": 0.1,
+   "explanation": "RT ≈ 2.48 kJ/mol × ln 10 (2.303) ≈ 5.7 kJ/mol per tenfold.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-025",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    3
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 40,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "OIL RIG: Oxidation Is ___ of electrons; Reduction Is ___ of electrons.",
+   "answers": [
+    [
+     "loss",
+     "Loss"
+    ],
+    [
+     "gain",
+     "Gain"
+    ]
+   ],
+   "explanation": "Oxidation is loss, reduction is gain; the two always happen together.",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-026",
+   "type": "gap",
+   "bloom": 3,
+   "topic": [
+    3
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "For NADH → O₂: ΔE°′ = 1.14 V, n = 2, F = 96.5 kJ/(V·mol). Using ΔG°′ = −nFΔE°′, ΔG°′ ≈ ___ kJ/mol.",
+   "answers": [
+    [
+     "-220",
+     "−220",
+     "-220.0",
+     "-220.02"
+    ]
+   ],
+   "tolerance": 3,
+   "explanation": "−2 × 96.5 × 1.14 ≈ −220 kJ/mol per mole of NADH: enough for several ATP.",
+   "source_vo": "VO24",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-027",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    1
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "An enzyme makes ΔG°′ of the reaction it catalyses more negative.",
+   "answer": false,
+   "explanation": "Enzymes lower the activation energy and change the rate; ΔG and K′eq are unchanged.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-028",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "In biochemistry, oxidation means adding oxygen to a molecule.",
+   "answer": false,
+   "explanation": "Oxidation is the loss of electrons, often as hydrogen; most cellular oxidations use NAD⁺ or FAD, and O₂ appears only at the end.",
+   "source_vo": "VO25",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-029",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "USMLE"
+   ],
+   "stem": "A raised blood creatine kinase (CK) suggests muscle damage.",
+   "answer": true,
+   "explanation": "CK leaks into the blood when muscle cells are damaged.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-030",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    1,
+    2
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Explain how a cell drives an endergonic reaction forward. Use the phosphorylation of glucose in the first step of glycolysis as your example, and include the relevant ΔG°′ values.",
+   "model_answer": "ΔG is the change in free energy, the part of a reaction's energy available to do work. A reaction with a positive ΔG (endergonic) will not proceed on its own. Cells drive such reactions by coupling them to a more exergonic reaction, usually ATP hydrolysis, so that the overall ΔG is negative; ΔG values of coupled reactions are additive. Glucose + Pᵢ → glucose 6-phosphate has ΔG°′ = +13.8 kJ/mol and barely happens alone. ATP + H₂O → ADP + Pᵢ has ΔG°′ = −30.5 kJ/mol. Summed, glucose + ATP → glucose 6-phosphate + ADP has ΔG°′ = −16.7 kJ/mol, so it runs. The coupling is real only because a single enzyme, hexokinase (glucokinase in liver), transfers the phosphate directly from ATP to glucose; separate reactions would simply waste ATP's energy as heat. A second way: because actual ΔG = ΔG°′ + RT ln([products]/[reactants]), keeping products low (removing them quickly) can make ΔG negative even when ΔG°′ is positive. The enzyme speeds the reaction by lowering the activation energy but does not change ΔG.",
+   "marking_points": [
+    {
+     "point": "Defines ΔG / endergonic (positive ΔG, needs energy input)",
+     "marks": 2
+    },
+    {
+     "point": "Coupling to an exergonic reaction (ATP hydrolysis) so overall ΔG is negative; ΔG values add",
+     "marks": 2
+    },
+    {
+     "point": "Correct numbers: +13.8 and −30.5 → −16.7 kJ/mol",
+     "marks": 2
+    },
+    {
+     "point": "One enzyme (hexokinase) must link the two reactions (shared phosphate transfer)",
+     "marks": 2
+    },
+    {
+     "point": "Mentions product removal / actual ΔG vs ΔG°′, or that the enzyme changes rate not ΔG",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO05-VO09",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-031",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    3
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Describe biological oxidation. Include the definitions of oxidation and reduction, the roles of NAD⁺ and FAD, the difference between dehydrogenases and oxidases, and how redox potential determines the energy released when NADH is oxidised by oxygen.",
+   "model_answer": "Oxidation is the loss of electrons and reduction is their gain (OIL RIG); they always occur together as a redox pair. The electron donor (reducing agent) is oxidised and the acceptor (oxidising agent) is reduced. In biology electrons usually travel with hydrogen, so removing hydrogens (dehydrogenation) is an oxidation. Dehydrogenases remove hydrogens from substrates and pass them to carriers: NAD⁺ accepts a hydride (2 e⁻ + H) to form NADH, releasing the other H as H⁺ (e.g. lactate dehydrogenase), while FAD (and FMN) accepts 2 e⁻ + 2 H to form FADH₂ and stays bound to its enzyme (e.g. succinate dehydrogenase). NAD⁺/NADP⁺ derive from niacin (deficiency: pellagra) and FAD/FMN from riboflavin. Oxidases transfer electrons directly to O₂: cytochrome c oxidase forms water, others form H₂O₂. Redox potential (E°′) measures a couple's affinity for electrons: electrons flow from more negative (NAD⁺/NADH, −0.32 V) to more positive (½O₂/H₂O, +0.82 V). ΔG°′ = −nFΔE°′ = −2 × 96.5 × 1.14 ≈ −220 kJ/mol per NADH, released in small steps along the electron transport chain and used to make ATP.",
+   "marking_points": [
+    {
+     "point": "Oxidation = loss of e⁻ (often as H), reduction = gain; coupled; reducing agent is oxidised",
+     "marks": 2
+    },
+    {
+     "point": "NAD⁺ takes hydride → NADH + H⁺; FAD takes 2H → FADH₂, enzyme-bound",
+     "marks": 2
+    },
+    {
+     "point": "Dehydrogenase → carrier (LDH/NAD⁺, SDH/FAD) vs oxidase → O₂ (cytochrome c oxidase → H₂O; some → H₂O₂)",
+     "marks": 2
+    },
+    {
+     "point": "E°′: electrons flow from negative (NADH −0.32 V) to positive (O₂ +0.82 V)",
+     "marks": 2
+    },
+    {
+     "point": "ΔG°′ = −nFΔE°′ ≈ −220 kJ/mol; released in steps, used for ATP",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO20-VO25",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-032",
+   "type": "viva",
+   "bloom": 2,
+   "topic": [
+    2
+   ],
+   "difficulty": 2,
+   "marks": 6,
+   "time_s": 120,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Viva: What is a high-energy compound? Give two examples.",
+   "model_answer": "A high-energy compound is one whose hydrolysis (group transfer) has a large negative ΔG°′, about as large as ATP's −30.5 kJ/mol or larger. The energy is not stored in one 'high-energy bond': breaking a bond costs energy. It comes from the products being much more stable than the reactant, through relief of charge repulsion, resonance stabilisation and better hydration; the squiggle (~P) is shorthand for this high group-transfer potential. Examples: phosphoenolpyruvate (−61.9), 1,3-bisphosphoglycerate (−49.3), creatine phosphate (−43.0), acetyl-CoA (thioester, −31.4) and ATP itself.",
+   "marking_points": [
+    {
+     "point": "Large negative ΔG°′ of hydrolysis, about ATP's (≈ −30 kJ/mol) or bigger",
+     "marks": 2
+    },
+    {
+     "point": "Energy from more stable products (less charge repulsion, resonance, hydration), not stored in one bond",
+     "marks": 2
+    },
+    {
+     "point": "Two correct examples: PEP, 1,3-BPG, creatine phosphate, acetyl-CoA, ATP",
+     "marks": 2
+    }
+   ],
+   "explanation": "The video's spoken viva (VO19). Some lecturers count only compounds above ATP as 'high-energy'; match your course's cut-off.",
+   "source_vo": "VO19",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-033",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    1
+   ],
+   "difficulty": 2,
+   "marks": 6,
+   "time_s": 120,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Viva: A reaction has a ΔG°′ of +20 kJ/mol. Give two different ways a cell can still make it run forward.",
+   "model_answer": "First, couple it to a more exergonic reaction, usually ATP hydrolysis (ΔG°′ −30.5 kJ/mol), through a shared enzyme or intermediate, so the summed ΔG°′ is negative (+20 − 30.5 = −10.5 kJ/mol). Second, change the concentrations: actual ΔG = ΔG°′ + RT ln([products]/[reactants]). Keeping the substrate high and removing the product quickly (e.g. the next enzyme in a pathway uses it up) makes the log term negative enough that actual ΔG falls below zero. An enzyme alone cannot do it: it changes the rate, not ΔG.",
+   "marking_points": [
+    {
+     "point": "Coupling to ATP hydrolysis (or another exergonic reaction) via one enzyme so total ΔG is negative",
+     "marks": 2
+    },
+    {
+     "point": "Concentrations: high reactant / rapid product removal makes actual ΔG negative (ΔG = ΔG°′ + RT ln Q)",
+     "marks": 2
+    },
+    {
+     "point": "States that ΔG°′ applies only to standard conditions, and/or that enzymes do not change ΔG",
+     "marks": 2
+    }
+   ],
+   "explanation": "The video's final comments question (VO28), built on VO06–VO09.",
+   "source_vo": "VO06-VO09, VO28",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0401-034",
+   "type": "viva",
+   "bloom": 2,
+   "topic": [
+    3
+   ],
+   "difficulty": 2,
+   "marks": 6,
+   "time_s": 120,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Viva: What is the difference between a dehydrogenase and an oxidase? Give an example of each.",
+   "model_answer": "Both catalyse oxidations, removing electrons (usually as hydrogen) from a substrate. A dehydrogenase passes them to a carrier coenzyme such as NAD⁺ or FAD, e.g. lactate dehydrogenase (NAD⁺) or succinate dehydrogenase (FAD). An oxidase passes them directly to molecular oxygen: cytochrome c oxidase, at the end of the electron transport chain, reduces O₂ to water; some other oxidases form hydrogen peroxide. Memory: dehydrogenase to the driver, oxidase to oxygen.",
+   "marking_points": [
+    {
+     "point": "Dehydrogenase: electrons/hydrogens to a carrier (NAD⁺, FAD)",
+     "marks": 2
+    },
+    {
+     "point": "Oxidase: electrons directly to O₂ (→ H₂O, or H₂O₂ for some)",
+     "marks": 2
+    },
+    {
+     "point": "Correct examples (LDH or SDH; cytochrome c oxidase)",
+     "marks": 2
+    }
+   ],
+   "explanation": "From the dehydrogenase vs oxidase compare page (VO23).",
+   "source_vo": "VO23",
+   "reviewed": false
+  }
+ ]
+}

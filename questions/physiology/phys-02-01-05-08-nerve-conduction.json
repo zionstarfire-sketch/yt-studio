@@ -1,0 +1,1177 @@
+{
+ "meta": {
+  "course": "physiology",
+  "subcourse": "02-nerve-and-muscle",
+  "video": "phys-02-01-05-08-nerve-conduction",
+  "title": "Nerve conduction: neurons and glia, local circuit currents, myelin and saltatory conduction, nerve fibre types, nerve injury and regeneration",
+  "status": "39-question practice bank: 22 MCQ, 3 MTF, 3 SATA, 3 GAP, 3 TF, 2 ESSAY, 3 VIVA; answers need the owner's review. phys-0201-037 is the script's spoken viva (VO18)."
+ },
+ "questions": [
+  {
+   "id": "phys-0201-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Which part of the neuron has the lowest threshold and 'adds up and decides' whether to fire?",
+   "options": [
+    "Dendrites",
+    "Soma",
+    "Axon hillock",
+    "Axon terminals"
+   ],
+   "answer": 2,
+   "explanation": "The axon hillock is packed with voltage-gated Na⁺ channels, so it reaches threshold most easily and is where the action potential starts.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-002",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Sensory neurons in the dorsal root ganglion have which shape?",
+   "options": [
+    "Multipolar",
+    "Bipolar",
+    "Pseudounipolar",
+    "Anaxonic"
+   ],
+   "answer": 2,
+   "explanation": "DRG sensory neurons are pseudounipolar: one stalk that splits into a peripheral and a central branch. Bipolar neurons are in the retina; motor neurons are multipolar.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-003",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "Which glial cell buffers extracellular K⁺, takes up transmitter and supports the blood–brain barrier?",
+   "options": [
+    "Microglia",
+    "Astrocyte",
+    "Ependymal cell",
+    "Oligodendrocyte"
+   ],
+   "answer": 1,
+   "explanation": "Astrocytes mop up extra K⁺ and transmitter and support the blood–brain barrier. Microglia are immune cells; ependymal cells line the ventricles.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-004",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    1,
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "An autoimmune disease destroys myelin in the optic nerve and spinal cord. Which cell made that myelin?",
+   "options": [
+    "Schwann cell",
+    "Oligodendrocyte",
+    "Astrocyte",
+    "Microglia"
+   ],
+   "answer": 1,
+   "explanation": "The optic nerve and spinal cord are CNS; central myelin comes from oligodendrocytes (the 'octopus'). This is multiple sclerosis.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-005",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    1
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which statement about unmyelinated fibres in a peripheral nerve is correct?",
+   "options": [
+    "They have no Schwann cells",
+    "Several thin axons sit in grooves of one Schwann cell, which does not wrap them in layers",
+    "Each is wrapped by an oligodendrocyte",
+    "They are found only in the CNS"
+   ],
+   "answer": 1,
+   "explanation": "Every peripheral axon has a Schwann cell. Unmyelinated axons are tucked into one Schwann cell's grooves without spiral wrapping.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-006",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "How does an action potential at one patch of axon trigger the next patch?",
+   "options": [
+    "Na⁺ ions diffuse along the axon to the next patch's channels",
+    "Local circuit currents flow forward inside, out through the membrane ahead and depolarise it to threshold",
+    "The Na⁺/K⁺ pump pushes charge forward",
+    "Neurotransmitter is released along the axon"
+   ],
+   "answer": 1,
+   "explanation": "Positive charge flows forward inside the axon, leaves through the membrane ahead and loops back outside. That outward current depolarises the next patch to threshold.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-007",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The length constant (λ) is the distance over which a passive voltage change falls to about what percentage of its starting value?",
+   "options": [
+    "10 %",
+    "37 %",
+    "50 %",
+    "63 %"
+   ],
+   "answer": 1,
+   "explanation": "λ is the distance to 1/e ≈ 37 %. 63 % belongs to the time constant.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-008",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Which change would make a bare (unmyelinated) axon conduct faster?",
+   "options": [
+    "More leak channels in the membrane",
+    "A smaller diameter",
+    "Lower internal resistance",
+    "Higher membrane capacitance"
+   ],
+   "answer": 2,
+   "explanation": "Lower internal resistance lengthens λ. More leaks and a smaller diameter shorten λ; higher capacitance slows charging.",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-009",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    5
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "The diameter of an unmyelinated axon is doubled. Conduction velocity becomes roughly:",
+   "options": [
+    "the same",
+    "1.4 times faster",
+    "2 times faster",
+    "4 times faster"
+   ],
+   "answer": 1,
+   "explanation": "In bare axons velocity ∝ √diameter; √2 ≈ 1.4.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-010",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "How does myelin change the passive properties of the axon membrane?",
+   "options": [
+    "↑ resistance, ↑ capacitance",
+    "↓ resistance, ↓ capacitance",
+    "↑ resistance, ↓ capacitance",
+    "↓ resistance, ↑ capacitance"
+   ],
+   "answer": 2,
+   "explanation": "Myelin raises membrane resistance (less leak, longer λ) and lowers capacitance (thicker insulator, less charge needed).",
+   "source_vo": "VO13, VO16",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-011",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    6
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "In a demyelinated segment, why can conduction fail completely?",
+   "options": [
+    "Too many Na⁺ channels under the old myelin",
+    "Current leaks out, so the next node does not reach threshold",
+    "The length constant gets longer",
+    "The Na⁺/K⁺ pump stops"
+   ],
+   "answer": 1,
+   "explanation": "Without insulation current escapes before the next node (λ shortens), and the bare stretch has few Na⁺ channels. Too much leak → conduction block.",
+   "source_vo": "VO15, VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-012",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "A patient develops weakness that climbs from the legs upward with absent reflexes, a few weeks after an infection. Which myelin is attacked?",
+   "options": [
+    "Central myelin from oligodendrocytes",
+    "Peripheral myelin from Schwann cells",
+    "Both equally",
+    "No myelin: the axons are cut"
+   ],
+   "answer": 1,
+   "explanation": "This is Guillain-Barré syndrome: an attack on peripheral (Schwann cell) myelin. MS attacks central myelin.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-013",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "Which nerve fibre type is unmyelinated?",
+   "options": [
+    "Aα",
+    "Aδ",
+    "B",
+    "C"
+   ],
+   "answer": 3,
+   "explanation": "C fibres have no myelin and conduct at about 0.5–2 m/s. B fibres are thinly myelinated.",
+   "source_vo": "VO19",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-014",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "You stub your toe: a sharp pain first, then a deep ache about a second later. Which fibres carry each?",
+   "options": [
+    "Sharp = C, ache = Aδ",
+    "Sharp = Aδ, ache = C",
+    "Sharp = Aβ, ache = B",
+    "Both carried by Aα"
+   ],
+   "answer": 1,
+   "explanation": "Aδ (12–30 m/s, myelinated) carries fast sharp pain; C (0.5–2 m/s, unmyelinated) carries slow aching pain.",
+   "source_vo": "VO01, VO19",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-015",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Ib afferent fibres (Lloyd–Hunt) come from which receptor, and what size are they?",
+   "options": [
+    "Muscle spindle, Aβ size",
+    "Golgi tendon organ, Aα size",
+    "Free nerve endings, C size",
+    "Skin touch receptors, Aδ size"
+   ],
+   "answer": 1,
+   "explanation": "Ia = spindle, Ib = Golgi tendon organ: both Aα size. II = Aβ, III = Aδ, IV = C.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-016",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "A tight plaster cast presses on a nerve for hours. Which sensation is likely lost first?",
+   "options": [
+    "Slow burning pain",
+    "Vibration and position sense",
+    "Warmth",
+    "Sweating"
+   ],
+   "answer": 1,
+   "explanation": "Pressure blocks the largest (A) fibres first; vibration and position travel in big A fibres. Slow pain and warmth (C) go last.",
+   "source_vo": "VO24",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-017",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "Why does a local anaesthetic at the dentist remove pain but leave the feeling of pressure?",
+   "options": [
+    "It blocks large A fibres first",
+    "It blocks small C and Aδ fibres first",
+    "It blocks B fibres only",
+    "It acts on the cell bodies in the brain"
+   ],
+   "answer": 1,
+   "explanation": "Local anaesthetics block the smallest fibres first (C and Aδ); big touch/pressure fibres last. Pressure does the opposite.",
+   "source_vo": "VO21, VO23",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-018",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    7
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 90,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "Median nerve: stimulating at the wrist gives a muscle response at 3.5 ms, at the elbow 7.5 ms. The distance between the points is 240 mm. What is the conduction velocity?",
+   "options": [
+    "32 m/s",
+    "34 m/s",
+    "60 m/s",
+    "69 m/s"
+   ],
+   "answer": 2,
+   "explanation": "Subtract the latencies so NMJ and muscle time cancel: 7.5 − 3.5 = 4 ms. 240 mm ÷ 4 ms = 60 mm/ms = 60 m/s (normal arm motor ≳ 50 m/s).",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-019",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    7,
+    6
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "A nerve conduction study shows normal conduction velocity but a much smaller response amplitude. What does this suggest?",
+   "options": [
+    "Demyelination",
+    "Loss of axons",
+    "Normal nerve",
+    "Neuromuscular junction speeding"
+   ],
+   "answer": 1,
+   "explanation": "Marked slowing points to demyelination; normal speed with a small response suggests fewer working axons.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-020",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "After an axon is cut, which part undergoes Wallerian degeneration?",
+   "options": [
+    "The cell body",
+    "The axon proximal to the cut",
+    "The axon distal to the cut",
+    "The whole neuron"
+   ],
+   "answer": 2,
+   "explanation": "The distal axon is cut off from the cell body's proteins and breaks down; macrophages and Schwann cells clear the debris.",
+   "source_vo": "VO25",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-021",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "A fracture cuts axons in a nerve but the connective-tissue sheath stays continuous. What grade of injury is it?",
+   "options": [
+    "Neurapraxia",
+    "Axonotmesis",
+    "Neurotmesis",
+    "No injury"
+   ],
+   "answer": 1,
+   "explanation": "Axons cut, tube intact = axonotmesis: Wallerian degeneration, then regrowth along the old tube at about 1 mm/day.",
+   "source_vo": "VO28",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-022",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    8
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "An axonotmesis is 250 mm from the muscle it supplies. Roughly how long until the axon reaches the muscle?",
+   "options": [
+    "About 25 days",
+    "About 8 months",
+    "About 2 years",
+    "It never regrows"
+   ],
+   "answer": 1,
+   "explanation": "At ≈ 1 mm/day: 250 mm ≈ 250 days ≈ 8 months (ignoring the initial delay before regrowth starts).",
+   "source_vo": "VO26",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-023",
+   "type": "sata",
+   "bloom": 1,
+   "topic": [
+    1
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "Which of these are glial cells? Select all that apply.",
+   "options": [
+    "Schwann cell",
+    "Oligodendrocyte",
+    "Microglia",
+    "Purkinje cell",
+    "Ependymal cell"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "explanation": "Some Old Men Eat Apples: Schwann, oligodendrocyte, microglia, ependymal, astrocyte. A Purkinje cell is a neuron.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-024",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Which are effects of myelination? Select all that apply.",
+   "options": [
+    "Higher membrane resistance",
+    "Lower membrane capacitance",
+    "Na⁺ channels concentrated at the nodes",
+    "More Na⁺/K⁺ pump work per impulse",
+    "Faster conduction"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "explanation": "Myelin: ↑ R, ↓ C, Na⁺ channels at nodes, saltatory conduction. Ions cross only at nodes, so the pump has LESS to put back.",
+   "source_vo": "VO13-VO14",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-025",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "Which are carried by C fibres? Select all that apply.",
+   "options": [
+    "Slow, aching pain",
+    "Warmth",
+    "Postganglionic autonomic fibres",
+    "Proprioception",
+    "Motor supply to skeletal muscle"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "C = 'Crawl': slow ache, warmth, postganglionic autonomic. Proprioception and somatic motor are Aα.",
+   "source_vo": "VO19",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-026",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    1,
+    6
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Oligodendrocytes vs Schwann cells:",
+   "statements": [
+    {
+     "text": "One oligodendrocyte can myelinate segments of many CNS axons.",
+     "answer": true,
+     "why": "The 'octopus': one cell, many arms, many central axons."
+    },
+    {
+     "text": "One Schwann cell myelinates one segment of one peripheral axon.",
+     "answer": true,
+     "why": "'Single': one cell, one internode."
+    },
+    {
+     "text": "Multiple sclerosis targets Schwann cell myelin.",
+     "answer": false,
+     "why": "MS targets central (oligodendrocyte) myelin; Guillain-Barré targets Schwann cell myelin."
+    },
+    {
+     "text": "Schwann cells help peripheral axons regenerate.",
+     "answer": true,
+     "why": "They line up into bands of Büngner that guide the sprout."
+    },
+    {
+     "text": "Oligodendrocytes promote regrowth of central axons.",
+     "answer": false,
+     "why": "Oligodendrocytes and glial scar block regrowth, so central axons barely regenerate."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO05, VO15, VO25",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-027",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Cable properties of the axon:",
+   "statements": [
+    {
+     "text": "A wider axon has lower internal resistance.",
+     "answer": true,
+     "why": "More cross-section for current to flow."
+    },
+    {
+     "text": "The time constant is the time to reach 63 % of a voltage change.",
+     "answer": true,
+     "why": "τ = time to 1 − 1/e ≈ 63 %."
+    },
+    {
+     "text": "More leak channels lengthen the length constant.",
+     "answer": false,
+     "why": "More leaks lower membrane resistance, so current escapes sooner: λ shortens."
+    },
+    {
+     "text": "Membrane capacitance must charge before the voltage can change.",
+     "answer": true,
+     "why": "The 'stretchy wall' of the hose analogy."
+    },
+    {
+     "text": "In unmyelinated axons velocity rises in proportion to the square of diameter.",
+     "answer": false,
+     "why": "It rises with the square ROOT of diameter."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO09-VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-028",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Seddon's classification of nerve injury:",
+   "statements": [
+    {
+     "text": "In neurapraxia the axon is intact.",
+     "answer": true,
+     "why": "Only a patch of myelin is damaged, blocking conduction there."
+    },
+    {
+     "text": "Neurapraxia causes Wallerian degeneration.",
+     "answer": false,
+     "why": "The axon is never cut, so the distal part stays alive."
+    },
+    {
+     "text": "In axonotmesis the connective-tissue tube survives.",
+     "answer": true,
+     "why": "So the sprout regrows along the same tube."
+    },
+    {
+     "text": "Neurotmesis usually recovers well without surgery.",
+     "answer": false,
+     "why": "The whole nerve is cut; sprouts lose their way, so recovery is poor without surgical repair."
+    },
+    {
+     "text": "Regeneration proceeds at about 1 mm per day.",
+     "answer": true,
+     "why": "About an inch a month."
+    }
+   ],
+   "explanation": "True: a, c, e. False: b, d.",
+   "source_vo": "VO26-VO27",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-029",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    6
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 30,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "Jumping of the action potential from node to node is called ___ conduction.",
+   "answers": [
+    [
+     "saltatory"
+    ]
+   ],
+   "explanation": "From Latin saltare, to jump.",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-030",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    8
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 30,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Columns of Schwann cells that guide a regenerating axon are called bands of ___.",
+   "answers": [
+    [
+     "Büngner",
+     "Bungner",
+     "Buengner"
+    ]
+   ],
+   "explanation": "Bands of Büngner form inside the endoneurial tube after Wallerian degeneration.",
+   "source_vo": "VO25",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-031",
+   "type": "gap",
+   "bloom": 3,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 30,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Two stimulation points are 240 mm apart and the latency difference is 8 ms. Conduction velocity = ___ m/s.",
+   "answers": [
+    [
+     "30"
+    ]
+   ],
+   "explanation": "240 mm ÷ 8 ms = 30 mm/ms = 30 m/s: slowed, as in demyelination (e.g. Guillain-Barré).",
+   "source_vo": "VO22",
+   "tolerance": 1,
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-032",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "An axon can only conduct impulses in one direction.",
+   "answer": false,
+   "explanation": "The axon can conduct both ways (stimulate the middle in the lab). One-way travel in the body = refractory patch behind + start point + one-way synapse.",
+   "source_vo": "VO11",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-033",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Myelin speeds conduction by increasing membrane capacitance.",
+   "answer": false,
+   "explanation": "Myelin DEcreases capacitance and INcreases resistance.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-034",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    7
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "Hypoxia blocks B fibres first.",
+   "answer": true,
+   "explanation": "Hypoxia hits B. Pressure picks the plump (A first); anaesthetic likes the little (C first).",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-035",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    5,
+    6
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Explain how an action potential propagates along an unmyelinated axon, and how myelination changes this. Relate your answer to the length and time constants and to demyelinating disease.",
+   "model_answer": "At the active patch Na⁺ influx makes the inside positive while the membrane ahead is still negative. Positive charge flows forward inside the axon, leaves through the membrane ahead and returns outside, forming local circuit currents that depolarise the next patch to threshold; the patch fires and passes the current on. The patch behind is refractory, so in the body the impulse moves one way. Speed depends on the length constant (distance for a passive voltage to fall to ≈ 37 %, longer with high membrane resistance and low internal resistance) and the time constant (time to reach ≈ 63 % of a change, shorter with lower capacitance). In bare axons velocity rises with √diameter. Myelin, wrapped many times round the axon, raises membrane resistance (less leak, longer λ) and lowers capacitance (thicker insulator, faster charging). Na⁺ channels cluster at the nodes of Ranvier, so the action potential is regenerated only there: saltatory conduction, up to 50× faster and cheaper in pump energy. When myelin is lost (MS centrally, Guillain-Barré peripherally), current leaks out of the bare stretch, the next node reaches threshold late (slowing) or not at all (conduction block).",
+   "marking_points": [
+    {
+     "point": "Local circuit currents: forward inside, out ahead, back outside; depolarise next patch to threshold",
+     "marks": 2
+    },
+    {
+     "point": "Refractory patch behind → one-way travel in vivo",
+     "marks": 1
+    },
+    {
+     "point": "Length constant (37 %) and time constant (63 %); fast = long λ, short τ",
+     "marks": 2
+    },
+    {
+     "point": "Unmyelinated velocity ∝ √diameter (lower internal resistance)",
+     "marks": 1
+    },
+    {
+     "point": "Myelin ↑ membrane resistance, ↓ capacitance",
+     "marks": 2
+    },
+    {
+     "point": "Na⁺ channels at nodes → saltatory conduction, faster and less ATP",
+     "marks": 1
+    },
+    {
+     "point": "Demyelination: leak → slowing → conduction block (MS CNS, GBS PNS)",
+     "marks": 1
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO08-VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-036",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    8
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Describe the events after a peripheral nerve axon is cut, and compare Seddon's three grades of nerve injury. Why do central axons regenerate poorly?",
+   "model_answer": "The axon's proteins are made in the cell body, so after a cut the distal axon starves. Within days it breaks into fragments and its myelin breaks down; macrophages and Schwann cells clear the debris (Wallerian degeneration). The cell body swells and its Nissl substance disperses (chromatolysis), switching into repair mode. Schwann cells line up inside the endoneurial tube as bands of Büngner; the proximal stump sprouts and one sprout follows the tube to its target at about 1 mm per day (about an inch a month). Seddon: neurapraxia = axon intact, focal myelin damage, conduction block, no Wallerian degeneration, recovery in days to weeks; axonotmesis = axon cut, tube intact, Wallerian degeneration then good but slow regrowth along the same tube; neurotmesis = whole nerve cut, sprouts lose their way, poor recovery without surgical repair. In the CNS there are no Schwann cells to guide regrowth; oligodendrocytes and glial scar tissue block it, so central axons barely regenerate.",
+   "marking_points": [
+    {
+     "point": "Distal axon depends on cell body proteins → Wallerian degeneration distal to cut; debris cleared by macrophages and Schwann cells",
+     "marks": 2
+    },
+    {
+     "point": "Chromatolysis of the cell body",
+     "marks": 1
+    },
+    {
+     "point": "Bands of Büngner guide sprout from proximal stump",
+     "marks": 1
+    },
+    {
+     "point": "Regrowth ≈ 1 mm/day",
+     "marks": 1
+    },
+    {
+     "point": "Neurapraxia: axon intact, no Wallerian degeneration, days–weeks",
+     "marks": 1
+    },
+    {
+     "point": "Axonotmesis: axon cut, tube intact, slow good regrowth",
+     "marks": 1
+    },
+    {
+     "point": "Neurotmesis: whole nerve cut, poor without surgery",
+     "marks": 1
+    },
+    {
+     "point": "CNS: oligodendrocytes + glial scar block regrowth; no Schwann cells",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO25-VO27",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-037",
+   "type": "viva",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Why does myelination increase conduction velocity?",
+   "model_answer": "Myelin raises membrane resistance, so less current leaks out and the length constant is longer. It lowers membrane capacitance, so less charge is needed and each segment depolarises faster. And Na⁺ channels are concentrated at the nodes of Ranvier, so the action potential is regenerated only there: saltatory conduction, which is faster and also saves energy because ions only cross at the nodes.",
+   "marking_points": [
+    {
+     "point": "↑ membrane resistance → less leak, longer length constant",
+     "marks": 1
+    },
+    {
+     "point": "↓ membrane capacitance → less charge needed, faster depolarisation of each segment",
+     "marks": 1
+    },
+    {
+     "point": "Na⁺ channels at nodes → AP regenerated only at nodes (saltatory), also less ATP",
+     "marks": 1
+    }
+   ],
+   "explanation": "This is the video's spoken viva moment (VO18).",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-038",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    7
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which nerve fibres are affected first by pressure, by hypoxia and by local anaesthetics? Give a clinical example.",
+   "model_answer": "Pressure blocks the largest A fibres first, so position sense and touch go while pain survives longest, as when your foot falls asleep. Hypoxia blocks B fibres first. Local anaesthetics block the smallest fibres first, C and Aδ, so pain goes and pressure stays, as at the dentist.",
+   "marking_points": [
+    {
+     "point": "Pressure → A fibres first (position, touch lost; pain last), e.g. foot falling asleep / tight cast",
+     "marks": 1
+    },
+    {
+     "point": "Hypoxia → B fibres first",
+     "marks": 1
+    },
+    {
+     "point": "Local anaesthetic → C and Aδ first: pain lost, pressure kept (dentist)",
+     "marks": 1
+    }
+   ],
+   "explanation": "Pressure picks the plump · Anaesthetic likes the little · Hypoxia hits B.",
+   "source_vo": "VO21, VO23",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0201-039",
+   "type": "viva",
+   "bloom": 2,
+   "topic": [
+    8
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "What is Wallerian degeneration, and why does neurapraxia not cause it?",
+   "model_answer": "Wallerian degeneration is the breakdown of the axon distal to a cut, together with its myelin, within days, because that part is cut off from the proteins made in the cell body; macrophages and Schwann cells clear the debris. In neurapraxia the axon is never cut, only a patch of myelin is damaged, so the distal axon stays alive and conduction recovers in days to weeks.",
+   "marking_points": [
+    {
+     "point": "Breakdown of axon and myelin distal to the cut, within days",
+     "marks": 1
+    },
+    {
+     "point": "Cause: distal axon cut off from cell-body proteins; debris cleared by macrophages and Schwann cells",
+     "marks": 1
+    },
+    {
+     "point": "Neurapraxia: axon intact (myelin damage only) → no degeneration, recovery in days–weeks",
+     "marks": 1
+    }
+   ],
+   "explanation": "Exam trap 5: not every nerve injury causes Wallerian degeneration.",
+   "source_vo": "VO25-VO27",
+   "reviewed": false
+  }
+ ]
+}

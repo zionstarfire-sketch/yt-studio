@@ -1,0 +1,1109 @@
+{
+ "meta": {
+  "course": "biochemistry",
+  "subcourse": "04-bioenergetics-oxidative-phosphorylation",
+  "video": "bcm-04-04-06-pdh-krebs",
+  "title": "Pyruvate dehydrogenase and the Krebs cycle: the PDH complex, the eight steps, the ATP count, regulation and the amphibolic cycle",
+  "status": "36-question practice bank: 19 MCQ, 3 MTF, 3 SATA, 3 GAP, 3 TF, 2 ESSAY, 3 VIVA; answers need the owner's review. bcm-0404-034 is the video's spoken viva (VO25)."
+ },
+ "questions": [
+  {
+   "id": "bcm-0404-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Where in the cell does the pyruvate dehydrogenase complex work?",
+   "options": [
+    "Cytoplasm",
+    "Mitochondrial matrix",
+    "Outer mitochondrial membrane",
+    "Endoplasmic reticulum"
+   ],
+   "answer": 1,
+   "explanation": "Glycolysis makes pyruvate in the cytoplasm; pyruvate then moves into the mitochondrial matrix, where PDH (the gate) and the TCA cycle work.",
+   "source_vo": "VO04-VO06",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-002",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Which cofactor is used by E1 (pyruvate dehydrogenase) of the PDH complex?",
+   "options": [
+    "Thiamine pyrophosphate (TPP)",
+    "Lipoic acid",
+    "FAD",
+    "Biotin"
+   ],
+   "answer": 0,
+   "explanation": "Tender Loving Care For Nancy: T = TPP on E1; L = lipoic acid on E2; F and N = FAD and NAD⁺ on E3. Biotin is not in the complex.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-003",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Four of the five PDH cofactors come from B vitamins. Which one does NOT?",
+   "options": [
+    "Thiamine pyrophosphate",
+    "FAD",
+    "Coenzyme A",
+    "Lipoic acid"
+   ],
+   "answer": 3,
+   "explanation": "TPP ← B1, FAD ← B2, NAD ← B3, CoA ← B5 (skip B4). Lipoic acid is the odd one out: the body makes its own.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-004",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Coenzyme A, one of the PDH cofactors, is made from which vitamin?",
+   "options": [
+    "Thiamine (B1)",
+    "Riboflavin (B2)",
+    "Niacin (B3)",
+    "Pantothenic acid (B5)"
+   ],
+   "answer": 3,
+   "explanation": "Pantothenic acid (B5) → CoA. B1 → TPP, B2 → FAD, B3 → NAD.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-005",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "A man with years of heavy alcohol use arrives confused, ataxic and with abnormal eye movements. He gets worse after a glucose drip. Which explanation fits best?",
+   "options": [
+    "Glucose pushes more pyruvate at PDH, which cannot work without thiamine pyrophosphate",
+    "Glucose blocks pyruvate carboxylase, which needs biotin",
+    "Glucose inhibits succinate dehydrogenase in the brain",
+    "Glucose activates PDH kinase and locks the gate"
+   ],
+   "answer": 0,
+   "explanation": "Alcohol → poor thiamine intake and absorption → TPP ↓ → PDH ↓. The brain runs almost entirely on glucose; more glucose means more pyruvate at a gate that can't open. Hence thiamine before glucose (Wernicke's encephalopathy).",
+   "source_vo": "VO01, VO08",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-006",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "The classic triad of Wernicke's encephalopathy is:",
+   "options": [
+    "Confusion, ophthalmoplegia, ataxia",
+    "Confusion, oedema, anaemia",
+    "Cardiac failure, oedema, neuropathy",
+    "Vomiting, rice-water diarrhoea, garlic breath"
+   ],
+   "answer": 0,
+   "explanation": "It spells C·O·A: Confusion, Ophthalmoplegia, Ataxia. Option D is arsenic poisoning.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-007",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Wet beriberi, from thiamine deficiency, mainly causes:",
+   "options": [
+    "Peripheral neuropathy only",
+    "High-output heart failure with oedema",
+    "Lactic acidosis from birth",
+    "Memory loss with confabulation"
+   ],
+   "answer": 1,
+   "explanation": "Wet beriberi = heart failure and swelling (high-output failure, oedema). Dry beriberi = nerve damage (peripheral neuropathy).",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-008",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "A man has been poisoned with arsenic. Which cofactor of pyruvate dehydrogenase is directly targeted?",
+   "options": [
+    "Thiamine pyrophosphate",
+    "Lipoic acid",
+    "FAD",
+    "Biotin"
+   ],
+   "answer": 1,
+   "explanation": "Arsenite binds the two sulphur (–SH) groups of lipoic acid, so E2's swinging arm stops. Biotin isn't in the complex: it belongs to carboxylases. (Checkpoint 1.)",
+   "source_vo": "VO09, VO12",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-009",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "The most common cause of inherited pyruvate dehydrogenase deficiency is a fault in:",
+   "options": [
+    "The E1α subunit, gene on the X chromosome",
+    "The E2 subunit, gene in mitochondrial DNA",
+    "Pyruvate carboxylase",
+    "Citrate synthase"
+   ],
+   "answer": 0,
+   "explanation": "Most often an E1α (PDHA1) mutation, X-linked. The gate barely opens from birth.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-010",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    4
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "An infant has lactic acidosis, raised alanine and delayed brain development due to PDH deficiency. Which diet is standard management?",
+   "options": [
+    "High-carbohydrate diet",
+    "Ketogenic diet, including lysine and leucine",
+    "Glucose infusions every 4 hours",
+    "High-protein diet rich in alanine"
+   ],
+   "answer": 1,
+   "explanation": "Fats and ketone bodies make acetyl-CoA without using the gate. Lysine and leucine are the purely ketogenic amino acids. Carbohydrate would only push more pyruvate into lactate.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-011",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Which set of signals switches ON PDH kinase (so PDH is switched off)?",
+   "options": [
+    "ADP and pyruvate",
+    "ATP, NADH and acetyl-CoA",
+    "Calcium and insulin",
+    "AMP and CoA"
+   ],
+   "answer": 1,
+   "explanation": "Energy plentiful → padlock on. ATP, NADH and acetyl-CoA activate PDH kinase. Pyruvate and ADP block the kinase; Ca²⁺ (muscle) and insulin (fat) switch on the phosphatase.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-012",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    5
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Which enzyme joins oxaloacetate (4C) and acetyl-CoA (2C) to make citrate (6C)?",
+   "options": [
+    "Aconitase",
+    "Citrate synthase",
+    "Isocitrate dehydrogenase",
+    "Pyruvate carboxylase"
+   ],
+   "answer": 1,
+   "explanation": "Step 1: citrate synthase. 4 + 2 = 6 carbons.",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-013",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    5
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Which TCA cycle step makes GTP by substrate-level phosphorylation?",
+   "options": [
+    "Isocitrate dehydrogenase",
+    "Succinyl-CoA synthetase",
+    "Succinate dehydrogenase",
+    "Malate dehydrogenase"
+   ],
+   "answer": 1,
+   "explanation": "Step 5: succinyl-CoA synthetase breaks the high-energy thioester bond of succinyl-CoA and makes one GTP, the cycle's only substrate-level phosphorylation.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-014",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Which enzyme of the Krebs cycle sits in the inner mitochondrial membrane and makes FADH₂?",
+   "options": [
+    "Isocitrate dehydrogenase",
+    "Succinate dehydrogenase",
+    "Malate dehydrogenase",
+    "Aconitase"
+   ],
+   "answer": 1,
+   "explanation": "Succinate dehydrogenase is complex II of the electron transport chain. The others are in the matrix; isocitrate and malate dehydrogenase make NADH. (Checkpoint 2.)",
+   "source_vo": "VO15, VO20",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-015",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    5
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "Fluoroacetate (a rat poison) is harmless until the cell converts it. Which enzyme is then blocked?",
+   "options": [
+    "Citrate synthase",
+    "Aconitase",
+    "Isocitrate dehydrogenase",
+    "Succinate dehydrogenase"
+   ],
+   "answer": 1,
+   "explanation": "Citrate synthase builds fluoroacetate into fluorocitrate, which blocks aconitase (step 2). Citrate piles up. The cell makes the real poison itself: lethal synthesis.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-016",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Using modern values (NADH = 2.5 ATP, FADH₂ = 1.5 ATP), how many ATP does one acetyl-CoA yield through the TCA cycle?",
+   "options": [
+    "10",
+    "12",
+    "15",
+    "30"
+   ],
+   "answer": 0,
+   "explanation": "3 NADH × 2.5 = 7.5; 1 FADH₂ × 1.5 = 1.5; 1 GTP = 1. Total 10. Older books use 3 and 2 and get 12.",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-017",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    4,
+    5
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 90,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "How many ATP does one glucose yield from pyruvate onwards (PDH + TCA cycle), using modern values?",
+   "options": [
+    "10",
+    "12.5",
+    "20",
+    "25"
+   ],
+   "answer": 3,
+   "explanation": "Two pyruvates: PDH makes 2 NADH × 2.5 = 5. Two turns of the cycle: 2 × 10 = 20. Total 25. Add about 5–7 from glycolysis for ≈ 30–32 per glucose.",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-018",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Muscle starts contracting and calcium rises. What does calcium do to the TCA cycle?",
+   "options": [
+    "Inhibits citrate synthase",
+    "Activates isocitrate dehydrogenase and α-ketoglutarate dehydrogenase",
+    "Activates PDH kinase",
+    "Inhibits succinate dehydrogenase"
+   ],
+   "answer": 1,
+   "explanation": "Green light: Ca²⁺ activates both dehydrogenases (and PDH phosphatase), so the cycle speeds up when you move.",
+   "source_vo": "VO21, VO10",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-019",
+   "type": "mcq",
+   "bloom": 4,
+   "topic": [
+    4,
+    6
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "During a long fast, the liver breaks down fat and acetyl-CoA rises. Which enzyme does that acetyl-CoA activate?",
+   "options": [
+    "Pyruvate dehydrogenase",
+    "Pyruvate carboxylase",
+    "PDH phosphatase",
+    "Citrate synthase"
+   ],
+   "answer": 1,
+   "explanation": "Acetyl-CoA locks the gate (switches on PDH kinase) and switches on pyruvate carboxylase, pushing pyruvate → oxaloacetate → glucose, which a fasting liver needs. (Checkpoint 3.)",
+   "source_vo": "VO26",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-020",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning the pyruvate dehydrogenase complex:",
+   "statements": [
+    {
+     "text": "E2 is dihydrolipoyl transacetylase.",
+     "answer": true,
+     "why": "E1 pyruvate dehydrogenase, E2 dihydrolipoyl transacetylase, E3 dihydrolipoyl dehydrogenase."
+    },
+    {
+     "text": "The overall reaction is freely reversible.",
+     "answer": false,
+     "why": "It's an irreversible oxidative decarboxylation: a one-way gate."
+    },
+    {
+     "text": "Lipoic acid on E2 acts as a swinging arm carrying the acetyl group between active sites.",
+     "answer": true,
+     "why": "So nothing drifts away."
+    },
+    {
+     "text": "One of pyruvate's three carbons leaves as CO₂.",
+     "answer": true,
+     "why": "3C → 2C (acetyl) + 1C (CO₂)."
+    },
+    {
+     "text": "FADH₂ is the final electron-carrying product released by the complex.",
+     "answer": false,
+     "why": "E3's FAD passes the electrons on to NAD⁺; NADH is the product and FAD is regenerated."
+    }
+   ],
+   "explanation": "True: a, c, d. False: b, e.",
+   "source_vo": "VO05-VO06",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-021",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Concerning the reactions of the TCA cycle:",
+   "statements": [
+    {
+     "text": "α-Ketoglutarate is a five-carbon molecule.",
+     "answer": true,
+     "why": "6C isocitrate loses one CO₂ → 5C α-ketoglutarate."
+    },
+    {
+     "text": "CO₂ is released at isocitrate dehydrogenase and α-ketoglutarate dehydrogenase.",
+     "answer": true,
+     "why": "Steps 3 and 4: both CO₂ of the turn."
+    },
+    {
+     "text": "Malate dehydrogenase produces FADH₂.",
+     "answer": false,
+     "why": "It makes the third NADH; FADH₂ comes from succinate dehydrogenase."
+    },
+    {
+     "text": "Fumarase removes water from malate to make fumarate.",
+     "answer": false,
+     "why": "In the cycle fumarase ADDS water: fumarate → malate."
+    },
+    {
+     "text": "α-Ketoglutarate dehydrogenase uses the same five cofactors as PDH.",
+     "answer": true,
+     "why": "Tender Loving Care For Nancy again, so thiamine deficiency and arsenic hit both."
+    }
+   ],
+   "explanation": "True: a, b, e. False: c, d.",
+   "source_vo": "VO14-VO15",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-022",
+   "type": "mtf",
+   "bloom": 3,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning regulation and the amphibolic role of the TCA cycle:",
+   "statements": [
+    {
+     "text": "ATP and NADH inhibit the regulated enzymes of the cycle.",
+     "answer": true,
+     "why": "Red light when energy is high."
+    },
+    {
+     "text": "ADP activates isocitrate dehydrogenase.",
+     "answer": true,
+     "why": "Green light when energy is needed."
+    },
+    {
+     "text": "Citrate activates citrate synthase.",
+     "answer": false,
+     "why": "Citrate slows the enzyme that makes it (product inhibition)."
+    },
+    {
+     "text": "Succinate dehydrogenase is one of the three regulated 'traffic light' steps.",
+     "answer": false,
+     "why": "The lights are at steps 1, 3 and 4: citrate synthase, isocitrate DH, α-KG DH."
+    },
+    {
+     "text": "α-Ketoglutarate can leave the cycle to make glutamate.",
+     "answer": true,
+     "why": "F-G-H: citrate → Fatty acids, α-KG → Glutamate, succinyl-CoA → Haem."
+    }
+   ],
+   "explanation": "True: a, b, e. False: c, d.",
+   "source_vo": "VO21-VO22",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-023",
+   "type": "sata",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Which are cofactors of the pyruvate dehydrogenase complex? Select all that apply.",
+   "options": [
+    "Thiamine pyrophosphate",
+    "Lipoic acid",
+    "Coenzyme A",
+    "FAD",
+    "NAD⁺",
+    "Biotin",
+    "Pyridoxal phosphate"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "explanation": "Tender Loving Care For Nancy: TPP, Lipoic acid, CoA, FAD, NAD⁺. Biotin belongs to carboxylases (e.g. pyruvate carboxylase).",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-024",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT",
+    "A-level"
+   ],
+   "stem": "Which TCA cycle enzymes produce NADH? Select all that apply.",
+   "options": [
+    "Citrate synthase",
+    "Isocitrate dehydrogenase",
+    "α-Ketoglutarate dehydrogenase",
+    "Succinyl-CoA synthetase",
+    "Succinate dehydrogenase",
+    "Malate dehydrogenase"
+   ],
+   "answers": [
+    1,
+    2,
+    5
+   ],
+   "explanation": "NADH at steps 3, 4 and 8. Succinyl-CoA synthetase makes GTP; succinate dehydrogenase makes FADH₂.",
+   "source_vo": "VO14-VO16",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-025",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which reactions are anaplerotic (they refill TCA cycle intermediates)? Select all that apply.",
+   "options": [
+    "Pyruvate → oxaloacetate (pyruvate carboxylase)",
+    "Glutamate → α-ketoglutarate",
+    "Propionyl-CoA → succinyl-CoA",
+    "Pyruvate → acetyl-CoA (PDH)",
+    "Citrate → fatty acids"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Slip roads add cars: pyruvate carboxylase (main), glutamate → α-KG, propionyl-CoA (odd-chain fatty acids) → succinyl-CoA. PDH feeds acetyl-CoA, which adds no net intermediate; citrate → fatty acids is an exit.",
+   "source_vo": "VO23",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-026",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 40,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Pyruvate + CoA + NAD⁺ → ___ + CO₂ + ___",
+   "answers": [
+    [
+     "acetyl-CoA",
+     "acetyl CoA",
+     "acetyl coenzyme A"
+    ],
+    [
+     "NADH",
+     "NADH + H+",
+     "NADH + H⁺"
+    ]
+   ],
+   "explanation": "The PDH reaction, an irreversible oxidative decarboxylation in the mitochondrial matrix.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-027",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    5
+   ],
+   "difficulty": 1,
+   "marks": 4,
+   "time_s": 45,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Per acetyl-CoA, one turn of the TCA cycle produces ___ NADH, ___ FADH₂, ___ GTP and ___ CO₂.",
+   "answers": [
+    [
+     "3",
+     "three"
+    ],
+    [
+     "1",
+     "one"
+    ],
+    [
+     "1",
+     "one"
+    ],
+    [
+     "2",
+     "two"
+    ]
+   ],
+   "explanation": "3-1-1-2, like a phone number.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-028",
+   "type": "gap",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Using modern values, each NADH is worth about ___ ATP and each FADH₂ about ___ ATP.",
+   "answers": [
+    [
+     "2.5",
+     "2½"
+    ],
+    [
+     "1.5",
+     "1½"
+    ]
+   ],
+   "explanation": "Older books use 3 and 2 (giving 12 ATP per acetyl-CoA instead of 10). Use your syllabus values and say which you used.",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-029",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    4
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Phosphorylation of pyruvate dehydrogenase switches it on.",
+   "answer": false,
+   "explanation": "P = padlock. PDH kinase phosphorylates and inactivates it; PDH phosphatase reactivates it. (The opposite of glycogen phosphorylase.)",
+   "source_vo": "VO10-VO11",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-030",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    5
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "Because no step of the TCA cycle uses oxygen, the cycle can run anaerobically.",
+   "answer": false,
+   "explanation": "It needs NAD⁺ and FAD back, which are only regenerated when the electron transport chain passes electrons to O₂. Strictly aerobic.",
+   "source_vo": "VO19",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-031",
+   "type": "tf",
+   "bloom": 3,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 20,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Acetyl-CoA from even-chain fatty acids can give net glucose via oxaloacetate.",
+   "answer": false,
+   "explanation": "Two carbons in, two CO₂ out: no net oxaloacetate. And PDH is irreversible, so acetyl-CoA can't go back to pyruvate.",
+   "source_vo": "VO24",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-032",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    4
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Describe the pyruvate dehydrogenase complex: its reaction, enzymes, cofactors and regulation. Explain why thiamine is given before glucose to a patient with suspected Wernicke's encephalopathy.",
+   "model_answer": "The PDH complex, in the mitochondrial matrix, irreversibly converts pyruvate to acetyl-CoA by oxidative decarboxylation: pyruvate + CoA + NAD⁺ → acetyl-CoA + CO₂ + NADH. It has three enzymes: E1 pyruvate dehydrogenase (decarboxylase, TPP) removes one carbon as CO₂; E2 dihydrolipoyl transacetylase, with its swinging lipoic acid arm, transfers the acetyl group to CoA; E3 dihydrolipoyl dehydrogenase regenerates lipoamide, passing electrons via FAD to NAD⁺. Five cofactors (TPP, lipoic acid, CoA, FAD, NAD⁺): four from B vitamins B1, B5, B2, B3; lipoic acid is made in the body. Regulation: PDH kinase phosphorylates and inactivates it (activated by ATP, NADH, acetyl-CoA; inhibited by pyruvate and ADP); PDH phosphatase dephosphorylates and activates it (Ca²⁺ in muscle, insulin in adipose); NADH and acetyl-CoA also cause product inhibition. In alcohol misuse, thiamine is low, so TPP and PDH activity fall. The brain relies on glucose; a glucose load pushes more pyruvate at a gate that can't work, so pyruvate is diverted to lactate and energy failure worsens. Thiamine is therefore given first.",
+   "marking_points": [
+    {
+     "point": "Reaction, location (matrix) and irreversibility",
+     "marks": 2
+    },
+    {
+     "point": "Three enzymes E1, E2, E3 and their roles (incl. lipoyl swinging arm)",
+     "marks": 2
+    },
+    {
+     "point": "Five cofactors with vitamin sources (B1, B2, B3, B5; lipoic acid made in body)",
+     "marks": 2
+    },
+    {
+     "point": "Regulation: kinase inactivates / phosphatase activates, with their effectors",
+     "marks": 2
+    },
+    {
+     "point": "Thiamine before glucose: TPP ↓ → PDH ↓; glucose load → more pyruvate → lactate, brain energy failure",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO05-VO10",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-033",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    5,
+    6
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Outline the eight steps of the TCA cycle with their enzymes, state the products of one turn, and calculate the ATP yield per acetyl-CoA and per glucose (pyruvate onwards) using modern values. Briefly state how the cycle is regulated.",
+   "model_answer": "In the mitochondrial matrix: (1) citrate synthase joins oxaloacetate (4C) and acetyl-CoA (2C) → citrate (6C); (2) aconitase → isocitrate (6C); (3) isocitrate dehydrogenase → α-ketoglutarate (5C) + CO₂ + NADH; (4) α-ketoglutarate dehydrogenase (same five cofactors as PDH) → succinyl-CoA (4C) + CO₂ + NADH; (5) succinyl-CoA synthetase → succinate + GTP (substrate-level phosphorylation); (6) succinate dehydrogenase (inner membrane, complex II) → fumarate + FADH₂; (7) fumarase adds water → malate; (8) malate dehydrogenase → oxaloacetate + NADH (ΔG positive, pulled by step 1). One turn: 3 NADH, 1 FADH₂, 1 GTP, 2 CO₂. ATP: 3 × 2.5 + 1 × 1.5 + 1 = 10 per acetyl-CoA (12 with old values 3 and 2). Per glucose: PDH 2 NADH = 5, two turns = 20, so 25 from pyruvate on; with glycolysis ≈ 30–32. Regulation at the irreversible steps 1, 3 and 4: inhibited by ATP and NADH (citrate inhibits citrate synthase, succinyl-CoA inhibits α-KGDH); activated by ADP (isocitrate DH) and Ca²⁺ (isocitrate DH and α-KGDH). Isocitrate dehydrogenase is rate-limiting.",
+   "marking_points": [
+    {
+     "point": "Eight intermediates in order with enzymes",
+     "marks": 3
+    },
+    {
+     "point": "Where NADH (3, 4, 8), FADH₂ (6), GTP (5) and CO₂ (3, 4) arise",
+     "marks": 2
+    },
+    {
+     "point": "Products per turn: 3 NADH, 1 FADH₂, 1 GTP, 2 CO₂",
+     "marks": 1
+    },
+    {
+     "point": "Worked ATP: 10 per acetyl-CoA; 25 per glucose from pyruvate on (≈ 30–32 total)",
+     "marks": 2
+    },
+    {
+     "point": "Regulation: steps 1, 3, 4; ATP/NADH inhibit, ADP/Ca²⁺ activate; ICDH rate-limiting",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO13-VO17, VO21",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-034",
+   "type": "viva",
+   "bloom": 2,
+   "topic": [
+    6
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Why is the TCA cycle called amphibolic, and how is it stopped from running dry?",
+   "model_answer": "It is catabolic: it oxidises acetyl-CoA to CO₂, making NADH, FADH₂ and GTP. It is anabolic: its intermediates leave for synthesis (citrate for fatty acids and cholesterol, α-ketoglutarate for glutamate, succinyl-CoA for haem, oxaloacetate for aspartate and, in the liver, glucose). Anaplerotic reactions refill it, mainly pyruvate carboxylase, which needs biotin and is activated by acetyl-CoA.",
+   "marking_points": [
+    {
+     "point": "Catabolic: acetyl-CoA → 2 CO₂ + 3 NADH + FADH₂ + GTP",
+     "marks": 1
+    },
+    {
+     "point": "Anabolic: F-G-H, A-G (citrate → fatty acids, α-KG → glutamate, succinyl-CoA → haem, OAA → aspartate, glucose)",
+     "marks": 1
+    },
+    {
+     "point": "Anaplerosis: pyruvate carboxylase (biotin, activated by acetyl-CoA)",
+     "marks": 1
+    }
+   ],
+   "explanation": "This video's spoken viva moment (VO25). Amphi = both.",
+   "source_vo": "VO22-VO25",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-035",
+   "type": "viva",
+   "bloom": 4,
+   "topic": [
+    4,
+    6
+   ],
+   "difficulty": 3,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Glutamate can become glucose, but acetyl-CoA from fat can't. Explain why.",
+   "model_answer": "Acetyl-CoA brings two carbons into the cycle, and two carbons leave as CO₂ at isocitrate and α-ketoglutarate dehydrogenase, so there is no net gain of oxaloacetate to send to gluconeogenesis. PDH is irreversible, so acetyl-CoA cannot go back to pyruvate. Glutamate enters mid-cycle as α-ketoglutarate, a net addition of carbon that can run round to oxaloacetate and on to glucose.",
+   "marking_points": [
+    {
+     "point": "2C in, 2 CO₂ out → no net oxaloacetate from acetyl-CoA",
+     "marks": 1
+    },
+    {
+     "point": "PDH irreversible → acetyl-CoA can't become pyruvate",
+     "marks": 1
+    },
+    {
+     "point": "Glutamate → α-KG adds net intermediate → OAA → glucose",
+     "marks": 1
+    }
+   ],
+   "explanation": "The video's final question (VO27), answered by exam trap 3.",
+   "source_vo": "VO24, VO27",
+   "reviewed": false
+  },
+  {
+   "id": "bcm-0404-036",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    4
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Why does a baby with pyruvate dehydrogenase deficiency have lactic acidosis, and how is it managed?",
+   "model_answer": "Most often an X-linked fault in the E1α subunit, so the gate barely opens from birth. Pyruvate cannot become acetyl-CoA, so it backs up and is diverted to lactate (and alanine): lactic acidosis, with poor brain development. Management is a ketogenic diet: fats and ketone bodies make acetyl-CoA without passing through PDH, including the purely ketogenic amino acids lysine and leucine.",
+   "marking_points": [
+    {
+     "point": "Cause: usually X-linked E1α defect → PDH barely works",
+     "marks": 1
+    },
+    {
+     "point": "Pyruvate backs up → lactate (and alanine) ↑ → lactic acidosis, neuro damage",
+     "marks": 1
+    },
+    {
+     "point": "Ketogenic diet (lysine, leucine): acetyl-CoA bypasses the gate",
+     "marks": 1
+    }
+   ],
+   "explanation": "Gate shut → pyruvate goes to lactate; feed acetyl-CoA from the side.",
+   "source_vo": "VO09",
+   "reviewed": false
+  }
+ ]
+}

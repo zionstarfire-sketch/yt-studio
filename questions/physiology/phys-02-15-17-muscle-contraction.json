@@ -1,0 +1,1072 @@
+{
+ "meta": {
+  "course": "physiology",
+  "subcourse": "02-nerve-and-muscle",
+  "video": "phys-02-15-17-muscle-contraction",
+  "title": "How muscle contracts: the sarcomere, excitation–contraction coupling and the cross-bridge cycle",
+  "status": "35-question practice bank: 18 MCQ, 3 MTF, 3 SATA, 3 GAP, 3 TF, 2 ESSAY, 3 VIVA; answers need the owner's review. phys-0215-033 is the video's spoken viva (VO25)."
+ },
+ "questions": [
+  {
+   "id": "phys-0215-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    15
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "Which sequence lists skeletal muscle structure from largest to smallest?",
+   "options": [
+    "Muscle → fibre → fascicle → myofibril → myofilament",
+    "Muscle → fascicle → fibre → myofibril → myofilament",
+    "Muscle → fascicle → myofibril → fibre → myofilament",
+    "Fascicle → muscle → fibre → myofilament → myofibril"
+   ],
+   "answer": 1,
+   "explanation": "Many Fit Folk Make Muscle: muscle → fascicle → fibre (one multinucleated cell) → myofibril → myofilament.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-002",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    15
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "A sarcomere is defined as the region between:",
+   "options": [
+    "Two M lines",
+    "Two H zones",
+    "Two adjacent Z lines",
+    "The A band and the I band"
+   ],
+   "answer": 2,
+   "explanation": "The sarcomere runs from one Z line to the next; thin filaments are anchored to the Z lines.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-003",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    15
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Which band of the sarcomere is exactly the length of the thick filaments?",
+   "options": [
+    "I band",
+    "H zone",
+    "A band",
+    "Z line"
+   ],
+   "answer": 2,
+   "explanation": "The A band (A = dArk) is the thick filament length, about 1.6 µm.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-004",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    15
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "MBBS"
+   ],
+   "stem": "The I band of a relaxed sarcomere contains:",
+   "options": [
+    "Thick filaments only",
+    "Thin filaments only",
+    "Both thick and thin filaments overlapping",
+    "The M line"
+   ],
+   "answer": 1,
+   "explanation": "I = lIght: thin filaments only, cut in half by the Z line.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-005",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    15
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Which troponin subunit binds calcium?",
+   "options": [
+    "Troponin T",
+    "Troponin I",
+    "Troponin C",
+    "Tropomyosin"
+   ],
+   "answer": 2,
+   "explanation": "C binds Calcium, I Inhibits, T holds Tropomyosin.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-006",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which protein runs from the Z line to the M line, keeps the thick filaments centred and gives passive elasticity?",
+   "options": [
+    "Nebulin",
+    "Titin",
+    "Tropomyosin",
+    "Calsequestrin"
+   ],
+   "answer": 1,
+   "explanation": "Titin acts like a spring from Z to M: it centres myosin and gives passive tension.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-007",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT",
+    "A-level"
+   ],
+   "stem": "A muscle fibre contracts. Which of these stays the same length?",
+   "options": [
+    "The sarcomere",
+    "The I band",
+    "The H zone",
+    "The A band"
+   ],
+   "answer": 3,
+   "explanation": "Checkpoint 1. The A band is the thick filament length, which doesn't change. HI, I'm shortening: H and I shrink, A = Always.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-008",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "MCAT",
+    "A-level"
+   ],
+   "stem": "Using rounded values (thick filament 1.6 µm, thin filament 1.0 µm), a sarcomere at rest is 2.5 µm. What is the I band length?",
+   "options": [
+    "0.4 µm",
+    "0.5 µm",
+    "0.9 µm",
+    "1.6 µm"
+   ],
+   "answer": 2,
+   "explanation": "I band = sarcomere − A band = 2.5 − 1.6 = 0.9 µm.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-009",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    15
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Same rounded values (thick 1.6 µm, thin 1.0 µm). The sarcomere shortens to 2.0 µm. What are the A band, I band and H zone?",
+   "options": [
+    "A 1.6, I 0.4, H 0",
+    "A 1.1, I 0.4, H 0.5",
+    "A 1.6, I 0.9, H 0.5",
+    "A 1.2, I 0.4, H 0"
+   ],
+   "answer": 0,
+   "explanation": "A stays 1.6; I = 2.0 − 1.6 = 0.4; H = 2.0 − 2 × 1.0 = 0 (thin filament ends meet).",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-010",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    16
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level"
+   ],
+   "stem": "What is the function of the T tubules in skeletal muscle?",
+   "options": [
+    "Store calcium",
+    "Carry the action potential deep into the fibre",
+    "Pump calcium back into the sarcoplasmic reticulum",
+    "Anchor the thin filaments"
+   ],
+   "answer": 1,
+   "explanation": "T (transverse) tubules are inward dips of the surface membrane, so the deep myofibrils contract at the same moment as the surface ones.",
+   "source_vo": "VO11",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-011",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "In human skeletal muscle, a triad consists of:",
+   "options": [
+    "One T tubule and two terminal cisternae, at the A–I junction",
+    "Two T tubules and one cisterna, at the Z line",
+    "One T tubule and one cisterna, at the M line",
+    "Three myofibrils sharing one T tubule"
+   ],
+   "answer": 0,
+   "explanation": "Triad = 1 T tubule + 2 terminal cisternae of the SR; in mammalian skeletal muscle it sits at the A–I junction.",
+   "source_vo": "VO11",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-012",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "In skeletal muscle, which event directly links the T tubule action potential to calcium release?",
+   "options": [
+    "Calcium entry through the DHP receptor",
+    "A conformational change in the DHP receptor that opens the ryanodine receptor",
+    "Calcium binding to troponin C",
+    "SERCA pumping calcium out of the store"
+   ],
+   "answer": 1,
+   "explanation": "Checkpoint 2. The DHP receptor is a voltage sensor mechanically linked to RyR1. A is the cardiac mechanism; C comes later; SERCA pumps Ca²⁺ in.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-013",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which protein holds calcium inside the sarcoplasmic reticulum?",
+   "options": [
+    "Calmodulin",
+    "Calsequestrin",
+    "Troponin C",
+    "SERCA"
+   ],
+   "answer": 1,
+   "explanation": "Calsequestrin binds Ca²⁺ inside the SR store; SERCA is the pump that moves it there.",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-014",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "Dantrolene blocks the ryanodine receptor. What happens when the motor nerve is then stimulated?",
+   "options": [
+    "No action potential on the muscle fibre",
+    "Normal action potential, but no contraction",
+    "Sustained contraction that cannot relax",
+    "Faster relaxation than normal"
+   ],
+   "answer": 1,
+   "explanation": "The AP still runs along the fibre, but Ca²⁺ can't leave the SR, so troponin stays locked and there's no contraction.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-015",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    16
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "During general anaesthesia with a volatile agent and succinylcholine, a patient develops masseter rigidity, rising end-tidal CO₂ and tachycardia. The usual underlying defect is:",
+   "options": [
+    "Antibodies against nicotinic ACh receptors",
+    "A mutant RyR1 that leaks calcium",
+    "Loss of SERCA function",
+    "Deficiency of acetylcholinesterase"
+   ],
+   "answer": 1,
+   "explanation": "Malignant hyperthermia: usually an autosomal dominant RYR1 mutation; triggers make the channel leak Ca²⁺ nonstop. Treat with dantrolene.",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-016",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    17
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "In the cross-bridge cycle, what triggers the power stroke?",
+   "options": [
+    "ATP binding to the myosin head",
+    "Release of phosphate from the myosin head",
+    "Calcium binding to myosin",
+    "ADP binding to actin"
+   ],
+   "answer": 1,
+   "explanation": "Checkpoint 3. Pi release drives the power stroke; ATP binding makes the head let go; in skeletal muscle Ca²⁺ binds troponin C.",
+   "source_vo": "VO24",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-017",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    17
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT",
+    "A-level"
+   ],
+   "stem": "What is the direct effect of ATP binding to a myosin head that is attached to actin?",
+   "options": [
+    "The head performs the power stroke",
+    "The head detaches from actin",
+    "The head binds the next actin site",
+    "Tropomyosin moves off the binding sites"
+   ],
+   "answer": 1,
+   "explanation": "ATP = LET GO. Binding releases the head; hydrolysis then re-cocks it.",
+   "source_vo": "VO20-VO21",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-018",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    17
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "Why does a body become rigid a few hours after death?",
+   "options": [
+    "Calcium can no longer be released from the SR",
+    "ATP runs out, so myosin heads stay attached to actin",
+    "Titin contracts as it breaks down",
+    "Tropomyosin permanently covers the binding sites"
+   ],
+   "answer": 1,
+   "explanation": "Rigor mortis: no ATP → heads finish the power stroke and can't detach (Ca²⁺ leaking from the SR lets more heads bind). It fades as proteins break down, not because ATP returns.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-019",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning the sarcomere and its proteins:",
+   "statements": [
+    {
+     "text": "Each myosin head has an actin-binding site and an ATPase site.",
+     "answer": true,
+     "why": "The head grabs actin and splits ATP."
+    },
+    {
+     "text": "At rest, tropomyosin covers the myosin-binding sites on actin.",
+     "answer": true,
+     "why": "Calcium has to move it first."
+    },
+    {
+     "text": "Thin filaments are anchored at the M line.",
+     "answer": false,
+     "why": "Thin filaments anchor at the Z lines; the M line holds the thick filaments."
+    },
+    {
+     "text": "In cross-section, each thick filament is surrounded by six thin filaments.",
+     "answer": true,
+     "why": "The hexagonal lattice."
+    },
+    {
+     "text": "The H zone contains thin filaments only.",
+     "answer": false,
+     "why": "The H zone is thick filaments only; the I band is thin only."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO05-VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-020",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning excitation–contraction coupling in skeletal muscle:",
+   "statements": [
+    {
+     "text": "The DHP receptor sits in the T tubule membrane and acts as a voltage sensor.",
+     "answer": true,
+     "why": "It senses the AP."
+    },
+    {
+     "text": "The ryanodine receptor is a calcium release channel in the SR membrane.",
+     "answer": true,
+     "why": "RyR1 in skeletal muscle."
+    },
+    {
+     "text": "Skeletal muscle depends on calcium entering from outside the cell to trigger SR release.",
+     "answer": false,
+     "why": "That's cardiac (CICR). Skeletal coupling is mechanical."
+    },
+    {
+     "text": "Cytosolic calcium rises roughly a hundredfold during contraction.",
+     "answer": true,
+     "why": "About 0.1 µM → about 10 µM (rounded)."
+    },
+    {
+     "text": "Relaxation is passive and needs no ATP.",
+     "answer": false,
+     "why": "SERCA uses ATP to pump Ca²⁺ back into the SR."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO12-VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-021",
+   "type": "mtf",
+   "bloom": 3,
+   "topic": [
+    17
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Concerning the cross-bridge cycle and ATP:",
+   "statements": [
+    {
+     "text": "Myosin can bind actin without ATP.",
+     "answer": true,
+     "why": "That is the rigor state."
+    },
+    {
+     "text": "ADP and phosphate stay on the head after hydrolysis until the head binds actin.",
+     "answer": true,
+     "why": "Both stay on the cocked head."
+    },
+    {
+     "text": "One power stroke moves the thin filament about 10 nm toward the M line.",
+     "answer": true,
+     "why": "Rounded textbook value."
+    },
+    {
+     "text": "Without calcium, myosin heads lock onto actin and the muscle goes rigid.",
+     "answer": false,
+     "why": "No Ca²⁺ = sites covered = stuck relaxed. No ATP = stuck contracted."
+    },
+    {
+     "text": "ATP hydrolysis re-cocks the myosin head.",
+     "answer": true,
+     "why": "Splitting ATP stores energy in the cocked head."
+    }
+   ],
+   "explanation": "True: a, b, c, e. False: d.",
+   "source_vo": "VO19-VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-022",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "A-level",
+    "MCAT"
+   ],
+   "stem": "Which shorten when a skeletal muscle sarcomere contracts? Select all that apply.",
+   "options": [
+    "The sarcomere (Z line to Z line)",
+    "The I band",
+    "The H zone",
+    "The A band",
+    "The thin filaments",
+    "The thick filaments"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "HI, I'm shortening. The A band and both filaments stay the same length: filaments slide, they don't shrink.",
+   "source_vo": "VO07-VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-023",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "Which uses of ATP are needed for normal skeletal muscle contraction and relaxation? Select all that apply.",
+   "options": [
+    "Detaching the myosin head from actin",
+    "Re-cocking the myosin head by hydrolysis",
+    "Pumping Ca²⁺ back into the SR via SERCA",
+    "Opening the ryanodine receptor",
+    "Binding Ca²⁺ to troponin C"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "ATP: Let go · Cock · Clean up. RyR1 opening is mechanical, and Ca²⁺ binding to troponin C needs no ATP.",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-024",
+   "type": "sata",
+   "bloom": 3,
+   "topic": [
+    16
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "In malignant hyperthermia, which are part of the mechanism or management? Select all that apply.",
+   "options": [
+    "Volatile anaesthetics and succinylcholine are triggers",
+    "Ca²⁺ leaks nonstop through a mutant RyR1",
+    "ATP burning raises CO₂ and heat",
+    "Damaged muscle releases potassium",
+    "Treatment is to block acetylcholinesterase",
+    "Dantrolene stops Ca²⁺ release from RyR1"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "explanation": "Mutant RyR1 + trigger → Ca²⁺ stays high → sustained contraction + ATP burn → CO₂ ↑, heat ↑, K⁺ ↑. Stop the trigger, give dantrolene, cool.",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-025",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    16
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "A-level"
+   ],
+   "stem": "In the triad, the voltage sensor in the T tubule is the ___ receptor, and the calcium release channel in the SR is the ___ receptor.",
+   "answers": [
+    [
+     "DHP",
+     "dihydropyridine",
+     "DHPR"
+    ],
+    [
+     "ryanodine",
+     "RyR1",
+     "RyR",
+     "ryanodine (RyR1)"
+    ]
+   ],
+   "explanation": "Tiny Dancers Release Calcium: T tubule → DHP receptor → Ryanodine receptor → Calcium.",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-026",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    16
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "The pump that returns calcium to the sarcoplasmic reticulum during relaxation is called ___.",
+   "answers": [
+    [
+     "SERCA",
+     "SERCA pump",
+     "Ca2+-ATPase",
+     "sarcoplasmic reticulum Ca2+-ATPase"
+    ]
+   ],
+   "explanation": "SERCA uses ATP; calsequestrin then holds the Ca²⁺ in the store.",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-027",
+   "type": "gap",
+   "bloom": 3,
+   "topic": [
+    15
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 45,
+   "tags": [
+    "MBBS",
+    "MCAT",
+    "A-level"
+   ],
+   "stem": "A 10 cm fibre contains sarcomeres 2.5 µm long. That is ___ sarcomeres in series. If each shortens by 0.5 µm, the fibre shortens by ___ cm.",
+   "answers": [
+    [
+     "40000",
+     "40,000",
+     "40 000"
+    ],
+    [
+     "2",
+     "2.0"
+    ]
+   ],
+   "explanation": "10 cm = 100,000 µm ÷ 2.5 µm = 40,000; 40,000 × 0.5 µm = 20,000 µm = 2 cm.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-028",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    15
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "During contraction, the actin filaments themselves get shorter.",
+   "answer": false,
+   "explanation": "Nothing shrinks: the filaments slide and overlap more.",
+   "source_vo": "VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-029",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    16
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "An isolated skeletal muscle fibre, stimulated directly, can keep contracting for a while in a calcium-free bathing solution.",
+   "answer": true,
+   "explanation": "Skeletal EC coupling is mechanical (DHPR pulls RyR1), so Ca²⁺ comes from the SR, not from outside.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-030",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    17
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "ATP is required for the myosin head to attach to actin.",
+   "answer": false,
+   "explanation": "The most common wrong answer: myosin binds actin without ATP (rigor). ATP is needed to detach.",
+   "source_vo": "VO23",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-031",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    15,
+    17
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Describe the structure of the skeletal muscle sarcomere and explain, using the sliding filament theory, why the A band stays constant while the I band and H zone shorten during contraction.",
+   "model_answer": "A sarcomere runs from one Z line to the next (about 2–2.5 µm at rest). Thin filaments (actin with tropomyosin and troponin C, I and T) are anchored to the Z lines; thick filaments (myosin, each molecule with a tail and two heads carrying an actin-binding site and an ATPase site) sit in the middle, held at the M line. Titin runs from Z to M, centring the thick filaments and giving passive tension. In cross-section six thin filaments surround each thick filament. The A band is the thick filament length (about 1.6 µm); the I band contains thin filaments only and is split by the Z line; the H zone is the central part of the A band with thick filaments only. During contraction, cross-bridges pull the thin filaments toward the M line. Neither filament changes length; they overlap more. So the Z lines move closer, the sarcomere shortens, the I band and H zone shrink (the H zone can disappear), and the A band, equal to the unchanged thick filament, stays constant. Worked example: at 2.5 µm, I = 0.9 µm and H = 0.5 µm; at 2.0 µm, A = 1.6, I = 0.4 and H = 0.",
+   "marking_points": [
+    {
+     "point": "Sarcomere = Z line to Z line; thin filaments on Z, thick filaments held at M line",
+     "marks": 2
+    },
+    {
+     "point": "Proteins: myosin heads (actin-binding + ATPase), actin with tropomyosin and troponin C/I/T, titin as spring",
+     "marks": 2
+    },
+    {
+     "point": "Bands defined: A = thick length, I = thin only, H = thick only",
+     "marks": 2
+    },
+    {
+     "point": "Sliding filament: filaments don't change length, overlap increases, Z lines approach",
+     "marks": 2
+    },
+    {
+     "point": "Therefore I and H shorten, A constant (with numbers or a diagram)",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO05-VO09",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-032",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    16,
+    17
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Explain the mechanism of malignant hyperthermia from the excitation–contraction coupling pathway, including its clinical features and why dantrolene is effective. Contrast it with rigor mortis.",
+   "model_answer": "Normally an action potential travels down the T tubules; the DHP receptor senses the voltage and mechanically opens RyR1, releasing Ca²⁺ from the SR. Ca²⁺ binds troponin C, tropomyosin moves and cross-bridges cycle; SERCA then pumps Ca²⁺ back using ATP. In malignant hyperthermia, usually an autosomal dominant mutation in RYR1, volatile anaesthetics and succinylcholine make the mutant channel leak Ca²⁺ nonstop. Cytosolic Ca²⁺ stays high, so the muscle stays contracted (masseter rigidity) and SERCA and the cross-bridges burn ATP continuously, producing CO₂ (rising end-tidal CO₂, tachycardia) and heat (hyperthermia, often late). Damaged muscle leaks potassium. Treatment: stop the trigger, give dantrolene, which blocks Ca²⁺ release through RyR1, plus cooling and support. Rigor mortis is the opposite problem: ATP runs out, so heads that have finished the power stroke cannot detach. Dantrolene would not help, because the heads are stuck for lack of ATP, not because of Ca²⁺ release.",
+   "marking_points": [
+    {
+     "point": "Normal EC coupling: AP → T tubule → DHPR mechanically opens RyR1 → Ca²⁺ → TnC",
+     "marks": 2
+    },
+    {
+     "point": "MH: mutant RyR1 (autosomal dominant) + volatile anaesthetic/succinylcholine → uncontrolled Ca²⁺ leak",
+     "marks": 2
+    },
+    {
+     "point": "Features from mechanism: rigidity, ATP burn → CO₂ ↑, HR ↑, heat ↑ (late), K⁺ ↑",
+     "marks": 2
+    },
+    {
+     "point": "Dantrolene blocks RyR1 Ca²⁺ release; stop trigger, cool, support",
+     "marks": 2
+    },
+    {
+     "point": "Rigor mortis: no ATP → heads can't detach; dantrolene wouldn't help",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO16-VO17, VO22, VO26",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-033",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    16,
+    17
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "An action potential arrives at a skeletal muscle fibre. Walk me from there to the power stroke.",
+   "model_answer": "The action potential spreads along the sarcolemma and down the T tubules. The DHP receptor senses the voltage and mechanically opens the ryanodine receptor, so calcium is released from the sarcoplasmic reticulum. Calcium binds troponin C, tropomyosin moves, and myosin heads bind actin and cycle; ATP lets them detach, and SERCA pumps calcium back to relax.",
+   "marking_points": [
+    {
+     "point": "AP spreads along the sarcolemma and down the T tubules",
+     "marks": 1
+    },
+    {
+     "point": "DHP receptor (voltage sensor) mechanically opens RyR1 → Ca²⁺ released from the SR",
+     "marks": 1
+    },
+    {
+     "point": "Ca²⁺ binds troponin C → tropomyosin moves → cross-bridges cycle; ATP to detach, SERCA to relax",
+     "marks": 1
+    }
+   ],
+   "explanation": "This is the video's spoken viva moment (VO25).",
+   "source_vo": "VO25",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-034",
+   "type": "viva",
+   "bloom": 2,
+   "topic": [
+    17
+   ],
+   "difficulty": 2,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Run the cross-bridge cycle for me in four steps, starting from rigor.",
+   "model_answer": "Starting from rigor, with the head attached to actin and nothing bound: one, release: ATP binds the head and it lets go of actin. Two, cock: myosin splits ATP into ADP and phosphate, which stay on the head, and the energy cocks the head back. Three, catch: the cocked head binds the next actin site, if calcium has uncovered it. Four, pull: phosphate leaves and the head swings, the power stroke, sliding the thin filament about 10 nm toward the M line; then ADP leaves and the head is back in rigor.",
+   "marking_points": [
+    {
+     "point": "Release: ATP binds → head detaches from actin",
+     "marks": 1
+    },
+    {
+     "point": "Cock: hydrolysis to ADP + Pi (both stay bound) → head cocked; Catch: binds next actin site if Ca²⁺ has exposed it",
+     "marks": 1
+    },
+    {
+     "point": "Pull: Pi release → power stroke (~10 nm toward M line); ADP leaves → rigor",
+     "marks": 1
+    }
+   ],
+   "explanation": "Really Cold Crews Pull: Release, Cock, Catch, Pull.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0215-035",
+   "type": "viva",
+   "bloom": 4,
+   "topic": [
+    16,
+    17
+   ],
+   "difficulty": 3,
+   "marks": 3,
+   "time_s": 60,
+   "tags": [
+    "MBBS"
+   ],
+   "stem": "Dantrolene treats malignant hyperthermia. Would it also stop the rigidity of rigor mortis? Explain from the mechanism.",
+   "model_answer": "No. Dantrolene blocks calcium release through the ryanodine receptor, which stops the uncontrolled calcium leak in malignant hyperthermia. Rigor mortis is caused by lack of ATP: the heads finish the power stroke and cannot detach, because ATP binding is what makes them let go. Blocking calcium release does nothing for a head that is already stuck to actin for lack of ATP.",
+   "marking_points": [
+    {
+     "point": "Dantrolene blocks Ca²⁺ release via RyR1 (fixes the MH Ca²⁺ leak)",
+     "marks": 1
+    },
+    {
+     "point": "Rigor mortis = no ATP → heads can't detach (ATP binding causes detachment)",
+     "marks": 1
+    },
+    {
+     "point": "So no: blocking Ca²⁺ release can't free heads already locked on actin",
+     "marks": 1
+    }
+   ],
+   "explanation": "The video's final comment question (VO26), used as a viva. No ATP = stuck contracted; no Ca²⁺ = stuck relaxed.",
+   "source_vo": "VO26",
+   "reviewed": false
+  }
+ ]
+}

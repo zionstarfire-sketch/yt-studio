@@ -19,7 +19,7 @@
 **On screen:** Flow 01 (arm curling a dumbbell) · white ink title "Nothing gets shorter." · circle on the biceps · Theo (hook pose) bottom right on "costs energy".
 
 ## VO02 · What you'll be able to do  [Notebook]
-> By the end of this video you'll be able to do three things.
+> By the end of this video on muscle contraction, you'll be able to do three things.
 > Draw a sarcomere and say which bands shorten when it contracts.
 > Explain how one action potential releases calcium inside the fibre.
 > And run the cross-bridge cycle in four steps, including why a muscle without ATP gets stuck.
