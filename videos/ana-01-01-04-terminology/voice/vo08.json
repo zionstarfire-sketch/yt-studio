@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "An MRI slice divides the body into front and back parts. Which plane is it? A: median. B: sagittal. C: coronal. D: transverse.",
+  "who": null,
+  "start": 2.641,
+  "end": 12.029
+ },
+ {
+  "pause": true,
+  "start": 12.629,
+  "end": 15.629
+ },
+ {
+  "text": "It's C. Coronal. The crown, ear to ear, splits front from back. Median and sagittal split left from right. Transverse splits top from bottom. Arrow, Crown, Belt.",
+  "who": null,
+  "start": 15.629,
+  "end": 26.649
+ }
+]

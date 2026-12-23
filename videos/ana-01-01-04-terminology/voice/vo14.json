@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "In the anatomical position, how is the radius related to the ulna, and the wrist to the elbow? A: lateral, and distal. B: medial, and distal. C: lateral, and proximal. D: medial, and proximal.",
+  "who": null,
+  "start": 2.641,
+  "end": 16.518
+ },
+ {
+  "pause": true,
+  "start": 17.118,
+  "end": 20.118
+ },
+ {
+  "text": "It's A. Palms forward puts the thumb lateral, and the radius sits on the thumb side. The wrist is farther from the root of the limb, so it's distal.",
+  "who": null,
+  "start": 20.118,
+  "end": 31.955
+ }
+]

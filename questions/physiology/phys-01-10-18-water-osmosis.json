@@ -1,0 +1,1082 @@
+{
+ "meta": {
+  "course": "physiology",
+  "subcourse": "01-general-and-cell",
+  "video": "phys-01-10-18-water-osmosis",
+  "title": "Water: osmosis, osmolarity, tonicity and cell volume regulation",
+  "status": "35-question bank: 16 MCQ, 4 MTF, 3 SATA, 4 gap, 3 TF, 2 essay, 3 viva; answers need the owner's review. The script has no spoken viva moment (written before the rule); phys-0110-033 (isosmotic vs isotonic) is the featured viva for the app."
+ },
+ "questions": [
+  {
+   "id": "phys-0110-001",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    10
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS",
+    "MCAT"
+   ],
+   "stem": "Which statement best defines osmosis?",
+   "options": [
+    "Net movement of solute from high to low solute concentration",
+    "Net movement of water across a semipermeable membrane from low to high solute concentration",
+    "Movement of water against its gradient using ATP",
+    "Movement of water and solute together through a pore"
+   ],
+   "answer": 1,
+   "explanation": "Water moves to where there is more solute (less free water): water chases particles.",
+   "source_vo": "VO04",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-002",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    10
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "A-level",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Most water crosses the membranes of red cells and kidney tubule cells through:",
+   "options": [
+    "The lipid bilayer",
+    "Aquaporins",
+    "The Na⁺/K⁺ pump",
+    "Gap junctions"
+   ],
+   "answer": 1,
+   "explanation": "Water can cross the bilayer, but slowly; most goes through aquaporin water channels.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-003",
+   "type": "mcq",
+   "bloom": 1,
+   "topic": [
+    10
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "Which hormone switches on aquaporin-2 in the kidney so that concentrated urine can be made?",
+   "options": [
+    "Aldosterone",
+    "Insulin",
+    "Antidiuretic hormone (ADH)",
+    "Atrial natriuretic peptide"
+   ],
+   "answer": 2,
+   "explanation": "ADH (vasopressin) inserts AQP2 water channels in the collecting duct, so water is reabsorbed.",
+   "source_vo": "VO05",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-004",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "According to van 't Hoff's law, the osmotic pressure of a solution depends on:",
+   "options": [
+    "The size of the dissolved molecules",
+    "The number of dissolved particles and the temperature",
+    "The chemical identity of the solute",
+    "The charge of the solute only"
+   ],
+   "answer": 1,
+   "explanation": "π = nCRT: number of particles (and temperature), not their size or what they are.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-005",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "At body temperature each mOsm/L exerts about 19.3 mmHg. Plasma is about 280–290 mOsm/L. Its total osmotic pressure is roughly:",
+   "options": [
+    "290 mmHg",
+    "760 mmHg",
+    "5,400 mmHg",
+    "19 mmHg"
+   ],
+   "answer": 2,
+   "explanation": "≈ 280 × 19.3 ≈ 5,400 mmHg, more than 7 atmospheres, so tiny particle changes move a lot of water.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-006",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    10
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "A-level",
+    "MCAT",
+    "MBBS"
+   ],
+   "stem": "How many milliosmoles does 1 mmol of calcium chloride (CaCl₂) give in solution?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "One Ca²⁺ + two Cl⁻ = three particles. Count the pieces, not the weight.",
+   "source_vo": "VO07",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-007",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT",
+    "A-level"
+   ],
+   "stem": "Which solution has the highest osmolarity?",
+   "options": [
+    "150 mM NaCl",
+    "250 mM glucose",
+    "120 mM CaCl₂",
+    "280 mM urea"
+   ],
+   "answer": 2,
+   "explanation": "120 × 3 = 360 mOsm/L; NaCl 150 × 2 = 300; glucose and urea don't dissociate (250, 280).",
+   "source_vo": "VO12",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-008",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "A patient's sodium is 130 mmol/L, glucose 10 mmol/L and urea 5 mmol/L. The estimated plasma osmolality is about:",
+   "options": [
+    "145 mOsm/kg",
+    "260 mOsm/kg",
+    "275 mOsm/kg",
+    "290 mOsm/kg"
+   ],
+   "answer": 2,
+   "explanation": "2 × 130 + 10 + 5 = 275 mOsm/kg. Sodium is doubled to count its partner anions.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-009",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "Measured plasma osmolality is 25 mOsm/kg higher than the calculated value. Which is the classic exam cause?",
+   "options": [
+    "Albumin",
+    "An alcohol such as methanol or ethanol",
+    "Low sodium",
+    "Dehydration with a high sodium"
+   ],
+   "answer": 1,
+   "explanation": "An osmolar gap > ~10 means an unmeasured solute; alcohols (ethanol, methanol) are the classic answer.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-010",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    10
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 45,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "Red cells are placed in distilled water. What happens?",
+   "options": [
+    "They crenate",
+    "Nothing",
+    "They swell and lyse, leaving ghosts",
+    "They shrink, then return to normal"
+   ],
+   "answer": 2,
+   "explanation": "Pure water is hypotonic: water rushes in, the cell becomes spherical and bursts (red cell ghosts).",
+   "source_vo": "VO13",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-011",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Albumin is the largest molecule in plasma. Why does it contribute so little to plasma osmolality?",
+   "options": [
+    "It is negatively charged",
+    "Its molar concentration is very low (< 1 mmol/L)",
+    "It crosses cell membranes freely",
+    "It binds water tightly"
+   ],
+   "answer": 1,
+   "explanation": "Osmotic effect counts particles: albumin is huge but few (< 1 mmol/L vs Na⁺ 140); proteins add only ~1 of ~300 mOsm.",
+   "source_vo": "VO11",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-012",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 75,
+   "tags": [
+    "NCLEX",
+    "MBBS",
+    "USMLE",
+    "PLAB"
+   ],
+   "stem": "5% dextrose is about 278 mOsm/L in the bag. Once infused, it behaves as:",
+   "options": [
+    "Hypertonic, because glucose is a large molecule",
+    "Isotonic, because it is isosmotic",
+    "Hypotonic, because cells take up and use the glucose, leaving free water",
+    "Hypertonic, because it is metabolised to CO₂"
+   ],
+   "answer": 2,
+   "explanation": "Isosmotic in the bag, hypotonic in the body: the glucose is used, the water spreads into all cells.",
+   "source_vo": "VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-013",
+   "type": "mcq",
+   "bloom": 3,
+   "topic": [
+    10
+   ],
+   "difficulty": 3,
+   "marks": 1,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "Red cells are placed in 150 mM NaCl plus 100 mM urea (about 400 mOsm/L in total). What happens?",
+   "options": [
+    "They shrink and stay small",
+    "They swell and burst",
+    "After a brief change, they return to normal size",
+    "They crenate permanently"
+   ],
+   "answer": 2,
+   "explanation": "NaCl gives ~300 (isotonic); urea enters and evens out, so no lasting effect: hyperosmotic but isotonic.",
+   "source_vo": "VO18",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-014",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "A-level",
+    "NCLEX",
+    "MBBS"
+   ],
+   "stem": "Why does drinking seawater leave you more dehydrated?",
+   "options": [
+    "Seawater is not absorbed by the gut",
+    "The kidneys must use more water than was drunk to excrete the salt",
+    "Seawater is hypotonic to plasma",
+    "Salt blocks aquaporins"
+   ],
+   "answer": 1,
+   "explanation": "Seawater is ~3–4× plasma osmolality; urine can't be made salty enough, so excreting the salt costs extra water.",
+   "source_vo": "VO16",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-015",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    18
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "In the first minutes and hours of an ischaemic stroke, brain cells swell because:",
+   "options": [
+    "Capillaries leak plasma protein (vasogenic oedema)",
+    "ATP fails, the Na⁺/K⁺ pump stops, and Na⁺, Cl⁻ and water enter (cytotoxic oedema)",
+    "Aquaporins pump water in",
+    "Cells make too many osmolytes"
+   ],
+   "answer": 1,
+   "explanation": "No O₂ → no ATP → no pump → Na⁺ in, Cl⁻ follows, water follows: cytotoxic oedema, swelling inside cells.",
+   "source_vo": "VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-016",
+   "type": "mcq",
+   "bloom": 2,
+   "topic": [
+    18
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 60,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "A cell in a hypotonic solution swells, then returns partly towards normal size over a few minutes. What is mainly responsible?",
+   "options": [
+    "Aquaporins pumping water out",
+    "K⁺ and Cl⁻ leaving through channels",
+    "NKCC1 bringing ions in",
+    "The Na⁺/K⁺ pump stopping"
+   ],
+   "answer": 1,
+   "explanation": "Regulatory volume decrease: the swollen cell dumps KCl (and osmolytes); water follows. NKCC1 is for shrunken cells.",
+   "source_vo": "VO24",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-017",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "MCAT",
+    "A-level"
+   ],
+   "stem": "According to van 't Hoff's law, which of these affect a solution's osmotic pressure? Select all that apply.",
+   "options": [
+    "Number of particles each molecule splits into",
+    "Molar concentration",
+    "Temperature",
+    "Molecular size",
+    "Chemical identity of the solute"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "π = nCRT: particles per molecule, concentration, temperature. Not size, not identity.",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-018",
+   "type": "sata",
+   "bloom": 3,
+   "topic": [
+    10
+   ],
+   "difficulty": 3,
+   "marks": 2,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "Which of these would make red cells swell (behave as hypotonic)? Select all that apply.",
+   "options": [
+    "Distilled water",
+    "300 mOsm/L urea",
+    "0.9% NaCl",
+    "Seawater",
+    "5% dextrose after the glucose has been used by cells"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "explanation": "Water, penetrating urea and dextrose-turned-free-water are hypotonic; 0.9% saline is isotonic; seawater is hypertonic.",
+   "source_vo": "VO13-VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-019",
+   "type": "sata",
+   "bloom": 2,
+   "topic": [
+    18
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Which are part of regulatory volume DECREASE in a swollen cell? Select all that apply.",
+   "options": [
+    "Opening of K⁺ channels",
+    "Opening of Cl⁻ channels",
+    "Release of osmolytes such as taurine and inositol",
+    "NKCC1 bringing Na⁺, K⁺ and 2Cl⁻ in",
+    "Na⁺/H⁺ exchange"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Decrease = Dump: KCl and osmolytes out. NKCC1 and Na⁺/H⁺ exchange import particles (RVI).",
+   "source_vo": "VO21",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-020",
+   "type": "mtf",
+   "bloom": 1,
+   "topic": [
+    10
+   ],
+   "difficulty": 1,
+   "marks": 4,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "MCAT",
+    "A-level"
+   ],
+   "stem": "Concerning osmolarity and osmolality:",
+   "statements": [
+    {
+     "text": "Osmolarity is osmoles per litre of solution.",
+     "answer": true,
+     "why": "R for litRe."
+    },
+    {
+     "text": "Osmolality is osmoles per kilogram of water.",
+     "answer": true,
+     "why": "L for kiLogram."
+    },
+    {
+     "text": "In body fluids the two values are very different.",
+     "answer": false,
+     "why": "Body fluids are mostly water, so they are almost the same."
+    },
+    {
+     "text": "Laboratories measure osmolality with an osmometer.",
+     "answer": true,
+     "why": "That is the measured value used to find an osmolar gap."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c.",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-021",
+   "type": "mtf",
+   "bloom": 3,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 5,
+   "time_s": 90,
+   "tags": [
+    "NCLEX",
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning 0.9% sodium chloride (normal saline):",
+   "statements": [
+    {
+     "text": "It contains 9 g of NaCl per litre.",
+     "answer": true,
+     "why": "0.9 g per 100 mL."
+    },
+    {
+     "text": "It contains about 154 mmol/L of NaCl.",
+     "answer": true,
+     "why": "9 ÷ 58.5 ≈ 0.154 mol/L."
+    },
+    {
+     "text": "Its ideal osmolarity is about 154 mOsm/L.",
+     "answer": false,
+     "why": "Each NaCl gives two particles: ≈ 308 mOsm/L."
+    },
+    {
+     "text": "Its effective osmolality is closer to 285 because Na⁺ and Cl⁻ don't act fully as separate particles.",
+     "answer": true,
+     "why": "Osmotic coefficient ≈ 0.93."
+    },
+    {
+     "text": "It is hypotonic to red cells.",
+     "answer": false,
+     "why": "It is isotonic: it stays outside cells and doesn't change their size."
+    }
+   ],
+   "explanation": "True: a, b, d. False: c, e.",
+   "source_vo": "VO09, VO15",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-022",
+   "type": "mtf",
+   "bloom": 2,
+   "topic": [
+    18
+   ],
+   "difficulty": 2,
+   "marks": 4,
+   "time_s": 75,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Concerning the pump–leak mechanism of cell volume:",
+   "statements": [
+    {
+     "text": "Trapped intracellular proteins and phosphates tend to pull water into the cell.",
+     "answer": true,
+     "why": "They are particles that can't leave."
+    },
+    {
+     "text": "The Na⁺/K⁺ pump moves 3 Na⁺ out and 2 K⁺ in per ATP.",
+     "answer": true,
+     "why": "Recall from the previous video."
+    },
+    {
+     "text": "Sodium cannot leak into cells at all.",
+     "answer": false,
+     "why": "It leaks in constantly; the pump throws it out, so it behaves as if impermeant."
+    },
+    {
+     "text": "Stopping the pump makes the cell shrink.",
+     "answer": false,
+     "why": "Na⁺, Cl⁻ and water enter: the cell swells."
+    }
+   ],
+   "explanation": "True: a, b. False: c, d.",
+   "source_vo": "VO19-VO20",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-023",
+   "type": "mtf",
+   "bloom": 4,
+   "topic": [
+    10,
+    18
+   ],
+   "difficulty": 3,
+   "marks": 5,
+   "time_s": 120,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB",
+    "NCLEX"
+   ],
+   "stem": "A marathon runner who drank plain water at every station has a sodium of 125 mmol/L:",
+   "statements": [
+    {
+     "text": "Estimated plasma osmolality (glucose 5, urea 5) is about 260 mOsm/kg.",
+     "answer": true,
+     "why": "2 × 125 + 5 + 5 = 260."
+    },
+    {
+     "text": "Plasma is hypertonic to brain cells, so they shrink.",
+     "answer": false,
+     "why": "Plasma is hypotonic: water enters and the brain swells."
+    },
+    {
+     "text": "If the low sodium develops over about two days, brain cells dump osmolytes and return to near-normal size.",
+     "answer": true,
+     "why": "Adaptation (RVD) to chronic hyponatraemia."
+    },
+    {
+     "text": "In chronic hyponatraemia, raising sodium quickly risks osmotic demyelination, classically in the pons.",
+     "answer": true,
+     "why": "Adapted cells can't re-import osmolytes fast enough and shrink."
+    },
+    {
+     "text": "Guidelines encourage raising chronic low sodium by about 25 mmol/L in the first day.",
+     "answer": false,
+     "why": "The limit is around 8–10 mmol/L in the first 24 h."
+    }
+   ],
+   "explanation": "True: a, c, d. False: b, e.",
+   "source_vo": "VO23",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-024",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    10
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 40,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "NCLEX"
+   ],
+   "stem": "Estimated plasma osmolality ≈ 2 × ___ + glucose + urea (all in mmol/L).",
+   "answers": [
+    [
+     "sodium",
+     "Na",
+     "Na+",
+     "Na⁺",
+     "plasma sodium"
+    ]
+   ],
+   "explanation": "Sodium is doubled to count its partner anions (Cl⁻, HCO₃⁻).",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-025",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    10
+   ],
+   "difficulty": 1,
+   "marks": 2,
+   "time_s": 40,
+   "tags": [
+    "MBBS",
+    "NCLEX",
+    "USMLE"
+   ],
+   "stem": "Normal plasma osmolality is about ___ to ___ mOsm/kg.",
+   "answers": [
+    [
+     "275"
+    ],
+    [
+     "295"
+    ]
+   ],
+   "explanation": "275–295 mOsm/kg (some labs quote 280–300 or 285–295).",
+   "source_vo": "VO08",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-026",
+   "type": "gap",
+   "bloom": 1,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 40,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "At body temperature, each mOsm/L of solute exerts an osmotic pressure of about ___ mmHg.",
+   "answers": [
+    [
+     "19.3",
+     "19"
+    ]
+   ],
+   "tolerance": 0.5,
+   "explanation": "≈ 19.3 mmHg per mOsm/L at 37 °C (Guyton).",
+   "source_vo": "VO06",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-027",
+   "type": "gap",
+   "bloom": 2,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 2,
+   "time_s": 50,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "MCAT"
+   ],
+   "stem": "A reflection coefficient of ___ means the membrane completely reflects the solute (full osmotic effect); a value of ___ means it crosses freely (no lasting effect).",
+   "answers": [
+    [
+     "1",
+     "one"
+    ],
+    [
+     "0",
+     "zero"
+    ]
+   ],
+   "explanation": "σ runs 0–1; NaCl behaves near 1 for cells, urea is low.",
+   "source_vo": "VO14",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-028",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    18
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "MBBS",
+    "A-level",
+    "NCLEX"
+   ],
+   "stem": "A swollen cell restores its volume by pumping the extra water out.",
+   "answer": false,
+   "explanation": "There is no water pump; cells move solutes and water follows by osmosis.",
+   "source_vo": "VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-029",
+   "type": "tf",
+   "bloom": 2,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "USMLE",
+    "MBBS"
+   ],
+   "stem": "Urea is included when calculating effective osmolality (tonicity) of plasma.",
+   "answer": false,
+   "explanation": "Urea counts in total osmolality but not in tonicity: effective osmolality = 2 Na⁺ + glucose.",
+   "source_vo": "VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-030",
+   "type": "tf",
+   "bloom": 1,
+   "topic": [
+    18
+   ],
+   "difficulty": 1,
+   "marks": 1,
+   "time_s": 15,
+   "tags": [
+    "USMLE",
+    "MBBS",
+    "PLAB"
+   ],
+   "stem": "Osmotic demyelination after too-rapid correction of chronic hyponatraemia classically affects the pons.",
+   "answer": true,
+   "explanation": "Classically central pontine myelinolysis.",
+   "source_vo": "VO23",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-031",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    18
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Explain how a cell keeps a stable volume despite containing impermeant proteins, what happens when this fails, and how cells respond to swelling and shrinking.",
+   "model_answer": "Cells contain proteins and organic phosphates that cannot leave; as particles they pull water in, so in theory the cell would swell until it burst. The Na⁺/K⁺-ATPase prevents this: sodium leaks in continuously but the pump expels 3 Na⁺ (and takes in 2 K⁺) per ATP, so Na⁺ behaves as an impermeant extracellular solute that balances the trapped intracellular particles (pump–leak mechanism; analogy: a leaky boat stays afloat only while its bilge pump runs). If ATP fails, e.g. ischaemia in an early stroke, the pump stops, Na⁺ enters and stays, Cl⁻ follows, water follows, and the cell swells: cytotoxic oedema. Cells defend their volume within minutes by moving solutes, never water directly. Regulatory volume decrease in a swollen cell: K⁺ and Cl⁻ channels open and organic osmolytes (taurine, inositol) leave; water follows out. Regulatory volume increase in a shrunken cell: NKCC1 (Na⁺, K⁺, 2Cl⁻) and Na⁺/H⁺ exchange bring particles in; water follows. Over hours to days, cells make or take up osmolytes to hold the new size.",
+   "marking_points": [
+    {
+     "point": "Trapped intracellular proteins/phosphates pull water in (tendency to swell)",
+     "marks": 2
+    },
+    {
+     "point": "Pump–leak: Na⁺ leaks in, 3Na⁺/2K⁺ pump expels it → Na⁺ effectively impermeant",
+     "marks": 2
+    },
+    {
+     "point": "Pump failure (no ATP) → Na⁺, Cl⁻, water in → swelling; cytotoxic oedema in stroke",
+     "marks": 2
+    },
+    {
+     "point": "RVD: K⁺ and Cl⁻ channels, osmolytes (taurine, inositol) out, water follows",
+     "marks": 2
+    },
+    {
+     "point": "RVI: NKCC1, Na⁺/H⁺ exchange; slow osmolyte synthesis/uptake; no water pump",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO19-VO22",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-032",
+   "type": "essay",
+   "bloom": 4,
+   "topic": [
+    10,
+    18
+   ],
+   "difficulty": 3,
+   "marks": 10,
+   "time_s": 900,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "PLAB"
+   ],
+   "stem": "A marathon runner who drank only plain water becomes confused and vomits; sodium is 125 mmol/L. Explain the brain swelling, how the brain adapts if low sodium develops slowly, and why chronic low sodium must be corrected slowly.",
+   "model_answer": "Sweat lost salt and plain water replaced only the water, so plasma sodium fell. Estimated plasma osmolality = 2 × 125 + glucose 5 + urea 5 ≈ 260 mOsm/kg, below the normal 275–295. Plasma is therefore hypotonic to brain cells; water moves into them by osmosis and the brain swells inside a rigid skull, causing headache, confusion, vomiting and, if severe, seizures. If the fall is slow (about 48 h), brain cells adapt: they dump K⁺, Cl⁻ and organic osmolytes (regulatory volume decrease) and return to near-normal size at the lower osmolality. If sodium is then raised quickly, plasma becomes hypertonic relative to these adapted cells; they cannot re-import osmolytes fast enough, so they lose water and shrink, and nerve fibres lose myelin, classically in the pons: osmotic demyelination syndrome. Guidelines therefore limit the rise in chronic hyponatraemia to around 8–10 mmol/L in the first 24 hours.",
+   "marking_points": [
+    {
+     "point": "Salt lost, water replaced → low Na⁺; calculation 2 × 125 + 5 + 5 ≈ 260 mOsm/kg (low)",
+     "marks": 2
+    },
+    {
+     "point": "Plasma hypotonic → water into brain cells → swelling in a closed skull; symptoms",
+     "marks": 2
+    },
+    {
+     "point": "Slow fall (~48 h): cells dump osmolytes/KCl (RVD) and return to near-normal size",
+     "marks": 2
+    },
+    {
+     "point": "Fast correction: adapted cells can't re-import osmolytes quickly → shrink → demyelination (pons)",
+     "marks": 2
+    },
+    {
+     "point": "Limit correction ≈ 8–10 mmol/L in first 24 h (guidelines)",
+     "marks": 2
+    }
+   ],
+   "explanation": "See the marking points.",
+   "source_vo": "VO01, VO21, VO23",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-033",
+   "type": "viva",
+   "bloom": 4,
+   "topic": [
+    10
+   ],
+   "difficulty": 3,
+   "marks": 6,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE"
+   ],
+   "stem": "Viva: Is an isosmotic solution always isotonic? Explain with an example.",
+   "model_answer": "No. Osmolarity counts every particle; tonicity counts only the particles that cannot cross the cell membrane (high reflection coefficient), because only they hold water outside. 300 mOsm/L urea is isosmotic with a red cell, but urea crosses the membrane, enters until the sides match, and water follows it in, so the cell swells and bursts: isosmotic but hypotonic. Likewise 5% dextrose is isosmotic in the bag but hypotonic in the body once cells use the glucose.",
+   "marking_points": [
+    {
+     "point": "No: tonicity depends only on non-penetrating solutes (reflection coefficient), osmolarity counts all particles",
+     "marks": 2
+    },
+    {
+     "point": "Example: 300 mOsm/L urea enters the cell, water follows → swelling and lysis (isosmotic but hypotonic)",
+     "marks": 2
+    },
+    {
+     "point": "Second example or clinical link: 5% dextrose isosmotic in the bag, hypotonic in the body; effective osmolality excludes urea",
+     "marks": 2
+    }
+   ],
+   "explanation": "Isosmotic ≠ isotonic: think urea and 5% dextrose.",
+   "source_vo": "VO14-VO17",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-034",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 6,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "USMLE",
+    "PLAB"
+   ],
+   "stem": "Viva: How do you estimate plasma osmolality from a routine blood test, and what is the osmolar gap?",
+   "model_answer": "Calculated osmolality ≈ 2 × Na⁺ + glucose + urea, all in mmol/L (in mg/dL: glucose ÷ 18 and BUN ÷ 2.8). Sodium is doubled to count its partner anions, mainly chloride and bicarbonate. With Na⁺ 140, glucose 5, urea 5 it is 290, inside the normal 275–295 mOsm/kg. The osmolar gap is measured (osmometer) minus calculated osmolality; more than about 10 means an unmeasured solute, classically an alcohol such as ethanol or methanol.",
+   "marking_points": [
+    {
+     "point": "Formula 2 Na⁺ + glucose + urea (mmol/L), with reason for doubling Na⁺",
+     "marks": 2
+    },
+    {
+     "point": "Worked normal value ≈ 290; normal range 275–295 mOsm/kg",
+     "marks": 2
+    },
+    {
+     "point": "Osmolar gap = measured − calculated; > ~10 → unmeasured solute (alcohols)",
+     "marks": 2
+    }
+   ],
+   "explanation": "2 Na⁺ + glucose + urea; gap > 10 → think alcohols.",
+   "source_vo": "VO10",
+   "reviewed": false
+  },
+  {
+   "id": "phys-0110-035",
+   "type": "viva",
+   "bloom": 3,
+   "topic": [
+    10
+   ],
+   "difficulty": 2,
+   "marks": 6,
+   "time_s": 90,
+   "tags": [
+    "MBBS",
+    "NCLEX"
+   ],
+   "stem": "Viva: Why is 0.9% sodium chloride called normal saline? Show the calculation.",
+   "model_answer": "0.9% means 9 g per litre. 9 ÷ 58.5 g/mol ≈ 154 mmol/L. Each NaCl dissociates into Na⁺ and Cl⁻, so ideally ≈ 308 mOsm/L. Because the ions interact a little (osmotic coefficient ≈ 0.93), the effective value is ≈ 285–286, matching plasma. NaCl stays outside cells, so it is isotonic: it adds fluid without changing cell size.",
+   "marking_points": [
+    {
+     "point": "9 g/L ÷ 58.5 ≈ 154 mmol/L",
+     "marks": 2
+    },
+    {
+     "point": "× 2 particles ≈ 308 mOsm/L ideal; ≈ 285 effective (osmotic coefficient)",
+     "marks": 2
+    },
+    {
+     "point": "Matches plasma and NaCl stays outside cells → isotonic, no change in cell volume",
+     "marks": 2
+    }
+   ],
+   "explanation": "154 × 2 = 308 ideal, ~286 real ≈ plasma.",
+   "source_vo": "VO09, VO15",
+   "reviewed": false
+  }
+ ]
+}

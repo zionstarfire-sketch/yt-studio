@@ -1,0 +1,69 @@
+[
+ {
+  "text": "Last recall round. Five pictures. Name the movement or the word.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.49
+ },
+ {
+  "text": "One.",
+  "who": null,
+  "start": 5.09,
+  "end": 5.89
+ },
+ {
+  "pause": true,
+  "start": 6.49,
+  "end": 8.49
+ },
+ {
+  "text": "Two.",
+  "who": null,
+  "start": 8.49,
+  "end": 9.29
+ },
+ {
+  "pause": true,
+  "start": 9.89,
+  "end": 11.89
+ },
+ {
+  "text": "Three.",
+  "who": null,
+  "start": 11.89,
+  "end": 12.69
+ },
+ {
+  "pause": true,
+  "start": 13.29,
+  "end": 15.29
+ },
+ {
+  "text": "Four.",
+  "who": null,
+  "start": 15.29,
+  "end": 16.09
+ },
+ {
+  "pause": true,
+  "start": 16.69,
+  "end": 18.69
+ },
+ {
+  "text": "Five.",
+  "who": null,
+  "start": 18.69,
+  "end": 19.49
+ },
+ {
+  "pause": true,
+  "start": 20.09,
+  "end": 22.09
+ },
+ {
+  "text": "Answers. One, abduction. Two, supination. Holding the soup. Three, inversion. Four, circumduction. And five, from round two, proximal. The elbow is proximal to the wrist.",
+  "who": null,
+  "start": 22.09,
+  "end": 32.294
+ }
+]

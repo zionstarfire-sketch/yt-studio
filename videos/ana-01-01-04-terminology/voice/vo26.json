@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Viva question. Answer out loud before I do.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.265
+ },
+ {
+  "text": "What is the anatomical position, and why does every anatomical description refer to it?",
+  "who": null,
+  "start": 3.865,
+  "end": 9.58
+ },
+ {
+  "pause": true,
+  "start": 10.38,
+  "end": 15.38
+ },
+ {
+  "text": "Three marking points.",
+  "who": null,
+  "start": 15.38,
+  "end": 16.604
+ },
+ {
+  "text": "One. Standing upright, head, eyes and toes facing forward, upper limbs by the sides with the palms facing forward, lower limbs together.",
+  "who": null,
+  "start": 17.204,
+  "end": 26.184
+ },
+ {
+  "text": "Two. Every term of position and movement refers to this pose, whatever the patient's real position. Supine, prone or sitting.",
+  "who": null,
+  "start": 26.784,
+  "end": 34.947
+ },
+ {
+  "text": "Three. Left and right are always the patient's own.",
+  "who": null,
+  "start": 35.547,
+  "end": 39.22
+ }
+]
