@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+# rebuilt by scripts/sync-content.mjs on every build
+content/generated/
+public/data/
+public/downloads/

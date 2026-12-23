@@ -42,7 +42,7 @@ Per video, "done" means:
 
 ## Also
 - [ ] Mock exam: General & Cell Physiology (~50 Qs from videos 1–7 banks), voice B, after the banks are reviewed.
-- [ ] Web app v0 (waitlist + free sample mock + free PDF downloads) and v1 (course map, lessons, quizzes, timed mock, progress on device) in `web/`.
+- [x] Web app v0 (waitlist + free sample mock + free PDF downloads) and v1 (course map, lessons, quizzes, timed mock, progress on device) in `web/`. Built 23 Dec: see web/README.md for going live (Cloudflare Pages, domain, form endpoint).
 - [ ] Owner hand-off list: what the owner must check (fact lists, banks `reviewed: true`) and set up (domain, hosting, form).
 
 ## Log
