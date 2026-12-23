@@ -47,11 +47,11 @@ Per video, "done" means:
 
 ## Owner hand-off (what only you can do)
 1. **Record** each video from `videos/<folder>/voice/RECORD.md` (upload `voice/raw/vo01.m4a`… or `take1.m4a`… to Drive or GitHub). Then Claude runs `align.py` and the final render. Optional before recording:
-   - Transport II, Water, Junctions, Membrane potentials, Action potential have no spoken viva. Add a viva line + `*(pause 5 seconds)*` if you want the viva card with countdown (Junctions and Membrane potentials already have the card, only the pause is missing).
+   - Videos 1–7 keep their scripts as they are (owner, 23 Dec: no viva added).
 2. **Fact-check** the "For the owner to check (MBBS)" list at the bottom of every `script.md`. Open points raised while building: CT slice level (umbilicus L3–L4 vs L1–L2, Anatomy 1); even vs real-potential steps on the electron staircase (Bioenergetics I); the corrected notes (Gβγ opens the K⁺ channel in Synapse VO08; nicotinic ring order α-ε-α-δ-β in NMJ VO13).
-3. **Flow clips**: 5 per video from `plans/flow-prompts-next-12.md` (Transport II and Water are already in). When they land, Claude extracts frames (`tools/clipframes.sh`, landscape is detected), sets the 3 or 4 guessed circle positions (AP syringe, muscle biceps, nerve monofilament, Anatomy 2 jumper) and renders the AI-voice Shorts.
+3. **Flow clips**: 40 arrived on 23 Dec (8 videos). Still missing: 17, listed with full prompts in `plans/flow-missing.md` (PDH ×5, Synapse ×5, Anatomy 1 ×3, Anatomy 2 ×3, ETC shot 02). When they land, Claude extracts frames (`tools/clipframes.sh`, landscape is detected), sets the 3 or 4 guessed circle positions (AP syringe, muscle biceps, nerve monofilament, Anatomy 2 jumper) and renders the AI-voice Shorts.
 4. **Question banks**: tick `reviewed: true` on each question you have checked. Only reviewed questions appear in the web app, and the General & Cell Physiology mock exam (~50 Qs, voice B) is built from reviewed questions.
-5. **Theo**: consider dropping the stethoscope in the next pose set (trust policy: never presented as a doctor).
+5. **Theo**: scrubs only, no coat, no stethoscope (owner, 23 Dec). New poses from `characters/theo/RESTYLE.md`.
 6. **Web app online** (`web/README.md`): Cloudflare Pages (root `web`, build `npm install && npm run build`, output `out`), a domain, a form endpoint for the waitlist, and the site name / YouTube URL / corrections email variables.
 
 ## Log
