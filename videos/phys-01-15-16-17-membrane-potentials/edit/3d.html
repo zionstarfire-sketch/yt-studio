@@ -1,0 +1,290 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Video "Membrane potentials" (topics 15–17) 3D scenes. No text here: every label and number is drawn by the kit on top (anchors below).
+     Colour code (all scenes): K⁺ = violet beads · Na⁺ = gold beads · Cl⁻ = green beads (slightly larger) · trapped negative proteins = big slate-blue lumpy blobs ·
+       negative charge layer = small glowing blue discs on the inner face · K⁺ leak channels = teal barrels · Na⁺/K⁺ pump = terracotta two-lobed protein ·
+       water = pale cyan droplets · membrane = coral. A/C: OUTSIDE = top compartment, INSIDE = bottom. B: protein side (the "cell") = LEFT, outside = RIGHT.
+     Voltmeter dial: 0 at 12 o'clock, 1° per mV, negative swings LEFT, ticks every 10 mV (long ticks at ±50, ±100), range ±120 mV; no printed numbers.
+     ?s=A potassium box (30 s): 0-4 establish: 140 K⁺ inside, 4 outside, 10 proteins inside, dial at 0 · 4-8 leak channels (4) glow ·
+          6-16 ten K⁺ leave one by one through the channels (slowing; they cross at 7.5…14.7), each leaves a blue − disc on the inner face and sits on the outer face; needle swings left ·
+          15-18 hold, needle settled at −94 · 18.3-20.6 equilibrium: one K⁺ goes in (channel 1) while another goes out (channel 3), needle stays (net flow 0) ·
+          21-22.5 camera moves to the pump, pump appears next to the channels · 22.5-26.1 pump cycle 1: 3 Na⁺ bind inside → flip → released out; 2 K⁺ bind outside → flip → released in ·
+          26.1-29.7 cycle 2 (same) · 29.7-30 hold. Total 6 Na⁺ out, 4 K⁺ in.
+     ?s=B Gibbs-Donnan chamber (30 s): 0-3 start: LEFT 15 proteins + 15 K⁺ | RIGHT 15 K⁺ + 15 Cl⁻ (textbook KPr 100 | KCl 100) ·
+          3-11 five K⁺ + five Cl⁻ cross right→left in pairs · 11-14 hold settled: LEFT 20 K⁺, 5 Cl⁻, 15 Pr | RIGHT 10 K⁺, 10 Cl⁻ (= 133/33/100 | 67/67; 20×5 = 10×10) ·
+          13-14 ten Na⁺ fade in on the right · 14-20.5 water droplets stream right→left, membrane bulges right (cell swells), 6 Na⁺ leak in ·
+          20-21 pump appears and glows, water stops · 21-24.5 pump cycle 1 (3 Na⁺ out, 2 K⁺ in) · 24.5-28 cycle 2 · 28-30 hold, swelling has stopped.
+     ?s=C hyperkalaemia re-run (18 s): 0-4 same box, outside K⁺ doubled (8 beads), dial at 0 with a gold ghost mark at −94 (channels glow 1.5-4.5) · 4-13.5 eight K⁺ leave (cross at 5.2…12.2) (fewer than A's ten) ·
+          13.5-18 hold, needle settled at −76 (18° short of the ghost mark).
+     Anchors (window.proj): A/C kin kout channel membrane protein neg pos dial needle ghost(C) pump na kpump(A) · B protein kL kR clL clR membrane water na pump left right
+     Render: bash videos/phys-01-15-16-17-membrane-potentials/edit/render3d.sh  (W=1280 H=720 FPS=24) -->
+<style>html,body{margin:0;overflow:hidden;background:#f4e6da}canvas{display:block}</style>
+</head><body><canvas id="c"></canvas>
+<script type="module">
+import * as THREE from '/node_modules/three/build/three.module.min.js';
+const S = new URLSearchParams(location.search).get('s') || 'A';
+const W = innerWidth, H = innerHeight;
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H, false); renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+const scene = new THREE.Scene();
+const BG = new THREE.Color('#f2e2d4'); scene.background = BG; scene.fog = new THREE.FogExp2(BG, 0.012);
+const cam = new THREE.PerspectiveCamera(42, W / H, 0.05, 400);
+scene.add(new THREE.HemisphereLight('#fff6ee', '#9fd3cf', 1.6));
+const key = new THREE.DirectionalLight('#fff1e4', 2.2); key.position.set(6, 10, 8); scene.add(key);
+const rim = new THREE.DirectionalLight('#bfeee8', 1.2); rim.position.set(-8, 3, -6); scene.add(rim);
+let seed = 1517; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+const cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const ease = x => { x = cl(x); return x * x * (3 - 2 * x); };
+const lerp = (a, b, k) => a + (b - a) * k;
+const mat = (color, o = {}) => new THREE.MeshPhysicalMaterial({ color, roughness: .45, clearcoat: .3, clearcoatRoughness: .4, sheen: .4, sheenColor: new THREE.Color('#ffffff'), ...o });
+const glass = (color, op = .28, o = {}) => mat(color, { transparent: true, opacity: op, depthWrite: false, side: THREE.DoubleSide, ...o });
+const M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), P = new THREE.Vector3(), SC = new THREE.Vector3();
+function inst(geo, m, list) { // list of {p, r?, s?}
+  const im = new THREE.InstancedMesh(geo, m, list.length);
+  list.forEach((d, i) => { E.set(...(d.r || [0, 0, 0])); Q.setFromEuler(E); SC.setScalar(d.s || 1); if (d.sv) SC.copy(d.sv); M4.compose(d.p, Q, SC); im.setMatrixAt(i, M4); });
+  scene.add(im); return im; }
+function camPath(keys, t) { let i = 0; while (i < keys.length - 2 && t > keys[i + 1][0]) i++;
+  const [t0, p0, l0] = keys[i], [t1, p1, l1] = keys[i + 1], k = ease((t - t0) / (t1 - t0));
+  cam.position.set(lerp(p0[0], p1[0], k), lerp(p0[1], p1[1], k), lerp(p0[2], p1[2], k));
+  cam.lookAt(lerp(l0[0], l1[0], k), lerp(l0[1], l1[1], k), lerp(l0[2], l1[2], k)); }
+let update = () => {}; const anchors = {};
+
+// ---------------------------------------------------------------- shared pieces
+const COL = { K: '#7a6fd0', Na: '#f2b84b', Cl: '#5fb58a', Pr: '#5b6f9e', neg: '#2f5fe8', chan: '#3fa89b', pump: '#c9694f', water: '#86cde6', memb: '#f3a37e' };
+const kM = mat(COL.K, { roughness: .3, emissive: '#1d1640' }), naM = mat(COL.Na, { roughness: .3, emissive: '#6a4200' }), clM = mat(COL.Cl, { roughness: .3, emissive: '#0d3320' });
+const beadGeo = r => new THREE.SphereGeometry(r, 14, 10);
+const RK = .22, RNA = .2, RCL = .26;
+// brownian-looking wobble, pure function of t
+const wob = (ph, t, a = .16) => V3(a * Math.sin(t * 1.3 + ph) + a * .5 * Math.sin(t * 2.9 + ph * 2.1), a * Math.sin(t * 1.1 + ph * 1.7) + a * .4 * Math.sin(t * 3.3 + ph * .7), a * Math.sin(t * 1.7 + ph * 2.9));
+// piecewise path through waypoints [[t, V3], ...] with easing between them
+function path(wp, t) { if (t <= wp[0][0]) return wp[0][1].clone(); for (let i = 0; i < wp.length - 1; i++) { const [t0, a] = wp[i], [t1, b] = wp[i + 1];
+  if (t <= t1) return a.clone().lerp(b, ease((t - t0) / (t1 - t0))); } return wp[wp.length - 1][1].clone(); }
+// a set of beads in one InstancedMesh, positions given by a function each frame
+function beads(geo, m, n) { const im = new THREE.InstancedMesh(geo, m, n); scene.add(im); im.frustumCulled = false;
+  return { im, set(i, p, s = 1) { M4.makeScale(s, s, s).setPosition(p); im.setMatrixAt(i, M4); }, done() { im.instanceMatrix.needsUpdate = true; } }; }
+// lumpy negative protein: cluster of spheres
+const prM = mat(COL.Pr, { roughness: .55 });
+function protein(s = 1) { const g = new THREE.Group(); [[0, 0, 0, .55], [.45, .2, .1, .4], [-.35, .3, -.15, .42], [.05, -.35, .3, .38], [-.1, .1, .45, .33]].forEach(([x, y, z, r]) => {
+    const b = new THREE.Mesh(new THREE.SphereGeometry(r, 16, 12), prM); b.position.set(x, y, z); g.add(b); }); g.scale.setScalar(s); scene.add(g); return g; }
+function bilayer(X, Z, cx, cz, skip = () => false, D = .5, Y = 1.25) { const ho = [], tl = [];
+  for (let i = 0; i < X / D; i++) for (let k = 0; k < Z / D; k++) { const x = cx - X / 2 + i * D + (k % 2) * D / 2, z = cz - Z / 2 + k * D * .9; if (skip(x, z)) continue;
+    for (const s of [1, -1]) { ho.push({ p: V3(x, s * Y, z), s: .23 }); for (const dx of [-.07, .07]) tl.push({ p: V3(x + dx, s * Y * .52, z), sv: V3(.05, .95, .05) }); } }
+  return [inst(new THREE.SphereGeometry(1, 12, 8), mat(COL.memb), ho), inst(new THREE.CylinderGeometry(1, 1, 1, 6), mat('#f8dcc0', { roughness: .7 }), tl)]; }
+// K⁺ leak channel: barrel of 6 helices (axis = y)
+function channel(p) { const g = new THREE.Group(); g.position.copy(p); scene.add(g); const m = mat(COL.chan, { roughness: .35, emissive: '#2fd6c0', emissiveIntensity: 0 });
+  for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2; const h = new THREE.Mesh(new THREE.CapsuleGeometry(.24, 2.6, 6, 12), m); h.position.set(Math.cos(a) * .62, 0, Math.sin(a) * .62); g.add(h); }
+  return { g, m }; }
+// Na⁺/K⁺ pump: two lobes; local +y = outside. open = +1 open to outside, −1 open to inside. pocket(i) = local binding spot (in front of the lobes, facing camera +z)
+function pump() { const g = new THREE.Group(); scene.add(g); const m = mat(COL.pump, { roughness: .4, emissive: '#ff8a5c', emissiveIntensity: 0 });
+  const lobe = sg => { const l = new THREE.Mesh(new THREE.CapsuleGeometry(.68, 2.1, 8, 18), m); l.scale.set(1, 1, 1.2); l.position.x = sg * .78; g.add(l); return l; };
+  const a = lobe(-1), b = lobe(1); const cap = new THREE.Mesh(new THREE.SphereGeometry(.55, 18, 12), mat('#b4573f', { roughness: .5 })); cap.position.set(0, -1.55, -.2); cap.scale.set(1.2, .55, 1.0); g.add(cap);
+  return { g, m, set(open) { a.rotation.z = .24 * open; b.rotation.z = -.24 * open; },
+    pocket: (i, open, n) => V3(n === 3 ? [-.4, .4, 0][i] : [-.26, .26][i], .55 * open + (n === 3 && i === 2 ? .36 : 0), 1.2) }; }
+// pump cycle phases (c in 0..1): returns open state
+const pumpOpen = c => c < .22 ? -1 : c < .38 ? lerp(-1, 1, ease((c - .22) / .16)) : c < .66 ? 1 : c < .82 ? lerp(1, -1, ease((c - .66) / .16)) : -1;
+
+// ---------------------------------------------------------------- A / C · the potassium box
+if (S === 'A' || S === 'C') {
+  const isA = S === 'A';
+  const OUT0 = isA ? 4 : 8, NIN = 140, NLEAVE = isA ? 10 : 8, VT = isA ? -94 : -76;
+  const L = 8, HY = 4.5, HZ = 4, Y = 1.25, ZF = 2.4;
+  const box = new THREE.Mesh(new THREE.BoxGeometry(2 * L, 2 * HY, 2 * HZ), glass('#cfe9e6', .1)); scene.add(box);
+  scene.add(new THREE.LineSegments(new THREE.EdgesGeometry(box.geometry), new THREE.LineBasicMaterial({ color: '#8fb8b4' })));
+  const CH = [V3(-5.5, 0, ZF), V3(-2.2, 0, ZF), V3(1.1, 0, ZF), V3(-0.6, 0, -2.2)], PX = V3(4.6, 0, ZF);
+  bilayer(2 * L, 2 * HZ, 0, 0, (x, z) => CH.some(c => Math.hypot(x - c.x, z - c.z) < 1.05) || Math.hypot(x - PX.x, z - PX.z) < 1.5);
+  const plug = bilayer(2 * L, 2 * HZ, 0, 0, (x, z) => !(Math.hypot(x - PX.x, z - PX.z) < 1.5));
+  const chans = CH.map(channel);
+  // proteins (inside, never move)
+  const prs = []; for (let i = 0; i < 10; i++) { const p = V3(-7 + (i + .5) / 10 * 14 + (rnd() - .5) * .8, lerp(-4, -2.5, rnd()), lerp(-3.2, 3.2, rnd())); prs.push({ p, g: protein(.78), ph: rnd() * 9 }); }
+  // K⁺ homes inside (avoid proteins and each other)
+  const homesIn = []; while (homesIn.length < NIN + 4) { const p = V3(lerp(-7.6, 7.6, rnd()), lerp(-4.2, -1.85, rnd()), lerp(-3.6, 3.6, rnd()));
+    if (prs.some(q => q.p.distanceTo(p) < .95)) continue; if (homesIn.some(q => q.distanceTo(p) < .42)) continue; homesIn.push(p); }
+  const homesOut = []; while (homesOut.length < OUT0) { const p = V3(lerp(-7, 7, rnd()), lerp(2.4, 4, rnd()), lerp(-3, 3.2, rnd())); if (homesOut.some(q => q.distanceTo(p) < 2.5)) continue; homesOut.push(p); }
+  // pick leavers: nearest unused inside bead to channel c (round robin over the 3 front channels + back)
+  const used = new Set(), leavers = [];
+  for (let i = 0; i < NLEAVE; i++) { const c = i % 4, ch = CH[c]; let best = -1, bd = 1e9;
+    homesIn.forEach((h, j) => { if (used.has(j) || j >= NIN) return; const d = Math.hypot(h.x - ch.x, h.z - ch.z) + Math.abs(h.y + 2) * .5; if (d < bd) { bd = d; best = j; } });
+    used.add(best); const tt = (isA ? 7.5 : 5.2) + (isA ? 7.2 : 7) * Math.pow(i / (NLEAVE - 1), 1.5), k = Math.floor(i / 4), ang = (k * 2.1 + c * .9) + .6;
+    const rest = V3(ch.x + Math.cos(ang) * 1.25, Y + .45, ch.z + Math.sin(ang) * 1.0);
+    leavers.push({ j: best, c, tt, rest, neg: V3(rest.x, -Y - .42, rest.z) }); }
+  // A only: exchange beat (one in, one out) and pump beads
+  const exIn = isA ? leavers[1] : null; let exOutJ = -1;
+  if (isA) { let bd = 1e9; homesIn.forEach((h, j) => { if (used.has(j) || j >= NIN) return; const d = Math.hypot(h.x - CH[2].x, h.z - CH[2].z); if (d < bd) { bd = d; exOutJ = j; } }); used.add(exOutJ); }
+  const exOutDest = V3(CH[2].x + 1.6, 3.3, CH[2].z - .4), exInDest = V3(CH[1].x - .9, -3.0, CH[1].z + .2);
+  // K⁺ beads: inside homes (NIN) + outside (OUT0) + 4 pump K (A)
+  const NPK = isA ? 4 : 0, Kb = beads(beadGeo(RK), kM, NIN + OUT0 + NPK);
+  const negM = mat(COL.neg, { emissive: COL.neg, emissiveIntensity: .35, roughness: .3 }); const negB = beads(new THREE.SphereGeometry(.24, 14, 8), negM, NLEAVE);
+  const NNA = isA ? 6 : 0, Nab = isA ? beads(beadGeo(RNA), naM, NNA) : null;
+  // voltmeter
+  const DC = V3(10.9, .2, 1.5), dial = new THREE.Group(); dial.position.copy(DC); dial.rotation.y = -.22; scene.add(dial);
+  const face = new THREE.Mesh(new THREE.CylinderGeometry(2.3, 2.3, .25, 48), mat('#fbf4e8', { roughness: .6 })); face.rotation.x = Math.PI / 2; dial.add(face);
+  const bez = new THREE.Mesh(new THREE.TorusGeometry(2.35, .16, 12, 48), mat('#5a5560', { roughness: .35, metalness: .3 })); dial.add(bez);
+  const body = new THREE.Mesh(new THREE.CylinderGeometry(2.6, 2.6, .5, 48), mat('#cfc4b8', { roughness: .6 })); body.rotation.x = Math.PI / 2; body.position.z = -.3; dial.add(body); dial.updateMatrixWorld(true);
+  const arcNeg = new THREE.Mesh(new THREE.TorusGeometry(1.95, .07, 6, 40, Math.PI * 2 / 3), mat(COL.neg, { emissive: COL.neg, emissiveIntensity: .25 })); arcNeg.position.z = .14; arcNeg.rotation.z = Math.PI / 2; dial.add(arcNeg);
+  const arcPos = new THREE.Mesh(new THREE.TorusGeometry(1.95, .07, 6, 40, Math.PI * 2 / 3), mat('#e58b6a')); arcPos.position.z = .14; arcPos.rotation.z = Math.PI / 2 - Math.PI * 2 / 3; dial.add(arcPos);
+  const tickM = mat('#3a3340', { roughness: .5 });
+  for (let v = -120; v <= 120; v += 10) { const big = v % 50 === 0, a = -v * Math.PI / 180, len = big ? .42 : .22;
+    const tk = new THREE.Mesh(new THREE.BoxGeometry(big ? .07 : .045, len, .04), tickM); const r = 1.72 - len / 2; tk.position.set(-Math.sin(a) * r, Math.cos(a) * r, .15); tk.rotation.z = a; dial.add(tk); }
+  const ghostA = 94 * Math.PI / 180; const ghost = new THREE.Mesh(new THREE.BoxGeometry(.2, .75, .06), mat('#e8b43a', { emissive: '#e8b43a', emissiveIntensity: .35 }));
+  ghost.position.set(-Math.sin(ghostA) * 1.0, Math.cos(ghostA) * 1.0, .17); ghost.rotation.z = ghostA; ghost.visible = !isA; dial.add(ghost);
+  const needle = new THREE.Group(); needle.position.z = .2; dial.add(needle);
+  const nd = new THREE.Mesh(new THREE.ConeGeometry(.09, 1.9, 8), mat('#2c2733', { roughness: .3 })); nd.position.y = .95; needle.add(nd);
+  const hub = new THREE.Mesh(new THREE.SphereGeometry(.2, 16, 12), mat('#2c2733')); hub.position.z = .2; dial.add(hub);
+  // probe wires: from the dial base into each compartment
+  const wireM = mat('#3a3340', { roughness: .5 }), tipM = mat('#c9ccd2', { metalness: .6, roughness: .25 });
+  for (const [tip, col, sg] of [[V3(6.6, 3.0, 1.2), '#e58b6a', 1], [V3(6.6, -3.2, 1.2), COL.neg, -1]]) {
+    const base = dial.localToWorld(V3(-.9, sg * 2.5, -.3)), c = new THREE.CatmullRomCurve3([base, V3(base.x - .3, base.y + sg * .9, base.z), V3(8.9, tip.y + sg * .5, 1.5), V3(tip.x + 1.0, tip.y, tip.z), tip]);
+    scene.add(new THREE.Mesh(new THREE.TubeGeometry(c, 40, .06, 6), mat(col, { roughness: .5 }))); const tp = new THREE.Mesh(new THREE.SphereGeometry(.14, 12, 8), tipM); tp.position.copy(tip); scene.add(tp); }
+  // pump (A only)
+  const pm = isA ? pump() : null; if (pm) { pm.g.position.copy(PX); pm.g.scale.setScalar(0); }
+  const P0 = 22.5, PC = 3.6;
+  const naWait = [], kWait = []; for (let i = 0; i < 6; i++) { const k = i % 3, cyc = Math.floor(i / 3);
+    naWait.push(V3(PX.x - 1.3 + k * 1.15 + cyc * .4, -2.6 - cyc * .9 - (k === 1 ? .3 : 0), ZF + .4 - cyc * .6)); }
+  for (let i = 0; i < 4; i++) { const k = i % 2, cyc = Math.floor(i / 2); kWait.push(V3(PX.x - .9 + k * 1.8 + cyc * .5, 2.6 + cyc * .9, ZF + .3 - cyc * .5)); }
+  const naOut = [0, 1, 2, 3, 4, 5].map(i => V3(PX.x - 2 + (i % 3) * 1.6 + Math.floor(i / 3) * .7, 3.0 + Math.floor(i / 3) * .7 + (i % 2) * .4, ZF - .4 - Math.floor(i / 3) * .8));
+  const kIn = [0, 1, 2, 3].map(i => V3(PX.x - 1.2 + (i % 2) * 2.2 + Math.floor(i / 2) * .5, -3.3 - Math.floor(i / 2) * .5, ZF + .6 - Math.floor(i / 2)));
+  const pumpW = (loc) => pm.g.localToWorld(loc.clone());
+  // bead i of a cycle: waypoints in pump-cycle time
+  function naPos(i, t) { const cyc = Math.floor(i / 3), k = i % 3, t0 = P0 + cyc * PC, c = (t - t0) / PC;
+    if (c < 0) return naWait[i].clone().add(wob(i * 3.1, t, .1));
+    const open = pumpOpen(cl(c, 0, .999));
+    if (c < .18) return naWait[i].clone().lerp(pumpW(pm.pocket(k, -1, 3)), ease(c / .18));
+    if (c < .42) return pumpW(pm.pocket(k, open, 3));
+    return pumpW(pm.pocket(k, 1, 3)).lerp(naOut[i], ease((c - .42) / .2)).add(wob(i * 1.7, t, .1 * ease((c - .5) / .3))); }
+  function kpPos(i, t) { const cyc = Math.floor(i / 2), k = i % 2, t0 = P0 + cyc * PC, c = (t - t0) / PC;
+    if (c < .44) return kWait[i].clone().add(wob(i * 2.3, t, .1));
+    const open = pumpOpen(cl(c, 0, .999));
+    if (c < .62) return kWait[i].clone().lerp(pumpW(pm.pocket(k, 1, 2)), ease((c - .44) / .18));
+    if (c < .86) return pumpW(pm.pocket(k, open, 2));
+    return pumpW(pm.pocket(k, -1, 2)).lerp(kIn[i], ease((c - .86) / .14)).add(wob(i * 1.3, t, .1 * ease((c - .95) / .2))); }
+  const volt = t => VT * leavers.reduce((s, l) => s + ease((t - l.tt) / 1.3), 0) / NLEAVE;
+  const leaverPos = (l, t, h) => { const ch = CH[l.c];
+    return path([[l.tt - 1.5, h], [l.tt - .55, V3(ch.x, -Y - .9, ch.z)], [l.tt + .35, V3(ch.x, Y + .9, ch.z)], [l.tt + 1.2, l.rest]], t); };
+  Object.assign(anchors, { kin: () => V3(-4, -3, 1), kout: () => homesOut[0].clone(), channel: () => V3(CH[1].x, Y + 1.3, CH[1].z), membrane: () => V3(-6.5, Y, HZ),
+    protein: () => prs[3].g.position.clone(), neg: () => V3(CH[0].x, -Y - .45, ZF + 1.2), pos: () => V3(CH[0].x, Y + .5, ZF + 1.2),
+    dial: () => dial.localToWorld(V3(0, 0, .2)), needle: () => needle.localToWorld(V3(0, 1.7, 0)) });
+  if (!isA) anchors.ghost = () => ghost.getWorldPosition(V3(0, 0, 0));
+  if (isA) Object.assign(anchors, { pump: () => pm.g.localToWorld(V3(0, 1.9, 0)), na: () => Nab.im ? naCur[0].clone() : V3(), kpump: () => kpCur[0].clone() });
+  const naCur = [], kpCur = [];
+  const keysA = [[0, [3.4, 4.2, 21.5], [3.4, -.2, 0]], [8, [3.5, 3.4, 20.6], [3.5, -.3, 0]], [18, [3.6, 3.0, 20], [3.6, -.3, 0]], [21.5, [3.4, 2.2, 17.2], [3.0, -.1, ZF]], [30, [3.8, 1.9, 16.2], [3.3, 0, ZF]]];
+  const keysC = [[0, [3.4, 4.2, 21.5], [3.4, -.2, 0]], [18, [3.6, 3.1, 20.2], [3.6, -.3, 0]]];
+  update = t => {
+    camPath(isA ? keysA : keysC, t); cam.setViewOffset(W, H, -W * .07, 0, W, H);
+    // channels glow 4-8 (C: 1.5-4.5), soft afterwards
+    const gw = isA ? ease((t - 4) / .8) * (1 - .6 * ease((t - 7.5) / 1)) : ease((t - 1.5) / .8) * (1 - .6 * ease((t - 4.5) / 1));
+    chans.forEach((c, i) => c.m.emissiveIntensity = gw * (.55 + .25 * Math.sin(t * 4 + i)));
+    prs.forEach(q => q.g.position.copy(q.p).add(wob(q.ph, t, .08)));
+    let idx = 0; const lmap = new Map(leavers.map(l => [l.j, l]));
+    homesIn.forEach((h, j) => { if (j >= NIN && j !== exOutJ) return; let p; const l = lmap.get(j);
+      if (l) { p = leaverPos(l, t, h.clone().add(wob(j, l.tt - 1.5))); if (t < l.tt - 1.5) p = h.clone().add(wob(j, t)); else if (t > l.tt + 1.2) p.add(wob(j, t, .06));
+        if (isA && l === exIn) { const ch = CH[1]; if (t > 18.3) p = path([[18.3, l.rest.clone().add(wob(j, 18.3, .06))], [19.0, V3(ch.x, Y + .9, ch.z)], [19.8, V3(ch.x, -Y - .9, ch.z)], [20.6, exInDest]], t); if (t > 20.6) p.add(wob(j, t, .16 * ease((t - 20.6) / 1))); } }
+      else if (j === exOutJ) { const ch = CH[2]; p = h.clone().add(wob(j, Math.min(t, 18.3)));
+        if (t > 18.3) p = path([[18.3, p], [19.0, V3(ch.x, -Y - .9, ch.z)], [19.8, V3(ch.x, Y + .9, ch.z)], [20.6, exOutDest]], t); if (t > 20.6) p.add(wob(j, t, .16 * ease((t - 20.6) / 1))); }
+      else p = h.clone().add(wob(j, t));
+      Kb.set(idx++, p); });
+    homesOut.forEach((h, j) => Kb.set(idx++, h.clone().add(wob(j * 5.3, t))));
+    for (let i = 0; i < NPK; i++) { const p = kpPos(i, t); kpCur[i] = p; Kb.set(idx++, p, ease((t - 21) / .8)); }
+    while (idx < Kb.im.count) Kb.set(idx++, V3(0, -99, 0), 0);
+    Kb.done();
+    for (let i = 0; i < NLEAVE; i++) { const s = ease((t - leavers[i].tt - .1) / .7); M4.makeScale(1.25 * s, .45 * s, 1.25 * s).setPosition(leavers[i].neg); negB.im.setMatrixAt(i, M4); }
+    negB.done();
+    needle.rotation.z = -volt(t) * Math.PI / 180;
+    if (isA) { const ps = ease((t - 21) / 1.5); pm.g.scale.setScalar(Math.max(ps, 1e-3)); plug.forEach(m => m.visible = t < 21.5);
+      const c = t < P0 ? 0 : ((t - P0) / PC) % 1; pm.set(t < P0 ? -1 : t > P0 + 2 * PC ? -1 : pumpOpen(c)); pm.m.emissiveIntensity = t > P0 && t < P0 + 2 * PC ? .12 + .1 * Math.sin(t * 5) : 0;
+      pm.g.updateMatrixWorld(true);
+      for (let i = 0; i < NNA; i++) { const p = naPos(i, t); naCur[i] = p; Nab.set(i, p, ease((t - 21) / .8)); } Nab.done(); }
+  };
+}
+
+// ---------------------------------------------------------------- B · Gibbs-Donnan chamber
+if (S === 'B') {
+  const L = 6.5, HY = 3.6, HZ = 3.4, MT = 14, MT1 = 20.5, BMAX = 2.3;
+  const box = new THREE.Mesh(new THREE.BoxGeometry(2 * L, 2 * HY, 2 * HZ), glass('#cfe9e6', .1)); scene.add(box);
+  scene.add(new THREE.LineSegments(new THREE.EdgesGeometry(box.geometry), new THREE.LineBasicMaterial({ color: '#8fb8b4' })));
+  // left compartment tint (the "cell")
+  const bul = t => BMAX * ease((t - MT) / (MT1 - MT));
+  const mf = (y, z) => Math.cos(Math.PI * y / (2 * HY)) * (1 - .3 * (z / HZ) * (z / HZ));   // pinned top and bottom, bows along the front edge
+  // membrane: two deformable coral sheets
+  const NS = 22, sheets = [-.13, .13].map(off => { const g = new THREE.PlaneGeometry(1, 1, NS, NS); const m = new THREE.Mesh(g, glass(COL.memb, .5, { roughness: .5 })); scene.add(m); return { g, off }; });
+  const dots = []; for (let i = 0; i < 70; i++) dots.push([lerp(-HY + .3, HY - .3, rnd()), lerp(-HZ + .3, HZ - .3, rnd())]);
+  const dotIm = new THREE.InstancedMesh(new THREE.TorusGeometry(.13, .04, 6, 12), mat('#c9694f', { roughness: .5 }), dots.length); scene.add(dotIm);
+  const RN = 48, rimIm = new THREE.InstancedMesh(new THREE.SphereGeometry(.12, 10, 8), mat('#d9774f', { roughness: .4 }), RN * 2); scene.add(rimIm);
+  function placeMembrane(b) { sheets.forEach(({ g, off }) => { const pa = g.attributes.position;
+      for (let i = 0; i <= NS; i++) for (let k = 0; k <= NS; k++) { const n = i * (NS + 1) + k, y = HY - 2 * HY * i / NS, z = -HZ + 2 * HZ * k / NS; pa.setXYZ(n, b * mf(y, z) + off, y, z); }
+      pa.needsUpdate = true; g.computeVertexNormals(); });
+    for (let i = 0; i < RN; i++) { const y = -HY + 2 * HY * i / (RN - 1); for (const [k, z] of [[0, HZ], [1, -HZ]]) { M4.makeTranslation(b * mf(y, z), y, z); rimIm.setMatrixAt(i + k * RN, M4); } } rimIm.instanceMatrix.needsUpdate = true;
+    dots.forEach(([y, z], i) => { Q.setFromEuler(E.set(0, Math.PI / 2, 0)); M4.compose(V3(b * mf(y, z) + .15, y, z), Q, SC.setScalar(1)); dotIm.setMatrixAt(i, M4); }); dotIm.instanceMatrix.needsUpdate = true; }
+  // bead layout in compartment coordinates: side −1 left / +1 right, u = 0..1 across the compartment, y, z
+  const toW = (side, u, y, z, b) => { const m = b * mf(y, z); return side < 0 ? V3(-L + .45 + u * (L + m - .9), y, z) : V3(m + .45 + u * (L - m - .9), y, z); };
+  const spots = (n, side, minD, taken) => { const r = []; while (r.length < n) { const s = { side, u: rnd(), y: lerp(-HY + .45, HY - .45, rnd()), z: lerp(-HZ + .45, HZ - .45, rnd()) };
+      const w = toW(side, s.u, s.y, s.z, 0); if (Math.hypot(s.y - PP.y, s.z - PP.z) < 2.0 && s.u < (side < 0 ? 1 : .5) && s.u > (side < 0 ? .5 : 0)) continue; if (taken.some(q => q.side === side && toW(q.side, q.u, q.y, q.z, 0).distanceTo(w) < minD)) continue; r.push(s); taken.push(s); } return r; };
+  const PP = V3(0, -1.5, 2.7), taken = [];
+  const prS = spots(15, -1, 1.15, taken); const prG = prS.map(() => protein(.6));
+  const kLeft = spots(15, -1, .55, taken), kRight = spots(15, 1, .55, taken), clRight = spots(15, 1, .55, taken);
+  const kDest = spots(5, -1, .55, taken), clDest = spots(5, -1, .55, taken);   // where the crossers settle on the left
+  const naR = spots(10, 1, .55, taken), naDest = spots(6, -1, .55, taken);     // Na⁺: appear right, 6 leak left
+  const kPumpDest = spots(4, -1, .55, taken), naBack = spots(6, 1, .55, taken);
+  // crossers: right K⁺ 0..4 and right Cl⁻ 0..4 (pairs), pump K⁺ = right K⁺ 5..8; Na⁺ 0..5 leak in, then pumped out
+  const cross = i => 3.2 + i * 1.5;           // pair i crosses the membrane at ≈ cross(i)+0.7
+  const naLeak = i => 14.6 + i * .9;
+  const P0 = 21, PC = 3.5;
+  const pm = pump(); pm.g.rotation.z = -Math.PI / 2; pm.g.scale.setScalar(.001);
+  const PL = (b) => V3(b * mf(PP.y, PP.z), PP.y, PP.z);
+  const Kb = beads(beadGeo(RK), kM, 30), Clb = beads(beadGeo(RCL), clM, 15), Nab = beads(beadGeo(RNA), naM, 10);
+  const WN = 40, wM = mat(COL.water, { transparent: true, opacity: .75, roughness: .1, emissive: '#7cc6dc', emissiveIntensity: .25 });
+  const Wb = beads(new THREE.CapsuleGeometry(.11, .38, 4, 8), wM, WN); const wd = []; for (let i = 0; i < WN; i++) wd.push({ y: lerp(-HY + .6, HY - .6, rnd()), z: lerp(-HZ + .6, HZ - .6, rnd()), ph: rnd() });
+  // a crossing path right→left through the membrane at the bead's own (y,z) blend
+  const crossPath = (a, bdest, t0, t, b, wobPh) => { const A = toW(1, a.u, a.y, a.z, b).add(wob(wobPh, t0)), B = toW(-1, bdest.u, bdest.y, bdest.z, b), y = (a.y + bdest.y) / 2, z = (a.z + bdest.z) / 2, M = V3(b * mf(y, z), y, z);
+    if (t < t0) return toW(1, a.u, a.y, a.z, b).add(wob(wobPh, t)); if (t > t0 + 1.6) return B.add(wob(wobPh + 1, t));
+    return path([[t0, A], [t0 + .55, V3(M.x + .9, y, z)], [t0 + .95, V3(M.x - .9, y, z)], [t0 + 1.6, B.clone().add(wob(wobPh + 1, t0 + 1.6))]], t); };
+  const pw = l => pm.g.localToWorld(l.clone());
+  let kp = [], nap = [];
+  const cur = {};
+  Object.assign(anchors, { protein: () => prG[0].position.clone(), kL: () => cur.kL.clone(), kR: () => cur.kR.clone(), clL: () => cur.clL.clone(), clR: () => cur.clR.clone(),
+    membrane: () => V3(bul(cur.t) * mf(HY * .7, HZ), HY * .7, HZ), water: () => V3(bul(cur.t) * .6 + 1.2, .6, 1.5), na: () => cur.na.clone(), pump: () => pw(V3(0, 0, 0)),
+    left: () => V3(-L / 2, HY * .55, 0), right: () => V3(L / 2 + .5, HY * .55, 0) });
+  const keys = [[0, [6.2, 4.6, 17.6], [.2, -.3, 0]], [12, [6.6, 4.2, 16.8], [.3, -.3, 0]], [19.5, [7.0, 3.6, 16.2], [.5, -.4, 0]], [22, [6.0, 2.2, 13.2], [.8, -.9, 1]], [30, [6.4, 2.0, 12.6], [.9, -.9, 1]]];
+  update = t => { cur.t = t;
+    camPath(keys, t); cam.setViewOffset(W, H, -W * .07, 0, W, H);
+    const b = bul(t); placeMembrane(b);
+    prS.forEach((s, i) => prG[i].position.copy(toW(-1, s.u, s.y, s.z, b)).add(wob(i * 4.1, t, .07)));
+    // pump
+    const ps = ease((t - 20) / 1); pm.g.scale.setScalar(Math.max(ps, 1e-3) * .75); pm.g.position.copy(PL(b));
+    const c = t < P0 ? 0 : ((t - P0) / PC) % 1, on = t > P0 && t < P0 + 2 * PC; pm.set(on ? pumpOpen(c) : -1);
+    pm.m.emissiveIntensity = ps * (t < P0 ? .5 * Math.sin((t - 20) * Math.PI) : on ? .12 + .08 * Math.sin(t * 5) : 0); pm.g.updateMatrixWorld(true);
+    // K⁺
+    let n = 0; kLeft.forEach((s, i) => Kb.set(n++, toW(-1, s.u, s.y, s.z, b).add(wob(i, t))));
+    kRight.forEach((s, i) => { let p;
+      if (i < 5) p = crossPath(s, kDest[i], cross(i), t, b, i + 30);
+      else if (i < 9) { const j = i - 5, cyc = Math.floor(j / 2), k = j % 2, cc = (t - P0 - cyc * PC) / PC, home = toW(1, s.u, s.y, s.z, b).add(wob(i + 30, Math.min(t, P0 + cyc * PC + .44 * PC)));
+        if (cc < .44) p = toW(1, s.u, s.y, s.z, b).add(wob(i + 30, t));
+        else if (cc < .62) p = home.lerp(pw(pm.pocket(k, 1, 2)), ease((cc - .44) / .18));
+        else if (cc < .86) p = pw(pm.pocket(k, pumpOpen(cl(cc, 0, .999)), 2));
+        else { const d = kPumpDest[j]; p = pw(pm.pocket(k, -1, 2)).lerp(toW(-1, d.u, d.y, d.z, b), ease((cc - .86) / .14)).add(wob(i, t, .16 * ease((cc - .95) / .3))); } }
+      else p = toW(1, s.u, s.y, s.z, b).add(wob(i + 30, t));
+      if (i === 0) cur.kL = p; if (i === 12) cur.kR = p; Kb.set(n++, p); }); Kb.done();
+    clRight.forEach((s, i) => { const p = i < 5 ? crossPath(s, clDest[i], cross(i) + .25, t, b, i + 60) : toW(1, s.u, s.y, s.z, b).add(wob(i + 60, t)); if (i === 0) cur.clL = p; if (i === 10) cur.clR = p; Clb.set(i, p); }); Clb.done();
+    // Na⁺
+    naR.forEach((s, i) => { let p;
+      if (i < 6) { const cyc = Math.floor(i / 3), k = i % 3, cc = (t - P0 - cyc * PC) / PC;
+        if (cc < 0) p = crossPath(s, naDest[i], naLeak(i), t, b, i + 90);
+        else { const inL = toW(-1, naDest[i].u, naDest[i].y, naDest[i].z, b).add(wob(i + 91, P0 + cyc * PC));
+          if (cc < .18) p = inL.lerp(pw(pm.pocket(k, -1, 3)), ease(cc / .18));
+          else if (cc < .42) p = pw(pm.pocket(k, pumpOpen(cl(cc, 0, .999)), 3));
+          else { const d = naBack[i]; p = pw(pm.pocket(k, 1, 3)).lerp(toW(1, d.u, d.y, d.z, b), ease((cc - .42) / .2)).add(wob(i, t, .16 * ease((cc - .55) / .3))); } } }
+      else p = toW(1, s.u, s.y, s.z, b).add(wob(i + 90, t));
+      if (i === 0) cur.na = p; Nab.set(i, p, ease((t - 13 - i * .06) / .9)); }); Nab.done();
+    // water: streams right→left while swelling
+    const wv = ease((t - MT) / .6) * (1 - ease((t - 20.2) / .8));
+    wd.forEach((d, i) => { const u = ((t - MT) * .32 + d.ph) % 1, m = b * mf(d.y, d.z), x = lerp(L - .6, -L * .55, u), fade = Math.sin(Math.PI * u);
+      Q.setFromEuler(E.set(0, 0, Math.PI / 2)); M4.compose(V3(x, d.y + .15 * Math.sin(u * 6 + i), d.z), Q, SC.setScalar(wv * fade > .02 ? wv * fade : 0)); Wb.im.setMatrixAt(i, M4); }); Wb.done();
+  };
+}
+
+window.renderAt = t => { update(t); renderer.render(scene, cam); };
+window.proj = (t, names) => { update(t); cam.updateMatrixWorld(); return Object.fromEntries((names || Object.keys(anchors)).map(n => { const v = anchors[n]().project(cam);
+  return [n, [Math.round((v.x + 1) / 2 * 1920), Math.round((1 - v.y) / 2 * 1080), v.z < 1 ? 1 : 0]]; })); };
+window.ready = true;
+</script></body></html>
