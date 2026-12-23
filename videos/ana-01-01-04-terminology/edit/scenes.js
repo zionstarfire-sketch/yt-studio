@@ -103,10 +103,10 @@ Kit({
   // ---------------- terms counter: "terms N / 50", top right, ticks up as terms are met ----------------
   const counter = list => list.forEach(([n, t], i) => { const t1 = i + 1 < list.length ? list[i + 1][1] : K.S[27] - 0.3, prev = i ? list[i - 1][0] : null;
     K.page(t, t1, () => {
-      K.box(1490, 18, 385, 92, t, { dur: 0.01, width: 4, fill: '#FFFDF7', sfx: false });
-      K.txt(1512, 42, 'terms', { t, size: 44, color: SOFT, dur: 0.01 });
-      K.txt(1858, 22, `${n} / 50`, { t, size: 68, font: 'k', align: 'right', pop: true, silent: prev === null });
-      if (prev !== null) { K.highlight(1715, 70, 140, t + 0.1, 46, { out: t + 2.6 });
+      K.box(1555, 18, 320, 84, t, { dur: 0.01, width: 4, fill: '#FFFDF7', sfx: false });
+      K.txt(1570, 42, 'terms', { t, size: 32, color: SOFT, dur: 0.01 });
+      K.txt(1858, 22, `${n} / 50`, { t, size: 54, font: 'k', align: 'right', pop: true, silent: prev === null });
+      if (prev !== null) { K.highlight(1740, 66, 120, t + 0.1, 46, { out: t + 2.6 });
         K.txt(1858, 118, `+${n - prev}`, { t: t + 0.1, size: 48, font: 'k', align: 'right', pop: true, silent: true, out: t + 2.6 }); }
     }); });
 
