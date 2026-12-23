@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint three. A case. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.857
+ },
+ {
+  "text": "A sixty-year-old smoker has weak hips and thighs, a dry mouth and reduced knee jerks. His grip gets slightly stronger over the first few seconds of squeezing. The antibodies most likely target what? A: the nicotinic acetylcholine receptor. B: acetylcholinesterase. C: presynaptic voltage-gated calcium channels. D: the SNARE proteins.",
+  "who": null,
+  "start": 3.457,
+  "end": 23.457
+ },
+ {
+  "pause": true,
+  "start": 24.057,
+  "end": 27.057
+ },
+ {
+  "text": "It's C. Lambert-Eaton. Improving with use means calcium is building up in the terminal and release is recovering. That points to the presynaptic side. A smoker with Lambert-Eaton needs a search for small-cell lung cancer. Lung, Legs, Lifts with use.",
+  "who": null,
+  "start": 27.057,
+  "end": 43.384
+ }
+]

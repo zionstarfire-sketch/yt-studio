@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Which transmitters excite and which inhibit?",
+  "who": null,
+  "start": 0.0,
+  "end": 2.449
+ },
+ {
+  "text": "In the brain, glutamate is the main excitatory transmitter. GABA is the main inhibitory one. In the spinal cord, glycine does most of the inhibiting.",
+  "who": null,
+  "start": 3.249,
+  "end": 13.453
+ },
+ {
+  "text": "GABA-A and glycine receptors are chloride channels. Chloride in, membrane pushed away from threshold.",
+  "who": null,
+  "start": 14.053,
+  "end": 19.767
+ },
+ {
+  "text": "But here's the rule that matters. The receptor decides the effect, not the transmitter.",
+  "who": null,
+  "start": 20.367,
+  "end": 26.082
+ },
+ {
+  "text": "Acetylcholine on a nicotinic receptor in skeletal muscle opens a cation channel. Excitation. The same acetylcholine on an M2 muscarinic receptor in the heart opens potassium channels. The heart slows.",
+  "who": null,
+  "start": 26.682,
+  "end": 38.927
+ },
+ {
+  "text": "Now use it. Strychnine blocks glycine receptors in the spinal cord. What happens? The brakes on motor neurons come off. Muscles spasm and convulse.",
+  "who": null,
+  "start": 39.827,
+  "end": 49.622
+ },
+ {
+  "text": "And if you block the reuptake transporter for serotonin? Serotonin stays in the cleft longer, so its effect is stronger and longer. That's how SSRIs work.",
+  "who": null,
+  "start": 50.222,
+  "end": 60.835
+ }
+]

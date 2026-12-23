@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Here's the key idea of this part. The end-plate potential is far bigger than it needs to be.",
+  "who": null,
+  "start": 0.0,
+  "end": 7.347
+ },
+ {
+  "text": "Normally it's about three times what's needed to reach threshold. That margin is the safety factor.",
+  "who": null,
+  "start": 7.947,
+  "end": 14.478
+ },
+ {
+  "text": "Why? During repeated firing, each impulse releases a bit less acetylcholine. With a big margin, that doesn't matter.",
+  "who": null,
+  "start": 15.078,
+  "end": 22.424
+ },
+ {
+  "text": "Now use it. What if you lower the calcium around the junction, or add a lot of magnesium? Less calcium gets in, fewer vesicles fuse. The end-plate potential shrinks, and the margin is eaten.",
+  "who": null,
+  "start": 23.024,
+  "end": 36.902
+ },
+ {
+  "text": "What if you block acetylcholinesterase? Acetylcholine stays in the cleft. The end-plate potential gets bigger and lasts longer. Hold that thought for part three.",
+  "who": null,
+  "start": 37.502,
+  "end": 47.298
+ }
+]

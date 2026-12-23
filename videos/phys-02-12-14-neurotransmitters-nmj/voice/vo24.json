@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Last, the receptor itself, with two very different blockers.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.673
+ },
+ {
+  "text": "Curare, the old arrow poison, is a non-depolarising blocker. It sits in the acetylcholine binding site and does nothing. It competes with acetylcholine. Smaller end-plate potential, flaccid paralysis.",
+  "who": null,
+  "start": 4.273,
+  "end": 15.702
+ },
+ {
+  "text": "Because it competes, you can beat it with more acetylcholine. Give an anticholinesterase like neostigmine, and the block reverses.",
+  "who": null,
+  "start": 16.302,
+  "end": 24.057
+ },
+ {
+  "text": "Succinylcholine is a depolarising blocker. It's two acetylcholine molecules joined together. It opens the receptor, and acetylcholinesterase can't break it down. It's cleared slowly, by an enzyme in plasma.",
+  "who": null,
+  "start": 24.657,
+  "end": 36.494
+ },
+ {
+  "text": "So the end plate stays depolarised. You see a brief burst of twitching. Then the sodium channels around the end plate sit in their inactivated state, like the recall question. No new action potentials. Flaccid paralysis.",
+  "who": null,
+  "start": 37.094,
+  "end": 51.788
+ },
+ {
+  "text": "Curare Competes. Sux Stays.",
+  "who": null,
+  "start": 52.388,
+  "end": 54.02
+ }
+]

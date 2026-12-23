@@ -1,0 +1,49 @@
+[
+ {
+  "text": "Quick recall. Three questions. Pause if you need to.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.673
+ },
+ {
+  "text": "One. Which ion has to enter the nerve terminal before vesicles release their transmitter?",
+  "who": null,
+  "start": 4.273,
+  "end": 9.988
+ },
+ {
+  "text": "Two. What's the difference between an ionotropic and a metabotropic receptor?",
+  "who": null,
+  "start": 10.788,
+  "end": 15.278
+ },
+ {
+  "text": "Three. From the action potential video: in the absolute refractory period, what state are the sodium channels in?",
+  "who": null,
+  "start": 16.078,
+  "end": 23.424
+ },
+ {
+  "pause": true,
+  "start": 24.224,
+  "end": 27.224
+ },
+ {
+  "text": "One. Calcium, through voltage-gated calcium channels.",
+  "who": null,
+  "start": 27.224,
+  "end": 29.673
+ },
+ {
+  "text": "Two. Ionotropic receptors are ion channels themselves, so they act in milliseconds. Metabotropic receptors work through G proteins. Slower, longer.",
+  "who": null,
+  "start": 30.273,
+  "end": 38.437
+ },
+ {
+  "text": "Three. Inactivated. Plugged by the ball and chain. Keep that one ready. It comes back in part three.",
+  "who": null,
+  "start": 39.037,
+  "end": 46.384
+ }
+]

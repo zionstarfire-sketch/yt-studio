@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Part two. The neuromuscular junction.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "In the brain, one neuron listens to thousands of inputs and adds them up. Your muscle can't work like that. When a motor neuron fires, the muscle fibre has to fire. Every time.",
+  "who": null,
+  "start": 2.641,
+  "end": 16.11
+ },
+ {
+  "text": "So this synapse is built for reliability. One spike in the nerve gives one spike in the muscle fibre.",
+  "who": null,
+  "start": 16.71,
+  "end": 24.465
+ },
+ {
+  "text": "Here's the layout. The motor axon loses its myelin and spreads into terminal branches over the muscle fibre. That patch of muscle membrane is the motor end plate.",
+  "who": null,
+  "start": 25.065,
+  "end": 36.494
+ },
+ {
+  "text": "Between them is the synaptic cleft, about twenty to thirty nanometres wide.",
+  "who": null,
+  "start": 37.094,
+  "end": 41.992
+ },
+ {
+  "text": "Under the terminal, the muscle membrane is folded into junctional folds. More membrane, more room for receptors. The nicotinic receptors pack the crests of the folds. Acetylcholinesterase sits in the cleft, anchored in the basal lamina.",
+  "who": null,
+  "start": 42.592,
+  "end": 57.286
+ }
+]

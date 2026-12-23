@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Acetylcholine is made in the terminal and loaded into vesicles. One terminal holds about three hundred thousand of them.",
+  "who": null,
+  "start": 0.0,
+  "end": 7.755
+ },
+ {
+  "text": "Each vesicle holds roughly ten thousand acetylcholine molecules. That's a quantum, a fixed packet.",
+  "who": null,
+  "start": 8.355,
+  "end": 14.069
+ },
+ {
+  "text": "Even at rest, single vesicles leak out now and then. Each gives a blip of about half a millivolt. A miniature end-plate potential.",
+  "who": null,
+  "start": 14.669,
+  "end": 24.057
+ },
+ {
+  "text": "A nerve impulse releases about a hundred and twenty-five vesicles at once. That's over a million molecules, in under a millisecond.",
+  "who": null,
+  "start": 24.657,
+  "end": 33.229
+ }
+]

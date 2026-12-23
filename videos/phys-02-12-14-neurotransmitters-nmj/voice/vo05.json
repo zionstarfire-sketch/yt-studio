@@ -1,0 +1,38 @@
+[
+ {
+  "text": "The first four families are small molecules. Peptides play by different rules.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.898
+ },
+ {
+  "text": "Picture it like this. This is an analogy. A small-molecule transmitter is bread from a bakery inside the nerve terminal. Made on site, sold fast, and the leftovers are reused. A peptide is a parcel from a factory far away. It's made in the cell body, shipped down the axon, and arrives in small amounts.",
+  "who": null,
+  "start": 5.498,
+  "end": 27.947
+ },
+ {
+  "text": "Now the real version. Small molecules are made in the terminal, stored in small clear vesicles, and act in milliseconds. Many are recycled.",
+  "who": null,
+  "start": 28.547,
+  "end": 37.935
+ },
+ {
+  "text": "Peptides like substance P and the endorphins are made on ribosomes in the cell body. They travel by fast axonal transport in large dense-core vesicles. They act slowly and for longer, and peptidases clear them.",
+  "who": null,
+  "start": 38.535,
+  "end": 52.82
+ },
+ {
+  "text": "Peptides are Posted, Prolonged, and cleared by Peptidases.",
+  "who": null,
+  "start": 53.42,
+  "end": 56.686
+ },
+ {
+  "text": "Nitric oxide is the odd one out. It's a gas. It isn't stored at all. It's made on demand and simply diffuses through membranes.",
+  "who": null,
+  "start": 57.286,
+  "end": 67.082
+ }
+]

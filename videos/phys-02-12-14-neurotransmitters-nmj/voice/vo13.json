@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Now the receptor. It's five protein subunits around a central pore. Two of them are alpha subunits, and each holds one acetylcholine binding site.",
+  "who": null,
+  "start": 0.0,
+  "end": 9.796
+ },
+ {
+  "text": "It needs two acetylcholine molecules to open. One isn't enough.",
+  "who": null,
+  "start": 10.396,
+  "end": 14.478
+ },
+ {
+  "text": "When it opens, it lets cations through. Sodium in, potassium out. But sodium has a much bigger push, so the net effect is sodium in.",
+  "who": null,
+  "start": 15.078,
+  "end": 25.282
+ },
+ {
+  "text": "Why? Muscle rests near minus ninety. Sodium is pulled hard toward plus sixty. Potassium is already almost at its own equilibrium, so little leaves.",
+  "who": null,
+  "start": 25.882,
+  "end": 35.678
+ },
+ {
+  "text": "The result is the end-plate potential. It's a graded potential, a local one. It's not an action potential. But it's huge. It can rise by fifty to seventy-five millivolts.",
+  "who": null,
+  "start": 36.278,
+  "end": 48.114
+ },
+ {
+  "text": "In your exam, write: acetylcholine binds nicotinic receptors, a ligand-gated cation channel, producing a graded end-plate potential that triggers a muscle action potential.",
+  "who": null,
+  "start": 48.714,
+  "end": 58.102
+ }
+]

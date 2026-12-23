@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Viva question. Answer out loud before I do.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.265
+ },
+ {
+  "text": "Why does weakness in myasthenia gravis get worse with repeated use?",
+  "who": null,
+  "start": 3.865,
+  "end": 8.355
+ },
+ {
+  "pause": true,
+  "start": 9.155,
+  "end": 14.155
+ },
+ {
+  "text": "Three marking points.",
+  "who": null,
+  "start": 14.155,
+  "end": 15.38
+ },
+ {
+  "text": "One. Antibodies reduce the number of functional nicotinic receptors, so each end-plate potential is smaller and the safety factor is lost.",
+  "who": null,
+  "start": 15.98,
+  "end": 24.551
+ },
+ {
+  "text": "Two. With repeated nerve impulses, acetylcholine release per impulse normally falls.",
+  "who": null,
+  "start": 25.151,
+  "end": 29.641
+ },
+ {
+  "text": "Three. In myasthenia that normal fall pushes the end-plate potential below threshold in more and more fibres, so fewer fibres contract. That's fatigable weakness.",
+  "who": null,
+  "start": 30.241,
+  "end": 40.037
+ }
+]

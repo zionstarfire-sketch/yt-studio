@@ -1,0 +1,50 @@
+[
+ {
+  "text": "Here's the whole chain. Seven steps. All Cats Value Naps, Even After Coffee.",
+  "who": null,
+  "start": 0.0,
+  "end": 5.306
+ },
+ {
+  "text": "Action potential arrives at the terminal.",
+  "who": null,
+  "start": 5.906,
+  "end": 8.355
+ },
+ {
+  "text": "Calcium channels open, and calcium rushes in.",
+  "who": null,
+  "start": 8.955,
+  "end": 11.812
+ },
+ {
+  "text": "Vesicles fuse with the membrane, using SNARE proteins, and release acetylcholine.",
+  "who": null,
+  "start": 12.412,
+  "end": 16.902
+ },
+ {
+  "text": "Nicotinic receptors bind it and open.",
+  "who": null,
+  "start": 17.502,
+  "end": 19.951
+ },
+ {
+  "text": "End-plate potential: sodium floods in, and the end plate depolarises.",
+  "who": null,
+  "start": 20.551,
+  "end": 24.633
+ },
+ {
+  "text": "Action potential fires in the muscle membrane next door.",
+  "who": null,
+  "start": 25.233,
+  "end": 28.906
+ },
+ {
+  "text": "Cholinesterase chops acetylcholine into choline and acetate. The choline is taken back up and reused.",
+  "who": null,
+  "start": 29.506,
+  "end": 35.629
+ }
+]

@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "Which of these is made in the neuron's cell body and carried down the axon to the terminal? A: glycine. B: acetylcholine. C: substance P. D: nitric oxide.",
+  "who": null,
+  "start": 2.641,
+  "end": 14.069
+ },
+ {
+  "pause": true,
+  "start": 14.669,
+  "end": 17.669
+ },
+ {
+  "text": "It's C. Substance P is a peptide, and peptides are made on ribosomes, which sit in the cell body. Acetylcholine and glycine are made in the terminal. Nitric oxide is made on demand, wherever it's needed. Posted, Prolonged, Peptidases.",
+  "who": null,
+  "start": 17.669,
+  "end": 33.588
+ }
+]
