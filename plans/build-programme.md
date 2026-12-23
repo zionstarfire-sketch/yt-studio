@@ -26,7 +26,7 @@ Details: `guides/script-style.md` → "Subject styles".
 | 7 | phys-02-02-03-04-action-potential | Phys | done | done | | scripts | done | done |
 | 8 | bcm-04-04-06-pdh-krebs | BCM | done | | | scripts | done | done |
 | 9 | phys-02-01-05-08-nerve-conduction | Phys | done | | | scripts | done | done |
-| 10 | ana-01-05-08-skin-skeleton-joints-muscles | Anat | done | | | | | done |
+| 10 | ana-01-05-08-skin-skeleton-joints-muscles | Anat | done | | | scripts | done | done |
 | 11 | phys-02-09-11-synapse | Phys | done | | | scripts | done | done |
 | 12 | phys-02-12-14-neurotransmitters-nmj | Phys | done | | | scripts | done | done |
 | 13 | bcm-04-07-09-etc-atp-synthase | BCM | done | | | scripts | done | done |
