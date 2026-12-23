@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Vertical Shorts for How muscle contracts: short.html?s=N (1-2; Short 3 is cut from the owner's recording later). Voice: shorts/sN/voice/vo01.json (Kokoro voice B).
+     Clips: 'new:NN' (16:9 Flow frames) or '3d:NN' (edit/3d.html frame sets), with start second and crop centre. -->
+<style>
+@font-face{font-family:Kalam;font-weight:700;src:url(/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
+@font-face{font-family:Caveat;font-weight:700;src:url(/node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#222}
+#bg{position:absolute;inset:0}
+#bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,0) 25%,rgba(0,0,0,0) 55%,rgba(0,0,0,.28) 100%)}
+.paper{position:absolute;background:#FAF6EE;border-radius:28px;box-shadow:0 14px 34px rgba(0,0,0,.28)}
+#hook{left:70px;top:190px;width:940px;padding:34px 40px 40px;box-sizing:border-box}
+#hook .h{font-family:Kalam;font-weight:700;font-size:72px;line-height:1.08;color:#1F1F23}
+#hook .tag{font-family:Caveat;font-weight:700;font-size:40px;color:#8a7a52;margin-bottom:6px}
+.hlw{background:linear-gradient(180deg,transparent 58%,#FFD45C 58%,#FFD45C 92%,transparent 92%)}
+#cap{left:540px;top:1170px;transform:translateX(-50%);padding:18px 38px 22px;white-space:nowrap;font-family:Kalam;font-weight:700;font-size:70px;color:#1F1F23}
+#sticky{position:absolute;left:540px;top:1340px;transform:translateX(-50%) rotate(-2deg);background:#FFD45C;padding:16px 36px 20px;font-family:Kalam;font-weight:700;font-size:58px;color:#1F1F23;box-shadow:0 10px 24px rgba(0,0,0,.25);white-space:nowrap}
+#quiz{left:90px;top:560px;width:900px;padding:30px 50px;box-sizing:border-box;font-family:Kalam;font-weight:700;font-size:64px;color:#1F1F23;line-height:1.45}
+#quiz .ok{background:linear-gradient(180deg,transparent 15%,#FFD45C 15%,#FFD45C 90%,transparent 90%);border-radius:8px}
+#count{position:absolute;left:540px;top:1060px;transform:translateX(-50%);font-family:Kalam;font-weight:700;font-size:260px;color:#FAF6EE;text-shadow:0 8px 30px rgba(0,0,0,.5)}
+#theo{position:absolute;left:20px;top:1330px;height:560px;filter:drop-shadow(0 8px 16px rgba(0,0,0,.35))}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="b0"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+ <filter id="b1"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="14"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+ <filter id="b2"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="27"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs></svg>
+<div id="bg"><img id="imgB"><img id="imgA"></div><div id="shade"></div>
+<div id="ink">
+ <div id="hook" class="paper"><div class="tag">Physiology in 60 seconds</div><div class="h" id="hookText"></div></div>
+ <div id="quiz" class="paper" style="display:none"></div>
+ <div id="cap" class="paper"></div>
+ <div id="sticky" style="display:none"></div>
+ <div id="count" style="display:none"></div>
+</div>
+<img id="theo" src="/characters/theo/poses/theo_wave_cut.png" style="display:none">
+<script>
+const S_ID=+(new URLSearchParams(location.search).get('s')||1);
+const BASE='/videos/phys-02-15-17-muscle-contraction/shorts/s'+S_ID;
+const LEAD=0.3;
+const SETS={new:{frames:'/renders/phys-02-15-17-muscle-contraction/flow',clips:'videos/phys-02-15-17-muscle-contraction/clips'},'3d':{frames:'/renders/p021517/3d',clips:null}};
+// 3d:01 A sarcomere · 3d:02 B triad + Ca²⁺ switch · 3d:03 C cross-bridge + rigor · 3d:04 D stuck-open RyR1 (Flow 'new:' clips not made yet, so only 3D is used)
+// clip ref 'set:NN|start s|x%': footage start (seconds) and horizontal crop centre for the 16:9 frames
+const CFG={
+ 1:{hook:'Malignant <span class="hlw">hyperthermia</span>',clips:[[0,'3d:04|0|62%'],[1,'3d:02|8.5|36%'],[2,'3d:04|2|62%'],[3,'3d:03|12|60%'],[4,'3d:02|26|64%'],[5,'3d:02|14.5|36%'],[6,'3d:04|1|62%']],
+    sticky:{1:'RyR1 = Ca²⁺ release channel',2:'triggers: volatile gas + succinylcholine',3:'Ca²⁺ high → rigid · ATP burn → CO₂ + heat',4:'damaged muscle → K⁺ ↑',5:'Rx: dantrolene (shuts RyR1)'}},
+ 2:{hook:'Why does a body go <span class="hlw">stiff</span>?',clips:[[0,'3d:03|26|60%'],[2,'3d:03|2|60%'],[3,'3d:03|23.5|60%'],[4,'3d:02|10|36%'],[5,'3d:03|27|60%'],[6,'3d:03|16|60%']],
+    quiz:{opts:["A  Ca²⁺ can't be released",'B  ATP runs out','C  the filaments shrink'],cues:['A:','B:','C:'],answer:1},
+    sticky:{3:'no ATP → heads stay locked on',5:'fades: proteins break down',6:'no ATP = stuck contracted'}},
+};
+const cfg=CFG[S_ID];let T,END,chunks=[],clips=[],sfx=[],counts={};
+function lt(i){return LEAD+T[i].start} function le(i){return LEAD+T[i].end}
+function cueAt(i,word){const x=T[i];const k=x.text.indexOf(word);return LEAD+x.start+(x.end-x.start)*Math.max(0,k)/x.text.length}
+function resolve(ref){const [r,off,pos]=ref.split('|');const [set,n]=r.split(':');
+  return {set,n:+n,frames:counts[set][n],base:SETS[set].frames,off:Math.round(+(off||0)*24),pos:pos||'50%',file:SETS[set].clips?`${SETS[set].clips}/shot${n}.mp4`:null}}
+function build(){
+  document.getElementById('hookText').innerHTML=cfg.hook;
+  T.forEach((x,i)=>{if(x.pause)return;const words=x.text.replace(/\*/g,'').split(' ');const groups=[];let g=[];
+    words.forEach(wd=>{g.push(wd);if(g.length>=4||/[.?!,:]$/.test(wd)&&g.length>=2){groups.push(g.join(' '));g=[]}});if(g.length)groups.push(g.join(' '));
+    const total=groups.reduce((a,b)=>a+b.length+1,0);let acc=0;
+    groups.forEach(s=>{const t0=x.start+(x.end-x.start)*acc/total;acc+=s.length+1;chunks.push({t:LEAD+t0,s});});
+    chunks.push({t:LEAD+x.end+0.05,s:''});});
+  cfg.clips.forEach(([li,ref],k)=>{const t0=k===0?0:lt(li)-0.1;clips.push({t0,...resolve(ref)});if(k)sfx.push({t:t0,s:'ui/whoosh-transition',v:0.25});});
+  clips.forEach((c,k)=>c.t1=k<clips.length-1?clips[k+1].t0:END);
+  Object.entries(cfg.sticky||{}).forEach(([li,s])=>sfx.push({t:lt(+li)+0.3,s:'ui/pop-in',v:0.45}));
+  if(cfg.quiz){const p=T.findIndex(x=>x.pause);cfg.quiz.t=cfg.quiz.cues.map(w=>cueAt(0,w));cfg.quiz.t.forEach(t=>sfx.push({t,s:'ui/pop-in',v:0.35}));
+    [0,1,2].forEach(i=>sfx.push({t:LEAD+T[p].start+i,s:'ui/soft-tick',v:0.6}));sfx.push({t:lt(p+1),s:'ui/correct-answer-chime',v:0.5});}
+  sfx.push({t:lt(T.length-1),s:'ui/pop-in',v:0.4});
+}
+function frameSrc(c,t){const n=c.frames,per=2*n-2;let f=(Math.floor((t-c.t0)*0.6*24)+c.off)%per;if(f>=n)f=per-f;
+  return `${c.base}/c${String(c.n).padStart(2,'0')}/${String(f+1).padStart(4,'0')}.jpg`}
+function load(el,src){return new Promise(r=>{if(!src){r();return}if(el.getAttribute('src')===src&&el.complete){r();return}el.onload=el.onerror=()=>r();el.src=src;});}
+function back(x){x=Math.min(1,Math.max(0,x));const s=1.7;return 1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2)}
+const $=id=>document.getElementById(id);
+window.renderAt=async function(t){
+  $('ink').style.filter='url(#b'+(Math.floor(t*8)%3)+')';
+  let i=clips.findIndex(c=>t>=c.t0&&t<c.t1);if(i<0)i=clips.length-1;const c=clips[i],pv=clips[i-1];
+  const fade=pv?Math.min(1,(t-c.t0)/0.3):1;
+  await Promise.all([load($('imgA'),frameSrc(c,t)),load($('imgB'),fade<1?frameSrc(pv,t):null)]);
+  $('imgA').style.objectPosition=c.pos+' 50%';if(pv)$('imgB').style.objectPosition=pv.pos+' 50%';$('imgA').style.opacity=fade;$('imgB').style.opacity=fade<1?1:0;
+  $('bg').style.transform=`scale(${1.04+0.02*Math.sin(t*0.3)})`;
+  const hk=back((t-0.05)/0.5);$('hook').style.transform=`translateY(${(1-hk)*-300}px)`;
+  let cur=null;for(const ch of chunks){if(ch.t<=t)cur=ch;else break}
+  const cap=$('cap');if(cur&&cur.s){cap.style.display='block';cap.textContent=cur.s;cap.style.fontSize='70px';if(cap.offsetWidth>1010)cap.style.fontSize=(70*1010/cap.offsetWidth)+'px';const p=(t-cur.t)/0.18;cap.style.transform=`translateX(-50%) scale(${0.9+0.1*back(p)})`;}else cap.style.display='none';
+  const st=$('sticky');let sTxt=null,sT=0;Object.entries(cfg.sticky||{}).forEach(([li,s])=>{if(t>=lt(+li)+0.3){sTxt=s;sT=lt(+li)+0.3}});
+  if(sTxt&&t<le(T.length-2)+0.2){st.style.display='block';st.textContent=sTxt;st.style.fontSize='58px';if(st.offsetWidth>990)st.style.fontSize=(58*990/st.offsetWidth)+'px';st.style.transform=`translateX(-50%) rotate(-2deg) scale(${0.6+0.4*back((t-sT)/0.35)})`;}else st.style.display='none';
+  if(cfg.quiz){const q=$('quiz'),Q=cfg.quiz,p=T.findIndex(x=>x.pause),tA=lt(p+1);
+    if(t>=Q.t[0]-0.2&&t<le(T.length-2)+0.2){q.style.display='block';
+      q.innerHTML=Q.opts.map((s,k)=>{if(t<Q.t[k])return `<div style="opacity:0">${s}</div>`;if(t<tA)return `<div>${s}</div>`;
+        return k===Q.answer?`<div><span class="ok">${s} ✔</span></div>`:`<div style="opacity:.3">${s}</div>`}).join('');}
+    else q.style.display='none';
+    const ct=$('count');const p0=LEAD+T[p].start;if(t>=p0&&t<p0+3){ct.style.display='block';const k=Math.floor(t-p0);ct.textContent=3-k;ct.style.transform=`translateX(-50%) scale(${0.5+0.5*back((t-p0-k)/0.3)})`;}else ct.style.display='none';
+    if(t>=p0&&t<tA)cap.style.display='none';
+    if(t>=Q.t[0]-0.2&&t<tA)cap.style.top='1400px';else cap.style.top='1170px';}
+  const th=$('theo');const te=lt(T.length-1);if(t>=te){th.style.display='block';const e=back((t-te)/0.5);th.style.transform=`translateY(${(1-e)*500+Math.sin((t-te)*2)*4}px)`;}else th.style.display='none';
+};
+(async()=>{for(const [k,s] of Object.entries(SETS)){const r=await fetch(s.frames+'/counts.json');if(r.ok)counts[k]=await r.json();}
+  T=await (await fetch(BASE+'/voice/vo01.json')).json();END=LEAD+T[T.length-1].end+1.4;build();
+  window.timeline={S:{1:LEAD},END,heartbeat:false,sfx:sfx.sort((a,b)=>a.t-b.t),clips:clips.map(c=>({t0:c.t0,t1:c.t1,n:c.n,file:c.file}))};
+  window.checkTimes=T.map((x,i)=>+(LEAD+x.end-0.3).toFixed(2));
+  await document.fonts.ready;window.ready=true;})();
+</script></body></html>
