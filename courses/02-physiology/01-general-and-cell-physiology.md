@@ -13,10 +13,10 @@ The foundation of physiology: how the body keeps its internal environment stable
 | 5 | The cell membrane: structure and fluid mosaic model | Phospholipid bilayer; cholesterol; integral and peripheral proteins; glycocalyx; selective permeability | recorded |
 | 6 | Simple diffusion and Fick's law | Movement down concentration gradient; factors: area, thickness, gradient, lipid solubility, molecular size; permeability coefficient | recorded |
 | 7 | Facilitated diffusion: channels and carriers | Ion channels (voltage-, ligand-, mechanically-gated); carrier proteins (GLUT); saturation, specificity, competition; Vmax and Km | recorded |
-| 8 | Primary active transport: the Na+/K+ ATPase | 3 Na+ out, 2 K+ in per ATP; electrogenic; maintains gradients and cell volume; inhibited by digoxin/ouabain; Ca2+ ATPase and H+/K+ ATPase | scripted |
-| 9 | Secondary active transport: symport and antiport | Uses Na+ gradient; SGLT (Na+-glucose cotransport); Na+/Ca2+ exchanger; Na+/H+ exchanger; examples in gut and kidney | scripted |
+| 8 | Primary active transport: the Na+/K+ ATPase | 3 Na+ out, 2 K+ in per ATP; electrogenic; maintains gradients and cell volume; inhibited by digoxin/ouabain; Ca2+ ATPase and H+/K+ ATPase | recorded |
+| 9 | Secondary active transport: symport and antiport | Uses Na+ gradient; SGLT (Na+-glucose cotransport); Na+/Ca2+ exchanger; Na+/H+ exchanger; examples in gut and kidney | recorded |
 | 10 | Osmosis, osmolarity and tonicity | Osmotic pressure (van 't Hoff); osmolarity vs osmolality; reflection coefficient; isotonic, hypotonic, hypertonic solutions and red cell behaviour | scripted |
-| 11 | Vesicular transport: endocytosis and exocytosis | Phagocytosis, pinocytosis, receptor-mediated endocytosis (clathrin, LDL); Ca2+-triggered exocytosis; transcytosis | scripted |
+| 11 | Vesicular transport: endocytosis and exocytosis | Phagocytosis, pinocytosis, receptor-mediated endocytosis (clathrin, LDL); Ca2+-triggered exocytosis; transcytosis | recorded |
 | 12 | Intercellular connections and epithelial transport | Tight junctions, desmosomes, gap junctions; transcellular vs paracellular routes; leaky vs tight epithelia | scripted |
 | 13 | Cell signalling: how cells talk | Autocrine, paracrine, endocrine, neural signalling; ligands and receptors; signal amplification | scripted |
 | 14 | Receptors and second messengers | G-protein coupled receptors (Gs, Gi, Gq); cAMP, IP3/DAG, Ca2+; receptor tyrosine kinases; intracellular (nuclear) receptors | scripted |

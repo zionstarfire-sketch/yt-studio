@@ -12,7 +12,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors follow
 ## Title options
 1. **Primary vs Secondary Active Transport | Sodium-Potassium Pump, SGLT1, Endocytosis & Exocytosis** (biggest search phrase, natural "X vs Y")
 2. Sodium-Potassium Pump Explained: Active Transport, Digoxin & Cholera | Membrane Transport II
-3. Active Transport in 16 Minutes: Na⁺/K⁺ ATPase, Symport vs Antiport, Endocytosis vs Exocytosis | Medicine, Nursing, A-Level
+3. Active Transport in 22 Minutes: Na⁺/K⁺ ATPase, Symport vs Antiport, Endocytosis vs Exocytosis | Medicine, Nursing, A-Level
 
 ## Thumbnail text
 - **ONE PUMP, 3 OUT 2 IN**
