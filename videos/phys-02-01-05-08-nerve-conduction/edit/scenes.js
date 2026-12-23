@@ -505,7 +505,7 @@ Kit({
   });
   FL(w(21, 5, 'Clinics'), next(21), 3);
   K.cine(w(21, 5, 'Clinics'), next(21), () => {
-    wcirc(1150, 620, 170, 120, w(21, 5, 'nylon filament'));
+    wcirc(1100, 640, 175, 120, w(21, 5, 'nylon filament'));
     lab(120, 200, '10 g monofilament', 990, 590, w(21, 5, 'ten-gram'), { size: 64 });
     K.txt(120, 320, 'can\'t feel it?', { t: w(21, 5, "Can't feel"), size: 58 });
     K.cineTitle(w(21, 5, 'protective sensation') - 0.3, 'loss of [protective sensation]', { size: 80 });

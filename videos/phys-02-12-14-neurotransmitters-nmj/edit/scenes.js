@@ -106,8 +106,8 @@ Kit({
   K.cine(K.S[1], next(1), () => {
     K.txt(120, 130, 'fine in the morning', { t: w(1, 0, 'fine in the morning'), size: 60 });
     K.txt(120, 220, 'evening: droopy eyelids · double vision', { t: w(1, 0, 'By evening'), size: 54 });
-    K.cineTitle(w(1, 1, 'again and again') - 0.3, 'Weaker with every [squeeze]', { y: 380, size: 88 });
-    K.circle(1180, 560, 230, 150, w(1, 1, 'weaker'));
+    K.cineTitle(w(1, 1, 'again and again') - 0.3, 'Weaker with every [squeeze]', { y: 330, size: 88 });
+    K.circle(885, 605, 225, 170, w(1, 1, 'weaker'), { out: w(1, 2, 'The fault') - 0.2 });   // the ball in the grip
     K.txt(120, 610, 'nerves ✓ · muscle fibres ✓', { t: w(1, 2, 'nerves conduct'), size: 56 });
     K.txt(120, 710, 'the fault: the [neuromuscular junction]', { t: w(1, 2, 'The fault'), size: 58 });
     K.txt(120, 810, 'a gap ≈ 3,000× thinner than a hair', { t: w(1, 2, 'three thousand'), size: 52 });

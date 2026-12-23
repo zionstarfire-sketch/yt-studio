@@ -252,7 +252,8 @@ Kit({
     why: [['A = the outer membrane', w(9, 3, 'A describes')], ['C: Krebs in the matrix · only SDH in the membrane', w(9, 3, 'C is nearly')], ['D: busy cells → MORE cristae', w(9, 3, 'D is the wrong')]] });
 
   // ===== VO10 Part 2: the staircase [Notebook → Cinema → Notebook → dam] =====
-  card3(K.S[10], next(10), 2, 2);
+  card3(K.S[10], w(10, 1, 'Hand them') - 0.3, 2, 2);   // card steps aside for the candle shot, back for the graph
+  card3(c(10, 2), next(10), 2, 2 + (c(10, 2) - K.S[10]) * 0.25);
   K.partTitle(K.S[10], w(10, 1, 'Hand them') - 0.4, 2, 'The staircase', 'the electron transport chain', c(10, 0) + 0.8);
   FL(w(10, 1, 'Hand them') - 0.3, c(10, 2), 5);
   K.cine(w(10, 1, 'Hand them') - 0.3, c(10, 2) - 0.1, () => {

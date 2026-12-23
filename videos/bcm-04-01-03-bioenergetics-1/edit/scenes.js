@@ -24,7 +24,7 @@ Kit({
   const next = v => K.next(v);
   const FLAB = { 1: 'shot 01 match', 2: 'shot 02 waterfall + wheel', 3: 'shot 03 mitochondria', 4: 'shot 04 sprinter', 5: 'shot 05 rusting bolt' };
   const TLAB = { 1: '3D A1 · ATP builds', 2: '3D A2 · hydrolysis', 3: '3D B1 · NAD⁺ → NADH', 4: '3D B2 · FAD', 5: '3D C · staircase' };
-  const FL = (t0, t1, n, o = {}) => K.full(t0, t1, 'new:0' + n, { speed: 0.5, off: o.off || 0, label: FLAB[n] });
+  const FL = (t0, t1, n, o = {}) => K.full(t0, t1, 'new:0' + n, { speed: o.speed ?? 0.5, off: o.off || 0, label: FLAB[n] });
   // F3seq(n, [[t, footage s], ...]): plays a 3D clip piecewise so its beats land on the words (back-to-back fulls cut without a dip).
   const F3seq = (n, pts) => { for (let i = 0; i + 1 < pts.length; i++) { const [ta, fa] = pts[i], [tb, fb] = pts[i + 1]; if (tb - ta < 0.05) continue;
     K.full(ta, tb, '3d:0' + n, { speed: Math.max(0, (fb - fa) / (tb - ta)), off: Math.round(fa * 24), label: TLAB[n] }); } };
@@ -78,14 +78,15 @@ Kit({
     return { yR, yP, xa, xb, mid, peak, peak2 }; };
 
   // ===== VO01 hook: a match and a cell [Cinema] =====
-  FL(K.S[1], next(1), 1);
+  FL(K.S[1], next(1), 1, { speed: 0.4 });   // the flare-up lands on "All at once", the calm flame under the notes
   K.cine(K.S[1], next(1), () => {
     K.cineTitle(K.S[1] + 0.3, 'All at [once]', { y: 110 });
-    K.txt(120, 360, 'glucose + O₂ → CO₂ + H₂O', { t: w(1, 1, 'burn glucose'), size: 70, font: 'k' });
-    K.txt(120, 470, 'same total energy', { t: w(1, 1, 'Same total'), size: 56 });
+    // left column only: the lit match + flame fill the middle of Flow 01
+    K.txt(120, 300, 'glucose + O₂ →', { t: w(1, 1, 'burn glucose'), size: 70, font: 'k' });
+    K.txt(180, 395, 'CO₂ + H₂O', { t: w(1, 1, 'burn glucose') + 0.4, size: 70, font: 'k' });
+    K.txt(120, 510, 'same total energy', { t: w(1, 1, 'Same total'), size: 56 });
     K.txt(120, 660, 'match: all at once → heat', { t: w(1, 2, 'like a match'), size: 58 });
-    K.path('M760 640 L756 760', { t: w(1, 2, 'small steps') - 0.2, dur: 0.3, width: 4, dash: '10 12' });
-    K.txt(800, 660, 'cell: small steps → [ATP]', { t: w(1, 2, 'small steps'), size: 58 });
+    K.txt(120, 760, 'cell: small steps → [ATP]', { t: w(1, 2, 'small steps'), size: 58 });
     K.theo('point', 1440, 560, 500, { t: w(1, 2, 'Today is about how') });
   });
 

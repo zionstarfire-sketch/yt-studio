@@ -54,7 +54,7 @@ Kit({
   FL(K.S[1], next(1), 1, { label: 'Flow 01 arm curling a dumbbell' });
   K.cine(K.S[1], next(1), () => {
     K.txt(120, 120, 'biceps: shortens a few cm', { t: w(1, 0, 'biceps'), size: 58 });
-    K.circle(1180, 470, 280, 170, w(1, 0, 'biceps') + 0.4);
+    K.circle(790, 505, 210, 150, w(1, 0, 'biceps') + 0.4, { out: w(1, 2, 'millions') - 0.2 });   // the biceps (upper arm) through the curl
     K.txt(120, 250, 'Nothing gets [shorter].', { t: w(1, 1, 'nothing inside'), size: 104, font: 'k' });
     K.txt(120, 400, 'not one protein filament', { t: w(1, 1, 'Not one'), size: 54 });
     K.txt(120, 600, 'millions of heads: grab · pull · let go', { t: w(1, 2, 'millions'), size: 56 });
