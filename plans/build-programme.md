@@ -19,18 +19,18 @@ Details: `guides/script-style.md` → "Subject styles".
 |---|---|---|---|---|---|---|---|---|
 | 1 | phys-01-08-09-11-transport-2-active | Phys | done | | | | | |
 | 2 | phys-01-10-18-water-osmosis | Phys | done | | | | | |
-| 3 | bcm-04-01-03-bioenergetics-1 | BCM | | | | | | |
+| 3 | bcm-04-01-03-bioenergetics-1 | BCM | done | | | | | done |
 | 4 | phys-01-12-13-14-junctions-signalling | Phys | done | | | | | |
-| 5 | ana-01-01-04-terminology | Anat | | | | | | |
+| 5 | ana-01-01-04-terminology | Anat | done | | | | | done |
 | 6 | phys-01-15-16-17-membrane-potentials | Phys | done | | | | | |
-| 7 | phys-02-02-03-04-action-potential | Phys | done | | | | | |
-| 8 | bcm-04-04-06-pdh-krebs | BCM | | | | | | |
-| 9 | phys-02-01-05-08-nerve-conduction | Phys | | | | | | |
+| 7 | phys-02-02-03-04-action-potential | Phys | done | done | | | | |
+| 8 | bcm-04-04-06-pdh-krebs | BCM | done | | | | | done |
+| 9 | phys-02-01-05-08-nerve-conduction | Phys | done | | | | | done |
 | 10 | ana-01-05-08-skin-skeleton-joints-muscles | Anat | | | | | | |
-| 11 | phys-02-09-11-synapse | Phys | | | | | | |
-| 12 | phys-02-12-14-neurotransmitters-nmj | Phys | | | | | | |
-| 13 | bcm-04-07-09-etc-atp-synthase | BCM | | | | | | |
-| 14 | phys-02-15-17-muscle-contraction | Phys | | | | | | |
+| 11 | phys-02-09-11-synapse | Phys | done | | | | | done |
+| 12 | phys-02-12-14-neurotransmitters-nmj | Phys | done | | | | | done |
+| 13 | bcm-04-07-09-etc-atp-synthase | BCM | done | | | | | done |
+| 14 | phys-02-15-17-muscle-contraction | Phys | done | | | | | done |
 
 Per video, "done" means:
 - **Script**: script.md (+ voice/RECORD.md), shotlist.md (Flow prompts from `plans/flow-prompts-next-12.md` + Claude's 3D list), hooks-and-captions.md, thumbnail.md, upload.md.

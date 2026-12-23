@@ -12,3 +12,4 @@ v3-exam-voice | python3 tools/tts/voice.py videos/phys-01-06-07-transport-1-diff
 v3-exam-render | python3 tools/exam/build.py videos/phys-01-06-07-transport-1-diffusion renders/p010607-exam --fps 10
 # ---- build programme (23 Dec 2026): see plans/build-programme.md ----
 tts-setup | bash tools/tts/setup.sh && python3 -c "import kokoro_onnx"
+3d-phys-02-02-03-04-action-potential | bash videos/phys-02-02-03-04-action-potential/edit/render3d.sh

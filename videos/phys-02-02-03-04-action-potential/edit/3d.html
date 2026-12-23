@@ -1,0 +1,210 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Action potential video 3D scenes. No text here: every label is drawn by the kit on top. Outside (extracellular) is UP, inside (cytoplasm) is DOWN.
+     Colours: Na⁺ = amber beads (and the amber glow on the axon) · channel protein = lavender (front helices glassy = cutaway) · activation gate (outer, fast) = blue paddles
+              · inactivation gate (inner, slow) = coral ball on a coral chain · membrane = peach heads / cream tails · lidocaine = magenta · tetrodotoxin = teal.
+     ?s=A Na⁺ channel, three states (30 s): 0-5 CLOSED (outer gate shut, ball hanging free, Na⁺ waiting outside) · 5-5.6 depolarise (helices flash)
+          · 5.4-5.9 gate flicks open · 6-10.4 OPEN, Na⁺ streams in · 10.4-11.3 ball swings into the inner mouth · 11.3-15.5 INACTIVATED hold (gate open, plugged, no flow)
+          · 15.5-16 repolarise flash · 15.8-16.5 outer gate shuts · 16.4-17.6 ball swings out · 17.6-20 CLOSED/ready again
+          · CUT 20: side by side, left = CLOSED (ball free), right = INACTIVATED (ball in pore) · 20-25.5 hold · 25.5-26 depolarise both
+          · 25.8-26.3 left gate opens, 26.3-30 Na⁺ flows through left only, right stays plugged.
+     ?s=B graded ripple vs action potential (18 s): 0-1.5 rest · 1.5-6.5 ripple starts at the dendrite tip (left), spreads and fades within a few lengths, never reaches the axon
+          · 6.5-8 rest · 8-8.6 trigger at the axon hillock · 8.6-15 a full-height pulse runs the whole axon to the right end without shrinking · 15-18 calm hold.
+     ?s=C channel blockers (20 s): 0-4 two open channels (left, right), Na⁺ streaming in through both · 4-6 lidocaine drifts down outside (left)
+          · 6-7.2 crosses the lipid bilayer · 7.2-8.6 swims up from the cytoplasm into the left pore and lodges (blocks from INSIDE) · 9-11 hold, left flow stopped
+          · 11-14.5 tetrodotoxin drops from outside and corks the right channel's outer mouth · 14.5-20 hold, both blocked, Na⁺ piles up outside, camera pulls back.
+     Render: W=1280 H=720 FPS=24 DUR=<len> node tools/render.js "videos/phys-02-02-03-04-action-potential/edit/3d.html?s=A" renders/<folder>/3d/c01 (see render3d.sh) -->
+<style>html,body{margin:0;overflow:hidden;background:#f4e6da}canvas{display:block}</style>
+</head><body><canvas id="c"></canvas>
+<script type="module">
+import * as THREE from '/node_modules/three/build/three.module.min.js';
+const S = new URLSearchParams(location.search).get('s') || 'A';
+const W = innerWidth, H = innerHeight;
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H, false); renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+const scene = new THREE.Scene();
+const BG = new THREE.Color('#f2e2d4'); scene.background = BG; scene.fog = new THREE.FogExp2(BG, 0.018);
+const cam = new THREE.PerspectiveCamera(42, W / H, 0.05, 400);
+scene.add(new THREE.HemisphereLight('#fff6ee', '#9fd3cf', 1.6));
+const key = new THREE.DirectionalLight('#fff1e4', 2.2); key.position.set(6, 10, 8); scene.add(key);
+const rim = new THREE.DirectionalLight('#bfeee8', 1.2); rim.position.set(-8, 3, -6); scene.add(rim);
+let seed = 7171; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+const cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const ease = x => { x = cl(x); return x * x * (3 - 2 * x); };
+const lerp = (a, b, k) => a + (b - a) * k;
+const mat = (color, o = {}) => new THREE.MeshPhysicalMaterial({ color, roughness: .45, clearcoat: .3, clearcoatRoughness: .4, sheen: .4, sheenColor: new THREE.Color('#ffffff'), ...o });
+const glass = (color, op = .28, o = {}) => mat(color, { transparent: true, opacity: op, depthWrite: false, side: THREE.DoubleSide, ...o });
+const M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), E = new THREE.Euler(), P = new THREE.Vector3(), SC = new THREE.Vector3();
+function inst(geo, m, list) { // list of {p, r?, s?, sv?}
+  const im = new THREE.InstancedMesh(geo, m, list.length);
+  list.forEach((d, i) => { E.set(...(d.r || [0, 0, 0])); Q.setFromEuler(E); SC.setScalar(d.s || 1); if (d.sv) SC.copy(d.sv); M4.compose(d.p, Q, SC); im.setMatrixAt(i, M4); });
+  scene.add(im); return im; }
+function camPath(keys, t) { let i = 0; while (i < keys.length - 2 && t > keys[i + 1][0]) i++;
+  const [t0, p0, l0] = keys[i], [t1, p1, l1] = keys[i + 1], k = ease((t - t0) / (t1 - t0));
+  cam.position.set(lerp(p0[0], p1[0], k), lerp(p0[1], p1[1], k), lerp(p0[2], p1[2], k));
+  cam.lookAt(lerp(l0[0], l1[0], k), lerp(l0[1], l1[1], k), lerp(l0[2], l1[2], k)); }
+let update = () => {}; const anchors = {}; // name -> () => world position (for label arrows)
+
+// ---------------------------------------------------------------- shared: membrane, Na⁺ channel, Na⁺ beads
+const YM = 1.25; // head-group plane (±)
+const UPV = V3(0, 1, 0);
+function bilayer(X, Z, cx, cz, skip = () => false, D = .5, Y = YM) { const ho = [], tl = [];
+  for (let i = 0; i < X / D; i++) for (let k = 0; k < Z / D; k++) { const x = cx - X / 2 + i * D + (k % 2) * D / 2, z = cz - Z / 2 + k * D * .9; if (skip(x, z)) continue;
+    for (const s of [1, -1]) { ho.push({ p: V3(x, s * Y, z), s: .23 }); for (const dx of [-.07, .07]) tl.push({ p: V3(x + dx, s * Y * .52, z), sv: V3(.05, .95, .05) }); } }
+  inst(new THREE.SphereGeometry(1, 10, 7), mat('#f3a37e'), ho); inst(new THREE.CylinderGeometry(1, 1, 1, 6), mat('#f8dcc0', { roughness: .7 }), tl); }
+const naMat = mat('#f2b84b', { roughness: .3, emissive: '#5a3a00', emissiveIntensity: .5 });
+const naGeo = new THREE.SphereGeometry(.2, 14, 10);
+const helixGeo = new THREE.CapsuleGeometry(.3, 2.6, 6, 14);
+// channel: barrel of 8 helices around the pore axis (front 3 glassy so the pore is visible), outer activation gate = two blue paddles
+// hinged on the rim, inner inactivation gate = coral ball on a chain anchored at the bottom of the right helix.
+const BALL_FREE = [.55, -1.95], BALL_IN = [-1.05, .1]; // ball offset from the chain anchor (x, y)
+function channel(cx, cz) {
+  const g = new THREE.Group(); g.position.set(cx, 0, cz); scene.add(g);
+  const hm = mat('#8f7fd0', { roughness: .35, emissive: '#ffcf6a', emissiveIntensity: 0 }), hg = glass('#8f7fd0', .22, { emissive: '#ffcf6a', emissiveIntensity: 0 });
+  for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2, x = Math.cos(a) * 1.0, z = Math.sin(a) * 1.0;
+    const h = new THREE.Mesh(helixGeo, z > .3 ? hg : hm); h.position.set(x, 0, z); g.add(h); }
+  const gm = mat('#6c8fd6', { roughness: .35 });
+  const paddle = sgn => { const pv = new THREE.Group(); pv.position.set(sgn * 1.02, 1.95, 0); g.add(pv);
+    const b = new THREE.Mesh(new THREE.BoxGeometry(1.04, .2, 1.7), gm); b.position.x = -sgn * .52; pv.add(b);
+    const knob = new THREE.Mesh(new THREE.SphereGeometry(.17, 12, 8), gm); pv.add(knob); return pv; };
+  const pL = paddle(-1), pR = paddle(1);
+  const bm = mat('#e86f5a', { roughness: .35 });
+  const A = V3(1.05, -1.7, .35);
+  const ball = new THREE.Mesh(new THREE.SphereGeometry(.6, 24, 16), bm); g.add(ball);
+  const links = []; for (let i = 0; i < 8; i++) { const l = new THREE.Mesh(new THREE.SphereGeometry(.1, 10, 8), bm); g.add(l); links.push(l); }
+  const rF = Math.hypot(...BALL_FREE), aF = Math.atan2(BALL_FREE[1], BALL_FREE[0]), rI = Math.hypot(...BALL_IN), aI = Math.atan2(BALL_IN[1], BALL_IN[0]) - 2 * Math.PI; // swing under the anchor (clockwise), never through the protein
+  const o = { g, hm, hg, pL, pR, ball,
+    set(open, plug, flash, t) { // open 0..1 (activation gate), plug 0..1 (ball in pore), flash 0..1 (voltage change), t for idle sway
+      pL.rotation.z = 1.15 * ease(open); pR.rotation.z = -1.15 * ease(open);
+      hm.emissiveIntensity = hg.emissiveIntensity = .28 * flash;
+      const k = ease(plug), sway = (1 - k) * .07 * Math.sin(t * 1.3 + cx);
+      const a = lerp(aF, aI, k) + sway, r = lerp(rF, rI, k) * (1 - .12 * Math.sin(Math.PI * k));
+      ball.position.set(A.x + Math.cos(a) * r, A.y + Math.sin(a) * r, lerp(A.z, 0, k));
+      const B = ball.position, C = V3((A.x + B.x) / 2, (A.y + B.y) / 2 - .5 * (1 - k) - .25, (A.z + B.z) / 2 + .1);
+      links.forEach((l, i) => { const u = i / 8; l.position.set((1 - u) * (1 - u) * A.x + 2 * u * (1 - u) * C.x + u * u * B.x, (1 - u) * (1 - u) * A.y + 2 * u * (1 - u) * C.y + u * u * B.y, (1 - u) * (1 - u) * A.z + 2 * u * (1 - u) * C.z + u * u * B.z); });
+    },
+    world: (x, y, z = 0) => V3(cx + x, y, cz + z) };
+  return o; }
+// Na⁺ beads: each waits outside at w, enters at te (if any), funnels into the pore top, falls through, drifts to its final spot f in the cytoplasm
+function beads(cx, cz, list) { const im = new THREE.InstancedMesh(naGeo, naMat, list.length); scene.add(im);
+  return { list, set(t) { list.forEach((b, i) => { const s = b.te == null ? -1 : t - b.te, j = .08;
+    const jx = j * Math.sin(t * 2.1 + b.ph), jy = j * Math.sin(t * 1.7 + b.ph * 2), jz = j * Math.cos(t * 1.9 + b.ph);
+    if (s < 0) P.set(b.w[0] + jx, b.w[1] + jy, b.w[2] + jz);
+    else if (s < .7) { const k = ease(s / .7); P.set(lerp(b.w[0], cx, k), lerp(b.w[1], 2.3, k), lerp(b.w[2], cz, k)); }
+    else if (s < 1.4) { const k = (s - .7) / .7; P.set(cx, lerp(2.3, -2.5, k), cz); }
+    else { const k = ease((s - 1.4) / 1.6), m = cl((s - 1.4) / 1.6); P.set(lerp(cx, b.f[0], k) + jx * m, lerp(-2.5, b.f[1], k) + jy * m, lerp(cz, b.f[2], k) + jz * m); }
+    M4.makeTranslation(P.x, P.y, P.z); im.setMatrixAt(i, M4); }); im.instanceMatrix.needsUpdate = true; } }; }
+// makes n beads around a channel at cx: entries at the given times (rest wait outside)
+function beadSet(cx, cz, n, entries) { const L = []; for (let i = 0; i < n; i++) {
+  const w = [cx + (rnd() - .5) * 6.5, 2.6 + rnd() * 1.9, cz - 2.5 + rnd() * 3.5], f = [cx + (rnd() - .5) * 6.5, -2.8 - rnd() * 1.4, cz - 2.5 + rnd() * 3.2];
+  L.push({ w, f, ph: rnd() * 6.28, te: entries[i] ?? null }); }
+  // the beads that enter first should be the ones closest to the mouth
+  const order = L.map((b, i) => i).sort((a, b) => Math.hypot(L[a].w[0] - cx, L[a].w[1] - 2) - Math.hypot(L[b].w[0] - cx, L[b].w[1] - 2));
+  const tes = L.map(b => b.te); order.forEach((idx, k) => { L[idx].te = tes[k]; }); return beads(cx, cz, L); }
+const range = (a, b, st) => { const r = []; for (let x = a; x <= b + 1e-6; x += st) r.push(x); return r; };
+const pulse = (t, t0, d = .6) => cl(Math.sin(Math.PI * cl((t - t0) / d)));
+
+// ---------------------------------------------------------------- A · Na⁺ channel, three states (+ side-by-side closed vs inactivated)
+if (S === 'A') {
+  scene.fog.density = 0.022;
+  const ZF = 4.2, PX = 60, PL = PX - 3.6, PR = PX + 3.6;
+  const holes = (x, z) => [0, PL, PR].some(c => Math.hypot(x - c, z - ZF) < 1.45);
+  bilayer(50, 10, 0, 0, holes); bilayer(50, 10, PX, 0, holes);
+  const ch = channel(0, ZF), cL = channel(PL, ZF), cR = channel(PR, ZF);
+  const b0 = beadSet(0, ZF, 40, range(5.9, 9.0, .13));
+  const bL = beadSet(PL, ZF, 22, range(26.2, 29.6, .17)), bR = beadSet(PR, ZF, 18, []);
+    Object.assign(anchors, {
+    channel: () => ch.world(-1.3, .6, -.4), activationGate: () => ch.pL.getWorldPosition(V3()).add(V3(.5, .3, .9)), inactivationGate: () => ch.ball.getWorldPosition(V3()),
+    pore: () => ch.world(0, 0, .9), sodium: () => ch.world(-2.2, 3.6, -.5), outside: () => ch.world(-3.5, 4.2, -2), inside: () => ch.world(-3.5, -4.2, -2),
+    closedChannel: () => cL.world(0, 2.6, 0), inactivatedChannel: () => cR.world(0, 2.6, 0), closedBall: () => cL.ball.getWorldPosition(V3()), inactivatedBall: () => cR.ball.getWorldPosition(V3()) });
+  update = t => {
+    // main channel states
+    const open = ease((t - 5.4) / .5) * (1 - ease((t - 15.8) / .7)), plug = ease((t - 10.4) / .9) * (1 - ease((t - 16.4) / 1.2));
+    ch.set(open, plug, pulse(t, 5, .6) + pulse(t, 15.5, .5), t); b0.set(t);
+    // pair: left closed → opens at 25.8; right inactivated throughout
+    cL.set(ease((t - 25.8) / .5), 0, pulse(t, 25.5, .6), t); cR.set(1, 1, pulse(t, 25.5, .6), t); bL.set(t); bR.set(t);
+    if (t < 20) { const k = t / 20, a = .28 - .22 * k, d = 14 - 1.5 * k;
+      cam.position.set(Math.sin(a) * d, 4.4 - .6 * k, ZF + Math.cos(a) * d); cam.lookAt(0, -.3, ZF); cam.setViewOffset(W, H, -W * .14, 0, W, H); }
+    else { const k = (t - 20) / 10, a = .1 - .12 * k, d = 17.5 - 1.2 * k;
+      cam.position.set(PX + Math.sin(a) * d, 4.4, ZF + Math.cos(a) * d); cam.lookAt(PX, -.2, ZF); cam.setViewOffset(W, H, -W * .12, 0, W, H); }
+  };
+}
+
+// ---------------------------------------------------------------- B · graded ripple vs action potential
+if (S === 'B') {
+  scene.fog.density = 0.014;
+  const X0 = -15, X1 = 13, SX = -9.5, DX = .14; // dendrite tip, axon end, soma centre (fibre runs along local x)
+  const rad = x => x < -10.9 ? lerp(.42, .62, (x - X0) / 4.1) : x < -7.3 ? 0 : .62;
+  const xs = []; for (let x = X0 + DX / 2; x < X1; x += DX) if (rad(x) > 0) xs.push(x); const N = xs.length;
+  const fib = new THREE.Group(); fib.rotation.y = .08; scene.add(fib);
+  const segGeo = new THREE.CylinderGeometry(1, 1, DX * 1.06, 24, 1, true).rotateZ(Math.PI / 2);
+  const tissueC = '#f2b493', body = new THREE.InstancedMesh(segGeo, mat('#ffffff', { roughness: .5, side: THREE.DoubleSide }), N); fib.add(body);
+  const glowM = new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: .5, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
+  const glow = new THREE.InstancedMesh(new THREE.CylinderGeometry(1, 1, DX * 1.06, 16, 1, true).rotateZ(Math.PI / 2), glowM, N); fib.add(glow);
+  const tissue = mat(tissueC, { roughness: .5 });
+  const somaM = mat(tissueC, { roughness: .5 }), soma = new THREE.Mesh(new THREE.SphereGeometry(1, 32, 24), somaM); soma.position.x = SX; soma.scale.set(1.75, 1.5, 1.5); fib.add(soma);
+  const somaG = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 16), glowM.clone()); somaG.position.x = SX; fib.add(somaG);
+  const hillM = mat(tissueC, { roughness: .5 }), hill = new THREE.Mesh(new THREE.CylinderGeometry(.62, 1.05, 1.5, 24, 1, true).rotateZ(Math.PI / 2), hillM); hill.position.x = -8.05; fib.add(hill);
+  const capL = new THREE.Mesh(new THREE.SphereGeometry(.42, 16, 12), tissue); capL.position.x = X0; fib.add(capL);
+  const capR = new THREE.Mesh(new THREE.SphereGeometry(.62, 16, 12), tissue); capR.position.x = X1; fib.add(capR);
+  // side dendrites off the soma (static: the signal shown runs along the main dendrite and the axon)
+  [[-2.3, .4, 3.4], [2.0, .2, 3.0], [-1.0, -1.1, 2.6], [1.3, 1.2, 2.4]].forEach(([ang, tilt, len]) => { const d = new THREE.Mesh(new THREE.CylinderGeometry(.1, .4, len, 12), tissue);
+    const dir = V3(Math.cos(ang) * .55, Math.sin(Math.abs(ang)) * (ang > 0 ? 1 : -1), tilt).normalize(); d.quaternion.setFromUnitVectors(UPV, dir);
+    d.position.set(SX, 0, 0).addScaledVector(dir, 1.1 + len / 2); fib.add(d); });
+  const base = new THREE.Color(tissueC), hot = new THREE.Color('#ffd36a'), amber = new THREE.Color('#ffae2a'), C = new THREE.Color();
+  const RX = X0 + .7;
+  const ripple = (x, t) => { const d = Math.abs(x - RX), r = 2.4 * (t - 1.5), A = .8 * ease((t - 1.5) / .5) * (1 - ease((t - 3.2) / 3.3));
+    return A * Math.exp(-d / 1.05) * cl((r - d) / .8); };
+  const HX = -7.9, V = 3.45, apC = t => t < 8.6 ? HX : HX + V * (t - 8.6);
+  const ap = (x, t) => { if (t < 8) return 0; const trig = ease((t - 8) / .6), c = apC(t); if (c > X1 + 3) return 0;
+    const u = x - c, w = u > 0 ? .8 : 1.7; return trig * Math.exp(-(u / w) * (u / w)); };
+  const F = v => fib.localToWorld(v);
+  let t_ = 0;
+  Object.assign(anchors, { dendrite: () => F(V3(X0 + 1.4, .7, 0)), ripple: () => F(V3(RX, .6, 0)), soma: () => F(V3(SX, 1.6, 0)), hillock: () => F(V3(HX, .9, 0)),
+    axon: () => F(V3(3, .8, 0)), pulse: () => F(V3(cl(apC(t_), HX, X1), 1.1, 0)), axonEnd: () => F(V3(X1, .9, 0)) });
+  update = t => { t_ = t;
+    for (let i = 0; i < N; i++) { const x = xs[i], I = Math.min(1, ripple(x, t) + ap(x, t)), r = rad(x) * (1 + .5 * I);
+      M4.makeScale(1, r, r).setPosition(x, 0, 0); body.setMatrixAt(i, M4); C.copy(base).lerp(hot, I); body.setColorAt(i, C);
+      const gr = I > .02 ? r * 1.4 : 0; M4.makeScale(1, gr, gr).setPosition(x, 0, 0); glow.setMatrixAt(i, M4); C.copy(amber).multiplyScalar(I); glow.setColorAt(i, C); }
+    body.instanceMatrix.needsUpdate = glow.instanceMatrix.needsUpdate = true; body.instanceColor.needsUpdate = glow.instanceColor.needsUpdate = true;
+    const Is = ap(SX, t) * .8; hillM.color.copy(base).lerp(hot, ap(-8.05, t)); somaM.color.copy(base).lerp(hot, Is); somaG.scale.set(1.75, 1.5, 1.5).multiplyScalar(1.15 * (Is > .02)); somaG.material.color.copy(amber).multiplyScalar(Is);
+    const k = t / 18; cam.position.set(-2.5 + .8 * k, 6 - .5 * k, 25 - .8 * k); cam.lookAt(-1.5 + .3 * k, -.6, 0); cam.setViewOffset(W, H, -W * .055, 0, W, H); };
+}
+
+// ---------------------------------------------------------------- C · channel blockers
+if (S === 'C') {
+  scene.fog.density = 0.02;
+  const ZF = 4.2, XL = -3.6, XR = 3.6;
+  bilayer(50, 10, 0, 0, (x, z) => [XL, XR].some(c => Math.hypot(x - c, z - ZF) < 1.45));
+  const cL = channel(XL, ZF), cR = channel(XR, ZF);
+  const bL = beadSet(XL, ZF, 36, range(-2.2, 6.8, .45)), bR = beadSet(XR, ZF, 50, range(-1.9, 12.9, .45));
+  // lidocaine: aromatic ring + amide link + amine head (magenta); TTX: compact cage (teal)
+  const lm = mat('#c2549b', { roughness: .3 }), lido = new THREE.Group(); lido.scale.setScalar(1.2); scene.add(lido);
+  for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2, b = new THREE.Mesh(new THREE.SphereGeometry(.17, 12, 8), lm); b.position.set(Math.cos(a) * .3, .55 + Math.sin(a) * .3, 0); lido.add(b); }
+  [[0, .12], [.08, -.18], [0, -.45], [.12, -.72]].forEach(([x, y]) => { const b = new THREE.Mesh(new THREE.SphereGeometry(.15, 12, 8), lm); b.position.set(x, y, 0); lido.add(b); });
+  [[-.2, -.92], [.36, -.95]].forEach(([x, y]) => { const b = new THREE.Mesh(new THREE.SphereGeometry(.18, 12, 8), lm); b.position.set(x, y, 0); lido.add(b); });
+  const tm = mat('#3fa89b', { roughness: .3 }), ttx = new THREE.Group(); scene.add(ttx);
+  [[0, 0, 0, .34], [.38, .1, .1, .24], [-.36, .12, -.05, .24], [.05, .36, -.25, .22], [-.1, -.25, .3, .22], [.25, -.28, -.2, .2], [-.28, -.3, -.2, .2], [0, .05, .42, .2]].forEach(([x, y, z, r]) => {
+    const b = new THREE.Mesh(new THREE.SphereGeometry(r, 14, 10), tm); b.position.set(x, y, z); ttx.add(b); });
+  // lidocaine path: outside → lipid at x=-8 → cytoplasm → up into the left pore (inner vestibule)
+  const lidoCurve = new THREE.CatmullRomCurve3([V3(-10.5, 7, ZF - 1), V3(-8.6, 3.6, ZF - .2), V3(-8, 1.9, ZF), V3(-7.8, 0, ZF), V3(-7.6, -1.9, ZF), V3(-6.6, -3.6, ZF + .2), V3(-4.6, -3.5, ZF + .1), V3(XL, -2.6, ZF), V3(XL, -.55, ZF)]);
+  const lidoU = t => t < 6 ? .38 * ease((t - 4) / 2) : t < 7.2 ? lerp(.38, .62, (t - 6) / 1.2) : .62 + .38 * ease((t - 7.2) / 1.4);
+  Object.assign(anchors, { lidocaineChannel: () => cL.world(0, 2.7, 0), ttxChannel: () => cR.world(0, 2.7, 0), lidocaine: () => lido.position.clone(), ttx: () => ttx.position.clone(),
+    sodium: () => V3(XR - 1.5, 4.2, ZF - .8), membrane: () => V3(-10, YM, ZF), outside: () => V3(0, 4.8, 0), inside: () => V3(0, -4.6, 0) });
+  update = t => {
+    cL.set(1, 0, 0, t); cR.set(1, 0, 0, t); bL.set(t); bR.set(t);
+    lido.position.copy(lidoCurve.getPointAt(cl(lidoU(t)))); lido.visible = t > 4; const lk = ease((t - 7.6) / 1);
+    lido.rotation.set(lerp(Math.sin(t * .9) * .5, 0, lk), lerp(t * .6, 0, lk), lerp(Math.sin(t * .7) * .4, Math.PI, lk));
+    const tk = ease((t - 11) / 3.5); ttx.position.set(lerp(XR + 2.5, XR, tk), lerp(7.5, 2.15, tk), lerp(ZF - 1.5, ZF, tk)); ttx.visible = t > 10.8; ttx.rotation.set(lerp(t * .7, 0, tk), lerp(t * .5, 0, tk), 0);
+    camPath([[0, [0, 4.4, ZF + 17.5], [0, -.3, ZF]], [4, [-.5, 4.2, ZF + 17], [-1, -.3, ZF]], [7.5, [-4.2, 3.4, ZF + 13.5], [-4.8, -.8, ZF]], [10.5, [-4.2, 3.4, ZF + 13.2], [-4.8, -.8, ZF]],
+      [13, [3.4, 4.6, ZF + 14], [3, .4, ZF]], [15.5, [3.4, 4.4, ZF + 13.6], [3, .3, ZF]], [19, [0, 4.6, ZF + 18], [-.3, -.3, ZF]], [20, [0, 4.6, ZF + 18], [-.3, -.3, ZF]]], t);
+    cam.setViewOffset(W, H, -W * .12, 0, W, H); };
+}
+
+window.renderAt = t => { update(t); renderer.render(scene, cam); };
+window.proj = (t, names) => { update(t); cam.updateMatrixWorld(); return Object.fromEntries((names || Object.keys(anchors)).map(n => { const v = anchors[n]().project(cam);
+  return [n, [Math.round((v.x + 1) / 2 * 1920), Math.round((1 - v.y) / 2 * 1080), v.z < 1 ? 1 : 0]]; })); };
+window.ready = true;
+</script></body></html>
