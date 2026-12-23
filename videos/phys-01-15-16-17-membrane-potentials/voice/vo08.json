@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Let's work out potassium.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.633
+ },
+ {
+  "text": "Outside, four. Inside, one hundred and forty.",
+  "who": null,
+  "start": 2.233,
+  "end": 5.09
+ },
+ {
+  "text": "Four divided by one forty is about one thirty-fifth.",
+  "who": null,
+  "start": 5.69,
+  "end": 9.363
+ },
+ {
+  "text": "The log of one thirty-fifth is about minus one point five four.",
+  "who": null,
+  "start": 9.963,
+  "end": 14.861
+ },
+ {
+  "text": "Times sixty-one. That's about minus ninety-four millivolts.",
+  "who": null,
+  "start": 15.461,
+  "end": 18.318
+ },
+ {
+  "text": "So if potassium were the only ion that could move, the inside of the cell would sit at minus ninety-four.",
+  "who": null,
+  "start": 18.918,
+  "end": 27.082
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "text": "Here's how Guyton builds it for a large nerve fibre.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.082
+ },
+ {
+  "text": "Potassium leak alone gives minus ninety-four.",
+  "who": null,
+  "start": 4.682,
+  "end": 7.131
+ },
+ {
+  "text": "Add the small sodium leak, and it rises to about minus eighty-six.",
+  "who": null,
+  "start": 7.731,
+  "end": 12.629
+ },
+ {
+  "text": "Add the pump's own electrogenic effect, one extra positive charge out every cycle, and you get about another minus four. Total, about minus ninety.",
+  "who": null,
+  "start": 13.229,
+  "end": 23.024
+ },
+ {
+  "text": "In a typical neuron, sodium leaks a bit more, so the resting potential sits higher, nearer minus seventy.",
+  "who": null,
+  "start": 23.624,
+  "end": 30.971
+ },
+ {
+  "text": "Memory trick: K sets it, Na nudges it, the pump tops it up.",
+  "who": null,
+  "start": 31.571,
+  "end": 36.878
+ },
+ {
+  "text": "So the pump adds only about four millivolts directly. Its real job is slower and bigger.",
+  "who": null,
+  "start": 37.478,
+  "end": 44.008
+ },
+ {
+  "text": "Every second, a little potassium leaks out and a little sodium leaks in. The pump puts them back. It keeps the gradients there.",
+  "who": null,
+  "start": 44.608,
+  "end": 53.996
+ },
+ {
+  "text": "Use it. Block the pump with a drug like ouabain. The voltage doesn't collapse instantly. It drops by those few millivolts, then fades slowly as the gradients run down.",
+  "who": null,
+  "start": 54.596,
+  "end": 66.433
+ }
+]

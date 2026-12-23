@@ -1,0 +1,26 @@
+[
+ {
+  "text": "So how big is that voltage? The Nernst equation tells you.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.49
+ },
+ {
+  "text": "At body temperature, for an ion with one charge, it's sixty-one, times the log of the concentration outside, divided by the concentration inside. The answer is in millivolts, and it's the voltage inside the cell.",
+  "who": null,
+  "start": 5.09,
+  "end": 19.376
+ },
+ {
+  "text": "For a positive ion with a double charge, like calcium, divide sixty-one by two. For a negative ion, like chloride, flip the sign.",
+  "who": null,
+  "start": 19.976,
+  "end": 29.363
+ },
+ {
+  "text": "Two inputs. The gradient and the charge. That's it.",
+  "who": null,
+  "start": 29.963,
+  "end": 33.637
+ }
+]

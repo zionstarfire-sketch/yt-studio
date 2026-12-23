@@ -1,0 +1,32 @@
+[
+ {
+  "text": "The answer is that sodium can leak a little too. At rest, the membrane is roughly a hundred times more permeable to potassium than to sodium. A hundred times, not infinitely.",
+  "who": null,
+  "start": 0.0,
+  "end": 12.653
+ },
+ {
+  "text": "Picture a vote. That's an analogy. Each ion pulls the membrane towards its own equilibrium potential. But each ion's vote is weighted by how easily it crosses the membrane.",
+  "who": null,
+  "start": 13.253,
+  "end": 25.09
+ },
+ {
+  "text": "Potassium has almost all the votes, so the result lands near minus ninety-four. Sodium's few votes drag it up a little.",
+  "who": null,
+  "start": 25.69,
+  "end": 34.261
+ },
+ {
+  "text": "The equation that does this sum is the Goldman equation, or Goldman-Hodgkin-Katz. You don't need to solve it. You need the idea.",
+  "who": null,
+  "start": 34.861,
+  "end": 43.841
+ },
+ {
+  "text": "In your exam, write: the resting membrane potential is set by the concentration gradients and the relative permeabilities of the ions, and lies closest to the equilibrium potential of potassium because the resting membrane is most permeable to potassium.",
+  "who": null,
+  "start": 44.441,
+  "end": 60.359
+ }
+]

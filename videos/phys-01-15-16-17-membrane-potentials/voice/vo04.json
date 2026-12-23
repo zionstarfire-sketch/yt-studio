@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Part one. Diffusion potentials.",
+  "who": null,
+  "start": 0.0,
+  "end": 1.633
+ },
+ {
+  "text": "Every cell in your body is slightly negative inside. You need two things to make that happen.",
+  "who": null,
+  "start": 2.233,
+  "end": 9.171
+ },
+ {
+  "text": "First, a concentration gradient. Potassium is about one hundred and forty millimoles per litre inside the cell, and only about four outside.",
+  "who": null,
+  "start": 9.771,
+  "end": 18.751
+ },
+ {
+  "text": "Second, a membrane that lets only one ion through. At rest, the membrane is full of potassium leak channels. They're open all the time.",
+  "who": null,
+  "start": 19.351,
+  "end": 29.147
+ },
+ {
+  "text": "Gradient plus a selective door. That's all a battery needs.",
+  "who": null,
+  "start": 29.747,
+  "end": 33.829
+ }
+]

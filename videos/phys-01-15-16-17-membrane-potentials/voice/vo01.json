@@ -1,0 +1,20 @@
+[
+ {
+  "text": "A man with kidney failure misses two dialysis sessions. He feels weak. His heart tracing shows tall, pointed T waves.",
+  "who": null,
+  "start": 0.0,
+  "end": 8.163
+ },
+ {
+  "text": "His blood potassium is seven and a half. Normal is about three and a half to five.",
+  "who": null,
+  "start": 8.763,
+  "end": 15.702
+ },
+ {
+  "text": "That's a few extra millimoles of an ordinary salt. And it can stop his heart. Why?",
+  "who": null,
+  "start": 16.302,
+  "end": 22.833
+ }
+]

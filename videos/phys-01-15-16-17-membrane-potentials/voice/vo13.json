@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Part two. The resting membrane potential.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.449
+ },
+ {
+  "text": "This is the voltage every nerve and muscle cell starts from. In a typical neuron, it's about minus seventy millivolts. In skeletal muscle and large nerve fibres, about minus ninety.",
+  "who": null,
+  "start": 3.049,
+  "end": 15.294
+ },
+ {
+  "text": "Look at those numbers next to the ladder. Minus ninety is very close to potassium's minus ninety-four. Nowhere near sodium's plus sixty-one.",
+  "who": null,
+  "start": 15.894,
+  "end": 24.873
+ },
+ {
+  "text": "So potassium is clearly in charge. The question is why it isn't exactly minus ninety-four.",
+  "who": null,
+  "start": 25.473,
+  "end": 31.596
+ }
+]

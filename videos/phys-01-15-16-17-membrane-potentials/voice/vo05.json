@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Watch what happens. Potassium starts leaking out, down its gradient.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.082
+ },
+ {
+  "text": "Each potassium ion carries a positive charge with it. But the big negative proteins inside can't follow. So every ion that leaves makes the inside a little more negative.",
+  "who": null,
+  "start": 4.682,
+  "end": 16.518
+ },
+ {
+  "text": "Now the negative inside starts pulling potassium back.",
+  "who": null,
+  "start": 17.118,
+  "end": 20.384
+ },
+ {
+  "text": "Think of it as a tug of war. That's an analogy. On one side, the concentration gradient pushes potassium out. On the other, the voltage pulls it back in.",
+  "who": null,
+  "start": 20.984,
+  "end": 32.82
+ },
+ {
+  "text": "The voltage keeps growing until the two pulls are exactly equal. Then the net movement stops.",
+  "who": null,
+  "start": 33.42,
+  "end": 39.951
+ }
+]

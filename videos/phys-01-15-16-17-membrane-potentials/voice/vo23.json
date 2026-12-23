@@ -1,0 +1,20 @@
+[
+ {
+  "text": "Exam trap. \"At Donnan equilibrium, each diffusible ion has the same concentration on both sides.\" Tempting. Wrong.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.939
+ },
+ {
+  "text": "It's the products that are equal, not the concentrations. Potassium is higher on the protein side. Chloride is lower.",
+  "who": null,
+  "start": 7.539,
+  "end": 15.294
+ },
+ {
+  "text": "And that small imbalance of charge adds a few millivolts of its own. The Donnan potential.",
+  "who": null,
+  "start": 15.894,
+  "end": 22.424
+ }
+]

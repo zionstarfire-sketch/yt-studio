@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Now back to our patient. What happens when the potassium outside the cell goes up?",
+  "who": null,
+  "start": 0.0,
+  "end": 6.122
+ },
+ {
+  "text": "Run Nernst again. Double outside potassium, from four to eight.",
+  "who": null,
+  "start": 6.922,
+  "end": 11.004
+ },
+ {
+  "text": "Eight over one forty is about one over seventeen and a half. The log is about minus one point two four. Times sixty-one, about minus seventy-six.",
+  "who": null,
+  "start": 11.604,
+  "end": 22.216
+ },
+ {
+  "text": "Potassium's equilibrium potential has moved from minus ninety-four to minus seventy-six. And because the resting potential follows potassium, the cell depolarises by nearly twenty millivolts.",
+  "who": null,
+  "start": 22.816,
+  "end": 33.02
+ },
+ {
+  "text": "The reason is simple. With less of a gradient, less potassium wants to leave. So less positive charge leaves, and the inside stays less negative.",
+  "who": null,
+  "start": 33.62,
+  "end": 43.824
+ }
+]

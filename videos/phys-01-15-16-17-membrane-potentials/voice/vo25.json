@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Let's recap.",
+  "who": null,
+  "start": 0.0,
+  "end": 0.816
+ },
+ {
+  "text": "A gradient plus a selective membrane makes a diffusion potential. Where the electrical pull balances the gradient, that's the equilibrium potential.",
+  "who": null,
+  "start": 1.416,
+  "end": 9.988
+ },
+ {
+  "text": "Nernst: sixty-one, times the log of outside over inside, divided by the charge. Potassium, minus ninety-four. Sodium, plus sixty-one. Keep CLimbing, Never CAve.",
+  "who": null,
+  "start": 10.588,
+  "end": 19.976
+ },
+ {
+  "text": "The resting potential is a weighted vote. It sits near potassium because the membrane leaks potassium most. K sets it, Na nudges it, the pump tops it up.",
+  "who": null,
+  "start": 20.576,
+  "end": 32.004
+ },
+ {
+  "text": "Hyperkalaemia depolarises, and that's what makes it dangerous for the heart.",
+  "who": null,
+  "start": 32.604,
+  "end": 37.094
+ },
+ {
+  "text": "Trapped proteins make Gibbs-Donnan. The pump stops the cell swelling.",
+  "who": null,
+  "start": 37.694,
+  "end": 41.776
+ },
+ {
+  "text": "Final question for the comments. A patient's blood potassium falls to two and a half. Does the resting potential get more negative or less negative, and why? Write your answer below.",
+  "who": null,
+  "start": 42.376,
+  "end": 55.029
+ }
+]

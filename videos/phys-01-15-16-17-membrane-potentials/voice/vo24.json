@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint three. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A cell's sodium–potassium pump is blocked with ouabain. What happens to the cell's volume over the next hour? A: it shrinks. B: it swells. C: it stays the same. D: it bursts within seconds.",
+  "who": null,
+  "start": 2.641,
+  "end": 16.518
+ },
+ {
+  "pause": true,
+  "start": 17.118,
+  "end": 20.118
+ },
+ {
+  "text": "It's B. Without the pump, sodium is no longer kept out. Sodium and chloride enter, the trapped proteins stay, so there are more particles inside, and water follows. It swells over minutes to hours, not seconds.",
+  "who": null,
+  "start": 20.118,
+  "end": 34.812
+ }
+]

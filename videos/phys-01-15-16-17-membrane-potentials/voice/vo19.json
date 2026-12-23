@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "Why is the resting membrane potential of a nerve cell much closer to potassium's equilibrium potential than to sodium's? A: the pump moves more potassium than sodium. B: there's more potassium than sodium in the body. C: at rest the membrane is far more permeable to potassium. D: sodium has no concentration gradient.",
+  "who": null,
+  "start": 2.641,
+  "end": 24.273
+ },
+ {
+  "pause": true,
+  "start": 24.873,
+  "end": 27.873
+ },
+ {
+  "text": "It's C. The resting membrane has many open potassium leak channels and very few routes for sodium. In the Goldman vote, potassium has most of the votes. A is true, but the pump only adds about four millivolts directly.",
+  "who": null,
+  "start": 27.873,
+  "end": 43.792
+ }
+]

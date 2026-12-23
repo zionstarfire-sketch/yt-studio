@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A membrane is permeable only to sodium. Sodium is ten times higher outside than inside. At equilibrium, what's the voltage inside? A: minus sixty-one. B: zero. C: plus sixty-one. D: plus one hundred and twenty-two.",
+  "who": null,
+  "start": 2.641,
+  "end": 16.927
+ },
+ {
+  "pause": true,
+  "start": 17.527,
+  "end": 20.527
+ },
+ {
+  "text": "It's C. Tenfold gradient, sixty-one millivolts. Sodium moves in and carries positive charge with it, so the inside goes positive. D would need a hundredfold gradient.",
+  "who": null,
+  "start": 20.527,
+  "end": 31.139
+ }
+]

@@ -1,0 +1,49 @@
+[
+ {
+  "text": "Quick recall first. Three questions from earlier videos.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.265
+ },
+ {
+  "text": "One. Which junction lets ions flow straight from one heart muscle cell to the next, so they beat together?",
+  "who": null,
+  "start": 3.865,
+  "end": 11.62
+ },
+ {
+  "text": "Two. The potassium channel lets potassium through but blocks sodium. Sodium is the smaller ion. So why can't it get through?",
+  "who": null,
+  "start": 12.42,
+  "end": 20.992
+ },
+ {
+  "text": "Three. How many sodium and potassium ions does the sodium–potassium pump move per ATP, and why is it called electrogenic?",
+  "who": null,
+  "start": 21.792,
+  "end": 29.955
+ },
+ {
+  "pause": true,
+  "start": 30.755,
+  "end": 33.755
+ },
+ {
+  "text": "One. Gap junctions.",
+  "who": null,
+  "start": 33.755,
+  "end": 34.98
+ },
+ {
+  "text": "Two. The pore is shaped to hold a potassium ion once its water is stripped off. Sodium doesn't fit that shape.",
+  "who": null,
+  "start": 35.58,
+  "end": 44.151
+ },
+ {
+  "text": "Three. Three sodium out, two potassium in. That's one extra positive charge out every cycle, so the pump itself makes a small voltage. Keep that one in mind. It comes back today.",
+  "who": null,
+  "start": 44.751,
+  "end": 57.812
+ }
+]
