@@ -21,7 +21,7 @@ Free with the video. Written & reviewed by an MBBS medical student. Mechanisms f
 - Threshold at the axon hillock: **≈ −55 mV** · fire
 - Single EPSP: **< 1 mV** · tiny
 - EPSP duration: **≈ 15 ms** (spike ≈ 1 ms) · stackable
-- Ionotropic response: **≈ 1 ms** · fast · Metabotropic: **100s of ms → s** · slow
+- Ionotropic response: **≈ 1 ms** · fast · Metabotropic: **tens to hundreds of ms** · slow
 - Loss of brain blood flow → unconscious in **a few seconds** · hypoxia
 
 ## Mechanisms in one line
