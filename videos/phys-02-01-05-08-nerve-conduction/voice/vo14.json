@@ -1,0 +1,32 @@
+[
+ {
+  "text": "So the impulse is regenerated only at the nodes. Current flows quickly under the myelin. At the next node it reaches threshold, and fires a fresh action potential.",
+  "who": null,
+  "start": 0.0,
+  "end": 11.429
+ },
+ {
+  "text": "It looks like it jumps, node to node. Saltare is Latin for to jump. Saltatory conduction.",
+  "who": null,
+  "start": 12.029,
+  "end": 18.559
+ },
+ {
+  "text": "That makes it up to fifty times faster than a bare axon of the same size.",
+  "who": null,
+  "start": 19.159,
+  "end": 25.69
+ },
+ {
+  "text": "And cheaper. Ions only cross at the nodes, so the pump has far less to put back.",
+  "who": null,
+  "start": 26.29,
+  "end": 33.229
+ },
+ {
+  "text": "In your exam, write: myelin increases membrane resistance and decreases membrane capacitance, so current spreads further and faster, and the action potential is regenerated only at the nodes of Ranvier.",
+  "who": null,
+  "start": 33.829,
+  "end": 46.073
+ }
+]

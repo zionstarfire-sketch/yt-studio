@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint four. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A tight plaster cast presses on a nerve for hours. Which sensation is likely to be lost first? A: slow burning pain. B: vibration and position sense. C: warmth. D: sweating.",
+  "who": null,
+  "start": 2.641,
+  "end": 15.294
+ },
+ {
+  "pause": true,
+  "start": 15.894,
+  "end": 18.894
+ },
+ {
+  "text": "It's B. Pressure blocks the largest fibres first, and vibration and position travel in big A fibres. Slow pain and warmth use C fibres, the last to go. Sweating is autonomic, carried by small fibres.",
+  "who": null,
+  "start": 18.894,
+  "end": 33.18
+ }
+]

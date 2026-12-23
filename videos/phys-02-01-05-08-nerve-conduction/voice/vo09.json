@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Two numbers decide how fast this goes. Picture it like this. This is an analogy.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.122
+ },
+ {
+  "text": "An axon is a long leaky garden hose. Water flows along, but some leaks out through holes. And the wall is stretchy, so it has to bulge and fill before the pressure moves on.",
+  "who": null,
+  "start": 6.722,
+  "end": 20.6
+ },
+ {
+  "text": "The holes are the membrane resistance. The stretchy wall is the membrane capacitance. It has to charge up before the voltage changes.",
+  "who": null,
+  "start": 21.2,
+  "end": 30.18
+ },
+ {
+  "text": "The first number is the length constant. It's the distance a passive voltage travels before it falls to thirty-seven percent. Fewer leaks, or a wider hose, and it travels further.",
+  "who": null,
+  "start": 30.78,
+  "end": 43.024
+ },
+ {
+  "text": "The second is the time constant. It's how long the membrane takes to reach sixty-three percent of a voltage change. A less stretchy wall means a shorter time constant, so each patch charges up faster.",
+  "who": null,
+  "start": 43.624,
+  "end": 57.91
+ },
+ {
+  "text": "Conduction is fastest with a long length constant and a short time constant. Hold on to that. Myelin does both.",
+  "who": null,
+  "start": 58.51,
+  "end": 66.673
+ },
+ {
+  "text": "In your exam, write: conduction velocity increases with a longer length constant and a shorter time constant.",
+  "who": null,
+  "start": 67.273,
+  "end": 74.212
+ }
+]

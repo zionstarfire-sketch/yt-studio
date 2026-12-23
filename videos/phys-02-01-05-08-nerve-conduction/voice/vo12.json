@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "Which change would make a bare axon conduct faster? A: more leak channels in the membrane. B: a smaller diameter. C: lower internal resistance. D: higher membrane capacitance.",
+  "who": null,
+  "start": 2.641,
+  "end": 14.069
+ },
+ {
+  "pause": true,
+  "start": 14.669,
+  "end": 17.669
+ },
+ {
+  "text": "It's C. Lower internal resistance means a longer length constant. More leaks and a smaller diameter shorten it. Higher capacitance slows charging.",
+  "who": null,
+  "start": 17.669,
+  "end": 26.649
+ }
+]

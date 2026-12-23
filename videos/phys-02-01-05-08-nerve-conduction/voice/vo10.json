@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Now use it. What happens if you double an axon's diameter?",
+  "who": null,
+  "start": 0.0,
+  "end": 4.49
+ },
+ {
+  "text": "A wider tube has less internal resistance, so current goes further before leaking away. The length constant gets longer, and conduction gets faster.",
+  "who": null,
+  "start": 5.29,
+  "end": 14.678
+ },
+ {
+  "text": "In a bare axon, speed rises with the square root of diameter. Double the width, about one point four times the speed.",
+  "who": null,
+  "start": 15.278,
+  "end": 24.257
+ },
+ {
+  "text": "That's why the squid has a giant axon, about half a millimetre wide. Your spinal cord has no room for that. So we use myelin.",
+  "who": null,
+  "start": 24.857,
+  "end": 35.061
+ },
+ {
+  "text": "Why only forward? The patch behind is refractory. Current flows back into it, but it can't fire.",
+  "who": null,
+  "start": 35.661,
+  "end": 42.6
+ },
+ {
+  "text": "Stimulate an axon in the middle and impulses run both ways. In the body, they start at one end, so they travel one way.",
+  "who": null,
+  "start": 43.2,
+  "end": 52.996
+ }
+]

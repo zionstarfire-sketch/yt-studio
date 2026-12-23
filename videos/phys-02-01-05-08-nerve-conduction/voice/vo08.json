@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Part two. Conduction of the nerve impulse.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.857
+ },
+ {
+  "text": "An action potential happens on one patch of membrane. So how does the next patch know to fire?",
+  "who": null,
+  "start": 3.457,
+  "end": 10.804
+ },
+ {
+  "text": "At the active patch, sodium has flooded in, so the inside is positive. Just ahead, it's still negative.",
+  "who": null,
+  "start": 11.604,
+  "end": 18.951
+ },
+ {
+  "text": "Positive charge flows forward inside the axon. It leaves through the membrane ahead, then loops back outside to the active patch. These loops are local circuit currents.",
+  "who": null,
+  "start": 19.551,
+  "end": 30.571
+ },
+ {
+  "text": "That outward current depolarises the next patch to threshold. It fires, and passes the current on.",
+  "who": null,
+  "start": 31.171,
+  "end": 37.702
+ }
+]

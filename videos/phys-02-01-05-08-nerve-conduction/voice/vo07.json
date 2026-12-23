@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "An autoimmune disease destroys myelin in the optic nerve and spinal cord. Which cell is the target? A: Schwann cell. B: oligodendrocyte. C: astrocyte. D: microglia.",
+  "who": null,
+  "start": 2.641,
+  "end": 13.253
+ },
+ {
+  "pause": true,
+  "start": 13.853,
+  "end": 16.853
+ },
+ {
+  "text": "It's B. The optic nerve and spinal cord are central nervous system. Central myelin is made by oligodendrocytes, the octopus. That disease is multiple sclerosis, and we'll explain its symptoms in Part 3.",
+  "who": null,
+  "start": 16.853,
+  "end": 30.322
+ }
+]

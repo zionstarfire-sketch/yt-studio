@@ -1,0 +1,32 @@
+[
+ {
+  "text": "So what happens if you strip the myelin?",
+  "who": null,
+  "start": 0.0,
+  "end": 3.265
+ },
+ {
+  "text": "Current now leaks out through the bare stretch. The next node gets less, and reaches threshold late. Conduction slows. If too much leaks, the node never fires. That's conduction block.",
+  "who": null,
+  "start": 4.065,
+  "end": 16.31
+ },
+ {
+  "text": "In multiple sclerosis, the immune system attacks central myelin. Patches in the optic nerve blur vision. Patches in the cord cause weakness or numbness. Heat can make symptoms worse for a while, because it makes conduction block more likely.",
+  "who": null,
+  "start": 16.91,
+  "end": 32.829
+ },
+ {
+  "text": "In Guillain-Barré syndrome, the attack hits peripheral myelin, the Schwann cell's. Often a few weeks after an infection. Weakness climbs from the legs upward, and reflexes vanish. If it reaches the breathing muscles, it's an emergency.",
+  "who": null,
+  "start": 33.429,
+  "end": 48.122
+ },
+ {
+  "text": "Same mechanism, two addresses.",
+  "who": null,
+  "start": 48.722,
+  "end": 50.355
+ }
+]

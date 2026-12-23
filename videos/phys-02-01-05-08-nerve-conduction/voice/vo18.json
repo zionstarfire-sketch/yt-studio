@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Viva question. Answer out loud before I do.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.265
+ },
+ {
+  "text": "Why does myelination increase conduction velocity?",
+  "who": null,
+  "start": 3.865,
+  "end": 6.314
+ },
+ {
+  "pause": true,
+  "start": 7.114,
+  "end": 12.114
+ },
+ {
+  "text": "Three marking points. One. Higher membrane resistance, so less leak and a longer length constant. Two. Lower capacitance, so less charge is needed and each segment depolarises faster. Three. Sodium channels sit at the nodes, so the action potential is regenerated only there. Saltatory conduction, which also saves energy.",
+  "who": null,
+  "start": 12.114,
+  "end": 32.114
+ }
+]

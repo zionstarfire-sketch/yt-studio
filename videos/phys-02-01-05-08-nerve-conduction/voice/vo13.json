@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Part three. Myelin and saltatory conduction.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.449
+ },
+ {
+  "text": "Myelin is membrane wrapped round the axon many times. Like tape round our leaky hose.",
+  "who": null,
+  "start": 3.049,
+  "end": 9.171
+ },
+ {
+  "text": "First, it raises membrane resistance. Far fewer leaks, so current travels further inside. Long length constant.",
+  "who": null,
+  "start": 9.771,
+  "end": 16.302
+ },
+ {
+  "text": "Second, it lowers capacitance, because the insulator is thicker. Less charge is needed to change the voltage, so each stretch charges faster.",
+  "who": null,
+  "start": 16.902,
+  "end": 25.882
+ },
+ {
+  "text": "Between the sheaths are tiny gaps, the nodes of Ranvier. That's where the sodium channels are packed. There are almost none under the myelin.",
+  "who": null,
+  "start": 26.482,
+  "end": 36.278
+ }
+]

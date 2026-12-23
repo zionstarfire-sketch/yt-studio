@@ -1,0 +1,49 @@
+[
+ {
+  "text": "Quick recall. Three questions. Pause if you need to.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.673
+ },
+ {
+  "text": "One. Which ion causes the upstroke of the action potential?",
+  "who": null,
+  "start": 4.273,
+  "end": 8.355
+ },
+ {
+  "text": "Two. Why does lidocaine take away pain before it takes away touch?",
+  "who": null,
+  "start": 9.155,
+  "end": 14.053
+ },
+ {
+  "text": "Three. From the membrane potentials video. If the potassium outside the cell rises, what happens to the resting potential?",
+  "who": null,
+  "start": 14.853,
+  "end": 22.608
+ },
+ {
+  "pause": true,
+  "start": 23.408,
+  "end": 26.408
+ },
+ {
+  "text": "One. Sodium, rushing in through voltage-gated sodium channels.",
+  "who": null,
+  "start": 26.408,
+  "end": 29.673
+ },
+ {
+  "text": "Two. Small pain fibres are blocked first. Big touch fibres last. Today you'll see which fibres those are, by name.",
+  "who": null,
+  "start": 30.273,
+  "end": 38.437
+ },
+ {
+  "text": "Three. It becomes less negative. The cell is partly depolarised.",
+  "who": null,
+  "start": 39.037,
+  "end": 43.118
+ }
+]
