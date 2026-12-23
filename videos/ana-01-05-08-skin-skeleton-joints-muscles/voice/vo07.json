@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A surgeon wants the finest scar on the lower abdomen. The cut should run: A, across the tension lines. B, parallel to the tension lines. C, vertically, whatever the lines do. D, the direction doesn't matter.",
+  "who": null,
+  "start": 2.641,
+  "end": 17.335
+ },
+ {
+  "pause": true,
+  "start": 17.935,
+  "end": 20.935
+ },
+ {
+  "text": "It's B. Along the lines, collagen isn't pulled apart, so the edges stay together. On the trunk the lines run across, which is why most caesarean scars are low and horizontal.",
+  "who": null,
+  "start": 20.935,
+  "end": 33.588
+ }
+]

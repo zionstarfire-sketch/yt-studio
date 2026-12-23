@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint two. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A twelve-year-old breaks the lower femur through the epiphyseal plate. The main long-term worry? A, loss of the periosteum. B, the femur may not grow normally in length. C, red marrow stops making blood. D, the nutrient artery is cut.",
+  "who": null,
+  "start": 2.641,
+  "end": 18.967
+ },
+ {
+  "pause": true,
+  "start": 19.567,
+  "end": 22.567
+ },
+ {
+  "text": "It's B. The plate is where the bone grows in length. Damage it in a child, and the leg can end up short or angled. The nutrient artery enters the shaft, far from the plate.",
+  "who": null,
+  "start": 22.567,
+  "end": 36.853
+ }
+]

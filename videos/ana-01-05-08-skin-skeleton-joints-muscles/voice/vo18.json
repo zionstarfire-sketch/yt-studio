@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Viva question. Answer out loud before I do.",
+  "who": null,
+  "start": 0.0,
+  "end": 3.265
+ },
+ {
+  "text": "A seven-year-old limps with knee pain, but the knee is normal. Using Hilton's law, what else should be examined, and why?",
+  "who": null,
+  "start": 3.865,
+  "end": 12.437
+ },
+ {
+  "pause": true,
+  "start": 13.237,
+  "end": 18.237
+ },
+ {
+  "text": "Three marking points.",
+  "who": null,
+  "start": 18.237,
+  "end": 19.461
+ },
+ {
+  "text": "One. Hilton's law: the nerve to a joint also supplies the muscles moving it and the skin over their attachments.",
+  "who": null,
+  "start": 20.061,
+  "end": 28.224
+ },
+ {
+  "text": "Two. The obturator and femoral nerves supply both the hip and the knee.",
+  "who": null,
+  "start": 28.824,
+  "end": 34.131
+ },
+ {
+  "text": "Three. So pain from the hip can be felt in the knee. Knee pain in a child? Examine the hip too.",
+  "who": null,
+  "start": 34.731,
+  "end": 43.302
+ }
+]
