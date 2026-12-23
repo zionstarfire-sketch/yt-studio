@@ -1,0 +1,43 @@
+[
+ {
+  "text": "Exam question. A man with years of heavy drinking is confused and unsteady, and his eyes won't move properly. A glucose drip makes him worse. Which vitamin is missing? A: vitamin C. B: thiamine. C: biotin.",
+  "who": null,
+  "start": 0.0,
+  "end": 13.355
+ },
+ {
+  "pause": true,
+  "start": 13.955,
+  "end": 16.955
+ },
+ {
+  "text": "It's B, thiamine. It makes thiamine pyrophosphate, the cofactor pyruvate dehydrogenase needs.",
+  "who": null,
+  "start": 16.955,
+  "end": 23.909
+ },
+ {
+  "text": "Without it, the gate from pyruvate into the Krebs cycle barely opens. The brain runs almost entirely on glucose, so it's hit first.",
+  "who": null,
+  "start": 24.509,
+  "end": 32.936
+ },
+ {
+  "text": "Extra glucose only pushes more pyruvate at a gate that can't open. That's why thiamine goes before glucose.",
+  "who": null,
+  "start": 33.536,
+  "end": 41.024
+ },
+ {
+  "text": "This is Wernicke's encephalopathy. The triad spells CoA. Confusion. Ophthalmoplegia. Ataxia.",
+  "who": null,
+  "start": 41.624,
+  "end": 48.557
+ },
+ {
+  "text": "Follow for more exam questions.",
+  "who": null,
+  "start": 49.157,
+  "end": 51.952
+ }
+]
