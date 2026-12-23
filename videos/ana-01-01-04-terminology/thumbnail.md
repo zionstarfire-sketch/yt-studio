@@ -1,3 +1,12 @@
-# thumbnail: [TOPIC]
+# Thumbnail prompts (ChatGPT): Anatomical terminology · position, planes, directions, movements
 
-See videos/phys-01-01-what-is-physiology/thumbnail.md for a filled-in example.
+Upload Theo's reference sheets first (see `guides/thumbnails.md`), then paste **one** prompt. Try A first. Save as `thumbnail.png` in this video's Drive folder.
+The channel's first anatomy video: it should read "anatomy" at a glance (a body, not a cell), and look different from the physiology thumbnails.
+
+## A · "Learn the language" (recommended)
+> Using the character in the reference images exactly (same face, hairstyle, glasses, white coat, navy scrubs, stethoscope, hand-drawn ink and marker style), create a YouTube thumbnail, 16:9, 1280×720. On the left half, a simple faceless wooden artist's mannequin standing upright in the anatomical position: feet together, arms by the sides, palms facing the viewer with the thumbs pointing outward. Three thin hand-drawn sheets cut through it: one vertical sheet front-to-back down the middle, one vertical sheet side-to-side through the ears, one horizontal sheet at the waist. Only the side-to-side sheet is coloured warm yellow (#FFD45C); everything else is thick black ink on off-white paper (#FAF6EE). Theo on the right third, pointing at the mannequin with a confident half-smile. Big bold hand-drawn marker text across the top: "LEARN THE LANGUAGE". No other text, no labels. Clean, lots of empty space, readable on a phone screen.
+
+## B · "Arrow · Crown · Belt"
+> Using the character in the reference images exactly (same face, hairstyle, glasses, white coat, navy scrubs, stethoscope, hand-drawn ink and marker style), create a YouTube thumbnail, 16:9, 1280×720. In the centre, a simple hand-drawn faceless human outline standing with palms facing forward. Around it, three bold hand-drawn doodles: an arrow flying straight through the chest from front to back, a crown-like headband running from ear to ear, and a belt around the waist. The crown is coloured warm yellow (#FFD45C), the arrow and belt are black ink. Theo on the right, holding up three fingers, eyebrows raised. Off-white paper background (#FAF6EE), thick black ink, one yellow accent. Big hand-drawn marker text at the top: "ARROW · CROWN · BELT". No other text. Simple, bold, readable on a phone.
+
+**Check before saving:** spelling is right; Theo looks like Theo; the mannequin's palms face FORWARD with the thumbs on the outside (not palms against the thighs: that's the video's first exam trap); the side-to-side sheet passes through the ears; no face, no genitalia on the figure.
