@@ -11,7 +11,7 @@ Title, description (chapters as search phrases, mnemonics, free sheet + practice
 **Playlists:** Nerve and Muscle Physiology (main) · Action Potential and Nerve Physiology (search playlist).
 
 **End screen:** next video (Nerve conduction · myelin, saltatory conduction & fibre types) + subscribe + the Nerve & Muscle practice exam / playlist. Practice question on the end screen: see `questions.md`.
-**Cards:** ~VO03 (recall) → Resting membrane potential video · ~VO14 (pump trap) → Membrane Transport II (pumps) · ~VO25 → next video.
+**Cards:** ~VO03 (recall) → Membrane potentials (resting membrane potential) video · ~VO14 (pump trap) → Membrane Transport II (active transport, Na⁺/K⁺ pump) · ~VO25 → next video.
 
 **Shorts:** each Short gets "Related video" = this long video.
 

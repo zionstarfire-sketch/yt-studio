@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Now the spike. A graded potential nudges the membrane up to about minus fifty-five. Threshold.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.122
+ },
+ {
+  "text": "At threshold, enough sodium channels open that sodium coming in beats potassium going out.",
+  "who": null,
+  "start": 6.722,
+  "end": 12.437
+ },
+ {
+  "text": "And now it feeds itself. Sodium comes in, so the membrane depolarises more. That opens more sodium channels. So more sodium comes in.",
+  "who": null,
+  "start": 13.037,
+  "end": 22.424
+ },
+ {
+  "text": "That's a positive feedback loop. It's why the upstroke is so steep. Under half a millisecond.",
+  "who": null,
+  "start": 23.024,
+  "end": 29.555
+ }
+]

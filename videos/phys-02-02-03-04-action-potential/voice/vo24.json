@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Let's recap on one page.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "Graded potentials are FADS. They fade, add up, depend on stimulus size, and stay short range. Action potentials are ALL. All-or-none, long distance, locked out after each spike.",
+  "who": null,
+  "start": 2.641,
+  "end": 14.069
+ },
+ {
+  "text": "Threshold about minus fifty-five. Sodium storms in, up to about plus thirty. Inactivation gates shut, potassium strolls out, and it dips to about minus eighty before resting at minus seventy.",
+  "who": null,
+  "start": 14.669,
+  "end": 26.914
+ },
+ {
+  "text": "Absolute refractory period: absolutely not, because sodium channels are inactivated. Relative: really hard.",
+  "who": null,
+  "start": 27.514,
+  "end": 32.82
+ },
+ {
+  "text": "Rheobase is the floor. Chronaxie is the clock at double the floor. A slowly rising stimulus can fail. That's accommodation.",
+  "who": null,
+  "start": 33.42,
+  "end": 41.584
+ },
+ {
+  "text": "Final question for the comments. A patient's serum potassium rises sharply. Their muscles become weaker, not twitchier. Using the sodium channel's inactivation gate, explain why.",
+  "who": null,
+  "start": 42.184,
+  "end": 52.388
+ }
+]

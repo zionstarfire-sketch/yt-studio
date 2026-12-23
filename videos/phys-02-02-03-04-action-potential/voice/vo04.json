@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Part one. Graded potentials and action potentials.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.857
+ },
+ {
+  "text": "Here's the problem. One neuron gets inputs from thousands of other cells. Some push it up, some push it down. It has to turn all of that into one decision. Fire, or don't.",
+  "who": null,
+  "start": 3.457,
+  "end": 16.927
+ },
+ {
+  "text": "So it uses two kinds of signal. Small local ones that add up. And one big one that travels.",
+  "who": null,
+  "start": 17.527,
+  "end": 25.282
+ },
+ {
+  "text": "Picture it like this. This is an analogy. A graded potential is a ripple in a pond. Drop a bigger stone, you get a bigger ripple, and it dies away as it spreads. An action potential is a line of dominoes. Once the first one tips, the last one falls just as hard.",
+  "who": null,
+  "start": 25.882,
+  "end": 47.514
+ }
+]

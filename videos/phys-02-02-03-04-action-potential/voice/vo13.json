@@ -1,0 +1,44 @@
+[
+ {
+  "text": "Now potassium leaves the cell, down its gradient. Positive charge goes out, so the voltage falls back. Plus thirty, zero, minus seventy.",
+  "who": null,
+  "start": 0.0,
+  "end": 8.98
+ },
+ {
+  "text": "That's repolarisation. Potassium out.",
+  "who": null,
+  "start": 9.58,
+  "end": 11.212
+ },
+ {
+  "text": "But potassium channels are slow to close as well. For a moment, more of them are open than at rest. So the voltage dips toward potassium's minus ninety, to about minus eighty.",
+  "who": null,
+  "start": 11.812,
+  "end": 24.873
+ },
+ {
+  "text": "That's the afterhyperpolarisation, or undershoot. Then they close, and we're back at minus seventy.",
+  "who": null,
+  "start": 25.473,
+  "end": 31.188
+ },
+ {
+  "text": "Meanwhile the inactivation gates swing open again. The channels are reset and ready.",
+  "who": null,
+  "start": 31.788,
+  "end": 37.094
+ },
+ {
+  "text": "Here's a line to keep the whole spike in one breath. Sodium storms in. Potassium strolls out.",
+  "who": null,
+  "start": 37.694,
+  "end": 44.633
+ },
+ {
+  "text": "In your exam, write: the upstroke is due to sodium influx through voltage-gated sodium channels. Repolarisation is due to sodium channel inactivation and potassium efflux.",
+  "who": null,
+  "start": 45.233,
+  "end": 55.437
+ }
+]

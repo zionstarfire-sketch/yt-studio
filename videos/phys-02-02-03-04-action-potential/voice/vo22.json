@@ -1,0 +1,26 @@
+[
+ {
+  "text": "Last idea. The curve assumes a sharp, square pulse. What if the current creeps up slowly instead?",
+  "who": null,
+  "start": 0.0,
+  "end": 6.939
+ },
+ {
+  "text": "Then the nerve may not fire at all, even when the voltage passes the old threshold.",
+  "who": null,
+  "start": 7.739,
+  "end": 14.269
+ },
+ {
+  "text": "Because while the membrane creeps up, the inactivation gates have time to close, and more potassium channels open. So threshold drifts upward, away from the stimulus.",
+  "who": null,
+  "start": 14.869,
+  "end": 25.482
+ },
+ {
+  "text": "That's accommodation. A slowly rising stimulus is less effective than a sudden one. And it's the same slow inactivation you just saw in hyperkalaemia.",
+  "who": null,
+  "start": 26.082,
+  "end": 35.878
+ }
+]

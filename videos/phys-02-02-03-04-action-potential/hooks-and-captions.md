@@ -54,7 +54,7 @@ Say the main phrase early: VO02 must say "action potential" and "graded potentia
 >
 > Free mnemonic sheet: [link]
 > Free practice questions: [link to the Nerve & Muscle practice exam / web app]
-> Previous: Resting membrane potential [link] · Next: Nerve conduction · myelin, saltatory conduction & fibre types.
+> Previous: Membrane potentials · resting membrane potential [link] · Next: Nerve conduction · myelin, saltatory conduction & fibre types.
 >
 > Written & reviewed by an MBBS medical student. Educational content, not medical advice.
 > Sources: Guyton & Hall, Textbook of Medical Physiology, 14th ed., ch. 5; Ganong's Review of Medical Physiology, 26th ed., ch. 4; Boron & Boulpaep, Medical Physiology, 3rd ed., ch. 7; Katzung, Basic & Clinical Pharmacology, 15th ed., ch. 26.

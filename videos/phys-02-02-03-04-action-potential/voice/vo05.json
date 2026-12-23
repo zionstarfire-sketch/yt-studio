@@ -1,0 +1,38 @@
+[
+ {
+  "text": "A graded potential starts where a stimulus opens some channels, usually on the dendrites or the cell body.",
+  "who": null,
+  "start": 0.0,
+  "end": 7.347
+ },
+ {
+  "text": "Its size depends on the stimulus. A bit more transmitter, a bit more voltage change.",
+  "who": null,
+  "start": 7.947,
+  "end": 14.069
+ },
+ {
+  "text": "It can go either way. Depolarising, toward firing. Or hyperpolarising, away from it.",
+  "who": null,
+  "start": 14.669,
+  "end": 19.976
+ },
+ {
+  "text": "It spreads passively, by current leaking along the membrane. That's called electrotonic spread. Charge leaks out as it goes, so it shrinks with distance. It's decremental.",
+  "who": null,
+  "start": 20.576,
+  "end": 31.188
+ },
+ {
+  "text": "And graded potentials add up. Two arriving close together in time is temporal summation. Two from different places at once is spatial summation.",
+  "who": null,
+  "start": 31.788,
+  "end": 41.176
+ },
+ {
+  "text": "They all meet at the axon hillock. If the sum reaches threshold there, about minus fifty-five millivolts, the neuron fires.",
+  "who": null,
+  "start": 41.776,
+  "end": 49.939
+ }
+]

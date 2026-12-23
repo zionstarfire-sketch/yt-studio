@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint three. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "A muscle has a rheobase of three volts. What is its chronaxie? A: the time needed to fire it with a three-volt pulse. B: the time needed to fire it with a six-volt pulse. C: the strength needed for a one-millisecond pulse. D: the weakest pulse that can ever fire it.",
+  "who": null,
+  "start": 2.641,
+  "end": 23.457
+ },
+ {
+  "pause": true,
+  "start": 24.057,
+  "end": 27.057
+ },
+ {
+  "text": "It's B. Chronaxie is the duration needed at twice the rheobase. Twice three is six volts. D is the definition of rheobase itself. The floor, then the clock at double the floor.",
+  "who": null,
+  "start": 27.057,
+  "end": 40.118
+ }
+]

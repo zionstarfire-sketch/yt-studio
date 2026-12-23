@@ -23,7 +23,7 @@ Details: `guides/script-style.md` → "Subject styles".
 | 4 | phys-01-12-13-14-junctions-signalling | Phys | done | | | | | |
 | 5 | ana-01-01-04-terminology | Anat | done | | | | | done |
 | 6 | phys-01-15-16-17-membrane-potentials | Phys | done | | | | | |
-| 7 | phys-02-02-03-04-action-potential | Phys | done | done | | | | |
+| 7 | phys-02-02-03-04-action-potential | Phys | done | done | | scripts | done | done |
 | 8 | bcm-04-04-06-pdh-krebs | BCM | done | | | | | done |
 | 9 | phys-02-01-05-08-nerve-conduction | Phys | done | | | | | done |
 | 10 | ana-01-05-08-skin-skeleton-joints-muscles | Anat | | | | | | |

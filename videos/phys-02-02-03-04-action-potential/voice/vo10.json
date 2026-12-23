@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Everything depends on this protein, so let's look at it properly.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.49
+ },
+ {
+  "text": "The voltage-gated sodium channel has two gates.",
+  "who": null,
+  "start": 5.09,
+  "end": 7.947
+ },
+ {
+  "text": "On the outside, the activation gate. It's shut at rest and opens fast when the membrane depolarises.",
+  "who": null,
+  "start": 8.547,
+  "end": 15.486
+ },
+ {
+  "text": "On the inside, the inactivation gate. It's a ball on a chain. It's open at rest. When the membrane depolarises it swings in and plugs the pore. But it's slow, so it shuts a fraction of a millisecond after the activation gate opens.",
+  "who": null,
+  "start": 16.086,
+  "end": 33.637
+ },
+ {
+  "text": "So the channel has three states. Closed and ready. Open. And inactivated: plugged, and unable to open again until the membrane repolarises.",
+  "who": null,
+  "start": 34.237,
+  "end": 43.216
+ }
+]

@@ -1,0 +1,25 @@
+[
+ {
+  "text": "Checkpoint one. Pause and answer.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.041
+ },
+ {
+  "text": "Which property belongs to a graded potential, but not to an action potential? A: all-or-none. B: it can summate. C: it has a refractory period. D: it travels without decrement.",
+  "who": null,
+  "start": 2.641,
+  "end": 14.886
+ },
+ {
+  "pause": true,
+  "start": 15.486,
+  "end": 18.486
+ },
+ {
+  "text": "It's B. Graded potentials have no refractory period, so two of them can stack on top of each other. The other three are action potential rules. FADS versus ALL.",
+  "who": null,
+  "start": 18.486,
+  "end": 30.322
+ }
+]

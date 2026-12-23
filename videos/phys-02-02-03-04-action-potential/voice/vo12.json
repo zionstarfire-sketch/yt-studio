@@ -1,0 +1,32 @@
+[
+ {
+  "text": "The inside goes past zero and becomes positive. That positive part is called the overshoot.",
+  "who": null,
+  "start": 0.0,
+  "end": 6.122
+ },
+ {
+  "text": "It peaks at about plus thirty to plus thirty-five millivolts.",
+  "who": null,
+  "start": 6.722,
+  "end": 10.804
+ },
+ {
+  "text": "So why doesn't it reach sodium's plus sixty? Two reasons, happening together.",
+  "who": null,
+  "start": 11.404,
+  "end": 16.302
+ },
+ {
+  "text": "First, the inactivation gates swing shut. Sodium stops coming in.",
+  "who": null,
+  "start": 16.902,
+  "end": 20.984
+ },
+ {
+  "text": "Second, the potassium channels open. They're voltage-gated too, and they were triggered at threshold. They're just slow.",
+  "who": null,
+  "start": 21.584,
+  "end": 28.522
+ }
+]

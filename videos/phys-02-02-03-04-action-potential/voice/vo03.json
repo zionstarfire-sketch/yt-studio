@@ -1,0 +1,55 @@
+[
+ {
+  "text": "Quick recall first. Three questions. Pause if you need to.",
+  "who": null,
+  "start": 0.0,
+  "end": 4.082
+ },
+ {
+  "text": "One. What is the equilibrium potential for potassium in a typical nerve cell?",
+  "who": null,
+  "start": 4.682,
+  "end": 9.988
+ },
+ {
+  "text": "Two. Why is the resting membrane potential so close to the potassium value?",
+  "who": null,
+  "start": 10.788,
+  "end": 16.094
+ },
+ {
+  "text": "Three. From the transport video: how many sodium and potassium ions does one turn of the sodium–potassium pump move?",
+  "who": null,
+  "start": 16.894,
+  "end": 24.649
+ },
+ {
+  "pause": true,
+  "start": 25.449,
+  "end": 28.449
+ },
+ {
+  "text": "One. About minus ninety millivolts. Sodium's is about plus sixty.",
+  "who": null,
+  "start": 28.449,
+  "end": 32.531
+ },
+ {
+  "text": "Two. At rest, the membrane is far more permeable to potassium, through leak channels. So potassium sets the voltage.",
+  "who": null,
+  "start": 33.131,
+  "end": 40.886
+ },
+ {
+  "text": "Three. Three sodium out, two potassium in, for one ATP.",
+  "who": null,
+  "start": 41.486,
+  "end": 45.567
+ },
+ {
+  "text": "Hold on to that first answer. Today the voltage swings between those two numbers.",
+  "who": null,
+  "start": 46.167,
+  "end": 51.882
+ }
+]

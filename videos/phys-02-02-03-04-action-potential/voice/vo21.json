@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Let's read one. Here's a nerve's curve.",
+  "who": null,
+  "start": 0.0,
+  "end": 2.857
+ },
+ {
+  "text": "It flattens at two volts. So the rheobase is two volts.",
+  "who": null,
+  "start": 3.457,
+  "end": 7.947
+ },
+ {
+  "text": "Double it. Four volts. Go across to the curve, and down. The curve crosses four volts at nought point three milliseconds. That's the chronaxie.",
+  "who": null,
+  "start": 8.547,
+  "end": 18.343
+ },
+ {
+  "text": "Now a question. You give a three-volt pulse. How long must it last? Go across at three volts. It meets the curve at about nought point six milliseconds. Anything shorter fails.",
+  "who": null,
+  "start": 18.943,
+  "end": 31.596
+ },
+ {
+  "text": "And a one-and-a-half-volt pulse? That's below rheobase. It never fires, however long you hold it.",
+  "who": null,
+  "start": 32.196,
+  "end": 38.318
+ }
+]
