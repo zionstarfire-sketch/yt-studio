@@ -88,9 +88,10 @@ if (S === 'A') {
   scene.fog.density = 0.012;
   const GX = .45, CW = 5, CH = 10, CD = 6; // membranes at x = ±GX, cells 5 wide, 10 tall (y -5..5), 6 deep (z -3..3)
   const cellM = glass('#d9cdf0', .22, { roughness: .3 }), wallM = glass('#f3a37e', .38);
+  const cellMR = cellM.clone(), wallMR = wallM.clone();
   for (const s of [-1, 1]) {
-    const b = new THREE.Mesh(new RoundedBoxGeometry(CW, CH, CD, 4, .6), cellM); b.position.set(s * (GX + CW / 2), 0, 0); b.renderOrder = 2; scene.add(b);
-    const w = new THREE.Mesh(new THREE.BoxGeometry(.1, CH - 1.0, CD - 1.0), wallM); w.position.set(s * GX, 0, 0); scene.add(w);
+    const b = new THREE.Mesh(new RoundedBoxGeometry(CW, CH, CD, 4, .6), s > 0 ? cellMR : cellM); b.position.set(s * (GX + CW / 2), 0, 0); b.renderOrder = 2; scene.add(b);
+    const w = new THREE.Mesh(new THREE.BoxGeometry(.1, CH - 1.0, CD - 1.0), s > 0 ? wallMR : wallM); w.position.set(s * GX, 0, 0); scene.add(w);
     const n = sphere(1.3, glass('#b9a7e0', .5), 28, 20); n.position.set(s * (GX + CW / 2 + .5), -1.2, -1.2); scene.add(n);
     const mv = []; for (let i = 0; i < 9; i++) for (let k = 0; k < 11; k++) mv.push({ p: V3(s * (GX + .45 + i * .5), CH / 2 + .3, -2.5 + k * .5), sv: V3(.09, .2, .09) });
     inst(new THREE.CapsuleGeometry(1, 1, 4, 8), mat('#cbb9ec'), mv); }
@@ -107,7 +108,7 @@ if (S === 'A') {
   const DP = V3(0, .4, 1.4), plM = glowM(C.plaque), cadM = glowM(C.cadherin), filM = glowM(C.filament);
   for (const s of [-1, 1]) { const pl = new THREE.Mesh(new THREE.CylinderGeometry(.75, .75, .18, 32), plM); pl.rotation.z = Math.PI / 2; pl.position.set(s * (GX + .17), DP.y, DP.z); scene.add(pl);
     const pl2 = new THREE.Mesh(new THREE.CylinderGeometry(.6, .6, .12, 32), plM); pl2.rotation.z = Math.PI / 2; pl2.position.set(s * (GX + .42), DP.y, DP.z); scene.add(pl2); }
-  const cads = []; for (let a = 0; a < 3; a++) for (let b = 0; b < 3; b++) { if ((a - 1) * (b - 1) !== 0 && rnd() < .0) continue; const y = DP.y + (a - 1) * .38, z = DP.z + (b - 1) * .38;
+  const cads = []; for (let a = 0; a < 3; a++) for (let b = 0; b < 3; b++) { const y = DP.y + (a - 1) * .38, z = DP.z + (b - 1) * .38;
     for (const s of [-1, 1]) { const c = capsule(.045, 1, cadM); c.rotation.z = Math.PI / 2; scene.add(c); const tip = sphere(.085, cadM, 10, 8); scene.add(tip); cads.push({ c, tip, s, y, z }); } }
   const fils = []; for (const s of [-1, 1]) for (let i = 0; i < 7; i++) { const a = (i / 6 - .5) * 2.3, out = 2.6 + (i % 3) * .4;
     const p0 = V3(s * (GX + .5), DP.y + Math.sin(a) * .35, DP.z + Math.cos(a) * .25 - .1);
@@ -116,11 +117,11 @@ if (S === 'A') {
     fils.push(tube(pts, .05, filM, 48)); }
   const haloD = halo(DP);
   // --- gap junction at y = -2.6, z = 1.2: hero connexon pair + 6 neighbours (plaque). Connexins = 6 purple rods around a pore (axis x)
-  const GP = V3(0, -2.6, 1.2), cxM = glowM(C.connexin, 0); cxM.transparent = true, RR = .25, LEN = .62;
+  const GP = V3(0, -2.6, 1.2), cxM = glowM(C.connexin, 0), RR = .25, LEN = .62; cxM.transparent = true;
   const cxI = new THREE.InstancedMesh(new THREE.CapsuleGeometry(.1, LEN - .2, 4, 10), cxM, 12); scene.add(cxI);
-  const cxStart = []; for (let i = 0; i < 12; i++) cxStart.push(V3((i < 6 ? -1 : 1) * (2.4 + rnd() * 1.4), GP.y + (rnd() - .5) * 2.4, GP.z + (rnd() - .5) * 2.4));
-  const nbrOff = [[.8, 0], [-.8, 0], [.4, -.7], [-.4, -.7], [0, -1.4], [.8, -1.4]];
-  const nbI = new THREE.InstancedMesh(new THREE.CapsuleGeometry(.1, LEN - .2, 4, 10), mat(C.connexin), 6 * 12); scene.add(nbI);
+  const cxStart = []; for (let i = 0; i < 12; i++) cxStart.push(V3((i < 6 ? -1 : 1) * (1.6 + rnd() * 1.0), GP.y + (rnd() - .5) * 2.6, GP.z + (rnd() - .5) * 2.6));
+  const nbrOff = [[.55, -.95], [-.55, -.95], [0, -1.9]];
+  const nbI = new THREE.InstancedMesh(new THREE.CapsuleGeometry(.1, LEN - .2, 4, 10), mat(C.connexin), nbrOff.length * 12); scene.add(nbI);
   const nbList = []; nbrOff.forEach(([dy, dz]) => { for (let i = 0; i < 12; i++) nbList.push({ dy, dz, i }); });
   const haloG = halo(GP);
   const ionM = mat(C.ion, { emissive: C.ion, emissiveIntensity: .55, roughness: .2 }), NION = 16;
@@ -134,13 +135,15 @@ if (S === 'A') {
     { t0: 0, t1: 8, a: [[-5.5, 5, 20.5], [1.2, -.3, 0]], b: [[-2.2, 3.8, 19], [1.2, -.4, 0]] },
     { t0: 8, t1: 14, a: [[-3.8, 4.7, 6.6], [.3, 3.85, .2]], b: [[-3.3, 4.6, 6.0], [.3, 3.85, .3]] },
     { t0: 14, t1: 20, a: [[-3.4, 2.4, 6.6], [.4, .3, .6]], b: [[-2.7, 2.0, 5.8], [.5, .3, .7]] },
-    { t0: 20, t1: 23.2, a: [[3.0, -1.3, 4.6], [.1, -2.6, 1.2]], b: [[2.7, -1.4, 4.3], [.1, -2.6, 1.2]] },
-    { t0: 23.2, t1: 25.6, a: [[2.7, -1.4, 4.3], [.1, -2.6, 1.2]], b: [[.4, -1.8, 5.4], [.2, -2.6, 1.2]] },
+    { t0: 20, t1: 23.2, a: [[3.9, -2.1, 2.0], [.0, -2.6, 1.2]], b: [[3.5, -2.2, 1.95], [.0, -2.6, 1.2]] },
+    { t0: 23.2, t1: 25.6, a: [[3.5, -2.2, 1.95], [.0, -2.6, 1.2]], b: [[.4, -1.8, 5.4], [.2, -2.6, 1.2]] },
     { t0: 25.6, t1: 30, a: [[.4, -1.8, 5.4], [.2, -2.6, 1.2]], b: [[.3, -1.9, 4.9], [.2, -2.6, 1.2]] }];
   update = t => {
     const sh = SH.find(s => t < s.t1) || SH[SH.length - 1], k = (t - sh.t0) / (sh.t1 - sh.t0), kk = sh.t0 >= 23 && sh.t0 < 25 ? ease(k) : k;
     cam.position.set(...sh.a[0].map((v, i) => lerp(v, sh.b[0][i], kk))); cam.lookAt(...sh.a[1].map((v, i) => lerp(v, sh.b[1][i], kk)));
     if (t < 8) cam.setViewOffset(W, H, -W * .12, 0, W, H); else cam.setViewOffset(W, H, -W * .1, 0, W, H);
+    // the right cell turns almost clear while the camera looks through it at the connexons (20-25.6)
+    const clr = t >= 20 && t < 25.6 ? ease((t - 20) / .01) * (1 - ease((t - 24.6) / 1)) : 0; cellMR.opacity = lerp(.22, .05, clr); wallMR.opacity = lerp(.38, .1, clr);
     // overview glows one by one (then fade before the close-ups)
     const pulse = (t0) => t < 8 ? ease((t - t0) / .6) * (.75 + .25 * Math.sin((t - t0) * 4)) : 0;
     [[haloT, 2, tjM, 1.6], [haloD, 3.5, plM, 1.5], [haloG, 5, cxM, 1.2]].forEach(([h, t0, m, s]) => { const g = pulse(t0); h.material.opacity = .32 * g; h.scale.setScalar(s * (1 + .08 * Math.sin(t * 3))); m.emissiveIntensity = .55 * g; });
@@ -158,7 +161,7 @@ if (S === 'A') {
     const asmK = t < 20 ? 1 : ease((t - 20.5) / 2.5), dockK = t < 20 ? 1 : ease((t - 23.2) / 1.8);
     for (let i = 0; i < 12; i++) { const s = i < 6 ? -1 : 1, a = (i % 6) / 6 * Math.PI * 2 + (s > 0 ? Math.PI / 6 : 0) * 0;
       const xTarget = s * lerp(GX + .55, LEN / 2 + .005, dockK); const tgt = V3(xTarget, GP.y + Math.cos(a) * RR, GP.z + Math.sin(a) * RR);
-      const kI = t < 20 ? 1 : ease((t - 20.5 - (i < 6 ? 0 : 1.0) - (i % 6) * .12) / 1.4); P.copy(cxStart[i]).lerp(tgt, kI); setI(cxI, i, P, 1, [0, 0, Math.PI / 2 + (1 - kI) * (i * 1.3)]); }
+      const kI = t < 20 ? 1 : ease((t - 20.5 - (i < 6 ? 1.0 : 0) - (i % 6) * .12) / 1.4); P.copy(cxStart[i]).lerp(tgt, kI); setI(cxI, i, P, 1, [0, 0, Math.PI / 2 + (1 - kI) * (i * 1.3)]); }
     cxI.instanceMatrix.needsUpdate = true; cxM.opacity = t >= 25 ? lerp(1, .5, ease((t - 25) / 1)) : 1; cxM.depthWrite = cxM.opacity > .99;
     const nbV = t < 20 ? 1 : ease((t - 25.5) / 2);
     nbList.forEach((o, j) => { const s = o.i < 6 ? -1 : 1, a = (o.i % 6) / 6 * Math.PI * 2; P.set(s * (LEN / 2 + .005), GP.y + o.dy + Math.cos(a) * RR, GP.z + o.dz + Math.sin(a) * RR); setI(nbI, j, P, nbV < .01 ? .001 : nbV, [0, 0, Math.PI / 2]); });
@@ -175,7 +178,7 @@ if (S === 'A') {
 // ================================================================ B / D · G-protein switch (+ cholera variant)
 if (S === 'B' || S === 'D') {
   scene.fog.density = 0.02; const Y = 1.25, ZF = 5.2, RX = -3.2, AX = 3.4, D = S === 'D';
-  bilayer(30, 12, 0, 0, (x, z) => Math.hypot(x - RX, z - ZF) < 1.6 || (Math.abs(x - AX) < 1.5 && Math.abs(z - ZF) < 1.1)));
+  bilayer(30, 12, 0, 0, (x, z) => Math.hypot(x - RX, z - ZF) < 1.6 || (Math.abs(x - AX) < 1.5 && Math.abs(z - ZF) < 1.1));
   // seven-pass receptor: 7 helices on an oval, 3 extracellular + 3 intracellular loops, N-tail out, C-tail in
   const recM = glowM(C.receptor), rec = new THREE.Group(); rec.position.set(RX, 0, ZF); scene.add(rec); const hel = [];
   for (let i = 0; i < 7; i++) { const a = -i / 7 * Math.PI * 2 + 2.2; const h = capsule(.3, 2.5, recM); h.position.set(Math.cos(a) * 1.0, 0, Math.sin(a) * .85); h.rotation.z = (i % 2 ? .12 : -.12); rec.add(h); hel.push(h); }
@@ -218,7 +221,7 @@ if (S === 'B' || S === 'D') {
   const NC = D ? 320 : 140, cI = new THREE.InstancedMesh(campMesh(), mat(C.camp, { emissive: C.camp, emissiveIntensity: .3 }), NC); scene.add(cI);
   const cOrigin = V3(AX, -3.1, ZF + .3);
   const cDat = []; for (let i = 0; i < NC; i++) { const th = Math.PI * (.08 + .84 * rnd()), ph = (rnd() - .5) * 1.4; cDat.push({ d: V3(Math.cos(th), -Math.sin(th) * .75 - .15, Math.sin(ph) * .9), r: 2.2 + rnd() * 5.5, w: rnd() * 6, rs: rnd() * 6 }); }
-  const born = D ? (i => i / 30 * (1 - 0) + 0 - 1.2 + (i > 30 ? (i - 30) / 24 * 0 : 0)) : (i => 12.6 + 6 * Math.sqrt(i / NC) * Math.sqrt(i / NC) * 0 + i / NC * 5.9);
+  const born = i => 12.6 + i / NC * 5.9; // B: ~24 cAMP per second while the cyclase is on
   // D: cAMP already present at t=0 (first 40 born before 0), then ~18/s
   const bornD = i => i < 40 ? -2.5 + i / 40 * 2.5 : (i - 40) / 18;
   // timeline helpers
@@ -227,11 +230,11 @@ if (S === 'B' || S === 'D') {
   Object.assign(anchors, { receptor: () => V3(RX - .6, 2.9, ZF + .4), hormone: () => hor.position.clone(), alpha: () => alpha.position.clone().add(V3(.2, -.6, .6)), beta: () => beta.position.clone().add(V3(0, -.5, .3)),
     gamma: () => gam.position.clone(), gdp: () => gdp.g.position.clone(), gtp: () => gtp.g.position.clone(), cyclase: () => V3(AX + .2, -3.4, ZF + .5), camp: () => cI.userData.anchor ? cI.userData.anchor.clone() : cOrigin.clone(),
     timer: () => timer.position.clone().add(V3(0, tR, 0)), toxin: () => tox.position.clone(), outside: () => V3(-7, 3.2, ZF), inside: () => V3(-7, -3.2, ZF) });
-  const keysB = [[0, [-1.5, 3.2, 22], [-1.4, -.6, ZF]], [4, [-2.0, 3.4, 21], [-2.0, -.2, ZF]], [7, [-2.2, 1.6, 18.5], [-2.1, -1.0, ZF]], [10, [-1.6, 1.2, 18.5], [-1.4, -1.3, ZF]],
-    [12.5, [.2, 1.0, 19.5], [.6, -1.8, ZF]], [18.5, [.6, .6, 20.5], [.8, -2.2, ZF]], [19.5, [.4, .8, 20.5], [.5, -2.0, ZF]], [23, [-1, 2.4, 22], [-.8, -1.0, ZF]], [25, [-1, 2.5, 22.5], [-.8, -1.0, ZF]]];
-  const keysD = [[0, [1.2, .4, 17], [1.5, -2.0, ZF]], [4, [1.4, .2, 16.3], [1.7, -2.1, ZF]], [8, [.8, .8, 19], [1.2, -2.0, ZF]], [16, [.2, 1.8, 25], [.8, -2.4, ZF]]];
+  const keysB = [[0, [-1.2, 1.8, 19.5], [-1.0, -.4, ZF]], [4, [-1.6, 2.0, 18.8], [-1.6, -.2, ZF]], [7, [-2.0, 1.0, 17.5], [-1.9, -.7, ZF]], [10, [-1.4, .8, 17.5], [-1.2, -.9, ZF]],
+    [12.5, [.4, .4, 18.5], [.7, -1.5, ZF]], [18.5, [.6, .0, 19.2], [.8, -1.9, ZF]], [19.5, [.4, .2, 19.2], [.5, -1.7, ZF]], [23, [-1, 1.4, 19.5], [-.8, -.6, ZF]], [25, [-1, 1.4, 19.8], [-.8, -.6, ZF]]];
+  const keysD = [[0, [1.0, 1.0, 18.5], [1.3, -1.2, ZF]], [4, [1.2, .8, 17.8], [1.5, -1.3, ZF]], [8, [.8, .8, 19.5], [1.2, -1.8, ZF]], [16, [.2, 1.8, 25], [.8, -2.4, ZF]]];
   update = t => {
-    camPath(D ? keysD : keysB, t); cam.setViewOffset(W, H, -W * .12, 0, W, H);
+    camPath(D ? keysD : keysB, t); cam.setViewOffset(W, H, -W * .18, 0, W, H);
     // hormone in, (out)
     const hin = ease((t - T.hor[0]) / (T.hor[1] - T.hor[0])), hout = ease((t - T.horOut[0]) / (T.horOut[1] - T.horOut[0])), pocket = V3(RX, 1.75, ZF + .1);
     hor.position.copy(V3(RX + 2.2, 7.5, ZF + 2).lerp(pocket, hin)).lerp(V3(RX - 2.5, 7.5, ZF + 2), hout); hor.rotation.set(t * .5, t * .35, 0);
@@ -252,7 +255,7 @@ if (S === 'B' || S === 'D') {
     // timer: appears with ON, fills to full at hydrolysis (B); in D fills to .6, jams, shudders, turns plum
     timer.position.copy(alpha.position).add(V3(0, 0, .2)); timer.visible = on > .02 || (D && t > 0);
     if (!D) { arc.grow(cl((t - T.on) / (T.hyd - T.on))); ringBg.material.opacity = .35 * on; arcM.emissiveIntensity = .8 * on; }
-    else { const fill = Math.min(.6, .45 + (t / 8) * .15 + 0) ; const jam = ease((t - 4.5) / 1.5); arc.grow(t < 4.5 ? .45 + t / 4.5 * .15 : .6 + .015 * Math.sin(t * 40) * (1 - ease((t - 8) / 1)));
+    else { const jam = ease((t - 4.5) / 1.5); arc.grow(t < 4.5 ? .45 + t / 4.5 * .15 : .6 + .015 * Math.sin(t * 40) * (1 - ease((t - 8) / 1)));
       arcM.color.set('#fff2cf').lerp(new THREE.Color(C.toxin), jam); arcM.emissive.set('#ffe6a6').lerp(new THREE.Color(C.toxin), jam); ringBg.material.opacity = .35;
       timer.rotation.z = (t > 4.5 && t < 9) ? .05 * Math.sin(t * 37) * (1 - ease((t - 8) / 1)) : 0; }
     // toxin (D) drifts in from lower right, locks on alpha's GTPase site (next to the timer at its top-right)
@@ -272,7 +275,7 @@ if (S === 'B' || S === 'D') {
 if (S === 'C') {
   scene.fog.density = 0.018; const Y = 1.25, ZF = 5.2, RX = -5.2, PX = -1.6;
   const PIPX = [.1, 1.25, 2.4], PIPZ = ZF + .15, KX = 1.25; // three hero PIP2 in the inner leaflet front row; PKC lands at the middle one
-  bilayer(30, 12, 0, 0, (x, z, s) => Math.hypot(x - RX, z - ZF) < 1.6 || (Math.hypot(x - PX, z - ZF) < .9 && s < 0) || (s < 0 && PIPX.some(px => Math.hypot(x - px, z - PIPZ) < .35))));
+  bilayer(30, 12, 0, 0, (x, z, s) => Math.hypot(x - RX, z - ZF) < 1.6 || (Math.hypot(x - PX, z - ZF) < .9 && s < 0) || (s < 0 && PIPX.some(px => Math.hypot(x - px, z - PIPZ) < .35)));
   // compact seven-pass receptor (same look as B)
   const recM = glowM(C.receptor), rec = new THREE.Group(); rec.position.set(RX, 0, ZF); scene.add(rec);
   for (let i = 0; i < 7; i++) { const a = -i / 7 * Math.PI * 2 + 2.2; const h = capsule(.3, 2.5, recM); h.position.set(Math.cos(a) * 1.0, 0, Math.sin(a) * .85); h.rotation.z = (i % 2 ? .12 : -.12); rec.add(h); }
@@ -299,7 +302,7 @@ if (S === 'C') {
   const caM = mat(C.ion, { emissive: C.ion, emissiveIntensity: .9, roughness: .2 });
   const storeN = 70, store = []; for (let i = 0; i < storeN; i++) store.push({ p: V3(ERX + (rnd() - .5) * 9, ERY + (rnd() - .5) * 1.3, ZF - .6 + (rnd() - .5) * 1.3) });
   const stI = inst(new THREE.SphereGeometry(.12, 10, 8), caM, store.map(s => ({ p: s.p })));
-  const CHX = [.1, 1.5, 2.9], ipR = new THREE.MeshPhysicalMaterial(); const irM = glowM(C.receptor);
+  const CHX = [.1, 1.5, 2.9], irM = glowM(C.receptor);
   CHX.forEach(x => { for (let i = 0; i < 4; i++) { const a = i / 4 * Math.PI * 2 + .4; const h = capsule(.17, .7, irM); h.position.set(x + Math.cos(a) * .25, ERY + 1.2, ZF - .1 + Math.sin(a) * .25); scene.add(h); } });
   // calcium burst: ions leave each channel top and spread up/outward
   const NCa = 150, caI = new THREE.InstancedMesh(new THREE.SphereGeometry(.15, 12, 8), caM, NCa); scene.add(caI);
@@ -339,6 +342,7 @@ if (S === 'C') {
   };
 }
 
+scene.traverse(o => { o.frustumCulled = false; }); // instanced sets move every frame: never cull on stale bounds
 window.renderAt = t => { update(t); renderer.render(scene, cam); };
 window.proj = (t, names) => { update(t); cam.updateMatrixWorld(); return Object.fromEntries((names || Object.keys(anchors)).map(n => { const v = anchors[n]().project(cam);
   return [n, [Math.round((v.x + 1) / 2 * 1920), Math.round((1 - v.y) / 2 * 1080), v.z < 1 ? 1 : 0]]; })); };

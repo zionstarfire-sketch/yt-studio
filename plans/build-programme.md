@@ -20,7 +20,7 @@ Details: `guides/script-style.md` → "Subject styles".
 | 1 | phys-01-08-09-11-transport-2-active | Phys | done | done | | scripts | done | done |
 | 2 | phys-01-10-18-water-osmosis | Phys | done | done | | scripts | done | done |
 | 3 | bcm-04-01-03-bioenergetics-1 | BCM | done | done | | scripts | done | done |
-| 4 | phys-01-12-13-14-junctions-signalling | Phys | done | | | scripts | done | done |
+| 4 | phys-01-12-13-14-junctions-signalling | Phys | done | done | | scripts | done | done |
 | 5 | ana-01-01-04-terminology | Anat | done | | | scripts | done | done |
 | 6 | phys-01-15-16-17-membrane-potentials | Phys | done | done | | scripts | done | done |
 | 7 | phys-02-02-03-04-action-potential | Phys | done | done | | scripts | done | done |
