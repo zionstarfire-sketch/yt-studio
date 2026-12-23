@@ -39,6 +39,33 @@ hook (a problem/case, ≤ 20 s) → "by the end you'll be able to…" (3 lines) 
 ### Kit builders for these formats
 `K.recall`, `K.trap`, `K.worked` (in `tools/kit.js`, next to `K.mcq`), plus `K.chain`, `K.compare`, `K.mnemonic`, `K.sticky`, `K.tipPage`.
 
+## Subject styles (owner's rule, 23 Dec 2026): same Lecture v2 skeleton, different emphasis
+### Physiology = in-depth understanding
+- Every mechanism as a cause → effect chain the student could rebuild from scratch in an exam ("because… so… which means…").
+- At least two "what happens if…" questions per part (block it, double it, remove it, disease X) answered from the mechanism alone.
+- Graphs are drawn while explained (axes first, then the curve phase by phase), never shown finished.
+- One worked number per formula; one clinical case per video that needs the mechanism to solve.
+
+### Anatomy = memorisation and knowledge accumulation
+- **Picture → term pairs:** every term is said while its picture is on screen; the term is repeated 3 times in the video (first meeting, recall round, recap).
+- **Rapid-fire recall rounds** every 3–4 minutes (`K.recall` with 5 items, 2-second pause): point at a picture, name it. Earlier rounds come back later (spaced repetition inside the video).
+- **A mnemonic for every list** and a "memory hook" for every odd fact (why it's called that, a story, a shape). Name origins (Latin/Greek) when they help remember.
+- **"If you cut / break this…"** one-line clinical anchors (e.g. which movement is lost), because a consequence is remembered better than a list.
+- Builds up: each video lists what's now "in the bank" at the end ("you now know 34 terms"); the free retention PDF is the take-home version.
+
+### Biochemistry = clear explanation and strong analogies
+- **One running analogy per pathway** (a factory line, a bank account, a waterfall, a relay team), introduced before any molecule name and carried through the whole part; then each analogy piece is swapped for its real name on screen.
+- Big picture first: where it happens, what goes in, what comes out, why the cell bothers. Then the steps.
+- Structures only as much as the exam needs; energy and electrons are the story.
+- Clinical biochemistry hooks (poisons, deficiencies, inherited disorders) to show why each step matters.
+- Numbers that matter: ATP yields, ΔG signs, normal lab values.
+
+## The app and the free PDFs in every video (owner's request, 23 Dec 2026)
+- **Viva moment** once per video (oral drill, like the app's viva mode): "Viva question. Answer out loud before I do." *(pause 5 seconds)* then a model answer in 3 marking points. The same question goes into the bank with its marking points (`type: viva`).
+- **Free retention sheet:** the recap section ends with one line: "The full mnemonic sheet for this video is free, link in the description." Every video gets `retention.md` (rendered to a PDF in `downloads/`).
+- **Practice questions:** the end screen and description point to the free practice questions (the web app once v0 is live; until then the mock-exam video).
+- Never sell in the video: one line each, no hard push.
+
 ---
 
 **The user chose Test A (Dec 2026): "it teaches fast without wasting time and it gives idea on mnemonics and real exam facts".** This overrides the older "funny" rules below where they conflict. Reference: `videos/phys-01-01-03-foundations/script.md`.
