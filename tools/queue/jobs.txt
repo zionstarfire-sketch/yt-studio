@@ -13,3 +13,4 @@ v3-exam-render | python3 tools/exam/build.py videos/phys-01-06-07-transport-1-di
 # ---- build programme (23 Dec 2026): see plans/build-programme.md ----
 tts-setup | bash tools/tts/setup.sh && python3 -c "import kokoro_onnx"
 3d-phys-02-02-03-04-action-potential | bash videos/phys-02-02-03-04-action-potential/edit/render3d.sh
+3d-phys-01-10-18-water-osmosis | bash videos/phys-01-10-18-water-osmosis/edit/render3d.sh
