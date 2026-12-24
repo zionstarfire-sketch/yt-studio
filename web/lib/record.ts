@@ -130,7 +130,7 @@ export function parseRedo(input: string, v: RecVideo): { refs: Ref[]; unmatched:
 }
 
 // ---------- export ----------
-export async function buildZip(folder: string, takes: Take[], mode: 'full' | 'redo'): Promise<File> {
+export async function buildZip(folder: string, takes: Take[], mode: 'full' | 'redo', prefix = '', suffix = ''): Promise<File> {
   const sorted = takes.slice().sort((a, b) => a.section.localeCompare(b.section) || a.line - b.line);
   const files: Record<string, [Uint8Array, { level: 0 }]> = {};
   const lines = [];
@@ -143,7 +143,7 @@ export async function buildZip(folder: string, takes: Take[], mode: 'full' | 're
   files['manifest.json'] = [new TextEncoder().encode(JSON.stringify(manifest, null, 2)), { level: 0 }];
   const zip = zipSync(files);
   const stamp = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '');
-  return new File([zip as BlobPart], `${folder}-${mode === 'redo' ? 'redo' : 'lines'}-${stamp}.zip`, { type: 'application/zip' });
+  return new File([zip as BlobPart], `${prefix}${folder}-${mode === 'redo' ? 'redo' : 'lines'}${suffix}-${stamp}.zip`, { type: 'application/zip' });
 }
 
 export function download(file: File) {

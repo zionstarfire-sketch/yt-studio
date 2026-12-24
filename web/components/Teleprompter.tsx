@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { getJSON } from '@/lib/base';
 import {
   type FlatLine, type RecIndexItem, type RecVideo, type Ref, type Take,
-  allTakeIds, buildZip, deleteTakes, download, extFor, fileName, flatten, getTakes, parseRedo, pickMime, putTake, takeId,
+  allTakeIds, buildZip, deleteTakes, extFor, fileName, flatten, getTakes, parseRedo, pickMime, putTake, takeId,
 } from '@/lib/record';
 
 type Screen = 'pick' | 'video' | 'redo' | 'check' | 'rec' | 'export';
@@ -494,40 +494,64 @@ function Exporter({ video, flat, list, mode, takes, isDone, onJump, onDeleted }:
 }) {
   const [msg, setMsg] = useState('');
   const [busy, setBusy] = useState(false);
+  const [part, setPart] = useState('all');
+  const [ready, setReady] = useState<{ file: File; url: string } | null>(null);
   const scope = mode === 'redo' ? list : flat;
-  const chosen = scope.filter(isDone).map((l) => takes[takeId(video.folder, l.section, l.n)]);
+  // Parts of 6 sections, so a very long recording can go out in smaller zips if one big file won't save.
+  const secIds = [...new Set(scope.map((l) => l.section))];
+  const parts = secIds.length > 6 ? Array.from({ length: Math.ceil(secIds.length / 6) }, (_, i) => secIds.slice(i * 6, i * 6 + 6)) : [];
+  const inPart = (l: FlatLine) => part === 'all' || (parts[Number(part)] || []).includes(l.section);
+  const chosen = scope.filter((l) => isDone(l) && inPart(l)).map((l) => takes[takeId(video.folder, l.section, l.n)]);
   const missing = scope.map((l, i) => ({ l, i })).filter(({ l }) => !isDone(l));
   const bytes = chosen.reduce((a, t) => a + t.blob.size, 0);
+  const label = video.num ? `V${video.num}` : video.folder;
+  const nav = (typeof navigator !== 'undefined' ? navigator : undefined) as (Navigator & { canShare?: (d: ShareData) => boolean }) | undefined;
 
-  async function exportZip() {
-    setBusy(true); setMsg('');
+  useEffect(() => () => { if (ready) URL.revokeObjectURL(ready.url); }, [ready]);
+  useEffect(() => { setReady(null); }, [part]);
+
+  // Step 1: pack the zip (can take several seconds). Step 2 (a separate tap) saves or shares it, so the
+  // phone sees the save as coming straight from a tap and doesn't block it.
+  async function prepare() {
+    setBusy(true); setMsg(''); setReady(null);
     try {
-      const file = await buildZip(video.folder, chosen, mode);
-      const nav = navigator as Navigator & { canShare?: (d: ShareData) => boolean };
-      if (nav.canShare?.({ files: [file] })) {
-        try { await nav.share({ files: [file], title: file.name, text: `Voice lines for ${video.num ? `V${video.num} ` : ''}${video.folder}` }); setMsg(`Shared ${file.name}. Save it to the video's Google Drive folder.`); }
-        catch (e) { if ((e as Error).name !== 'AbortError') { download(file); setMsg(`Downloaded ${file.name}.`); } else setMsg('Share cancelled.'); }
-      } else {
-        download(file);
-        setMsg(`Downloaded ${file.name} (this browser can't share a zip). Upload it from Downloads to the video's Google Drive folder, or use “Share audio files”.`);
-      }
-    } catch (e) { setMsg(`Export failed: ${(e as Error).message}`); }
+      const suffix = part === 'all' ? '' : `-part${Number(part) + 1}`;
+      const file = await buildZip(video.folder, chosen, mode, video.num ? `V${video.num}-` : '', suffix);
+      setReady({ file, url: URL.createObjectURL(file) });
+      setMsg('Ready. Tap “Save zip to phone” (or “Share zip” to send it straight to Google Drive).');
+    } catch (e) { setMsg(`Couldn't pack the zip: ${(e as Error).name} ${(e as Error).message}. Try exporting one part at a time.`); }
     setBusy(false);
+  }
+  async function shareZip() {
+    if (!ready || !nav) return;
+    try { await nav.share({ files: [ready.file], title: ready.file.name, text: `Voice lines for ${label}` }); setMsg(`Shared ${ready.file.name}. Check it arrived in the Google Drive “Voice overs” folder.`); }
+    catch (e) { setMsg((e as Error).name === 'AbortError' ? 'Share cancelled.' : `Couldn't share (${(e as Error).name}). Use “Save zip to phone” instead.`); }
   }
   async function shareFiles() {
     const files = chosen.map((t) => new File([t.blob], fileName(t.section, t.line, t.ext), { type: t.mime.split(';')[0] }));
-    try { await navigator.share({ files, title: `${video.num ? `V${video.num} ` : ''}${video.folder} voice lines` }); setMsg(`Shared ${files.length} audio files.`); }
-    catch (e) { setMsg((e as Error).name === 'AbortError' ? 'Share cancelled.' : `Couldn't share: ${(e as Error).message}`); }
+    try { await navigator.share({ files, title: `${label} voice lines` }); setMsg(`Shared ${files.length} audio files.`); }
+    catch (e) { setMsg((e as Error).name === 'AbortError' ? 'Share cancelled.' : `Couldn't share ${files.length} files (${(e as Error).name}). Try one part at a time.`); }
   }
-  const canShareFiles = typeof navigator !== 'undefined' && !!(navigator as Navigator & { canShare?: (d: ShareData) => boolean }).canShare?.({ files: [new File([new Uint8Array(1)], 'x.webm', { type: 'audio/webm' })] });
+  const canShareFiles = !!nav?.canShare?.({ files: [new File([new Uint8Array(1)], 'x.webm', { type: 'audio/webm' })] });
+  const canShareZip = !!ready && !!nav?.canShare?.({ files: [ready.file] });
 
   return (
     <section>
       <h1 className="tp-h">Export {mode === 'redo' ? 'redo list' : 'takes'}</h1>
-      <p><b>{chosen.length}</b> of {scope.length} lines recorded · {(bytes / 1e6).toFixed(1)} MB</p>
+      {parts.length > 0 && (
+        <label className="tp-small">What to export{' '}
+          <select value={part} onChange={(e) => setPart(e.target.value)}>
+            <option value="all">Everything (one zip)</option>
+            {parts.map((p, i) => <option key={i} value={String(i)}>Part {i + 1}: {p[0].toUpperCase()}–{p[p.length - 1].toUpperCase()}</option>)}
+          </select>
+        </label>
+      )}
+      <p><b>{chosen.length}</b> lines in this export · {(bytes / 1e6).toFixed(1)} MB</p>
       <div className="tp-stack">
-        <button className="btn primary block" onClick={exportZip} disabled={busy || !chosen.length}>{busy ? 'Packing…' : 'Export zip'}</button>
-        {canShareFiles && <button className="btn block" onClick={shareFiles} disabled={!chosen.length}>Share audio files (no zip)</button>}
+        {!ready && <button className="btn primary block" onClick={prepare} disabled={busy || !chosen.length}>{busy ? 'Packing… (keep this page open)' : '1 · Prepare zip'}</button>}
+        {ready && <a className="btn primary block" href={ready.url} download={ready.file.name}>2 · Save zip to phone ({(ready.file.size / 1e6).toFixed(1)} MB)</a>}
+        {canShareZip && <button className="btn block" onClick={shareZip}>2 · Share zip (to Google Drive)</button>}
+        {canShareFiles && <button className="btn ghost block" onClick={shareFiles} disabled={!chosen.length}>Or share the audio files without a zip</button>}
       </div>
       {msg && <p className="tp-card" role="status">{msg}</p>}
       <p className="tp-small">One file per line, named <code>voNN-LL</code> (section, line), plus <code>manifest.json</code>. Put them in the video&apos;s Google Drive folder (or <code>videos/{video.folder}/voice/raw/lines/</code>); Claude does the rest.</p>
