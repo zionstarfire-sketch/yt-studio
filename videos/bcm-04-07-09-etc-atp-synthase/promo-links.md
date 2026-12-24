@@ -1,16 +1,16 @@
 # Tracked app links: bcm-04-07-09-etc-atp-synthase
 
-Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://YOUR-DOMAIN). Re-run after changing the domain.
+Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://yt-studio-8fo.pages.dev). Re-run after changing the domain.
 Every link opens this video's lesson page in the web app (video, free mnemonic sheet, practice quiz). The utm tags only say which video and which spot the visit came from; see `/stats/?key=…`.
 
 | Where | Link |
 |---|---|
-| Description (clickable) | https://YOUR-DOMAIN/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-07-09-etc-atp-synthase |
-| Pinned comment (clickable) | https://YOUR-DOMAIN/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=bcm-04-07-09-etc-atp-synthase |
-| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://YOUR-DOMAIN/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=end_screen&utm_campaign=bcm-04-07-09-etc-atp-synthase |
-| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://YOUR-DOMAIN/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=shorts&utm_campaign=bcm-04-07-09-etc-atp-synthase |
+| Description (clickable) | https://yt-studio-8fo.pages.dev/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-07-09-etc-atp-synthase |
+| Pinned comment (clickable) | https://yt-studio-8fo.pages.dev/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=bcm-04-07-09-etc-atp-synthase |
+| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://yt-studio-8fo.pages.dev/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=end_screen&utm_campaign=bcm-04-07-09-etc-atp-synthase |
+| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://yt-studio-8fo.pages.dev/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=shorts&utm_campaign=bcm-04-07-09-etc-atp-synthase |
 
-Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-07-09-etc-atp-synthase**
+Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-07-09-etc-atp-synthase**
 
 ## Description, ready to paste
 
@@ -42,7 +42,7 @@ Binding change: Loose, Tight, Open = Let Them Out
 0:00 Viva: explain the chemiosmotic theory
 0:00 Recap and final question
 
-Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-07-09-etc-atp-synthase
+Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-07-09-etc-atp-synthase
 Previous: Pyruvate Dehydrogenase & Krebs Cycle [link] · Next: Shuttles, ETC inhibitors and uncouplers (cyanide, oligomycin, brown fat).
 
 Sources: Lippincott Illustrated Reviews: Biochemistry, 8th ed., ch. 6 · Harper's Illustrated Biochemistry, 32nd ed., ch. 12–13 · Lehninger Principles of Biochemistry, 8th ed., ch. 19 · Guyton & Hall, Textbook of Medical Physiology, 14th ed., ch. 68.
@@ -54,5 +54,5 @@ Sound effects: original / CC0. *(If the oculus pack is used in the edit, add the
 
 ```
 Final question 🧠 The inner membrane springs a leak: protons flow back in WITHOUT going through ATP synthase. What happens to oxygen use, and what happens to ATP? Use the dam. Answer below and I'll reply 👇
-Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=bcm-04-07-09-etc-atp-synthase
+Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/bcm-04-07-09-etc-atp-synthase/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=bcm-04-07-09-etc-atp-synthase
 ```

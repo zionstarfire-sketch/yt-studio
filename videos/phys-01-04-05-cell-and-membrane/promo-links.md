@@ -1,16 +1,16 @@
 # Tracked app links: phys-01-04-05-cell-and-membrane
 
-Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://YOUR-DOMAIN). Re-run after changing the domain.
+Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://yt-studio-8fo.pages.dev). Re-run after changing the domain.
 Every link opens this video's lesson page in the web app (video, free mnemonic sheet, practice quiz). The utm tags only say which video and which spot the visit came from; see `/stats/?key=…`.
 
 | Where | Link |
 |---|---|
-| Description (clickable) | https://YOUR-DOMAIN/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-04-05-cell-and-membrane |
-| Pinned comment (clickable) | https://YOUR-DOMAIN/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-04-05-cell-and-membrane |
-| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://YOUR-DOMAIN/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=end_screen&utm_campaign=phys-01-04-05-cell-and-membrane |
-| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://YOUR-DOMAIN/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=shorts&utm_campaign=phys-01-04-05-cell-and-membrane |
+| Description (clickable) | https://yt-studio-8fo.pages.dev/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-04-05-cell-and-membrane |
+| Pinned comment (clickable) | https://yt-studio-8fo.pages.dev/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-04-05-cell-and-membrane |
+| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://yt-studio-8fo.pages.dev/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=end_screen&utm_campaign=phys-01-04-05-cell-and-membrane |
+| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://yt-studio-8fo.pages.dev/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=shorts&utm_campaign=phys-01-04-05-cell-and-membrane |
 
-Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-04-05-cell-and-membrane**
+Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-04-05-cell-and-membrane**
 
 ## Description, ready to paste
 
@@ -46,7 +46,7 @@ Membrane: Small and greasy gets through
 15:38 Checkpoint 3
 16:09 Recap and final question
 
-Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-04-05-cell-and-membrane
+Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-04-05-cell-and-membrane
 Previous: Physiology Foundations [link] · Next: Transport I, diffusion and Fick's law.
 Written & reviewed by an MBBS medical student. Educational content for students, not medical advice.
 Sources: Guyton & Hall, Textbook of Medical Physiology, 14th ed., ch. 2; Alberts et al., Molecular Biology of the Cell, 6th ed.; Robbins & Cotran Pathologic Basis of Disease, 10th ed.
@@ -57,5 +57,5 @@ Voiceover: the creator's own voice, generated with AI voice cloning. Music and s
 
 ```
 Final question 🧠 A drug stops microtubules from forming. Why does that stop a cancer cell from dividing? Answer below and I'll reply 👇
-Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-04-05-cell-and-membrane
+Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-01-04-05-cell-and-membrane/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-04-05-cell-and-membrane
 ```

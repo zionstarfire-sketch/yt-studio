@@ -1,16 +1,16 @@
 # Tracked app links: phys-01-10-18-water-osmosis
 
-Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://YOUR-DOMAIN). Re-run after changing the domain.
+Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://yt-studio-8fo.pages.dev). Re-run after changing the domain.
 Every link opens this video's lesson page in the web app (video, free mnemonic sheet, practice quiz). The utm tags only say which video and which spot the visit came from; see `/stats/?key=…`.
 
 | Where | Link |
 |---|---|
-| Description (clickable) | https://YOUR-DOMAIN/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-10-18-water-osmosis |
-| Pinned comment (clickable) | https://YOUR-DOMAIN/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-10-18-water-osmosis |
-| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://YOUR-DOMAIN/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=end_screen&utm_campaign=phys-01-10-18-water-osmosis |
-| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://YOUR-DOMAIN/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=shorts&utm_campaign=phys-01-10-18-water-osmosis |
+| Description (clickable) | https://yt-studio-8fo.pages.dev/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-10-18-water-osmosis |
+| Pinned comment (clickable) | https://yt-studio-8fo.pages.dev/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-10-18-water-osmosis |
+| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://yt-studio-8fo.pages.dev/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=end_screen&utm_campaign=phys-01-10-18-water-osmosis |
+| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://yt-studio-8fo.pages.dev/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=shorts&utm_campaign=phys-01-10-18-water-osmosis |
 
-Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-10-18-water-osmosis**
+Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-10-18-water-osmosis**
 
 ## Description, ready to paste
 
@@ -50,7 +50,7 @@ Cell volume: Decrease = Dump · Increase = Import
 0:00 Checkpoint 3
 0:00 Recap and final question
 
-Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-10-18-water-osmosis
+Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-10-18-water-osmosis
 Previous: Transport II, pumps, cotransport and vesicles [link] · Next: Junctions and cell signalling.
 
 Sources: Guyton & Hall, Textbook of Medical Physiology, 14th ed., ch. 4 and 25; Boron & Boulpaep, Medical Physiology, 3rd ed., ch. 5; Ganong's Review of Medical Physiology, 26th ed., ch. 1; Spasovski G et al., Clinical practice guideline on hyponatraemia, Eur J Endocrinol 2014;170:G1–G47; Verbalis JG et al., Hyponatremia expert panel recommendations, Am J Med 2013;126(10 Suppl 1):S1–S42.
@@ -62,5 +62,5 @@ Voiceover: the creator's own recorded voice. Music and sound effects: original /
 
 ```
 Final question 🧠 A patient already has a low sodium. Why could a lot of 5% dextrose make their brain swelling worse, even though the bag is isosmotic? Answer below and I'll reply 👇 · Free mnemonic sheet in the description.
-Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-10-18-water-osmosis
+Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-10-18-water-osmosis
 ```

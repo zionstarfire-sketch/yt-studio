@@ -1,16 +1,16 @@
 # Tracked app links: phys-01-06-07-transport-1-diffusion
 
-Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://YOUR-DOMAIN). Re-run after changing the domain.
+Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://yt-studio-8fo.pages.dev). Re-run after changing the domain.
 Every link opens this video's lesson page in the web app (video, free mnemonic sheet, practice quiz). The utm tags only say which video and which spot the visit came from; see `/stats/?key=…`.
 
 | Where | Link |
 |---|---|
-| Description (clickable) | https://YOUR-DOMAIN/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-06-07-transport-1-diffusion |
-| Pinned comment (clickable) | https://YOUR-DOMAIN/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-06-07-transport-1-diffusion |
-| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://YOUR-DOMAIN/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=end_screen&utm_campaign=phys-01-06-07-transport-1-diffusion |
-| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://YOUR-DOMAIN/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=shorts&utm_campaign=phys-01-06-07-transport-1-diffusion |
+| Description (clickable) | https://yt-studio-8fo.pages.dev/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-06-07-transport-1-diffusion |
+| Pinned comment (clickable) | https://yt-studio-8fo.pages.dev/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-06-07-transport-1-diffusion |
+| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://yt-studio-8fo.pages.dev/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=end_screen&utm_campaign=phys-01-06-07-transport-1-diffusion |
+| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://yt-studio-8fo.pages.dev/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=shorts&utm_campaign=phys-01-06-07-transport-1-diffusion |
 
-Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-06-07-transport-1-diffusion**
+Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-06-07-transport-1-diffusion**
 
 ## Description, ready to paste
 
@@ -45,7 +45,7 @@ GLUTs: 1 blood · 2 liver · 3 brain · 4 insulin
 13:42 Checkpoint 3
 14:17 Recap and final question
 
-Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-06-07-transport-1-diffusion
+Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-06-07-transport-1-diffusion
 Previous: The Cell and Its Membrane [link] · Next: Transport II, pumps, cotransport and vesicles.
 Written & reviewed by an MBBS medical student. Educational content for students, not medical advice. The patients in this video are invented teaching cases.
 Sources: Guyton & Hall, Textbook of Medical Physiology, 14th ed., ch. 4 and 40; Boron & Boulpaep, Medical Physiology, 3rd ed.; Farrell et al., CF diagnosis consensus guidelines, J Pediatr 2017.
@@ -56,5 +56,5 @@ Voiceover: the creator's own voice, generated with AI voice cloning. Music and s
 
 ```
 Final question 🧠 Why can a patient with mild lung fibrosis have a normal oxygen level at rest, but not during exercise? Answer below and I'll reply 👇
-Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-06-07-transport-1-diffusion
+Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-01-06-07-transport-1-diffusion/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-06-07-transport-1-diffusion
 ```
