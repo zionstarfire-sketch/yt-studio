@@ -3,23 +3,23 @@
   "text": "Checkpoint two. Pause and answer.",
   "who": null,
   "start": 0.0,
-  "end": 2.65
+  "end": 3.0
  },
  {
   "text": "Why does oral rehydration solution contain glucose as well as salt? A: glucose kills the cholera bacteria. B: glucose closes the CFTR channel. C: glucose and sodium are absorbed together through SGLT1, and water follows. D: glucose replaces the energy lost in diarrhoea.",
   "who": null,
-  "start": 3.25,
-  "end": 23.22
+  "start": 3.6,
+  "end": 24.71
  },
  {
   "pause": true,
-  "start": 24.12,
-  "end": 27.12
+  "start": 25.61,
+  "end": 28.61
  },
  {
   "text": "It's C. SGLT1 is untouched by cholera toxin. Glucose drags sodium in, and water follows the solute. That's secondary active transport saving lives.",
   "who": null,
-  "start": 27.12,
-  "end": 38.2
+  "start": 28.61,
+  "end": 39.11
  }
 ]

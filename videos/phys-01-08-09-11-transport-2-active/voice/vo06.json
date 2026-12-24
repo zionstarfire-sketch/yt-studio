@@ -3,42 +3,42 @@
   "text": "In your exam, write: the sodium–potassium ATPase moves three sodium ions out and two potassium ions in, for each ATP it uses.",
   "who": null,
   "start": 0.0,
-  "end": 11.19
+  "end": 10.72
  },
  {
   "text": "Memory trick: three salts out, two bananas in.",
   "who": null,
-  "start": 11.79,
-  "end": 16.08
+  "start": 11.32,
+  "end": 14.93
  },
  {
   "text": "It has three jobs.",
   "who": null,
-  "start": 16.68,
-  "end": 18.06
+  "start": 14.98,
+  "end": 16.99
  },
  {
   "text": "First, it keeps the sodium and potassium gradients. Nerves, muscle and most of the transport in this video depend on them.",
   "who": null,
-  "start": 18.66,
-  "end": 27.3
+  "start": 17.04,
+  "end": 26.14
  },
  {
   "text": "Second, it's electrogenic. Three positive charges go out but only two come in, so every turn moves one positive charge out. That makes the inside slightly more negative.",
   "who": null,
-  "start": 27.35,
-  "end": 38.96
+  "start": 26.74,
+  "end": 38.57
  },
  {
   "text": "Third, it controls cell volume. Sodium is pumped out about as fast as it leaks in, so it acts as if it can't get in. Water stays put. Stop the pump, and sodium builds up inside, water follows, and the cell swells.",
   "who": null,
-  "start": 39.56,
-  "end": 56.23
+  "start": 39.17,
+  "end": 56.11
  },
  {
   "text": "All of that is expensive. In a typical cell, the pump uses about a quarter of the ATP. In neurons, it's well over half.",
   "who": null,
-  "start": 56.83,
-  "end": 65.18
+  "start": 56.71,
+  "end": 66.19
  }
 ]

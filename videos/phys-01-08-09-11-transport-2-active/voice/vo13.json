@@ -3,36 +3,36 @@
   "text": "Follow one glucose molecule through a gut cell.",
   "who": null,
   "start": 0.0,
-  "end": 2.87
+  "end": 3.23
  },
  {
   "text": "On the side facing the gut, it enters with sodium through a carrier called SGLT1. Two sodiums come in with each glucose. Galactose uses the same carrier.",
   "who": null,
-  "start": 3.47,
-  "end": 15.22
+  "start": 3.83,
+  "end": 16.21
  },
  {
   "text": "Now glucose is concentrated inside the cell. On the side facing the blood, it leaves downhill through GLUT2. That's plain facilitated diffusion, from the last video.",
   "who": null,
-  "start": 16.12,
-  "end": 27.01
+  "start": 17.11,
+  "end": 28.63
  },
  {
   "text": "Meanwhile the sodium that came in is pumped out into the blood by the sodium–potassium pump. That keeps sodium low inside, so SGLT1 can keep working.",
   "who": null,
-  "start": 27.91,
-  "end": 39.24
+  "start": 28.68,
+  "end": 41.31
  },
  {
   "text": "In your exam, write: glucose enters the gut cell by secondary active transport through SGLT1, and leaves into the blood by facilitated diffusion through GLUT2.",
   "who": null,
-  "start": 40.14,
-  "end": 52.22
+  "start": 42.21,
+  "end": 55.23
  },
  {
   "text": "It's called secondary because the energy is second-hand. The pump spends the ATP. SGLT1 spends the gradient.",
   "who": null,
-  "start": 53.12,
-  "end": 60.86
+  "start": 55.28,
+  "end": 64.06
  }
 ]

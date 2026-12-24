@@ -3,42 +3,42 @@
   "text": "Let's do one quick calculation, because examiners love the ratio.",
   "who": null,
   "start": 0.0,
-  "end": 3.83
+  "end": 4.52
  },
  {
   "text": "A cell's pumps move six hundred sodium ions out. How many potassium ions come in? How many ATP were used? And what's the net charge moved?",
   "who": null,
-  "start": 4.43,
-  "end": 14.59
+  "start": 5.12,
+  "end": 15.78
  },
  {
   "text": "Six hundred sodium, three per turn. That's two hundred turns.",
   "who": null,
-  "start": 15.39,
-  "end": 19.43
+  "start": 16.58,
+  "end": 20.94
  },
  {
   "text": "Two potassium per turn, so four hundred potassium in.",
   "who": null,
-  "start": 20.03,
-  "end": 23.65
+  "start": 21.54,
+  "end": 24.85
  },
  {
   "text": "One ATP per turn, so two hundred ATP.",
   "who": null,
-  "start": 23.7,
-  "end": 27.27
+  "start": 25.45,
+  "end": 28.61
  },
  {
   "text": "Six hundred positive charges out, four hundred in. Net, two hundred positive charges leave the cell.",
   "who": null,
-  "start": 27.87,
-  "end": 35.52
+  "start": 29.21,
+  "end": 35.85
  },
  {
   "text": "The trick is always the same. Find the number of turns first.",
   "who": null,
-  "start": 36.12,
-  "end": 41.58
+  "start": 36.45,
+  "end": 40.04
  }
 ]

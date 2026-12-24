@@ -3,24 +3,24 @@
   "text": "Exam trap. \"Botulinum toxin blocks the acetylcholine receptor on the muscle.\"",
   "who": null,
   "start": 0.0,
-  "end": 6.47
+  "end": 5.38
  },
  {
   "text": "Wrong. It works before the gap, inside the nerve ending. It stops acetylcholine being released at all.",
   "who": null,
-  "start": 7.07,
-  "end": 14.79
+  "start": 5.98,
+  "end": 12.73
  },
  {
   "text": "Blocking the receptor on the muscle side is a different problem. That's what happens in myasthenia gravis, where antibodies attack the receptor.",
   "who": null,
-  "start": 15.39,
-  "end": 27.69
+  "start": 13.33,
+  "end": 22.34
  },
  {
   "text": "So ask yourself: is the problem in sending the message, or receiving it?",
   "who": null,
-  "start": 27.74,
-  "end": 32.44
+  "start": 22.94,
+  "end": 28.08
  }
 ]

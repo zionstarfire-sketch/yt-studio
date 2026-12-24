@@ -55,4 +55,4 @@ shorts-bcm-04-04-06-pdh-krebs | bash tools/build-shorts.sh videos/bcm-04-04-06-p
 shorts-ana-01-05-08-skin-skeleton-joints-muscles | bash tools/build-shorts.sh videos/ana-01-05-08-skin-skeleton-joints-muscles renders/ana-01-05-08-skin-skeleton-joints-muscles-shorts 1 2
 shorts-phys-02-09-11-synapse | bash tools/build-shorts.sh videos/phys-02-09-11-synapse renders/phys-02-09-11-synapse-shorts 1 2
 short3-phys-01-08-09-11-transport-2-active | bash tools/build-shorts.sh videos/phys-01-08-09-11-transport-2-active renders/phys-01-08-09-11-transport-2-active-shorts 3
-main-phys-01-08-09-11-transport-2-active | bash tools/build-main.sh videos/phys-01-08-09-11-transport-2-active renders/phys-01-08-09-11-transport-2-active-main transport-2-active-v2.mp4
+main-phys-01-08-09-11-transport-2-active | bash tools/build-main.sh videos/phys-01-08-09-11-transport-2-active renders/phys-01-08-09-11-transport-2-active-main transport-2-active-v3.mp4

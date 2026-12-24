@@ -3,42 +3,42 @@
   "text": "Part three. Vesicles.",
   "who": null,
   "start": 0.0,
-  "end": 1.55
+  "end": 1.6
  },
  {
   "text": "A bacterium is far too big for any channel or carrier. So the cell wraps its own membrane around it.",
   "who": null,
-  "start": 2.15,
-  "end": 9.14
+  "start": 2.2,
+  "end": 8.81
  },
  {
   "text": "That's endocytosis. Bringing things in, inside a bubble of membrane called a vesicle. There are three kinds.",
   "who": null,
-  "start": 9.74,
-  "end": 19.12
+  "start": 9.41,
+  "end": 17.69
  },
  {
   "text": "Phagocytosis is cell eating. Neutrophils and macrophages push out arms of membrane, driven by actin, wrap the bacterium, and pull it in. The bubble then fuses with a lysosome, and the acid enzymes digest it.",
   "who": null,
-  "start": 19.72,
-  "end": 37.0
+  "start": 17.74,
+  "end": 32.4
  },
  {
   "text": "Pinocytosis is cell drinking. Small sips of fluid, with whatever is dissolved in it, taken in all the time by almost every cell.",
   "who": null,
-  "start": 37.6,
-  "end": 47.33
+  "start": 33.0,
+  "end": 42.07
  },
  {
   "text": "The third kind is the precise one. Receptor-mediated endocytosis.",
   "who": null,
-  "start": 47.38,
-  "end": 53.19
+  "start": 42.67,
+  "end": 47.67
  },
  {
   "text": "Memory trick: eat, drink, order. Phagocytosis eats. Pinocytosis drinks. Receptor-mediated orders exactly what it wants.",
   "who": null,
-  "start": 53.79,
-  "end": 63.92
+  "start": 48.27,
+  "end": 57.59
  }
 ]
