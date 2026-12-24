@@ -38,3 +38,8 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 ## Tools
 - `npm install` at the repo root (three.js + fonts). Chromium and Playwright are preinstalled in the cloud container; ffmpeg is at /usr/bin/ffmpeg.
 - `node tools/render.js <scene.html relative to repo root> <out_dir> [comma-separated times]` renders frames by calling `window.renderAt(t)`; env `DUR` sets seconds (default 25). Encode with `ffmpeg -framerate 30 -i out/%04d.jpg -c:v libx264 -crf 18 -pix_fmt yuv420p out.mp4`.
+
+## Second channel (planning, Dec 2026)
+- Idea: medical mysteries, failures and breakthroughs, told as a detective story (case board in 2D, one 3D reveal, a verdict). No name chosen. Work lives in `channel-2/`; its look is separate from the student channel (no paper page, handwriting or Theo): Barlow Condensed, muted grey-green, one orange-red accent `#FF4B1F`.
+- For this channel Claude does the research and makes the thumbnails in Canva (owner's request). Canva AI credits may run out: render the art with three.js, upload it with `create-upload-url`, and add it to a copy of an existing 1280x720 design with editable text.
+- Rotate the story structure so no two videos in a row share one. The narrator never claims to be a doctor or gives medical advice.
