@@ -159,15 +159,19 @@ def tidy(audio, isl, a0, a1, wl):
     for k, sp in enumerate(spans):
         if has_word(*sp) or sp[1] - sp[0] > 0.8 or k in (0, len(spans) - 1): keep.append(sp)
         else: n["filler"] += 1
-    cutpts = []
-    for j in range(len(wl) - 1):                           # "the the" -> "the"
-        if wl[j][0] == wl[j + 1][0] and wl[j + 1][1] - wl[j][1] < 1.5:
-            c0, c1 = wl[j][1], wl[j + 1][1]; out = []
-            for x, y in keep:
-                if y <= c0 or x >= c1: out.append([x, y]); continue
-                if x < c0: out.append([x, c0])
-                if y > c1: out.append([c1, y])
-            keep = [sp for sp in out if sp[1] - sp[0] > 0.04]; n["repeat"] += 1; cutpts.append(c0)
+    cutpts, j = [], 0
+    while j < len(wl) - 1:                                 # "the the" / "glucose reabsorption glucose reabsorption"
+        hit = 0
+        for m in (4, 3, 2, 1):
+            a_, b_ = [w[0] for w in wl[j:j + m]], [w[0] for w in wl[j + m:j + 2 * m]]
+            if len(b_) == m and a_ == b_ and wl[j + m][1] - wl[j][1] < 4.0: hit = m; break
+        if not hit: j += 1; continue
+        c0, c1 = wl[j][1], wl[j + hit][1]; out = []
+        for x, y in keep:
+            if y <= c0 or x >= c1: out.append([x, y]); continue
+            if x < c0: out.append([x, c0])
+            if y > c1: out.append([c1, y])
+        keep = [sp for sp in out if sp[1] - sp[0] > 0.04]; n["repeat"] += 1; cutpts.append(c0); j += hit
     pieces, cont, prev_cont = [], False, False
     for k, (x, y) in enumerate(keep):
         x0 = x if (k == 0 or cont) else max(a0, x - 0.06)
@@ -198,6 +202,23 @@ def suspects(want, wl):
                 t0 = wl[j0][1] if j0 < len(wl) else (wl[-1][2] if wl else 0)
                 out.append((" ".join(want[i0:i1]), " ".join(got[j0:j1]) or "(not heard)", t0))
     return out
+
+
+def resnap(mp3, timing, rules):
+    """Line boundaries come from the cuts, and a cut can carry the first words of the next line. Transcribe the
+    finished section and move each boundary to where the next line's first two words are actually heard."""
+    ws = transcribe(decode(mp3)); toks = [w[0] for w in ws]; moved = 0
+    lines = [x for x in timing if "text" in x and not x.get("missing")]
+    for a_, b_ in zip(lines, lines[1:]):
+        first = tokens(clean(re.sub(r"^\[\w+\]\s*", "", b_["text"]), rules))[:2]
+        if len(first) < 2: continue
+        hits = [ws[i][1] for i in range(len(ws) - 1) if toks[i:i + 2] == first
+                and b_["start"] - 6 < ws[i][1] < b_["start"] + 3 and ws[i][1] > a_["start"] + 0.5]
+        if not hits: continue
+        ts = min(hits, key=lambda x: abs(x - b_["start"]))
+        if abs(ts - b_["start"]) > 0.4:
+            a_["end"] = round(max(a_["start"] + 0.3, ts - 0.05), 3); b_["start"] = round(ts, 3); moved += 1
+    return moved
 
 
 def main():
@@ -256,6 +277,7 @@ def main():
         ends = {k: 0.0 for k, *_ in srcs}; ends["long"] = lend; isl = {}
         if "long" in dict((k, 1) for k, *_ in srcs): isl["long"] = long_isl
         parts, t, timing, k = [], 0.0, [], 0
+        spoken_lines = [re.sub(r"^\[\w+\]\s*", "", x) for x in lines if not x.startswith("*(")]
         for line in lines:
             pause = re.match(r"\*\(pause (\d+) seconds?", line)
             if pause:
@@ -291,6 +313,11 @@ def main():
                 timing.append({"text": line, "who": None, "start": round(t, 3), "end": round(t + d, 3), "missing": True})
                 t += d + 0.3; continue
             sc, i0, i1, audio, kind, words = best
+            if kind != "fix" and (name, k + 1) in exact and k < len(spoken_lines):
+                # the next line comes from its own fix file: don't let this line swallow the take's copy of it
+                nw = tokens(clean(spoken_lines[k], rules))
+                _, j0, _ = find_line(nw, words, i0 + 1, 40 + 4 * len(nw))
+                if j0 is not None and i0 < j0 < i1: i1 = j0
             if kind != "fix": ptr[kind] = i1
             if kind == "long": lp = i1
             ws, we = words[i0][1], words[i1 - 1][2]
@@ -326,6 +353,9 @@ def main():
             out = video / "voice" / f"{name}.mp3"
             subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", tmp.name, "-af",
                             POLISH + "loudnorm=I=-16:TP=-1.5", "-c:a", "libmp3lame", "-b:a", "160k", str(out)], check=True)
+        if not a.no_tidy:
+            mv = resnap(out, timing, rules)
+            if mv: report.append(f"- {name}: {mv} line start(s) moved to where the words are heard")
         (video / "voice" / f"{name}.json").write_text(json.dumps(timing, indent=1, ensure_ascii=False))
         print("made", out, f"{t:.1f}s", flush=True)
 

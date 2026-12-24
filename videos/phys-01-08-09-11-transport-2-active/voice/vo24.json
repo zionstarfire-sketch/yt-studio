@@ -3,12 +3,12 @@
   "text": "Let's recap.",
   "who": null,
   "start": 0.0,
-  "end": 2.78
+  "end": 1.43
  },
  {
   "text": "The sodium–potassium pump moves three sodium out and two potassium in, for one ATP. Three salts out, two bananas in. It keeps the gradients, adds a little negative charge, and protects cell volume.",
   "who": null,
-  "start": 3.38,
+  "start": 1.48,
   "end": 17.18
  },
  {
@@ -33,12 +33,12 @@
   "text": "Vesicles: eat, drink, order. Clathrin pits take in LDL. Calcium triggers exocytosis, and botulinum toxin stops it.",
   "who": null,
   "start": 44.65,
-  "end": 56.33
+  "end": 54.09
  },
  {
   "text": "Final question for the comments. If every sodium–potassium pump in a cell stopped, why would the cell slowly swell? Write your answer below.",
   "who": null,
-  "start": 56.93,
+  "start": 54.14,
   "end": 64.05
  }
 ]

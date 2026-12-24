@@ -1,24 +1,37 @@
 # Recording check
 
 - **vo04: NOT FOUND**: Part one. Pumps.
+- vo04: 2 line start(s) moved to where the words are heard
 - vo05: partial match (82%), check by ear: One full turn. Three sodium out, two potassium in, one ATP spent.
+- vo05: 1 line start(s) moved to where the words are heard
 - vo06: partial match (84%), check by ear: First, it keeps the sodium and potassium gradients. Nerves, muscle and most of the transport in this video depend on them.
+- vo06: 1 line start(s) moved to where the words are heard
 - vo07: partial match (83%), check by ear: Six hundred sodium, three per turn. That's two hundred turns.
+- vo07: 1 line start(s) moved to where the words are heard
 - vo08: partial match (70%), check by ear: Digoxin blocks the sodium–potassium pump in heart muscle. Here's the chain.
+- vo09: 2 line start(s) moved to where the words are heard
 - vo13: partial match (85%), check by ear: Follow one glucose molecule through a gut cell.
+- vo14: 1 line start(s) moved to where the words are heard
 - vo15: partial match (69%), check by ear: The kidney version is a drug class. SGLT2 inhibitors, the gliflozins, block glucose reabsorption, so glucose goes out in the urine. They're used in type 2 diabetes.
-- vo16: partial match (85%), check by ear: And a second trap on the same picture. Glucose leaves the gut cell through GLUT2, not SGLT.
+- vo15: 1 line start(s) moved to where the words are heard
 - vo18: partial match (82%), check by ear: Part three. Vesicles.
+- vo18: 1 line start(s) moved to where the words are heard
 - vo19: partial match (80%), check by ear: This is familial hypercholesterolaemia. The LDL receptor is faulty. Cells can't take LDL in, so it stays in the blood and builds up in the artery walls.
+- vo19: 1 line start(s) moved to where the words are heard
 - vo20: partial match (82%), check by ear: Some cells do it all the time, to deliver new membrane proteins. Others store their vesicles and wait for a signal. That signal is almost always calcium.
 - vo21: partial match (77%), check by ear: Secondary active uses the sodium gradient. Symporters and antiporters.
+- vo21: 1 line start(s) moved to where the words are heard
+- vo22: 1 line start(s) moved to where the words are heard
 - vo23: partial match (83%), check by ear: Checkpoint three. Pause and answer.
+- vo23: 1 line start(s) moved to where the words are heard
 - vo24: partial match (74%), check by ear: Digoxin blocks it, calcium builds up in heart cells, and the beat gets stronger. Low potassium makes toxicity more likely.
 - vo24: partial match (57%), check by ear: Salt, calm, acid for the pump family.
 - vo24: partial match (76%), check by ear: Vesicles: eat, drink, order. Clathrin pits take in LDL. Calcium triggers exocytosis, and botulinum toxin stops it.
+- vo24: 2 line start(s) moved to where the words are heard
+- vo25: 1 line start(s) moved to where the words are heard
 
 ## Cleaned inside lines
-144 long pauses shortened, 11 uh/um/breath sounds cut, 0 repeated words cut.
+140 long pauses shortened, 10 uh/um/breath sounds cut, 4 repeated words cut.
 
 ## Listen to these words (possible mispronunciation or mumble)
 Re-record a line only if it sounds wrong: save it as voice/raw/fix-voNN-L.m4a (L = line number).
@@ -38,10 +51,9 @@ Re-record a line only if it sounds wrong: save it as voice/raw/fix-voNN-L.m4a (L
 - vo15 line 7 (0 s into the line): **version** (heard: function). Line: The kidney version is a drug class. SGLT2 inhibitors, the gliflozins, block glucose reabsorption, so glucose goes out in the urine. They're used in type 2 diabetes.
 - vo15 line 7 (16 s into the line): **reabsorption so glucose goes out in the urine theyre** (heard: they are). Line: The kidney version is a drug class. SGLT2 inhibitors, the gliflozins, block glucose reabsorption, so glucose goes out in the urine. They're used in type 2 diabetes.
 - vo16 line 3 (7 s into the line): **builds** (heard: peels). Line: Here's how to prove it. Block the sodium–potassium pump. SGLT1 still works for a while, then slows down as sodium builds up inside. The energy was always coming from the pump.
-- vo16 line 4 (4 s into the line): **gloot two** (heard: blue stu). Line: And a second trap on the same picture. Glucose leaves the gut cell through GLUT2, not SGLT.
+- vo16 line 4 (4 s into the line): **gloot** (heard: blue). Line: And a second trap on the same picture. Glucose leaves the gut cell through GLUT2, not SGLT.
 - vo19 line 1 (7 s into the line): **packed** (heard: part). Line: Here's how ordering works. Cholesterol travels in the blood packed in particles called LDL.
 - vo19 line 5 (1 s into the line): **familial hypercholesterolaemia** (heard: familiar). Line: This is familial hypercholesterolaemia. The LDL receptor is faulty. Cells can't take LDL in, so it stays in the blood and builds up in the artery walls.
-- vo20 line 2 (17 s into the line): **signal is almost always calcium** (heard: for the gated fasum channels casum). Line: Some cells do it all the time, to deliver new membrane proteins. Others store their vesicles and wait for a signal. That signal is almost always calcium.
 - vo20 line 4 (6 s into the line): **zipper** (heard: cipa). Line: Calcium acts on proteins that zip the vesicle and the cell membrane together. These zipper proteins are called SNAREs. The membranes fuse, and the transmitter spills into the gap.
 - vo23 line 2 (5 s into the line): **birth** (heard: parts). Line: A patient has very high LDL cholesterol from birth because their cells can't take LDL in. Which process is faulty? A: phagocytosis. B: pinocytosis. C: receptor-mediated endocytosis. D: exocytosis.
 - vo23 line 2 (6 s into the line): **their cells** (heard: gaseous). Line: A patient has very high LDL cholesterol from birth because their cells can't take LDL in. Which process is faulty? A: phagocytosis. B: pinocytosis. C: receptor-mediated endocytosis. D: exocytosis.
