@@ -156,8 +156,8 @@ function Kit(cfg) {
     const d = document.createElement('div'); d.className = 'pol'; d.style.cssText += `left:${x}px;top:${y}px;transform:rotate(${o.rot ?? 3}deg)`;
     const im = document.createElement('img'); im.style.width = w + 'px'; im.style.height = h + 'px'; d.appendChild(im); host().appendChild(d);
     if (o.caption) { const c = document.createElement('div'); c.className = 't c'; c.style.cssText = `left:26px;top:${h + 34}px;font-size:48px;color:${INK}`; c.textContent = o.caption; d.appendChild(c); }
-    own({ el: d, tin: t, tout: o.out, kind: 'pop', dur: 0.5 });
-    K.pols.push({ img: im, t0: t, n: +n, speed: o.speed ?? 0.5, off: o.off || 0, frames: have || 96, base: cs.frames, ph: !have }); };
+    const it = own({ el: d, tin: t, tout: o.out, kind: 'pop', dur: 0.5 });
+    K.pols.push({ img: im, t0: t, n: +n, speed: o.speed ?? 0.5, off: o.off || 0, frames: have || 96, base: cs.frames, ph: !have, it }); };
 
   // ---------- components ----------
   // Big part title: "Part 2" + title + yellow highlight.
@@ -352,7 +352,9 @@ function Kit(cfg) {
       if (fl) { const joined = K.fulls.some(g => g !== fl && Math.abs(g.t1 - fl.t0) < 0.3); full.style.opacity = (joined ? 1 : Math.min(1, (t - fl.t0) / 0.4)) * (t > fl.t1 ? Math.max(0, 1 - (t - fl.t1) / 0.4) : 1);
         fph.style.display = fl.ph ? 'block' : 'none'; if (fl.ph) fph.textContent = fl.ph + ' (placeholder)';
         await load(fimg, frameSrc(fl, t)); fimg.style.opacity = fl.ph ? 0 : 1; } }
-    await Promise.all(K.pols.map(pl => load(pl.img, t >= pl.t0 && !pl.ph ? frameSrc(pl, t) : null)));
+    // a polaroid's frame only advances while it can be seen (its page shown, not faded out), so hidden ones don't mark frames as changed
+    const polOn = ({ it }) => { const pg = it.page; if (pg && pg.tin !== undefined && (t < pg.tin || (pg.tout !== undefined && t >= pg.tout + 0.4))) return false; return it.tout === undefined || t < it.tout + 0.3; };
+    await Promise.all(K.pols.map(pl => load(pl.img, t >= pl.t0 && !pl.ph && polOn(pl) ? frameSrc(pl, t) : null)));
     const fade = prev && prev.n && !prev.ph && visible && !k.ph ? Math.min(1, (t - k.t0) / 0.35) : 1;
     ph.style.display = visible && k.ph ? 'block' : 'none'; if (visible && k.ph) ph.textContent = k.ph + '\n(placeholder)';
     await Promise.all([load(imgA, frameSrc(k, t)), load(imgB, fade < 1 ? frameSrc(prev, t) : null)]);
@@ -363,6 +365,8 @@ function Kit(cfg) {
       if (it.kind === 'page') { const fo = gone ? Math.max(0, 1 - (t - it.tout) / 0.35) : 1; it.el.style.display = (on && fo > 0) ? 'block' : 'none'; it.el.style.opacity = fo; continue; }
       if (it.page && (t < it.page.tin || (it.page.tout !== undefined && t >= it.page.tout + 0.4))) continue;
       const fo = gone ? Math.max(0, 1 - (t - it.tout) / 0.25) : 1;
+      // hidden: skip the per-frame transform/opacity maths so a hidden item doesn't mark the frame as changed (render.js reuse)
+      if (!(on && fo > 0) && (it.kind === 'pop' || it.kind === 'fadein' || it.kind === 'theo')) { (it.svg || it.el).style.visibility = 'hidden'; continue; }
       if (it.kind === 'write') { it.el.style.visibility = on && fo > 0 ? 'visible' : 'hidden'; it.el.style.opacity = fo; it.el.style.clipPath = `inset(-20% ${p >= 1 ? -15 : 100 - 115 * ease(p)}% -20% -4%)`; }
       else if (it.kind === 'pop') { it.el.style.visibility = on && fo > 0 ? 'visible' : 'hidden'; const sc = 0.5 + 0.5 * back(p * 1.6); const tr = it.el.style.transform.match(/translateX\([^)]*\)/);
         it.el.style.transform = (tr ? tr[0] + ' ' : '') + `scale(${sc})`; it.el.style.opacity = Math.min(1, p * 3) * fo; }
@@ -374,7 +378,26 @@ function Kit(cfg) {
         const bob = it.bob ? Math.sin((t - it.tin) * 2.1) * 4 : 0; it.el.style.transform = `translateY(${(1 - e) * 260 + bob}px) rotate(${Math.sin((t - it.tin) * 1.3) * 0.6}deg)`; it.el.style.opacity = Math.min(1, p * 2) * fo; }
       else if (it.kind === 'water') { const e = on ? ease(p) : 0; const top = it.top + (it.bottom - it.top) * it.frac * e; it.el.setAttribute('y', top); it.el.setAttribute('height', Math.max(0, it.top - top + 10)); }
     }
+    boilRegion();
   };
+  // Render speed: the boil filter costs in proportion to its area, and a filter spanning the clip card is re-run whenever the
+  // clip frame changes. So it only covers the ink that can be seen (+64 px for strokes, shadows and glyph overhang, snapped
+  // to 32 px). The turbulence is fixed to page coordinates, so cropping bare paper changes no pixel.
+  let boilKey = '';
+  function boilRegion() {
+    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    const add = e => { const r = e.getBoundingClientRect(); if ((r.width > 0 || r.height > 0) && getComputedStyle(e).visibility !== 'hidden') {
+      x0 = Math.min(x0, r.left); y0 = Math.min(y0, r.top); x1 = Math.max(x1, r.right); y1 = Math.max(y1, r.bottom); } };
+    const wrapper = e => { if (e instanceof SVGSVGElement) return true; if (e.style.inset !== '0px') return false;   // pages: full-screen, paint nothing themselves
+      const cs = getComputedStyle(e); return cs.backgroundImage === 'none' && cs.backgroundColor === 'rgba(0, 0, 0, 0)'; };
+    for (const c of ink.children) { if (c.style.display === 'none') continue; if (!wrapper(c)) add(c);
+      for (const e of c.querySelectorAll('*')) if (!(e instanceof SVGSVGElement)) add(e); }
+    let v = x1 < x0 ? [0, 0, 32, 32] : [Math.max(-8, Math.floor((x0 - 64) / 32) * 32), Math.max(-8, Math.floor((y0 - 64) / 32) * 32)];
+    if (x1 >= x0) v.push(Math.min(1928, Math.ceil((x1 + 64) / 32) * 32) - v[0], Math.min(1088, Math.ceil((y1 + 64) / 32) * 32) - v[1]);
+    // a live polaroid photo resamples a little differently in a smaller filter region (up to 15 levels): keep the full one then
+    const units = K.pols.some(pl => pl.img.src && getComputedStyle(pl.img).visibility !== 'hidden' && pl.img.getBoundingClientRect().width > 0) ? (v = ['-10%', '-10%', '120%', '120%'], 'objectBoundingBox') : 'userSpaceOnUse';
+    const key = units + v.join(' '); if (key === boilKey) return; boilKey = key;   // setting even the same value re-runs the filter
+    for (let i = 0; i < 3; i++) { const f = document.getElementById('b' + i); f.setAttribute('filterUnits', units); ['x', 'y', 'width', 'height'].forEach((a, k) => f.setAttribute(a, v[k])); } }
 
   // Lists text that leaves the safe area or overlaps other text on screen at the same time.
   window.layoutCheck = function () {
@@ -402,6 +425,26 @@ function Kit(cfg) {
     window.timeline = { S: K.S, END: K.END, sfx: K.sfx.filter(e => e.t !== undefined).sort((a, b) => a.t - b.t),
       clips: K.clips.concat(K.fulls).sort((a, b) => a.t0 - b.t0).map(k => ({ t0: k.t0, t1: k.t1, n: k.n, file: k.n && !k.ph ? k.file : null })) };
     window.checkTimes = K.pages.map(p => +Math.max(p.tin + 0.5, (p.tout ?? K.END) - 0.5).toFixed(2));
+    // Frame signature for tools/render.js: it changes whenever renderAt left any DOM attribute, text or node different
+    // from the previous call, so render.js can reuse the last JPEG for unchanged frames. null = "always render"
+    // (a canvas, video or CSS animation would change pixels without touching the DOM).
+    let sig = 0, pend = [], lost = false;   // lost: records dropped because nobody asked for a signature in a long while
+    const mo = new MutationObserver(rs => { pend.push(...rs); if (pend.length > 20000) { pend = []; lost = true; } });
+    mo.observe(document.documentElement, { subtree: true, childList: true, characterData: true, attributes: true, attributeOldValue: true });
+    window.frameSig = () => {
+      const recs = pend.concat(mo.takeRecords()), first = new Map(); pend = [];
+      if (document.querySelector('canvas,video') || document.getAnimations().length) return null;
+      if (lost) { lost = false; return ++sig; }
+      for (const r of recs) {
+        if (r.type !== 'attributes') { sig++; return sig; }
+        const key = r.attributeNamespace ? r.attributeNamespace + ' ' + r.attributeName : r.attributeName;
+        let m = first.get(r.target); if (!m) first.set(r.target, m = new Map());
+        if (!m.has(key)) m.set(key, r.oldValue);
+      }
+      for (const [el, m] of first) for (const [key, old] of m) {
+        const sp = key.indexOf(' '), now = sp < 0 ? el.getAttribute(key) : el.getAttributeNS(key.slice(0, sp), key.slice(sp + 1));
+        if (now !== old) { sig++; return sig; } }
+      return sig; };
     window.K = K; window.ready = true;
   };
   return K;
