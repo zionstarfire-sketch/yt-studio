@@ -46,10 +46,10 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 ## VO06
 
 1. That gives anything crossing an epithelium two routes.
-2. Transcellular means through the cell. In one membrane, out the other, using transporters. It's slow, but the cell controls it.
+2. Transcellular means through the cell. In one membrane, out the other, using transporters, so the cell controls it.
 3. Paracellular means between the cells, through the tight junction. No transporters, so it's driven only by gradients.
 4. How tight the junction is decides what kind of epithelium you have.
-5. The proximal tubule of the kidney is leaky. Water and salt pour between its cells, and it reabsorbs about two thirds of everything filtered.
+5. The proximal tubule of the kidney is leaky. Salt and water cross it easily, and it reabsorbs about two thirds of the filtered salt and water.
 6. The collecting duct and the bladder are tight. They can hold a big difference between urine and blood. That's what lets your bladder store concentrated urine without it seeping back.
 7. What happens if the junctions in a tight epithelium suddenly loosen? The gradients it was holding collapse, because things simply leak back between the cells.
 
@@ -105,7 +105,7 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 1. Now think about the radio again. Every tissue receives the broadcast, so why doesn't every tissue respond?
 2. Because a cell only responds if it has a receptor for that chemical. No receptor, no effect. The receptor is the radio that's tuned in.
 3. And where the receptor sits depends on the chemical. Water-soluble messengers, like peptide hormones and adrenaline, can't cross the lipid bilayer. Their receptors sit on the cell surface.
-4. Fat-soluble messengers, like steroid and thyroid hormones, slip straight through the membrane. Their receptors are inside the cell.
+4. Steroids slip straight through the membrane, and thyroid hormone is carried in. Either way, their receptors are inside the cell.
 5. In your exam, write: a ligand binds a specific receptor; water-soluble ligands use membrane receptors, lipid-soluble ligands use intracellular receptors.
 
 ## VO14
@@ -179,7 +179,7 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 1. Last family. Nuclear receptors.
 2. Steroid hormones, like cortisol and aldosterone, and thyroid hormone cross the membrane and bind receptors inside the cell. Vitamin D does too.
 3. The hormone and its receptor bind to DNA and change which genes are read. The cell then has to make new proteins. That takes hours.
-4. What happens if a patient gets a steroid injection for a severe allergic reaction? It helps, but not in the first few minutes. That's why steroids are never the first drug in that emergency.
+4. What happens if a patient gets a steroid injection for a severe allergic reaction? Steroids work by changing genes, which takes hours, so they can't rescue anyone in the first few minutes. That's why steroids are never the first drug in that emergency.
 
 ## VO23
 

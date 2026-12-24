@@ -58,10 +58,10 @@
 
 ## VO06 · Two routes across, and leaky vs tight  [Notebook]
 > That gives anything crossing an epithelium two routes.
-> Transcellular means through the cell. In one membrane, out the other, using transporters. It's slow, but the cell controls it.
+> Transcellular means through the cell. In one membrane, out the other, using transporters, so the cell controls it.
 > Paracellular means between the cells, through the tight junction. No transporters, so it's driven only by gradients.
 > How tight the junction is decides what kind of epithelium you have.
-> The proximal tubule of the kidney is leaky. Water and salt pour between its cells, and it reabsorbs about two thirds of everything filtered.
+> The proximal tubule of the kidney is leaky. Salt and water cross it easily, and it reabsorbs about two thirds of the filtered salt and water.
 > The collecting duct and the bladder are tight. They can hold a big difference between urine and blood. That's what lets your bladder store concentrated urine without it seeping back.
 > What happens if the junctions in a tight epithelium suddenly loosen? The gradients it was holding collapse, because things simply leak back between the cells.
 
@@ -124,7 +124,7 @@
 > Now think about the radio again. Every tissue receives the broadcast, so why doesn't every tissue respond?
 > Because a cell only responds if it has a receptor for that chemical. No receptor, no effect. The receptor is the radio that's tuned in.
 > And where the receptor sits depends on the chemical. Water-soluble messengers, like peptide hormones and adrenaline, can't cross the lipid bilayer. Their receptors sit on the cell surface.
-> Fat-soluble messengers, like steroid and thyroid hormones, slip straight through the membrane. Their receptors are inside the cell.
+> Steroids slip straight through the membrane, and thyroid hormone is carried in. Either way, their receptors are inside the cell.
 > In your exam, write: a ligand binds a specific receptor; water-soluble ligands use membrane receptors, lipid-soluble ligands use intracellular receptors.
 
 **On screen:** many cells, only those with receptors light up · K.compare: WATER-SOLUBLE (peptides, adrenaline) → receptor on the surface · FAT-SOLUBLE (steroids, thyroid hormone) → receptor inside · exam sentence on a sticky.
@@ -207,7 +207,7 @@
 > Last family. Nuclear receptors.
 > Steroid hormones, like cortisol and aldosterone, and thyroid hormone cross the membrane and bind receptors inside the cell. Vitamin D does too.
 > The hormone and its receptor bind to DNA and change which genes are read. The cell then has to make new proteins. That takes hours.
-> What happens if a patient gets a steroid injection for a severe allergic reaction? It helps, but not in the first few minutes. That's why steroids are never the first drug in that emergency.
+> What happens if a patient gets a steroid injection for a severe allergic reaction? Steroids work by changing genes, which takes hours, so they can't rescue anyone in the first few minutes. That's why steroids are never the first drug in that emergency.
 
 **On screen:** cell with nucleus: steroid crosses the membrane → binds receptor → into the nucleus → onto DNA → new protein appears · clock "hours" · list: cortisol · aldosterone · thyroid hormone · vitamin D · "what if" card: steroid = hours, not minutes.
 
@@ -264,6 +264,19 @@
 - Rang & Dale's Pharmacology, 9th ed., ch. 3 (receptor families and time scales)
 - Kumar & Clark / Robbins Basic Pathology (pemphigus vulgaris: anti-desmoglein; bullous pemphigoid: anti-hemidesmosome BP180/BP230)
 - WHO cholera fact sheet (rice-water stools, oral rehydration)
+- Harris JB et al. Cholera. Lancet 2012;379(9835):2466–2476. PMID: 22748592
+- Vanden Broeck D et al. Vibrio cholerae: cholera toxin. Int J Biochem Cell Biol 2007;39(10):1771–1775. PMID: 17716938
+- Katada T. The inhibitory G protein G(i) identified as pertussis toxin-catalyzed ADP-ribosylation. Biol Pharm Bull 2012;35(12):2103–2111. PMID: 23207763
+- Balkovetz DF. Claudins at the gate: determinants of renal epithelial tight junction paracellular permeability. Am J Physiol Renal Physiol 2006;290(3):F572–F579. PMID: 16461756
+- Kasperkiewicz M et al. Pemphigus. Nat Rev Dis Primers 2017;3:17026. PMID: 28492232
+- Schmidt E, Zillikens D. Pemphigoid diseases. Lancet 2013;381(9863):320–332. PMID: 23237497
+- Severs NJ et al. Remodelling of gap junctions and connexin expression in diseased myocardium. Cardiovasc Res 2008;80(1):9–19. PMID: 18519446
+- Hauser AS et al. Trends in GPCR drug discovery: new agents, targets and indications. Nat Rev Drug Discov 2017;16(12):829–842. PMID: 29075003
+- Boucher J et al. Insulin receptor signaling in normal and insulin-resistant states. Cold Spring Harb Perspect Biol 2014;6(1):a009191. PMID: 24384568
+- Groeneweg S et al. Thyroid hormone transporters. Endocr Rev 2020;41(2):bnz008. PMID: 31754699
+- Cardona V et al. World Allergy Organization anaphylaxis guidance 2020. World Allergy Organ J 2020;13(10):100472. PMID: 33204386
+- Dodd A et al. Evidence update for the treatment of anaphylaxis. Resuscitation 2021;163:86–96. PMID: 33895231
+- Choo KJL et al. Glucocorticoids for the treatment of anaphylaxis. Cochrane Database Syst Rev 2012;(4):CD007596. PMID: 22513951
 
 ## For the owner to check (MBBS)
 - VO01/VO23 cholera: diarrhoea with no gross mucosal damage; death from dehydration within hours if untreated; severe stool loss "up to ~1 L/hour" (commonly cited for severe adult cholera; please confirm the figure you're comfortable with).

@@ -6,39 +6,39 @@
   "end": 1.633
  },
  {
-  "text": "They lost salt in sweat and replaced it with plain water. Their sodium fell to one hundred and twenty-five.",
+  "text": "They drank more water than they lost. And during a long race, ADH stays switched on, so the kidneys hold on to that water. Their sodium fell to one hundred and twenty-five.",
   "who": null,
   "start": 2.233,
-  "end": 9.988
+  "end": 15.294
  },
  {
   "text": "Estimate the plasma osmolality. Two times one twenty-five, plus five, plus five. Two hundred and sixty. Well below normal.",
   "who": null,
-  "start": 10.588,
-  "end": 18.343
+  "start": 15.894,
+  "end": 23.649
  },
  {
   "text": "So the plasma is now hypotonic compared with the brain cells. Water moves into them. The brain swells, but the skull can't stretch. Headache, confusion, vomiting, and in severe cases, seizures.",
   "who": null,
-  "start": 18.943,
-  "end": 31.596
+  "start": 24.249,
+  "end": 36.902
  },
  {
   "text": "Now the twist. If low sodium develops slowly, over about two days, brain cells adapt. They dump osmolytes and settle at their normal size.",
   "who": null,
-  "start": 32.196,
-  "end": 41.992
+  "start": 37.502,
+  "end": 47.298
  },
  {
   "text": "Raise the sodium too fast after that, and the plasma is suddenly hypertonic to those cells. They can't import osmolytes back quickly enough, so they shrink. Nerve fibres lose their myelin, classically in the pons. That's osmotic demyelination syndrome.",
   "who": null,
-  "start": 42.592,
-  "end": 58.51
+  "start": 47.898,
+  "end": 63.816
  },
  {
   "text": "That's why treatment guidelines limit how fast sodium is raised in chronic low sodium, to around eight to ten millimoles per litre in the first day.",
   "who": null,
-  "start": 59.11,
-  "end": 69.722
+  "start": 64.416,
+  "end": 75.029
  }
 ]

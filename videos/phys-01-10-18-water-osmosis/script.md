@@ -90,7 +90,7 @@
 > One mole of sodium chloride weighs about fifty-eight and a half grams. So nine grams is about one hundred and fifty-four millimoles.
 > Each one splits into two. So that's about three hundred and eight milliosmoles per litre, on paper.
 > In real life, sodium and chloride ions stick together a little, so they don't act fully as two particles. The effective value is closer to two hundred and eighty-five. Right in the range of plasma.
-> That's why it's called normal saline. It matches your plasma.
+> That's why it's called normal saline. Its particle count matches your plasma, even though it has far more chloride than your blood does.
 
 **On screen:** Flow 02 (IV drip) full screen, white ink "0.9% NaCl" → Notebook K.worked, lines appear one by one: 0.9% = 9 g/L · 9 ÷ 58.5 = 154 mmol/L · × 2 = 308 mOsm/L (ideal) · × 0.93 (osmotic coefficient) ≈ 286 · sticky "≈ plasma → isotonic".
 
@@ -211,14 +211,14 @@
 
 ## VO23 · Case: back to the runner  [Case file]
 > Back to the runner.
-> They lost salt in sweat and replaced it with plain water. Their sodium fell to one hundred and twenty-five.
+> They drank more water than they lost. And during a long race, ADH stays switched on, so the kidneys hold on to that water. Their sodium fell to one hundred and twenty-five.
 > Estimate the plasma osmolality. Two times one twenty-five, plus five, plus five. Two hundred and sixty. Well below normal.
 > So the plasma is now hypotonic compared with the brain cells. Water moves into them. The brain swells, but the skull can't stretch. Headache, confusion, vomiting, and in severe cases, seizures.
 > Now the twist. If low sodium develops slowly, over about two days, brain cells adapt. They dump osmolytes and settle at their normal size.
 > Raise the sodium too fast after that, and the plasma is suddenly hypertonic to those cells. They can't import osmolytes back quickly enough, so they shrink. Nerve fibres lose their myelin, classically in the pons. That's osmotic demyelination syndrome.
 > That's why treatment guidelines limit how fast sodium is raised in chronic low sodium, to around eight to ten millimoles per litre in the first day.
 
-**On screen:** case-file card: "Marathon · sweat salt lost · plain water replaced · Na⁺ 125" · K.worked mini: 2 × 125 + 5 + 5 = 260 mOsm/kg (normal 275–295) · 3D C cell in the skull outline swelling · K.chain "slow fall → cells dump osmolytes → fast rise → cells shrink → demyelination (pons)" · Theo tip page: sticky "chronic low Na⁺: raise slowly · ≈ 8–10 mmol/L in 24 h (guidelines)".
+**On screen:** case-file card: "Marathon · drank more than lost · ADH stays on · Na⁺ 125" · K.worked mini: 2 × 125 + 5 + 5 = 260 mOsm/kg (normal 275–295) · 3D C cell in the skull outline swelling · K.chain "slow fall → cells dump osmolytes → fast rise → cells shrink → demyelination (pons)" · Theo tip page: sticky "chronic low Na⁺: raise slowly · ≈ 8–10 mmol/L in 24 h (guidelines)".
 
 ## VO24 · Checkpoint 3  [Notebook]
 > Checkpoint three. Pause and answer.
@@ -251,8 +251,17 @@
 - Guyton & Hall, Textbook of Medical Physiology, 14th ed., ch. 4 (Transport of Substances Through Cell Membranes: osmosis, osmotic pressure, osmolality) and ch. 25 (The Body Fluid Compartments: isotonic, hypotonic and hypertonic fluids; hyponatraemia; osmotic demyelination)
 - Boron & Boulpaep, Medical Physiology, 3rd ed., ch. 5 (Transport of Solutes and Water: reflection coefficient, cell volume regulation, RVD/RVI)
 - Ganong's Review of Medical Physiology, 26th ed., ch. 1 (osmosis, osmolality, tonicity)
-- Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170:G1–G47
-- Verbalis JG et al. Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations. Am J Med 2013;126(10 Suppl 1):S1–S42
+- Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170(3):G1–G47. PMID: 24569125
+- Verbalis JG et al. Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations. Am J Med 2013;126(10 Suppl 1):S1–S42. PMID: 24074529
+- Adrogué HJ et al. Diagnosis and management of hyponatremia: a review. JAMA 2022;328(3):280–291. PMID: 35852524
+- Hew-Butler T et al. Statement of the Third International Exercise-Associated Hyponatremia Consensus Development Conference, Carlsbad, California, 2015. Clin J Sport Med 2015;25(4):303–320. PMID: 26102445
+- Hew-Butler T et al. Exercise-associated hyponatremia: 2017 update. Front Med (Lausanne) 2017;4:21. PMID: 28316971
+- Hoffmann EK et al. Physiology of cell volume regulation in vertebrates. Physiol Rev 2009;89(1):193–277. PMID: 19126758
+- Kay AR. How cells can control their size by pumping ions. Front Cell Dev Biol 2017;5:41. PMID: 28534026
+- Stokum JA et al. Molecular pathophysiology of cerebral edema. J Cereb Blood Flow Metab 2016;36(3):513–538. PMID: 26661240
+- D'Acierno M et al. The biology of water homeostasis. Nephrol Dial Transplant 2025;40(4):632–640. PMID: 39435642
+- Kraut JA, Kurtz I. Toxic alcohol ingestions: clinical features, diagnosis, and management. Clin J Am Soc Nephrol 2008;3(1):208–225. PMID: 18045860
+- Awad S et al. The history of 0.9% saline. Clin Nutr 2008;27(2):179–188. PMID: 18313809
 
 ## For the owner to check (MBBS)
 - VO01 runner case: exercise-associated hyponatraemia with Na⁺ 125 mmol/L (normal 135–145); symptoms headache, confusion, vomiting, seizures if severe.

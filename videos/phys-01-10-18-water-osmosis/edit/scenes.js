@@ -198,7 +198,7 @@ Kit({
   K.worked({ t0: c(9, 1), t1: next(9), title: 'Worked example: 0.9% saline', given: [['NaCl ≈ 58.5 g/mol · splits into 2 ions', w(9, 2, 'One mole')]],
     steps: [['0.9% = 9 g per litre', w(9, 1, 'nine grams')], ['9 ÷ 58.5 ≈ 154 mmol/L', w(9, 2, 'one hundred and fifty-four')], ['154 × 2 = 308 mOsm/L (on paper)', w(9, 3, 'splits into two')],
       ['× 0.93 (ions stick together) ≈ 286', w(9, 4, 'stick together'), { note: 'real', noteT: w(9, 4, 'effective value') }]],
-    answer: ['≈ plasma → isotonic', w(9, 5, 'matches your plasma')] });
+    answer: ['≈ plasma → isotonic', w(9, 5, 'particle count matches')] });
 
   // ===== VO10 worked example: plasma osmolality [Notebook] =====
   card(K.S[10], next(10), 'new:02', { speed: 0.4, off: 20 });
@@ -482,7 +482,7 @@ Kit({
   // ===== VO23 case: back to the runner [Case file → Cinema 3D C → Notebook → Theo tip] =====
   K.casePage(K.S[23], c(23, 3) - 0.1, () => {
     K.caseCard(120, 110, 820, 380, { title: 'The runner', t: c(23, 0), lines: [
-      ['lost salt in sweat', w(23, 1, 'lost salt')], ['replaced with plain water', w(23, 1, 'plain water')], ['Na⁺ 125 mmol/L', w(23, 1, 'one hundred and twenty-five'), { color: RED }]] });
+      ['drank more than lost', w(23, 1, 'drank more')], ['ADH stays on → kidneys keep water', w(23, 1, 'ADH stays')], ['Na⁺ 125 mmol/L', w(23, 1, 'one hundred and twenty-five'), { color: RED }]] });
     K.txt(1060, 150, 'Posm ≈ 2 × 125 + 5 + 5', { t: w(23, 2, 'Two times'), size: 60, font: 'k' });
     K.txt(1060, 260, '= [260] mOsm/kg', { t: w(23, 2, 'Two hundred and sixty'), size: 76, font: 'k' });
     K.txt(1060, 380, 'normal 275–295 → [low]', { t: w(23, 2, 'below normal'), size: 56, color: RED });

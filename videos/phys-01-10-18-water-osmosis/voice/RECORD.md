@@ -75,7 +75,7 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 3. One mole of sodium chloride weighs about fifty-eight and a half grams. So nine grams is about one hundred and fifty-four millimoles.
 4. Each one splits into two. So that's about three hundred and eight milliosmoles per litre, on paper.
 5. In real life, sodium and chloride ions stick together a little, so they don't act fully as two particles. The effective value is closer to two hundred and eighty-five. Right in the range of plasma.
-6. That's why it's called normal saline. It matches your plasma.
+6. That's why it's called normal saline. Its particle count matches your plasma, even though it has far more chloride than your blood does.
 
 ## VO10
 
@@ -182,7 +182,7 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 ## VO23
 
 1. Back to the runner.
-2. They lost salt in sweat and replaced it with plain water. Their sodium fell to one hundred and twenty-five.
+2. They drank more water than they lost. And during a long race, ADH stays switched on, so the kidneys hold on to that water. Their sodium fell to one hundred and twenty-five.
 3. Estimate the plasma osmolality. Two times one twenty-five, plus five, plus five. Two hundred and sixty. Well below normal.
 4. So the plasma is now hypotonic compared with the brain cells. Water moves into them. The brain swells, but the skull can't stretch. Headache, confusion, vomiting, and in severe cases, seizures.
 5. Now the twist. If low sodium develops slowly, over about two days, brain cells adapt. They dump osmolytes and settle at their normal size.

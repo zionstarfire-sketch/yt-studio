@@ -6,27 +6,27 @@
   "end": 3.265
  },
  {
-  "text": "Transcellular means through the cell. In one membrane, out the other, using transporters. It's slow, but the cell controls it.",
+  "text": "Transcellular means through the cell. In one membrane, out the other, using transporters, so the cell controls it.",
   "who": null,
   "start": 3.865,
-  "end": 12.029
+  "end": 11.212
  },
  {
   "text": "Paracellular means between the cells, through the tight junction. No transporters, so it's driven only by gradients.",
   "who": null,
-  "start": 12.629,
-  "end": 19.567
+  "start": 11.812,
+  "end": 18.751
  },
  {
   "text": "How tight the junction is decides what kind of epithelium you have.",
   "who": null,
-  "start": 20.167,
-  "end": 25.065
+  "start": 19.351,
+  "end": 24.249
  },
  {
-  "text": "The proximal tubule of the kidney is leaky. Water and salt pour between its cells, and it reabsorbs about two thirds of everything filtered.",
+  "text": "The proximal tubule of the kidney is leaky. Salt and water cross it easily, and it reabsorbs about two thirds of the filtered salt and water.",
   "who": null,
-  "start": 25.665,
+  "start": 24.849,
   "end": 35.461
  },
  {

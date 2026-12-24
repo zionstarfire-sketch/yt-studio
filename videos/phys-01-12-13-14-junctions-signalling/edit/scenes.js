@@ -205,7 +205,7 @@ Kit({
     K.txt(tx, 270, '[transcellular]', { t: w(6, 1, 'Transcellular'), size: 62, font: 'k' });
     K.txt(tx, 360, 'through the cell', { t: tt, size: 48 });
     K.txt(tx, 420, 'transporters', { t: w(6, 1, 'transporters'), size: 48 });
-    K.txt(tx, 480, 'slow, but controlled', { t: w(6, 1, 'slow'), size: 48 });
+    K.txt(tx, 480, 'the cell controls it', { t: w(6, 1, 'controls'), size: 48 });
     K.txt(tx, 600, '[paracellular]', { t: w(6, 2, 'Paracellular'), size: 62, font: 'k' });
     K.txt(tx, 690, 'between the cells', { t: w(6, 2, 'between the cells'), size: 48 });
     K.txt(tx, 750, 'no transporters', { t: w(6, 2, 'No transporters'), size: 48 });
@@ -214,7 +214,7 @@ Kit({
   K.page(c(6, 3), next(6), () => {
     K.heading('Leaky or tight?', c(6, 3));
     K.txt(X + 520, 128, 'the tight junction decides', { t: c(6, 3) + 0.6, size: 44, color: SOFT });
-    K.compare(X, 260, { title: 'LEAKY', t: w(6, 4, 'leaky'), items: [['proximal tubule', w(6, 4, 'proximal tubule')], ['water + salt pour between', w(6, 4, 'pour')], ['reabsorbs ≈ [2/3] of filtrate', w(6, 4, 'two thirds')]] },
+    K.compare(X, 260, { title: 'LEAKY', t: w(6, 4, 'leaky'), items: [['proximal tubule', w(6, 4, 'proximal tubule')], ['salt + water cross easily', w(6, 4, 'cross it easily')], ['takes back ≈ [2/3] of salt + water', w(6, 4, 'two thirds')]] },
       { title: 'TIGHT', t: w(6, 5, 'tight'), items: [['collecting duct · bladder', w(6, 5, 'collecting duct')], ['holds big gradients', w(6, 5, 'big difference')], ['concentrated urine stays', w(6, 5, 'concentrated urine')]] },
       { w: 470, size: 46, gap: 68 });
     whatIf(700, 300, c(6, 6), [['a tight epithelium suddenly loosens?', c(6, 6) + 0.3], ['→ things leak back between the cells', w(6, 6, 'leak back')], ['→ the gradients it held [collapse]', w(6, 6, 'collapse'), { font: 'k', size: 52 }]]);
@@ -360,7 +360,7 @@ Kit({
   K.page(c(13, 2), next(13), () => {
     K.heading('Where is the receptor?', c(13, 2));
     K.compare(X, 240, { title: 'Water-soluble', t: w(13, 2, 'Water-soluble'), items: [['peptides · adrenaline', w(13, 2, 'peptide')], ["can't cross the bilayer", w(13, 2, "can't cross")], ['→ receptor on the SURFACE', w(13, 2, 'cell surface')]] },
-      { title: 'Fat-soluble', t: w(13, 3, 'Fat-soluble'), items: [['steroids · thyroid hormone', w(13, 3, 'steroid')], ['slip through the membrane', w(13, 3, 'slip')], ['→ receptor INSIDE', w(13, 3, 'inside the cell')]] },
+      { title: 'Fat-soluble', t: w(13, 3, 'Steroids'), items: [['steroids slip through', w(13, 3, 'slip')], ['thyroid hormone is carried in', w(13, 3, 'carried in')], ['→ receptor INSIDE', w(13, 3, 'inside the cell')]] },
       { w: 470, size: 44, gap: 64, titleSize: 60 });
     stkL(X - 20, 650, 1040, 330, w(13, 4, 'In your exam'), [['ligand → its specific receptor', w(13, 4, 'a ligand')], ['water-soluble → membrane receptor', w(13, 4, 'water-soluble ligands')],
       ['lipid-soluble → receptor inside', w(13, 4, 'lipid-soluble')]], { size: 52, gap: 78 });
@@ -605,7 +605,7 @@ Kit({
     const th = w(22, 2, 'takes hours');
     K.path(dot(lx + 60, 660, 55) + `M${lx + 60} 660 L${lx + 60} 622 M${lx + 60} 660 L${lx + 90} 676`, { t: th - 0.3, dur: 0.5, width: 5, sfx: false });
     K.txt(lx + 140, 620, 'hours', { t: th, size: 70, font: 'k', color: RED });
-    whatIf(770, 270, c(22, 3), [['a steroid shot for a severe allergic reaction?', c(22, 3) + 0.3, { size: 46 }], ['→ helps, but in hours, not minutes', w(22, 3, 'not in the first'), { font: 'k', size: 48 }],
+    whatIf(770, 270, c(22, 3), [['a steroid shot for a severe allergic reaction?', c(22, 3) + 0.3, { size: 46 }], ['→ works in hours, not minutes', w(22, 3, 'takes hours'), { font: 'k', size: 48 }],
       ['→ never the first drug in that emergency', w(22, 3, 'never the first'), { size: 44, color: SOFT }]], { gap: 58 });
   });
 
