@@ -9,30 +9,30 @@
   "text": "Symport means both move the same way. SGLT is a symporter. In the kidney, a relative called SGLT2 takes back most of the filtered glucose. Remember the kidney carriers that saturate at about ten millimoles per litre? That's them.",
   "who": null,
   "start": 2.95,
-  "end": 21.87
+  "end": 21.44
  },
  {
   "text": "Antiport means they move in opposite directions. Sodium comes in, something else goes out.",
   "who": null,
-  "start": 22.77,
-  "end": 29.1
+  "start": 22.34,
+  "end": 28.48
  },
  {
   "text": "The sodium–calcium exchanger brings three sodium in and sends one calcium out. That's the one digoxin slows down.",
   "who": null,
-  "start": 29.7,
-  "end": 39.85
+  "start": 29.08,
+  "end": 39.08
  },
  {
   "text": "The sodium–hydrogen exchanger brings sodium in and sends hydrogen ions out. It helps cells control their pH, and in the kidney it secretes acid.",
   "who": null,
-  "start": 40.45,
-  "end": 51.8
+  "start": 39.68,
+  "end": 50.98
  },
  {
   "text": "Memory trick: sym is same, anti is away. Sugar rides along. Calcium and acid get thrown out.",
   "who": null,
-  "start": 52.4,
-  "end": 61.14
+  "start": 51.58,
+  "end": 59.9
  }
 ]

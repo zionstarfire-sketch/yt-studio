@@ -3,23 +3,23 @@
   "text": "Checkpoint three. Pause and answer.",
   "who": null,
   "start": 0.0,
-  "end": 2.35
+  "end": 2.95
  },
  {
   "text": "A patient has very high LDL cholesterol from birth because their cells can't take LDL in. Which process is faulty? A: phagocytosis. B: pinocytosis. C: receptor-mediated endocytosis. D: exocytosis.",
   "who": null,
-  "start": 2.95,
-  "end": 23.06
+  "start": 3.55,
+  "end": 22.72
  },
  {
   "pause": true,
-  "start": 23.66,
-  "end": 26.66
+  "start": 23.32,
+  "end": 26.32
  },
  {
   "text": "It's C. LDL is taken in by binding its receptor in clathrin-coated pits. A faulty receptor means LDL stays in the blood. That's familial hypercholesterolaemia.",
   "who": null,
-  "start": 26.66,
-  "end": 41.69
+  "start": 26.32,
+  "end": 41.91
  }
 ]

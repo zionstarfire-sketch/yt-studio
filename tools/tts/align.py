@@ -75,7 +75,7 @@ def transcribe(audio):
     for s in segs:
         for w in s.words:
             for t in tokens(w.word):                       # "1855" may become 3 tokens: share its time span
-                words.append((t, w.start, w.end))
+                words.append((t, w.start, w.end, w.probability))
     return words
 
 
@@ -145,11 +145,67 @@ def snap(isl, ws, we, lo, hi):
     return a0, a1
 
 
+def tidy(audio, isl, a0, a1, wl):
+    """Clean INSIDE one line (owner's request, 24 Dec 2026): pauses longer than 0.3 s are shortened, sounds with
+    no word in them (uh, um, breaths, clicks) are dropped, and a word said twice in a row keeps only the second.
+    wl = Whisper words of this line [(token, start, end, prob)]. Returns (clip, counts)."""
+    def has_word(x, y): return any(w[1] < y - 0.03 and w[2] > x + 0.03 for w in wl)
+    spans = [[max(x, a0), min(y, a1)] for x, y in isl if y > a0 and x < a1]
+    n = {"pause": 0, "filler": 0, "repeat": 0}
+    if not spans:
+        return audio[int(a0 * SR):int(a1 * SR)].copy(), n
+    spans[0][0] = a0; spans[-1][1] = a1
+    keep = []
+    for k, sp in enumerate(spans):
+        if has_word(*sp) or sp[1] - sp[0] > 0.8 or k in (0, len(spans) - 1): keep.append(sp)
+        else: n["filler"] += 1
+    cutpts = []
+    for j in range(len(wl) - 1):                           # "the the" -> "the"
+        if wl[j][0] == wl[j + 1][0] and wl[j + 1][1] - wl[j][1] < 1.5:
+            c0, c1 = wl[j][1], wl[j + 1][1]; out = []
+            for x, y in keep:
+                if y <= c0 or x >= c1: out.append([x, y]); continue
+                if x < c0: out.append([x, c0])
+                if y > c1: out.append([c1, y])
+            keep = [sp for sp in out if sp[1] - sp[0] > 0.04]; n["repeat"] += 1; cutpts.append(c0)
+    pieces, cont, prev_cont = [], False, False
+    for k, (x, y) in enumerate(keep):
+        x0 = x if (k == 0 or cont) else max(a0, x - 0.06)
+        nxt = keep[k + 1][0] if k + 1 < len(keep) else None
+        if nxt is None: y1, cont = y, False
+        elif any(abs(y - c) < 1e-6 for c in cutpts): y1, cont = y, True     # join straight across a cut repeat
+        elif nxt - y > 0.36:                               # long pause: keep 0.3 s of it (+0.06 lead-in next)
+            if nxt - y > 0.45: n["pause"] += 1
+            y1, cont = y + 0.3, False
+        else: y1, cont = nxt, True                         # short pause or a cut repeat: keep as is
+        piece = audio[int(x0 * SR):int(y1 * SR)].copy()
+        f = min(len(piece) // 4, int(0.008 * SR))
+        if f and k: piece[:f] *= np.linspace(0, 1, f)          # short fades at every join: no clicks
+        if f and nxt is not None: piece[-f:] *= np.linspace(1, 0, f)
+        prev_cont = cont
+        pieces.append(piece)
+    return np.concatenate(pieces) if pieces else audio[int(a0 * SR):int(a1 * SR)].copy(), n
+
+
+def suspects(want, wl):
+    """Script words (5+ letters) that Whisper heard as something clearly different: worth a listen, as they may be
+    mispronounced or mumbled. Whisper also mishears accents and medical words, so this is a list to check by ear."""
+    got = [w[0] for w in wl]; out = []
+    for op, i0, i1, j0, j1 in SequenceMatcher(None, want, got, autojunk=False).get_opcodes():
+        if op in ("replace", "delete"):
+            a_ = "".join(want[i0:i1]); b_ = "".join(got[j0:j1])
+            if b_ and len(a_) >= 5 and SequenceMatcher(None, a_, b_).ratio() < 0.5:
+                t0 = wl[j0][1] if j0 < len(wl) else (wl[-1][2] if wl else 0)
+                out.append((" ".join(want[i0:i1]), " ".join(got[j0:j1]) or "(not heard)", t0))
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video")
     ap.add_argument("--only", type=int)
     ap.add_argument("--keep-gaps", action="store_true", help="keep the owner's own pauses (up to 1.2 s) instead of house gaps")
+    ap.add_argument("--no-tidy", action="store_true", help="don't clean inside lines (pauses, uh/um, repeated words)")
     a = ap.parse_args()
     video = Path(a.video)
     raw_dir = video / "voice" / "raw"
@@ -176,12 +232,12 @@ def main():
     long_words, long_audio, offs = [], [], 0
     for f in takes:                                         # stitch long takes into one stream
         au, ws = source(f)
-        long_words += [(t, s + offs / SR, e + offs / SR) for t, s, e in ws]
+        long_words += [(t, s + offs / SR, e + offs / SR, *r) for t, s, e, *r in ws]
         long_audio.append(au); offs += len(au)
     long_audio = np.concatenate(long_audio) if long_audio else np.zeros(0, np.float32)
     lp, lend = 0, 0.0                                       # pointer into the long-take stream
     long_isl = islands(long_audio) if len(long_audio) else []
-    report = []; (video / "voice").mkdir(exist_ok=True)
+    report = []; checks = []; tidied = {"pause": 0, "filler": 0, "repeat": 0}; (video / "voice").mkdir(exist_ok=True)
 
     for name, lines in secs:
         if a.only and int(name[2:]) != a.only:
@@ -245,9 +301,15 @@ def main():
             a0, a1 = snap(isl[kind], ws, we, lo, max(hi, we))
             a1 = min(a1, len(audio) / SR)
             if kind != "fix": ends[kind] = a1
-            clip = audio[int(a0 * SR):int(a1 * SR)].copy()
+            wl = [w for w in words[i0:i1]]
+            if a.no_tidy: clip = audio[int(a0 * SR):int(a1 * SR)].copy()
+            else:
+                clip, nt = tidy(audio, isl[kind], a0, a1, wl)
+                for kk in tidied: tidied[kk] += nt[kk]
             fade = min(len(clip) // 4, int(0.012 * SR))
             if fade: clip[:fade] *= np.linspace(0, 1, fade); clip[-fade:] *= np.linspace(1, 0, fade)
+            for sw, heard, ts in suspects(want, wl):
+                checks.append(f"- {name} line {k} ({ts - wl[0][1] if wl else 0:.0f} s into the line): **{sw}** (heard: {heard}). Line: {spoken}")
             if sc < 0.85:
                 report.append(f"- {name}: partial match ({sc:.0%}), check by ear: {spoken}")
             g = gap_after(spoken, True)
@@ -269,7 +331,11 @@ def main():
 
     rep = video / "voice" / "align-report.md"
     (video / "voice" / "PLACEHOLDER").unlink(missing_ok=True)
-    rep.write_text("# Recording check\n\n" + ("\n".join(report) if report else "All lines found. Nothing to re-record.") + "\n")
+    rep.write_text("# Recording check\n\n" + ("\n".join(report) if report else "All lines found.") + "\n\n"
+                   + f"## Cleaned inside lines\n{tidied['pause']} long pauses shortened, {tidied['filler']} uh/um/breath sounds cut, "
+                   + f"{tidied['repeat']} repeated words cut.\n\n## Listen to these words (possible mispronunciation or mumble)\n"
+                   + "Re-record a line only if it sounds wrong: save it as voice/raw/fix-voNN-L.m4a (L = line number).\n\n"
+                   + ("\n".join(checks) if checks else "None.") + "\n")
     print(rep.read_text())
 
 

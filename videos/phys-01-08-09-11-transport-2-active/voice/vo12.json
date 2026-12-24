@@ -9,24 +9,24 @@
   "text": "Your gut cells absorb glucose even when there's more glucose inside the cell than in the gut. That's uphill. Yet the carrier doing it uses no ATP at all.",
   "who": null,
   "start": 3.11,
-  "end": 13.43
+  "end": 13.33
  },
  {
   "text": "Here's an analogy. Think of a revolving door that only turns if two people push from the same side. One of them is in a hurry. Sodium is the one in a hurry.",
   "who": null,
-  "start": 14.03,
-  "end": 25.0
+  "start": 13.93,
+  "end": 24.6
  },
  {
   "text": "Sodium is desperate to get in. There's far more of it outside, and the inside is negative. The pump made both of those true.",
   "who": null,
-  "start": 25.6,
-  "end": 34.44
+  "start": 25.2,
+  "end": 33.86
  },
  {
   "text": "So a carrier couples them. Sodium rushes in, downhill, and drags glucose in with it, uphill.",
   "who": null,
-  "start": 35.04,
-  "end": 43.23
+  "start": 34.46,
+  "end": 41.93
  }
 ]

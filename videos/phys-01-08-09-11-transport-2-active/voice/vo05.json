@@ -3,36 +3,36 @@
   "text": "Here's an analogy. Think of a bouncer at a club door who throws three people out every time he lets two in. And he gets paid one coin per swap.",
   "who": null,
   "start": 0.0,
-  "end": 10.22
+  "end": 10.01
  },
  {
   "text": "Now the real thing. The pump faces the inside of the cell first. In that shape, it grabs three sodium ions.",
   "who": null,
-  "start": 10.82,
-  "end": 18.22
+  "start": 10.61,
+  "end": 17.96
  },
  {
   "text": "Grabbing sodium lets it split one ATP. A phosphate sticks to the pump, and the pump flips to face the outside.",
   "who": null,
-  "start": 18.82,
-  "end": 32.41
+  "start": 18.56,
+  "end": 30.76
  },
  {
   "text": "In this new shape it no longer holds sodium well, so the three sodiums drop off outside. Two potassium ions bind instead.",
   "who": null,
-  "start": 33.01,
-  "end": 44.53
+  "start": 31.36,
+  "end": 41.59
  },
  {
   "text": "The phosphate falls off. The pump flips back. And the two potassiums are released inside.",
   "who": null,
-  "start": 45.13,
-  "end": 51.84
+  "start": 42.19,
+  "end": 48.68
  },
  {
   "text": "One full turn. Three sodium out, two potassium in, one ATP spent.",
   "who": null,
-  "start": 52.44,
-  "end": 57.84
+  "start": 49.28,
+  "end": 54.34
  }
 ]

@@ -3,23 +3,23 @@
   "text": "Checkpoint one. Pause and answer.",
   "who": null,
   "start": 0.0,
-  "end": 2.69
+  "end": 2.65
  },
  {
   "text": "A patient taking digoxin starts a diuretic that lowers their blood potassium. Why is toxicity now more likely? A: potassium activates digoxin. B: less potassium competes with digoxin for its binding site on the pump. C: low potassium makes the pump run faster. D: potassium is needed to break digoxin down.",
   "who": null,
-  "start": 3.29,
-  "end": 27.89
+  "start": 3.25,
+  "end": 26.02
  },
  {
   "pause": true,
-  "start": 28.49,
-  "end": 31.49
+  "start": 26.62,
+  "end": 29.62
  },
  {
   "text": "It's B. Digoxin and potassium bind the same site on the outside of the pump. Less potassium, so more digoxin binds, and the pump is blocked more.",
   "who": null,
-  "start": 31.49,
-  "end": 42.95
+  "start": 29.62,
+  "end": 40.75
  }
 ]

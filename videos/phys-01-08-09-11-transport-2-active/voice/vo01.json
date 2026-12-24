@@ -3,18 +3,18 @@
   "text": "This is foxglove. A drug made from it can make a failing heart beat harder.",
   "who": null,
   "start": 0.0,
-  "end": 6.61
+  "end": 6.2
  },
  {
   "text": "Give a little too much, and the same drug can make the heart beat dangerously.",
   "who": null,
-  "start": 7.21,
-  "end": 11.94
+  "start": 6.8,
+  "end": 11.53
  },
  {
   "text": "Both effects come from jamming one tiny pump. Every cell you own runs that pump, all day, and it costs you a big share of your energy.",
   "who": null,
-  "start": 12.54,
-  "end": 21.42
+  "start": 12.13,
+  "end": 21.01
  }
 ]
