@@ -32,9 +32,10 @@ Fewer stutters and no hunting for retakes: the phone shows one line at a time an
 7. **Record a whole video in one sitting** if you can, so your voice sounds the same all the way through.
 
 ## What Claude does with it
-`python3 tools/tts/align.py videos/<folder>` (Whisper word timing, needs `pip install faster-whisper`):
+`python3 tools/tts/align.py videos/<folder>` (Whisper word timing; set up a fresh container once with `bash tools/tts/setup_align.sh`, which installs faster-whisper, downloads the Whisper model `large-v3-turbo` and the RNNoise noise-removal model; `--model small.en` is the old, faster, less accurate model):
+- recordings from the teleprompter page arrive as one file per line, `voice/raw/lines/vo05-03.webm` (section 5, line 3) + `manifest.json`: each file is used for its own line (silence trimmed, pauses/uh/um/repeats tidied), the newest file wins, and lines with no file come from long takes or fix files;
 - finds every script line in your recording, keeps the last take of anything you repeated, drops stumbles and long pauses;
-- joins the lines with natural breathing gaps and polishes the sound (rumble filter, light noise reduction, de-ess, gentle compression, YouTube loudness);
+- joins the lines with natural breathing gaps and polishes the sound (rumble filter, speech-trained noise removal (RNNoise, then a light FFT pass), de-ess, gentle compression, YouTube loudness);
 - writes `voice/vo01.mp3`… plus the timing files the edit uses, so all on-screen notes still land on your words;
 - lists anything it couldn't find in `voice/align-report.md`. Re-record only those lines as `fix-vo05.m4a` (section number) and Claude re-runs it.
 
