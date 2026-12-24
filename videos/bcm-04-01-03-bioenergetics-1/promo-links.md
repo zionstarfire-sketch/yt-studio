@@ -1,16 +1,16 @@
 # Tracked app links: bcm-04-01-03-bioenergetics-1
 
-Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://yt-studio-8fo.pages.dev). Re-run after changing the domain.
+Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://YOUR-DOMAIN). Re-run after changing the domain.
 Every link opens this video's lesson page in the web app (video, free mnemonic sheet, practice quiz). The utm tags only say which video and which spot the visit came from; see `/stats/?key=…`.
 
 | Where | Link |
 |---|---|
-| Description (clickable) | https://yt-studio-8fo.pages.dev/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-01-03-bioenergetics-1 |
-| Pinned comment (clickable) | https://yt-studio-8fo.pages.dev/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=bcm-04-01-03-bioenergetics-1 |
-| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://yt-studio-8fo.pages.dev/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=end_screen&utm_campaign=bcm-04-01-03-bioenergetics-1 |
-| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://yt-studio-8fo.pages.dev/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=shorts&utm_campaign=bcm-04-01-03-bioenergetics-1 |
+| Description (clickable) | https://YOUR-DOMAIN/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-01-03-bioenergetics-1 |
+| Pinned comment (clickable) | https://YOUR-DOMAIN/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=bcm-04-01-03-bioenergetics-1 |
+| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://YOUR-DOMAIN/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=end_screen&utm_campaign=bcm-04-01-03-bioenergetics-1 |
+| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://YOUR-DOMAIN/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=shorts&utm_campaign=bcm-04-01-03-bioenergetics-1 |
 
-Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-01-03-bioenergetics-1**
+Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-01-03-bioenergetics-1**
 
 ## Description, ready to paste
 
@@ -53,7 +53,7 @@ Enzymes: dehydrogenase → the Driver · oxidase → Oxygen
 0:00 Checkpoint 3
 0:00 Recap and final question
 
-Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-01-03-bioenergetics-1
+Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-01-03-bioenergetics-1
 Practice questions for this video: [link to the mock exam / web app]
 Next: Pyruvate dehydrogenase & the Krebs cycle [link]. Physiology on the channel: Membrane Transport II (the Na⁺/K⁺ pump) [link].
 
@@ -66,5 +66,5 @@ Music and sound effects: original / CC0. [If any oculus-pack sound is used, add 
 
 ```
 Final question 🧠 A reaction has a ΔG°′ of +20 kJ/mol. Give two different ways a cell can still make it run forward. Answer below and I'll reply 👇 (Free mnemonic sheet in the description.)
-Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=bcm-04-01-03-bioenergetics-1
+Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/bcm-04-01-03-bioenergetics-1/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=bcm-04-01-03-bioenergetics-1
 ```

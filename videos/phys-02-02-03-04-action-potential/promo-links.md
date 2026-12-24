@@ -1,16 +1,16 @@
 # Tracked app links: phys-02-02-03-04-action-potential
 
-Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://yt-studio-8fo.pages.dev). Re-run after changing the domain.
+Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://YOUR-DOMAIN). Re-run after changing the domain.
 Every link opens this video's lesson page in the web app (video, free mnemonic sheet, practice quiz). The utm tags only say which video and which spot the visit came from; see `/stats/?key=…`.
 
 | Where | Link |
 |---|---|
-| Description (clickable) | https://yt-studio-8fo.pages.dev/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=description&utm_campaign=phys-02-02-03-04-action-potential |
-| Pinned comment (clickable) | https://yt-studio-8fo.pages.dev/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-02-02-03-04-action-potential |
-| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://yt-studio-8fo.pages.dev/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=end_screen&utm_campaign=phys-02-02-03-04-action-potential |
-| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://yt-studio-8fo.pages.dev/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=shorts&utm_campaign=phys-02-02-03-04-action-potential |
+| Description (clickable) | https://YOUR-DOMAIN/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=description&utm_campaign=phys-02-02-03-04-action-potential |
+| Pinned comment (clickable) | https://YOUR-DOMAIN/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-02-02-03-04-action-potential |
+| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://YOUR-DOMAIN/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=end_screen&utm_campaign=phys-02-02-03-04-action-potential |
+| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://YOUR-DOMAIN/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=shorts&utm_campaign=phys-02-02-03-04-action-potential |
 
-Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=description&utm_campaign=phys-02-02-03-04-action-potential**
+Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=description&utm_campaign=phys-02-02-03-04-action-potential**
 
 ## Description, ready to paste
 
@@ -47,7 +47,7 @@ Rheobase = the floor · Chronaxie = the clock at double the floor
 0:00 Checkpoint 3
 0:00 Recap and final question
 
-Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=description&utm_campaign=phys-02-02-03-04-action-potential
+Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=description&utm_campaign=phys-02-02-03-04-action-potential
 Previous: Membrane potentials · resting membrane potential [link] · Next: Nerve conduction · myelin, saltatory conduction & fibre types.
 
 Written & reviewed by an MBBS medical student. Educational content, not medical advice.
@@ -59,5 +59,5 @@ Music and sound effects: original / CC0. [If any oculus-pack sound is used, add 
 
 ```
 Final question 🧠 A patient's serum potassium rises sharply. Their muscles get weaker, not twitchier. Using the sodium channel's inactivation gate, explain why. Answer below and I'll reply 👇
-Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-02-02-03-04-action-potential
+Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-02-02-03-04-action-potential/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-02-02-03-04-action-potential
 ```

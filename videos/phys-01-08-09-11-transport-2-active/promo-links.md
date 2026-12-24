@@ -1,16 +1,16 @@
 # Tracked app links: phys-01-08-09-11-transport-2-active
 
-Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://yt-studio-8fo.pages.dev). Re-run after changing the domain.
+Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://YOUR-DOMAIN). Re-run after changing the domain.
 Every link opens this video's lesson page in the web app (video, free mnemonic sheet, practice quiz). The utm tags only say which video and which spot the visit came from; see `/stats/?key=…`.
 
 | Where | Link |
 |---|---|
-| Description (clickable) | https://yt-studio-8fo.pages.dev/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-08-09-11-transport-2-active |
-| Pinned comment (clickable) | https://yt-studio-8fo.pages.dev/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-08-09-11-transport-2-active |
-| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://yt-studio-8fo.pages.dev/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=end_screen&utm_campaign=phys-01-08-09-11-transport-2-active |
-| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://yt-studio-8fo.pages.dev/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=shorts&utm_campaign=phys-01-08-09-11-transport-2-active |
+| Description (clickable) | https://YOUR-DOMAIN/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-08-09-11-transport-2-active |
+| Pinned comment (clickable) | https://YOUR-DOMAIN/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-08-09-11-transport-2-active |
+| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://YOUR-DOMAIN/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=end_screen&utm_campaign=phys-01-08-09-11-transport-2-active |
+| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://YOUR-DOMAIN/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=shorts&utm_campaign=phys-01-08-09-11-transport-2-active |
 
-Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-08-09-11-transport-2-active**
+Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-08-09-11-transport-2-active**
 
 ## Description, ready to paste
 
@@ -49,7 +49,7 @@ Endocytosis: Eat · Drink · Order (phagocytosis · pinocytosis · receptor-medi
 0:00 Checkpoint 3
 0:00 Recap and final question
 
-Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-08-09-11-transport-2-active
+Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-08-09-11-transport-2-active
 Practice questions for this video: [link to the mock exam / web app]
 Previous: Simple vs Facilitated Diffusion & Fick's Law [link] · Next: Osmosis, tonicity and cell volume.
 
@@ -62,5 +62,5 @@ Music and sound effects: original / CC0. [If any oculus-pack sound is used, add 
 
 ```
 Final question 🧠 If every sodium–potassium pump in a cell stopped, why would the cell slowly swell? Answer below and I'll reply 👇 (Free mnemonic sheet in the description.)
-Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-08-09-11-transport-2-active
+Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=phys-01-08-09-11-transport-2-active
 ```

@@ -1,16 +1,16 @@
 # Tracked app links: ana-01-01-04-terminology
 
-Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://yt-studio-8fo.pages.dev). Re-run after changing the domain.
+Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://YOUR-DOMAIN). Re-run after changing the domain.
 Every link opens this video's lesson page in the web app (video, free mnemonic sheet, practice quiz). The utm tags only say which video and which spot the visit came from; see `/stats/?key=…`.
 
 | Where | Link |
 |---|---|
-| Description (clickable) | https://yt-studio-8fo.pages.dev/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=description&utm_campaign=ana-01-01-04-terminology |
-| Pinned comment (clickable) | https://yt-studio-8fo.pages.dev/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=ana-01-01-04-terminology |
-| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://yt-studio-8fo.pages.dev/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=end_screen&utm_campaign=ana-01-01-04-terminology |
-| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://yt-studio-8fo.pages.dev/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=shorts&utm_campaign=ana-01-01-04-terminology |
+| Description (clickable) | https://YOUR-DOMAIN/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=description&utm_campaign=ana-01-01-04-terminology |
+| Pinned comment (clickable) | https://YOUR-DOMAIN/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=ana-01-01-04-terminology |
+| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://YOUR-DOMAIN/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=end_screen&utm_campaign=ana-01-01-04-terminology |
+| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://YOUR-DOMAIN/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=shorts&utm_campaign=ana-01-01-04-terminology |
 
-Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=description&utm_campaign=ana-01-01-04-terminology**
+Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=description&utm_campaign=ana-01-01-04-terminology**
 
 ## Description, ready to paste
 
@@ -56,7 +56,7 @@ ABduct = take away · SUPination = holding a bowl of SOUP
 0:00 Viva: the anatomical position
 0:00 Recap and final question
 
-Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=description&utm_campaign=ana-01-01-04-terminology
+Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=description&utm_campaign=ana-01-01-04-terminology
 Next: Skin, fascia, the skeleton, joints and muscles. Physiology series so far: [link to the Physiology playlist]
 
 Written & reviewed by an MBBS medical student. Educational content, not medical advice. The CT report and patients in this video are invented teaching examples.
@@ -68,5 +68,5 @@ Music and sound effects: original / CC0. [If any oculus-pack sound is used, add 
 
 ```
 Final question 🧠 You're holding a bowl of soup in your right hand and you tip it onto the floor. Name the movement, the joints where it happens, and the bone that moves. Answer below and I'll reply 👇
-Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=ana-01-01-04-terminology
+Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/ana-01-01-04-terminology/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=ana-01-01-04-terminology
 ```

@@ -1,16 +1,16 @@
 # Tracked app links: bcm-04-04-06-pdh-krebs
 
-Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://yt-studio-8fo.pages.dev). Re-run after changing the domain.
+Made by `python3 tools/promo/links.py` from `plans/promo.json` (site: https://YOUR-DOMAIN). Re-run after changing the domain.
 Every link opens this video's lesson page in the web app (video, free mnemonic sheet, practice quiz). The utm tags only say which video and which spot the visit came from; see `/stats/?key=…`.
 
 | Where | Link |
 |---|---|
-| Description (clickable) | https://yt-studio-8fo.pages.dev/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-04-06-pdh-krebs |
-| Pinned comment (clickable) | https://yt-studio-8fo.pages.dev/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=bcm-04-04-06-pdh-krebs |
-| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://yt-studio-8fo.pages.dev/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=end_screen&utm_campaign=bcm-04-04-06-pdh-krebs |
-| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://yt-studio-8fo.pages.dev/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=shorts&utm_campaign=bcm-04-04-06-pdh-krebs |
+| Description (clickable) | https://YOUR-DOMAIN/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-04-06-pdh-krebs |
+| Pinned comment (clickable) | https://YOUR-DOMAIN/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=bcm-04-04-06-pdh-krebs |
+| End screen link element (only once the channel is in the YouTube Partner Programme and the site is your "associated website"); otherwise say "link in the description" | https://YOUR-DOMAIN/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=end_screen&utm_campaign=bcm-04-04-06-pdh-krebs |
+| Shorts: links in Shorts descriptions and comments are not clickable, so use this in the channel bio / community posts that promote the Short; the Short itself links the long video with "Related video" | https://YOUR-DOMAIN/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=shorts&utm_campaign=bcm-04-04-06-pdh-krebs |
 
-Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-04-06-pdh-krebs**
+Line to use anywhere: **Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-04-06-pdh-krebs**
 
 ## Description, ready to paste
 
@@ -51,7 +51,7 @@ Exits: F-G-H, then A-G (fatty acids, glutamate, haem, aspartate, glucose)
 0:00 Checkpoint 3
 0:00 Recap and final question
 
-Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-04-06-pdh-krebs
+Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=description&utm_campaign=bcm-04-04-06-pdh-krebs
 Previous: Bioenergetics I · free energy, ATP and redox [link] · Next: Mitochondria, the electron transport chain and ATP synthase.
 
 Written & reviewed by an MBBS medical student. Educational content, not medical advice. The patients in this video are invented teaching cases.
@@ -63,5 +63,5 @@ Music and sound effects: original / CC0. [If any oculus-pack sound is used, add 
 
 ```
 Final question 🧠 Glutamate can become glucose, but acetyl CoA from fat can't. Using the roundabout, explain why. Answer below and I'll reply 👇
-Free practice questions + mnemonic sheet for this video: https://yt-studio-8fo.pages.dev/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=bcm-04-04-06-pdh-krebs
+Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/bcm-04-04-06-pdh-krebs/?utm_source=youtube&utm_medium=pinned_comment&utm_campaign=bcm-04-04-06-pdh-krebs
 ```
