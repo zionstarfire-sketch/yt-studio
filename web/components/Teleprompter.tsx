@@ -518,14 +518,9 @@ function Exporter({ video, flat, list, mode, takes, isDone, onJump, onDeleted }:
       const suffix = part === 'all' ? '' : `-part${Number(part) + 1}`;
       const file = await buildZip(video.folder, chosen, mode, video.num ? `V${video.num}-` : '', suffix);
       setReady({ file, url: URL.createObjectURL(file) });
-      setMsg('Ready. Tap “Save zip to phone” (or “Share zip” to send it straight to Google Drive).');
+      setMsg('Ready. Tap “Save zip to phone”, then open the Google Drive app → Voice overs folder → + → Upload, and pick the zip from Downloads.');
     } catch (e) { setMsg(`Couldn't pack the zip: ${(e as Error).name} ${(e as Error).message}. Try exporting one part at a time.`); }
     setBusy(false);
-  }
-  async function shareZip() {
-    if (!ready || !nav) return;
-    try { await nav.share({ files: [ready.file], title: ready.file.name, text: `Voice lines for ${label}` }); setMsg(`Shared ${ready.file.name}. Check it arrived in the Google Drive “Voice overs” folder.`); }
-    catch (e) { setMsg((e as Error).name === 'AbortError' ? 'Share cancelled.' : `Couldn't share (${(e as Error).name}). Use “Save zip to phone” instead.`); }
   }
   async function shareFiles() {
     const files = chosen.map((t) => new File([t.blob], fileName(t.section, t.line, t.ext), { type: t.mime.split(';')[0] }));
@@ -533,7 +528,6 @@ function Exporter({ video, flat, list, mode, takes, isDone, onJump, onDeleted }:
     catch (e) { setMsg((e as Error).name === 'AbortError' ? 'Share cancelled.' : `Couldn't share ${files.length} files (${(e as Error).name}). Try one part at a time.`); }
   }
   const canShareFiles = !!nav?.canShare?.({ files: [new File([new Uint8Array(1)], 'x.webm', { type: 'audio/webm' })] });
-  const canShareZip = !!ready && !!nav?.canShare?.({ files: [ready.file] });
 
   return (
     <section>
@@ -550,7 +544,6 @@ function Exporter({ video, flat, list, mode, takes, isDone, onJump, onDeleted }:
       <div className="tp-stack">
         {!ready && <button className="btn primary block" onClick={prepare} disabled={busy || !chosen.length}>{busy ? 'Packing… (keep this page open)' : '1 · Prepare zip'}</button>}
         {ready && <a className="btn primary block" href={ready.url} download={ready.file.name}>2 · Save zip to phone ({(ready.file.size / 1e6).toFixed(1)} MB)</a>}
-        {canShareZip && <button className="btn block" onClick={shareZip}>2 · Share zip (to Google Drive)</button>}
         {canShareFiles && <button className="btn ghost block" onClick={shareFiles} disabled={!chosen.length}>Or share the audio files without a zip</button>}
       </div>
       {msg && <p className="tp-card" role="status">{msg}</p>}
