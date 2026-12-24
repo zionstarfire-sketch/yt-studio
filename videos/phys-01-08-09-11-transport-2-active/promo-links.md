@@ -25,29 +25,29 @@ Cotransport: Sym = same · Anti = away
 Endocytosis: Eat · Drink · Order (phagocytosis · pinocytosis · receptor-mediated)
 
 0:00 How digoxin works: one flower, one pump
-0:00 What you'll learn
-0:00 Quick recall
-0:00 What is primary active transport
-0:00 Sodium-potassium pump mechanism (3 Na⁺ out, 2 K⁺ in)
-0:00 Functions of the Na⁺/K⁺ ATPase: electrogenic pump and cell volume
-0:00 Sodium-potassium pump calculation (worked example)
-0:00 Digoxin mechanism of action and toxicity (hypokalaemia)
-0:00 Calcium pump and proton pump (H⁺/K⁺ ATPase, PPIs)
-0:00 Does the Na⁺/K⁺ pump create the resting membrane potential?
-0:00 Checkpoint 1
-0:00 What is secondary active transport
-0:00 Glucose absorption in the small intestine: SGLT1 and GLUT2
-0:00 Symport vs antiport (SGLT2, Na⁺/Ca²⁺ exchanger, Na⁺/H⁺ exchanger)
-0:00 Why oral rehydration solution has sugar (cholera, SGLT2 inhibitors)
-0:00 Is SGLT1 primary or secondary active transport?
-0:00 Checkpoint 2
-0:00 Phagocytosis vs pinocytosis vs receptor-mediated endocytosis
-0:00 Clathrin-coated pits, LDL receptor and familial hypercholesterolaemia
-0:00 Exocytosis: calcium, SNAREs and how Botox works
-0:00 Transcytosis, and primary vs secondary vs vesicular transport table
-0:00 Botulinum toxin vs myasthenia gravis
-0:00 Checkpoint 3
-0:00 Recap and final question
+0:20 What you'll learn
+0:50 Quick recall
+1:35 What is primary active transport
+2:14 Sodium-potassium pump mechanism (3 Na⁺ out, 2 K⁺ in)
+3:03 Functions of the Na⁺/K⁺ ATPase: electrogenic pump and cell volume
+4:10 Sodium-potassium pump calculation (worked example)
+4:51 Digoxin mechanism of action and toxicity (hypokalaemia)
+6:04 Calcium pump and proton pump (H⁺/K⁺ ATPase, PPIs)
+6:59 Does the Na⁺/K⁺ pump create the resting membrane potential?
+7:32 Checkpoint 1
+8:13 What is secondary active transport
+8:57 Glucose absorption in the small intestine: SGLT1 and GLUT2
+10:02 Symport vs antiport (SGLT2, Na⁺/Ca²⁺ exchanger, Na⁺/H⁺ exchanger)
+10:59 Why oral rehydration solution has sugar (cholera, SGLT2 inhibitors)
+12:18 Is SGLT1 primary or secondary active transport?
+12:56 Checkpoint 2
+13:36 Phagocytosis vs pinocytosis vs receptor-mediated endocytosis
+14:35 Clathrin-coated pits, LDL receptor and familial hypercholesterolaemia
+15:38 Exocytosis: calcium, SNAREs and how Botox works
+16:36 Transcytosis, and primary vs secondary vs vesicular transport table
+17:28 Botulinum toxin vs myasthenia gravis
+17:56 Checkpoint 3
+18:33 Recap and final question
 
 Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-08-09-11-transport-2-active/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-08-09-11-transport-2-active
 Practice questions for this video: [link to the mock exam / web app]
