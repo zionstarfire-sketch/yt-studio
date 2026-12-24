@@ -202,3 +202,64 @@ ol.steps li { margin-bottom: .4em; }
 .stats table { width: 100%; border-collapse: collapse; font-size: .92rem; }
 .stats td, .stats th { text-align: left; padding: 6px 8px; border-bottom: 1.5px dashed var(--line); }
 .stats td:last-child, .stats th:last-child { text-align: right; }
+
+/* ---------- /record: owner's teleprompter (full screen over the site chrome) ---------- */
+.tp { position: fixed; inset: 0; z-index: 100; background: var(--paper); overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.tp-top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; padding-top: max(8px, env(safe-area-inset-top)); background: var(--paper); border-bottom: 2px solid var(--ink); font-family: var(--head); font-size: 1.3rem; }
+.tp-back { width: 44px; height: 44px; border: 0; background: none; font-size: 1.6rem; color: var(--ink); cursor: pointer; display: block; }
+.tp-top-r { min-width: 44px; text-align: right; font: 600 .9rem var(--body); color: var(--ink-soft); }
+.tp-body { max-width: 640px; margin: 0 auto; padding: 16px 16px calc(32px + env(safe-area-inset-bottom)); }
+.tp-h { font-size: 1.9rem; }
+.tp-note { font-family: 'Caveat', var(--head); font-size: 1.3rem; color: var(--ink-soft); margin-top: 18px; }
+.tp-videos { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.tp-video { width: 100%; text-align: left; display: grid; gap: 4px; padding: 14px 16px; background: var(--paper-2); color: var(--ink); border: 2px solid var(--ink); border-radius: var(--rough); box-shadow: var(--shadow); font: inherit; cursor: pointer; }
+.tp-video:active { transform: translate(2px, 3px); box-shadow: none; }
+.tp-video-t { font: 700 1.25rem/1.2 var(--head); }
+.tp-bar { display: block; height: 8px; border: 1.5px solid var(--ink); border-radius: 6px; overflow: hidden; background: #fff; margin: 4px 0; }
+.tp-bar.big { height: 12px; margin: 8px 0 16px; }
+.tp-bar i { display: block; height: 100%; background: var(--yellow); }
+.tp-stack { display: grid; gap: 12px; margin: 16px 0; }
+.tp-row { display: flex; gap: 10px; }
+.tp-row > * { flex: 1; }
+.tp-card { background: var(--paper-2); border: 2px solid var(--ink); border-radius: var(--rough-2); padding: 12px 14px; margin: 14px 0; }
+.tp-warn { padding: 10px 12px; border: 2px solid var(--ink); border-radius: var(--rough-2); background: #fff; }
+.tp-warn.bad { border-style: solid; font-weight: 600; }
+.tp-warn.warn { border-style: dashed; }
+.tp-ta { width: 100%; font: 1rem/1.4 ui-monospace, monospace; padding: 10px; border: 2px solid var(--ink); border-radius: var(--rough-2); background: #fff; color: var(--ink); }
+.tp-file { margin-top: 8px; display: inline-flex; align-items: center; }
+.tp-check { min-height: 170px; display: grid; align-content: center; gap: 14px; text-align: center; border: 2px dashed var(--ink); border-radius: var(--rough); padding: 16px; margin: 14px 0; background: var(--paper-2); }
+.tp-say { font: 700 1.5rem/1.3 var(--head); margin: 0; }
+.tp-meter { height: 18px; border: 2px solid var(--ink); border-radius: 10px; background: #fff; overflow: hidden; }
+.tp-meter.small { height: 10px; width: 70%; margin: 6px auto 0; }
+.tp-meter i { display: block; height: 100%; background: var(--ink); transition: width 60ms linear; }
+.tp-nums { font-size: 1.05rem; }
+.tp-verdicts { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 6px; }
+.tp-verdicts li { padding-left: 4px; }
+.tp-verdicts li.bad { font-weight: 700; }
+.tp-verdicts li.warn { font-weight: 600; }
+.tp-verdicts li.ok::first-letter { background: var(--yellow); }
+.tp-audio { width: 100%; margin: 10px 0 4px; }
+.tp-progress { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: .95rem; }
+.tp-pos { white-space: nowrap; font-size: .9rem; }
+.tp-progress select { max-width: 40%; min-height: 36px; border: 2px solid var(--ink); border-radius: 8px; background: #fff; color: var(--ink); font: 600 .85rem var(--body); }
+.tp-sec { font: 700 1.3rem var(--head); margin: 10px 0 0; }
+.tp-sec::before { content: ''; display: inline-block; width: 14px; height: 14px; background: var(--yellow); border: 1.5px solid var(--ink); border-radius: 50%; margin-right: 8px; vertical-align: -1px; }
+.tp-prompt { min-height: 38vh; padding: 18px 2px 8px; }
+.tp-line { font: 400 clamp(1.7rem, 7vw, 2.5rem)/1.32 var(--head); margin: 0; color: var(--ink); }
+.tp-next { font: 400 clamp(1.15rem, 4.6vw, 1.5rem)/1.35 var(--head); color: #aaa397; margin: 22px 0 0; padding-top: 12px; border-top: 1.5px dashed var(--line); }
+.tp-next .tp-hard { background: none; }
+.tp-who { font: 600 .9rem var(--body); color: var(--ink-soft); }
+.tp-hard { background: linear-gradient(transparent 62%, var(--yellow) 62%, var(--yellow) 92%, transparent 92%); }
+.tp-hints { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 4px 18px; font: 700 1.45rem/1.2 'Caveat', var(--head); }
+.tp-hints b { font-weight: 700; text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 3px; }
+.tp-controls { text-align: center; padding: 8px 0; }
+.tp-recbtn { width: 104px; height: 104px; border-radius: 50%; border: 3px solid var(--ink); background: var(--yellow); display: inline-grid; place-items: center; cursor: pointer; box-shadow: var(--shadow); transition: box-shadow 80ms linear; -webkit-tap-highlight-color: transparent; }
+.tp-recbtn i { width: 38px; height: 38px; border-radius: 50%; background: var(--ink); transition: border-radius .15s; }
+.tp-recbtn.recording i { border-radius: 6px; width: 34px; height: 34px; }
+.tp-recbtn[disabled] { opacity: .5; }
+.tp-status { margin: 10px 0 0; font-weight: 600; }
+.tp-nav { margin-top: 18px; }
+.tp-missing { padding-left: 0; list-style: none; margin: 8px 0 0; display: grid; gap: 6px; font-size: .95rem; }
+.linkish { background: none; border: 0; padding: 0; font: 700 1rem var(--body); color: var(--ink); text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 3px; cursor: pointer; }
+.tp-small { font-size: .9rem; color: var(--ink-soft); overflow-wrap: anywhere; }
+.tp-small code { font-size: .85em; }

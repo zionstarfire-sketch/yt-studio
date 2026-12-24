@@ -11,6 +11,17 @@ Videos 1–3 stay as they are.
    - `take1.m4a`, `take2.m4a` … long takes straight through the sheet, in order.
 3. That's it. Claude cuts the pauses and mistakes, matches every line to the script and builds the edit.
 
+## Recording with the teleprompter page (recommended, from 24 Dec 2026)
+Fewer stutters and no hunting for retakes: the phone shows one line at a time and records each line as its own file.
+1. On your phone open **`https://YOUR-SITE/record/`** (private page, not linked anywhere; add it to the home screen). It needs the live https site; plain-http addresses can't use the mic.
+2. Pick the video, do the **7-second sound check** (stay silent, then say one sentence). Fix anything it warns about: too noisy, too quiet, or clipping.
+3. Tap the big yellow button and read the line. It stops by itself a moment after you finish (or tap to stop) and plays it back. **Keep · next** if it's good, **Redo** if you stumbled. Highlighted words show how to say them.
+4. You can stop any time: takes stay on the phone and it reopens at the same line.
+5. **Export** → save the zip to the video's Google Drive folder (on Android it downloads the zip; upload it from Downloads, or use "Share audio files"). Then tell Claude.
+6. If Claude sends you lines to fix (from `align-report.md`), open **Redo list**, paste them and record only those. Export again.
+
+**File contract:** the files are `voNN-LL.<ext>` (section, line number in that section counting spoken lines only, from 1; `webm` on Android, `m4a` on iPhone) plus `manifest.json`. They go in `videos/<folder>/voice/raw/lines/`; Claude unzips them there and runs `python3 tools/tts/align.py videos/<folder>` as usual. Recording whole sections into `vo01.m4a`… still works if you prefer it.
+
 ## How to sound good on a phone
 1. **Room:** small and soft. A wardrobe full of clothes, or sitting on your bed with a duvet over your head and the phone, is the best free studio. Fans and AC off, door shut.
 2. **Phone:** 15–20 cm from your mouth (a hand-span), a little to the side so your breath doesn't pop. Same distance every day so the videos match.

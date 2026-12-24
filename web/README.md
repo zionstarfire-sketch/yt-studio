@@ -14,6 +14,7 @@ once it's installed and runs well on cheap Android phones. The plan is in `plans
 | `/progress/` | streak, questions done, focus minutes, last 28 days, topics weakest first, by skill, recent attempts; download/reset. Saved on the device only (localStorage) |
 | `/timer/` | study timer: focus length, break length, full-screen focus view, chime + vibration break reminder. (The full "can't leave" study mode is v3.) |
 | `/stats/?key=…` | owner-only link stats (not linked anywhere): first visits by video/link, invite codes, classmates joined |
+| `/record/` | owner-only **teleprompter** for recording the main videos line by line (not linked, `noindex`). See "Teleprompter (/record)" below |
 | `/about/`, `/privacy/` | who makes it (an MBBS student, no names), sources policy, corrections email, privacy |
 
 Every page's footer carries "Written & reviewed by an MBBS medical student" and "Educational content, not medical advice".
@@ -33,6 +34,8 @@ npm run serve          # serve web/out on http://localhost:4173
 - `courses/*/NN-*.md` topic tables → course map (`content/generated/courses.json`);
 - `videos/<folder>/` → lessons (title from the first line of `script.md`, topics from the folder name, e.g. `phys-01-06-07-…` = Physiology sub-course 01, topics 6 and 7);
 - `downloads/**/*.pdf` and any `videos/<folder>/*.pdf` → `public/downloads/` (a PDF named after a video folder becomes that lesson's retention sheet).
+
+Then `scripts/build-record-data.mjs` writes the teleprompter's data: for every `videos/<folder>/` with a `voice/RECORD.md`, the spoken lines of `script.md` per section → `public/data/record/index.json` + `public/data/record/<folder>.json` (also `npm run record-data`).
 
 Generated files are git-ignored; they are rebuilt on every build.
 
@@ -136,6 +139,22 @@ Invite links, tracked YouTube links, share cards and the owner's stats. The app 
 6. Review question banks (`reviewed: true`) and paste YouTube links into `content/videos.json` as videos go live.
 7. Promotion pack: KV binding `PROMO`, secret `STATS_KEY`, domain in `plans/promo.json` (see "Going live: promotion pack").
 8. Optional: replace `public/icons/*` with the final channel logo (192 and 512 px PNGs, plus a maskable 512 with extra padding).
+
+## Teleprompter (/record)
+A private recording page for the owner (not in the nav, `noindex`; anyone who guesses the URL only sees the scripts). Open `https://YOUR-DOMAIN/record/` on the phone and add it to the home screen.
+
+**The microphone needs HTTPS.** It works on the deployed site and on `http://localhost` (`npm run dev` / `npm run serve`), not on a plain-http LAN address like `http://192.168.x.x:3000` (test from a phone with the deployed site, or a tunnel that gives https).
+
+**Flow:** pick a video → 7-second sound check (2 s silence, then one sentence: noise floor, voice level and peak, with warnings for too noisy / too quiet / clipping, plus a playback) → one line at a time in big Kalam, the next line greyed underneath, hard words highlighted with how to say them → tap the big yellow button, read, and it stops by itself ~1.2 s after you finish (or tap to stop) → it plays back at once → **Keep · next** or **Redo** (records again straight away). Progress (`VO07 · line 3/6 · 112/160 lines`), a section jump and Back/Skip are on screen; the screen stays awake while recording.
+- The mic is opened raw: echo cancellation, noise suppression and auto gain **off**, so the voice sounds natural and `tools/tts/align.py` does the polishing.
+- Kept takes are stored on the phone (IndexedDB, key `folder/section/line`), so you can stop and resume any day; the page reopens at the line you were on. A new Keep replaces the old take for that line.
+- **Export** packs one file per kept line, `voNN-LL.<ext>` (section, line number among that section's spoken lines from 1, two digits: `vo07-03.webm`), plus `manifest.json` (`{folder, mode, created, saveTo, lines:[{file, section, line, text, seconds, mime}]}`) into a zip (fflate, stored, no recompression). The format is whatever the phone records: `webm` (Opus) on Android/Chrome, `m4a` (AAC) on iPhone Safari. It opens the share sheet with the zip (save to Google Drive) where the browser allows sharing a zip (iPhone); Android Chrome can't share zip files, so it downloads the zip instead, and “Share audio files (no zip)” sends the audio files themselves to Drive. “Delete takes from this phone” clears a video once the files are safe.
+- **Redo list:** paste (or open) lines to re-record: `vo07 3`, `VO12 line 2-4`, `vo07-03`, `fix-vo08-2`, `vo05` (whole section), or lines copied straight from `voice/align-report.md` (matched by the quoted script text). Only those lines are shown and exported (`<folder>-redo-<time>.zip`).
+- **Pronunciation hints:** `web/content/record-hints.txt` (hand list, `word = how to say it`, CAPITALS = stress) plus `tools/tts/pronounce.txt`. Add a line there and rebuild.
+
+**Pipeline contract:** the exported files go in `videos/<folder>/voice/raw/lines/` (unzipped, `manifest.json` included). Line numbers are the same as `voice/RECORD.md` and align.py's `fix-voNN-L` files: spoken lines only, `*(pause …)*` / `*(beat)*` directions not counted. WebM files from Chrome have no duration in their header; ffmpeg decodes them fine.
+
+Code: `app/record/page.tsx`, `components/Teleprompter.tsx`, `lib/record.ts` (storage, redo-list parser, zip), `scripts/build-record-data.mjs`.
 
 ## How it's built
 - Next.js 15 App Router, `output: 'export'` (plain HTML/JS/CSS), TypeScript, one global stylesheet, no UI kit. First-load JS for the home page ≈ 115 kB gzipped (React + Next runtime ≈ 103 kB of that).
