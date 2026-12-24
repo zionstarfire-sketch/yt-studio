@@ -1,13 +1,24 @@
 # Audiobooks: options and recommendation (24 Dec 2026)
 
-Status: idea, nothing decided. Store rules move fast: re-check each store's own help page before uploading.
+**Owner's decision (24 Dec 2026): publish on Spotify, in the owner's own recorded voice after it's been treated.**
+
+## How each lesson gets to Spotify
+1. The owner records once on /record. `align.py` cleans it (noise, pauses, retakes), the same as for the video.
+2. `python3 tools/audio/spotify.py videos/<folder>` → `renders/<folder>-audio/episode.mp3` (one even loudness, chapters, tags) + `description.txt` with chapter times. It also lists lines that need the screen. `--skip 3` leaves a section out.
+3. The owner uploads it at creators.spotify.com (Claude has no Spotify access). First time only: create the show with a square cover (3000×3000).
+4. When a sub-course is complete, the episodes become chapters of one audiobook, uploaded at authors.spotify.com (needs a finished payment profile).
+
+Scripts written with "Teach like a lecturer" (`guides/script-style.md`) work without the screen. Older ones, like video 4, need a few lines re-recorded first.
+
+## Background: options compared
+Store rules move fast: re-check each store's own help page before uploading.
 
 ## What we already have
 - The 7 General & Cell Physiology scripts come to about 18,000 words, or roughly 2 hours of audio at a normal speaking pace.
 - The owner's real voice, recorded line by line on the /record page, from video 4 on. Videos 1–3 use AI voices.
 - Retention PDFs, which can go with the audio.
 
-**The video soundtrack can't just be reused.** The scripts lean on the screen (graphs, "watch the right side", MCQ options, worked sums). An audio version needs its own edit: describe the picture in words, at most three answer options, numbers said twice, no "on screen".
+**Scripts written before 24 Dec 2026 can't be reused as they are.** They lean on the screen (graphs, "watch the right side", MCQ options, worked sums). An audio version needs its own edit: describe the picture in words, at most three answer options, numbers said twice, no "on screen".
 
 ## The options
 | | What it is | For | Against |

@@ -21,6 +21,8 @@ This repo is the production pipeline for a faceless educational YouTube channel 
 - Teach mechanisms, never personal medical advice.
 
 ## Script voice (owner's request)
+- **Teach like a real lecturer (owner's request, 24 Dec 2026; comes before the rules below):** one problem solved from start to finish, each section caused by the last, reasoning out loud, no lists of facts, works without the screen. See the top of `guides/script-style.md`. Sample awaiting the owner's OK: `videos/phys-01-10-18-water-osmosis/tests/lecture/script.md`.
+- **Spotify (owner's decision, 24 Dec 2026):** every lesson also goes out as audio in the owner's treated voice: `python3 tools/audio/spotify.py videos/<folder>`. Plan: `plans/audiobooks.md`.
 - House style is **Test A, clear lecture** (user's pick): fast, one idea per sentence, a mnemonic for every list, real exam facts and numbers, a checkpoint quiz after each part. It must NOT sound like AI. Follow `guides/script-style.md`. Reference script: `videos/phys-01-01-03-foundations/script.md`.
 - **Lecture v2 (owner's request, 21 Dec 2026, from video 4):** easy to understand, saves time, illustrations do the teaching, never "reading the textbook". Every concept goes WHY → PICTURE → HOW → NAME → USE; quick recall opener (`K.recall`), one exam trap per part (`K.trap`), a worked calculation where there's a formula (`K.worked`), 12–18 min, no padding. Details in `guides/script-style.md`.
 

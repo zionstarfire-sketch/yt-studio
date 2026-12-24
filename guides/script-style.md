@@ -1,22 +1,21 @@
 # Script style: clear lecture (house style)
 
-## Lecture v3 (DRAFT, 24 Dec 2026): make them think before you tell them
-**Status: waiting for the owner's OK on the sample** (`videos/phys-01-10-18-water-osmosis/tests/v3/script.md`). The owner's note on v2: *"those scripts are too flat."* If approved, v3 wins wherever it conflicts with the rules below. Accuracy, exam wording, sources and the banned-phrase list don't change.
+## Teach like a lecturer (24 Dec 2026): this comes first
+The owner, twice: *"those scripts are too flat"* and *"it sounds like reading a textbook and just spitting random facts, we need it to teach like a real lecturer."* Reference: `videos/phys-01-10-18-water-osmosis/tests/lecture/script.md` (waiting for the owner's OK before other scripts are rewritten). Where this conflicts with v2 or Test A below, this wins. Accuracy, sources and the banned phrases don't change.
 
-**Why v2 is flat:** the hook answers itself within seconds; every idea is told, never discovered; the viewer only thinks at the checkpoints; the case disappears for most of the video; every line has the same short rhythm and every part the same labels ("Exam trap." "Memory trick.").
+**Plan before writing:** finish the sentence "This video teaches one thing: ___". Then list the 5–8 steps a student needs to get there, in the order they need them. A fact that isn't one of those steps goes to the PDF, a Short or another video, even if examiners like it.
 
-1. **One mystery runs the whole video.** Open with something that doesn't add up (two patients, same number, opposite treatment). Do NOT hint at the answer in the hook. Return to it at the end of every part with one more piece solved, and solve it in the last part.
-2. **Predict, then reveal.** Before each main idea, set up the situation and ask what happens. Pause 3 seconds. Then answer. At least one every 60–90 seconds, and it must be answerable from what they know so far.
-3. **Treat the wrong answer with respect.** Say why it's tempting, then the exact step where it breaks. This replaces the labelled "Exam trap" section; the trap now sits inside the teaching.
-4. **One simple model, used again and again.** Choose one picture per video (the box with a wall) and bring every new idea back to it, including the patient.
-5. **They do the last step.** In every calculation or cause-and-effect chain, stop before the end and let them finish it.
-6. **Each section creates the next question.** Join sections with "but then why…" or "so…", never "next, let's look at…". If two sections could swap places, the story is missing.
-7. **Teach less, better.** At most 4–5 big ideas per video. Side facts go to the PDF, a Short or a later video.
-8. **Vary the rhythm.** Let some sentences run long while you reason something through, then stop short for the point. No runs of three or more clipped sentences.
-9. **Name it last, once.** Exam sentence on a sticky after they understand it. A mnemonic only where there's a real list to remember.
-10. **Finish with teach-back.** Before the recap: "Explain it to a friend in two sentences", a pause, then a model answer (this is also the viva moment).
+1. **One problem from start to finish.** Open with something that doesn't add up, without hinting at the answer. Come back to it as each step solves a bit more, and finish by solving it completely.
+2. **Start from something they've seen** (a salted cucumber), get the rule out of it, and keep using that same picture right to the end. One or two pictures per video, not a new analogy in every section.
+3. **Every section is caused by the one before it.** It opens with the question the last one left behind ("So why isn't his brain swollen too?"). If two sections could swap places, rewrite. No labels like "Exam trap", "Memory trick" or "Part two".
+4. **Reason out loud.** Use because, so, but, which means. Say the objection a good student would raise, and answer it. Build formulas from what they know instead of announcing them.
+5. **Ask before telling,** about every 60–90 seconds, only when they can work it out from what's been said. When the usual answer is wrong, say why it's tempting and which step breaks.
+6. **Talk in connected sentences.** Mostly 10–25 words, with a short one when it lands. Never three clipped fact-sentences in a row.
+7. **Names and exam wording come last,** in one short section, after they understand. A mnemonic only for a real list.
+8. **They teach it back** before the recap: a pause, then what a good answer sounds like.
+9. **It works with eyes closed.** Describe every picture in words; no "on the screen", "this graph", "in this video", "comments". The same recording goes to YouTube and Spotify.
 
-**Final check:** cover each answer and read the script up to the question. Can a student work it out from there? If not, the teaching before it is missing a step.
+**Final check:** read only the first line of each section. Do they tell the story by themselves?
 
 ## Lecture v2: understand it, don't memorise it (owner's request, 21 Dec 2026, from video 4)
 The owner, as a student: *"a lecture that is easy to understand, saves me time and explains it very clearly, or uses
