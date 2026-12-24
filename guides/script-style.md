@@ -1,5 +1,23 @@
 # Script style: clear lecture (house style)
 
+## Lecture v3 (DRAFT, 24 Dec 2026): make them think before you tell them
+**Status: waiting for the owner's OK on the sample** (`videos/phys-01-10-18-water-osmosis/tests/v3/script.md`). The owner's note on v2: *"those scripts are too flat."* If approved, v3 wins wherever it conflicts with the rules below. Accuracy, exam wording, sources and the banned-phrase list don't change.
+
+**Why v2 is flat:** the hook answers itself within seconds; every idea is told, never discovered; the viewer only thinks at the checkpoints; the case disappears for most of the video; every line has the same short rhythm and every part the same labels ("Exam trap." "Memory trick.").
+
+1. **One mystery runs the whole video.** Open with something that doesn't add up (two patients, same number, opposite treatment). Do NOT hint at the answer in the hook. Return to it at the end of every part with one more piece solved, and solve it in the last part.
+2. **Predict, then reveal.** Before each main idea, set up the situation and ask what happens. Pause 3 seconds. Then answer. At least one every 60–90 seconds, and it must be answerable from what they know so far.
+3. **Treat the wrong answer with respect.** Say why it's tempting, then the exact step where it breaks. This replaces the labelled "Exam trap" section; the trap now sits inside the teaching.
+4. **One simple model, used again and again.** Choose one picture per video (the box with a wall) and bring every new idea back to it, including the patient.
+5. **They do the last step.** In every calculation or cause-and-effect chain, stop before the end and let them finish it.
+6. **Each section creates the next question.** Join sections with "but then why…" or "so…", never "next, let's look at…". If two sections could swap places, the story is missing.
+7. **Teach less, better.** At most 4–5 big ideas per video. Side facts go to the PDF, a Short or a later video.
+8. **Vary the rhythm.** Let some sentences run long while you reason something through, then stop short for the point. No runs of three or more clipped sentences.
+9. **Name it last, once.** Exam sentence on a sticky after they understand it. A mnemonic only where there's a real list to remember.
+10. **Finish with teach-back.** Before the recap: "Explain it to a friend in two sentences", a pause, then a model answer (this is also the viva moment).
+
+**Final check:** cover each answer and read the script up to the question. Can a student work it out from there? If not, the teaching before it is missing a step.
+
 ## Lecture v2: understand it, don't memorise it (owner's request, 21 Dec 2026, from video 4)
 The owner, as a student: *"a lecture that is easy to understand, saves me time and explains it very clearly, or uses
 illustrations that make me understand, not just reading from the textbook."* These rules come first; the Test A rules
