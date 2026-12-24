@@ -5,8 +5,8 @@ import { zipSync } from 'fflate';
 export type Hint = { i: number; n: number; w: string; say: string };
 export type Line = { n: number; text: string; say: string; who?: string; hints: Hint[] };
 export type Section = { id: string; heading: string; lines: Line[] };
-export type RecVideo = { folder: string; title: string; sections: Section[] };
-export type RecIndexItem = { folder: string; title: string; sections: number; lines: number };
+export type RecVideo = { folder: string; num?: number | null; title: string; sections: Section[] };
+export type RecIndexItem = { folder: string; num?: number | null; title: string; sections: number; lines: number };
 export type FlatLine = Line & { section: string; heading: string; secLines: number };
 export type Ref = { section: string; line: number };
 export type Take = {

@@ -169,7 +169,7 @@ export default function Teleprompter() {
               {index?.map((v) => (
                 <li key={v.folder}>
                   <button className="tp-video" onClick={() => openVideo(v.folder)}>
-                    <span className="tp-video-t">{v.title.split(' · ')[0]}</span>
+                    <span className="tp-video-t">{v.title.split(' · ').slice(0, v.num ? 2 : 1).join(' · ')}</span>
                     <small>{v.folder}</small>
                     <span className="tp-bar"><i style={{ width: `${Math.min(100, ((counts[v.folder] || 0) / v.lines) * 100)}%` }} /></span>
                     <small>{counts[v.folder] || 0}/{v.lines} lines kept · {v.sections} sections</small>
@@ -183,7 +183,7 @@ export default function Teleprompter() {
 
         {screen === 'video' && video && (
           <section>
-            <h1 className="tp-h">{video.title.split(' · ')[0]}</h1>
+            <h1 className="tp-h">{video.title.split(' · ').slice(0, video.num ? 2 : 1).join(' · ')}</h1>
             <p className="muted">{kept} of {flat.length} lines kept · {video.sections.length} sections</p>
             <span className="tp-bar big"><i style={{ width: `${(kept / Math.max(1, flat.length)) * 100}%` }} /></span>
             <div className="tp-stack">
@@ -505,7 +505,7 @@ function Exporter({ video, flat, list, mode, takes, isDone, onJump, onDeleted }:
       const file = await buildZip(video.folder, chosen, mode);
       const nav = navigator as Navigator & { canShare?: (d: ShareData) => boolean };
       if (nav.canShare?.({ files: [file] })) {
-        try { await nav.share({ files: [file], title: file.name, text: `Voice lines for ${video.folder}` }); setMsg(`Shared ${file.name}. Save it to the video's Google Drive folder.`); }
+        try { await nav.share({ files: [file], title: file.name, text: `Voice lines for ${video.num ? `V${video.num} ` : ''}${video.folder}` }); setMsg(`Shared ${file.name}. Save it to the video's Google Drive folder.`); }
         catch (e) { if ((e as Error).name !== 'AbortError') { download(file); setMsg(`Downloaded ${file.name}.`); } else setMsg('Share cancelled.'); }
       } else {
         download(file);
@@ -516,7 +516,7 @@ function Exporter({ video, flat, list, mode, takes, isDone, onJump, onDeleted }:
   }
   async function shareFiles() {
     const files = chosen.map((t) => new File([t.blob], fileName(t.section, t.line, t.ext), { type: t.mime.split(';')[0] }));
-    try { await navigator.share({ files, title: `${video.folder} voice lines` }); setMsg(`Shared ${files.length} audio files.`); }
+    try { await navigator.share({ files, title: `${video.num ? `V${video.num} ` : ''}${video.folder} voice lines` }); setMsg(`Shared ${files.length} audio files.`); }
     catch (e) { setMsg((e as Error).name === 'AbortError' ? 'Share cancelled.' : `Couldn't share: ${(e as Error).message}`); }
   }
   const canShareFiles = typeof navigator !== 'undefined' && !!(navigator as Navigator & { canShare?: (d: ShareData) => boolean }).canShare?.({ files: [new File([new Uint8Array(1)], 'x.webm', { type: 'audio/webm' })] });

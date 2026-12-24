@@ -71,6 +71,14 @@ function hintsFor(text) {
   return found.sort((a, b) => a.i - b.i);
 }
 
+// Video numbers: web/content/record-order.txt ("4 = folder"); unnumbered videos go last.
+const ORDER = new Map();
+const orderFile = path.join(WEB, 'content', 'record-order.txt');
+if (fs.existsSync(orderFile)) for (const l of fs.readFileSync(orderFile, 'utf8').split('\n')) {
+  const m = l.match(/^\s*(\d+)\s*=\s*(\S+)/);
+  if (m) ORDER.set(m[2], Number(m[1]));
+}
+
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 const index = [];
@@ -81,6 +89,8 @@ for (const folder of folders) {
   const script = fs.readFileSync(path.join(dir, 'script.md'), 'utf8');
   const title = (script.split('\n')[0] || folder).replace(/^#\s*/, '').replace(/^Script:\s*/i, '')
     .replace(/\s*\(topics?[^)]*\)\s*$/i, '').trim() || folder;
+  const num = ORDER.get(folder) ?? null;
+  const name = num ? `Video ${num} · ${title}` : title;
   const secs = [];
   let total = 0;
   for (const [id, heading, raw] of sections(script)) {
@@ -99,8 +109,9 @@ for (const folder of folders) {
     secs.push({ id, heading, lines });
   }
   if (!total) continue;
-  fs.writeFileSync(path.join(OUT, `${folder}.json`), JSON.stringify({ folder, title, sections: secs }));
-  index.push({ folder, title, sections: secs.length, lines: total });
+  fs.writeFileSync(path.join(OUT, `${folder}.json`), JSON.stringify({ folder, num, title: name, sections: secs }));
+  index.push({ folder, num, title: name, sections: secs.length, lines: total });
 }
+index.sort((a, b) => (a.num ?? 1e9) - (b.num ?? 1e9) || a.folder.localeCompare(b.folder));
 fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(index));
 console.log(`record data: ${index.length} videos, ${index.reduce((a, v) => a + v.lines, 0)} lines → public/data/record/`);
