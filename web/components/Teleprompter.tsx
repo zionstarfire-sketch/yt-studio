@@ -76,6 +76,8 @@ function LineText({ line, big }: { line: FlatLine; big?: boolean }) {
   );
 }
 
+// Skips copies an older service worker kept on the phone (sw.js itself now fetches record data fresh).
+const FRESH = '?v=2';
 const shortTitle = (v: { title: string; num?: number | null }) => v.title.split(' · ').slice(0, v.num ? 2 : 1).join(' · ');
 
 export default function Teleprompter() {
@@ -100,7 +102,7 @@ export default function Teleprompter() {
   }, []);
 
   useEffect(() => {
-    getJSON<RecIndexItem[]>('data/record/index.json').then(setIndex).catch((e) => setErr(String(e.message || e)));
+    getJSON<RecIndexItem[]>(`data/record/index.json${FRESH}`).then(setIndex).catch((e) => setErr(String(e.message || e)));
     allTakeIds().then((ids) => {
       const c: Record<string, number> = {};
       for (const id of ids) { const f = String(id).split('/')[0]; c[f] = (c[f] || 0) + 1; }
@@ -133,7 +135,7 @@ export default function Teleprompter() {
   async function openVideo(folder: string) {
     setErr('');
     try {
-      const v = await getJSON<RecVideo>(`data/record/${folder}.json`);
+      const v = await getJSON<RecVideo>(`data/record/${folder}.json${FRESH}`);
       const ts = await getTakes(folder);
       setTakes(Object.fromEntries(ts.map((t) => [t.id, t])));
       setVideo(v);

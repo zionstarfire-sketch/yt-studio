@@ -29,6 +29,10 @@ self.addEventListener('fetch', (e) => {
     e.respondWith(caches.match(req).then((r) => r || fetch(req).then((x) => put(req, x))));
     return;
   }
+  if (p.includes('/data/record/')) { // teleprompter lists and scripts: never show an old one while online
+    e.respondWith(fetch(req, { cache: 'no-cache' }).then((r) => put(req, r)).catch(() => caches.match(req).then((r) => r || Response.error())));
+    return;
+  }
   // data, PDFs, RSC payloads and everything else: cached copy now, refresh in the background
   e.respondWith(caches.match(req).then((cached) => {
     const net = fetch(req).then((x) => put(req, x)).catch(() => cached);
