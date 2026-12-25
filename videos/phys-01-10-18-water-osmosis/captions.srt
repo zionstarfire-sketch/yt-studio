@@ -1,0 +1,1526 @@
+1
+00:00:00,600 --> 00:00:05,112
+Water a wilting plant, and within an hour
+it's standing up again.
+
+2
+00:00:05,112 --> 00:00:07,680
+Nobody pumps water into those leaves.
+
+3
+00:00:08,280 --> 00:00:12,001
+A marathon runner drinks plain water at
+every station.
+
+4
+00:00:12,001 --> 00:00:15,859
+An hour after the finish, they're confused
+and vomiting.
+
+5
+00:00:15,859 --> 00:00:18,340
+Sodium, one hundred and twenty-five.
+
+6
+00:00:18,940 --> 00:00:20,446
+Same physics as the plant.
+
+7
+00:00:20,446 --> 00:00:24,270
+Except this time it's brain cells
+swelling, inside a closed skull.
+
+8
+00:00:25,070 --> 00:00:27,930
+By the end of this video you'll be able to
+do three things.
+
+9
+00:00:28,530 --> 00:00:33,110
+Work out the osmolarity of any solution,
+including the drip bag on a ward.
+
+10
+00:00:33,710 --> 00:00:37,623
+Predict whether a cell will swell, shrink
+or stay the same.
+
+11
+00:00:37,623 --> 00:00:42,398
+And spot the trick question where the
+numbers say one thing and the cell
+
+12
+00:00:42,398 --> 00:00:43,260
+does another.
+
+13
+00:00:43,860 --> 00:00:47,768
+And explain how a cell fights back when
+its volume changes,
+
+14
+00:00:47,768 --> 00:00:51,080
+and why fixing a low sodium too fast is
+dangerous.
+
+15
+00:00:51,130 --> 00:00:52,125
+Three parts.
+
+16
+00:00:52,125 --> 00:00:55,527
+Osmosis and counting particles. Tonicity.
+
+17
+00:00:55,527 --> 00:00:58,430
+Cell volume. Checkpoint after each.
+
+18
+00:00:59,230 --> 00:01:00,439
+Quick recall first.
+
+19
+00:01:00,439 --> 00:01:02,730
+Three questions from earlier videos.
+
+20
+00:01:03,330 --> 00:01:03,615
+One.
+
+21
+00:01:03,615 --> 00:01:08,811
+For each ATP it uses, how many sodium ions
+does the sodium–potassium pump
+
+22
+00:01:08,811 --> 00:01:11,730
+move out, and how many potassium ions in?
+
+23
+00:01:12,530 --> 00:01:12,790
+Two.
+
+24
+00:01:12,790 --> 00:01:17,266
+Which transporter takes glucose up from
+the gut by riding on sodium's
+
+25
+00:01:17,266 --> 00:01:18,066
+gradient?
+
+26
+00:01:18,650 --> 00:01:18,966
+Three.
+
+27
+00:01:18,966 --> 00:01:22,860
+If a membrane doubles in thickness, what
+happens to the rate of diffusion?
+
+28
+00:01:26,660 --> 00:01:29,035
+One. Three sodium out, two potassium in.
+
+29
+00:01:29,035 --> 00:01:31,350
+Keep that in mind, it comes back today.
+
+30
+00:01:31,950 --> 00:01:32,315
+Two.
+
+31
+00:01:32,315 --> 00:01:35,876
+SGLT, the sodium–glucose cotransporter.
+
+32
+00:01:35,876 --> 00:01:38,980
+That's secondary active transport.
+
+33
+00:01:39,580 --> 00:01:40,684
+Three. It halves.
+
+34
+00:01:40,684 --> 00:01:43,800
+In Fick's law, the rate is divided by
+thickness.
+
+35
+00:01:44,600 --> 00:01:46,050
+Part one. Osmosis.
+
+36
+00:01:46,650 --> 00:01:47,271
+Why care?
+
+37
+00:01:47,271 --> 00:01:50,585
+Because almost every fluid question in
+medicine,
+
+38
+00:01:50,585 --> 00:01:55,210
+from a drip bag to a swollen brain, comes
+down to where water goes.
+
+39
+00:01:55,260 --> 00:01:58,263
+Picture a box split in two by a membrane.
+
+40
+00:01:58,263 --> 00:02:00,534
+Water can cross it. Salt can't.
+
+41
+00:02:00,534 --> 00:02:04,050
+Pure water on the left, salt water on the
+right.
+
+42
+00:02:04,650 --> 00:02:06,994
+Watch the right side. The level rises.
+
+43
+00:02:06,994 --> 00:02:09,030
+Water is moving towards the salt.
+
+44
+00:02:09,080 --> 00:02:09,869
+Here's why.
+
+45
+00:02:09,869 --> 00:02:12,880
+Water molecules cross both ways at random.
+
+46
+00:02:12,880 --> 00:02:17,253
+But on the salty side, part of the space
+is taken up by salt,
+
+47
+00:02:17,253 --> 00:02:19,619
+so there's less free water there.
+
+48
+00:02:19,619 --> 00:02:23,490
+More water crosses from the pure side than
+comes back.
+
+49
+00:02:23,540 --> 00:02:26,399
+As an analogy, water chases particles.
+
+50
+00:02:26,399 --> 00:02:31,365
+In your exam, write: osmosis is the net
+movement of water across a
+
+51
+00:02:31,365 --> 00:02:36,631
+semipermeable membrane, from a region of
+low solute concentration to a
+
+52
+00:02:36,631 --> 00:02:39,340
+region of high solute concentration.
+
+53
+00:02:40,140 --> 00:02:44,160
+Water can sneak through the lipid bilayer
+itself, but slowly.
+
+54
+00:02:44,760 --> 00:02:48,846
+Most of it goes through water channels
+called aquaporins.
+
+55
+00:02:48,846 --> 00:02:52,430
+Red cells and kidney tubules are packed
+with them.
+
+56
+00:02:53,030 --> 00:02:55,648
+One of them, aquaporin two in the kidney,
+
+57
+00:02:55,648 --> 00:02:58,139
+is switched on by antidiuretic hormone.
+
+58
+00:02:58,139 --> 00:03:00,630
+That's how you make concentrated urine.
+
+59
+00:03:00,630 --> 00:03:03,440
+We'll meet it properly in the kidney
+course.
+
+60
+00:03:04,240 --> 00:03:06,934
+Now put a piston on the salty side and
+push.
+
+61
+00:03:06,934 --> 00:03:09,690
+Push hard enough, and the water stops
+moving.
+
+62
+00:03:10,290 --> 00:03:13,570
+The pressure you need to stop it is the
+osmotic pressure.
+
+63
+00:03:14,170 --> 00:03:18,836
+Van 't Hoff's law says it depends on the
+number of dissolved particles,
+
+64
+00:03:18,836 --> 00:03:21,201
+and the temperature. Not their size.
+
+65
+00:03:21,201 --> 00:03:23,370
+Not what they are. Just how many.
+
+66
+00:03:23,970 --> 00:03:29,018
+At body temperature, every milliosmole per
+litre is worth about nineteen
+
+67
+00:03:29,018 --> 00:03:30,630
+millimetres of mercury.
+
+68
+00:03:30,680 --> 00:03:33,827
+Your plasma has nearly three hundred of
+them.
+
+69
+00:03:33,827 --> 00:03:38,863
+That's an osmotic pressure of about five
+and a half thousand millimetres
+
+70
+00:03:38,863 --> 00:03:39,633
+of mercury.
+
+71
+00:03:39,633 --> 00:03:43,130
+More than seven times the air pressure
+around you.
+
+72
+00:03:43,180 --> 00:03:47,455
+So a tiny change in particles moves a lot
+of water.
+
+73
+00:03:47,455 --> 00:03:52,150
+That's why a few millimoles of sodium can
+swell a brain.
+
+74
+00:03:52,950 --> 00:03:55,330
+So the unit we use counts particles.
+
+75
+00:03:55,330 --> 00:03:56,850
+It's called the osmole.
+
+76
+00:03:57,450 --> 00:04:00,141
+Glucose doesn't split up in water.
+
+77
+00:04:00,141 --> 00:04:03,860
+One millimole of glucose gives one
+milliosmole.
+
+78
+00:04:03,910 --> 00:04:05,062
+Salt does split.
+
+79
+00:04:05,062 --> 00:04:09,886
+One millimole of sodium chloride gives one
+sodium and one chloride.
+
+80
+00:04:09,886 --> 00:04:11,110
+Two milliosmoles.
+
+81
+00:04:11,710 --> 00:04:13,590
+Calcium chloride gives three.
+
+82
+00:04:13,590 --> 00:04:15,340
+One calcium, two chlorides.
+
+83
+00:04:15,940 --> 00:04:20,020
+And albumin, a giant protein, still counts
+as one.
+
+84
+00:04:20,070 --> 00:04:23,200
+Memory trick: count the pieces, not the
+weight.
+
+85
+00:04:24,000 --> 00:04:27,500
+Two words that sound the same and
+examiners love to swap.
+
+86
+00:04:28,100 --> 00:04:31,400
+Osmolarity is osmoles per litre of
+solution.
+
+87
+00:04:31,400 --> 00:04:34,700
+Osmolality is osmoles per kilogram of
+water.
+
+88
+00:04:35,300 --> 00:04:39,800
+Memory trick: look at the letter just
+before the ending.
+
+89
+00:04:39,800 --> 00:04:41,890
+Osmola-R-ity, R for litRe.
+
+90
+00:04:41,890 --> 00:04:44,220
+Osmola-L-ity, L for kiLogram.
+
+91
+00:04:44,820 --> 00:04:48,324
+In the body, the two numbers are almost
+the same,
+
+92
+00:04:48,324 --> 00:04:50,970
+because body fluids are mostly water.
+
+93
+00:04:50,970 --> 00:04:55,260
+Labs measure osmolality, with a machine
+called an osmometer.
+
+94
+00:04:55,860 --> 00:05:01,038
+Normal plasma osmolality is about two
+hundred and seventy-five to two
+
+95
+00:05:01,038 --> 00:05:04,790
+hundred and ninety-five milliosmoles per
+kilogram.
+
+96
+00:05:05,590 --> 00:05:06,520
+Let's use it.
+
+97
+00:05:06,520 --> 00:05:10,600
+Normal saline is zero point nine percent
+sodium chloride.
+
+98
+00:05:11,200 --> 00:05:15,440
+Zero point nine percent means nine grams
+in every litre.
+
+99
+00:05:16,040 --> 00:05:21,303
+One mole of sodium chloride weighs about
+fifty-eight and a half grams.
+
+100
+00:05:21,303 --> 00:05:25,890
+So nine grams is about one hundred and
+fifty-four millimoles.
+
+101
+00:05:26,490 --> 00:05:28,345
+Each one splits into two.
+
+102
+00:05:28,345 --> 00:05:33,760
+So that's about three hundred and eight
+milliosmoles per litre, on paper.
+
+103
+00:05:33,810 --> 00:05:37,892
+In real life, sodium and chloride ions
+stick together a little,
+
+104
+00:05:37,892 --> 00:05:40,549
+so they don't act fully as two particles.
+
+105
+00:05:40,549 --> 00:05:44,501
+The effective value is closer to two
+hundred and eighty-five.
+
+106
+00:05:44,501 --> 00:05:46,380
+Right in the range of plasma.
+
+107
+00:05:46,980 --> 00:05:49,261
+That's why it's called normal saline.
+
+108
+00:05:49,261 --> 00:05:51,665
+Its particle count matches your plasma,
+
+109
+00:05:51,665 --> 00:05:55,240
+even though it has far more chloride than
+your blood does.
+
+110
+00:05:56,040 --> 00:06:00,260
+You can also estimate plasma osmolality
+from a routine blood test.
+
+111
+00:06:00,860 --> 00:06:03,434
+Two times sodium, plus glucose, plus urea.
+
+112
+00:06:03,434 --> 00:06:05,150
+All in millimoles per litre.
+
+113
+00:06:05,750 --> 00:06:07,308
+Why double the sodium?
+
+114
+00:06:07,308 --> 00:06:10,992
+Because every sodium has a negative
+partner with it,
+
+115
+00:06:10,992 --> 00:06:13,259
+mostly chloride and bicarbonate.
+
+116
+00:06:13,259 --> 00:06:15,030
+Doubling counts them too.
+
+117
+00:06:15,080 --> 00:06:16,028
+Normal numbers.
+
+118
+00:06:16,028 --> 00:06:19,443
+Sodium one hundred and forty, glucose
+five, urea five.
+
+119
+00:06:19,443 --> 00:06:21,530
+Two eighty, plus five, plus five.
+
+120
+00:06:21,530 --> 00:06:23,490
+Two hundred and ninety. Normal.
+
+121
+00:06:23,540 --> 00:06:28,239
+If your lab reports glucose and urea in
+milligrams per decilitre,
+
+122
+00:06:28,239 --> 00:06:33,300
+divide glucose by eighteen and urea
+nitrogen by two point eight first.
+
+123
+00:06:33,900 --> 00:06:38,218
+And if the measured value is more than
+about ten above your estimate,
+
+124
+00:06:38,218 --> 00:06:40,784
+something else is dissolved in the blood.
+
+125
+00:06:40,784 --> 00:06:44,790
+Alcohols, like ethanol or methanol, are
+the classic exam answer.
+
+126
+00:06:44,790 --> 00:06:46,980
+That difference is the osmolar gap.
+
+127
+00:06:47,780 --> 00:06:49,010
+Exam trap.
+
+128
+00:06:49,060 --> 00:06:53,940
+The tempting answer: albumin is the
+biggest molecule in plasma,
+
+129
+00:06:53,940 --> 00:06:57,270
+so it must have the biggest osmotic
+effect.
+
+130
+00:06:57,320 --> 00:06:57,729
+Wrong.
+
+131
+00:06:57,729 --> 00:07:02,027
+Osmotic pressure counts particles, and
+albumin is huge but few.
+
+132
+00:07:02,027 --> 00:07:05,847
+Its concentration is well under one
+millimole per litre.
+
+133
+00:07:05,847 --> 00:07:08,030
+Sodium is one hundred and forty.
+
+134
+00:07:08,080 --> 00:07:13,653
+Plasma proteins add only about one
+milliosmole to plasma's total of
+
+135
+00:07:13,653 --> 00:07:15,400
+nearly three hundred.
+
+136
+00:07:16,000 --> 00:07:18,609
+Albumin does matter at the capillary wall,
+
+137
+00:07:18,609 --> 00:07:22,585
+where the small ions cross freely and only
+protein is held back.
+
+138
+00:07:22,585 --> 00:07:23,890
+That's a later video.
+
+139
+00:07:24,690 --> 00:07:26,460
+Checkpoint one. Pause and answer.
+
+140
+00:07:27,060 --> 00:07:29,853
+Which solution has the highest osmolarity?
+
+141
+00:07:29,853 --> 00:07:33,311
+A: one hundred and fifty millimolar sodium
+chloride.
+
+142
+00:07:33,311 --> 00:07:36,236
+B: two hundred and fifty millimolar
+glucose.
+
+143
+00:07:36,236 --> 00:07:39,827
+C: one hundred and twenty millimolar
+calcium chloride.
+
+144
+00:07:39,827 --> 00:07:42,620
+D: two hundred and eighty millimolar urea.
+
+145
+00:07:46,220 --> 00:07:46,706
+It's C.
+
+146
+00:07:46,706 --> 00:07:49,138
+Calcium chloride splits into three,
+
+147
+00:07:49,138 --> 00:07:53,654
+so one hundred and twenty times three is
+three hundred and sixty.
+
+148
+00:07:53,654 --> 00:07:56,156
+Sodium chloride gives three hundred.
+
+149
+00:07:56,156 --> 00:08:01,089
+Glucose and urea don't split, so they stay
+at two fifty and two eighty.
+
+150
+00:08:01,089 --> 00:08:02,270
+Count the pieces.
+
+151
+00:08:03,070 --> 00:08:04,700
+Part two. Tonicity.
+
+152
+00:08:05,300 --> 00:08:07,580
+A cell doesn't care about osmolarity.
+
+153
+00:08:07,580 --> 00:08:09,120
+It cares about one thing.
+
+154
+00:08:09,120 --> 00:08:11,030
+Am I going to swell, or shrink?
+
+155
+00:08:11,830 --> 00:08:13,700
+Picture three beakers of red cells.
+
+156
+00:08:14,300 --> 00:08:18,259
+In the first, the solution matches the
+inside of the cell.
+
+157
+00:08:18,259 --> 00:08:20,307
+Water goes in and out equally.
+
+158
+00:08:20,307 --> 00:08:22,560
+Nothing happens. That's isotonic.
+
+159
+00:08:23,160 --> 00:08:24,859
+In the second, pure water.
+
+160
+00:08:24,859 --> 00:08:29,105
+Water rushes in, the cell swells into a
+ball, and then it bursts.
+
+161
+00:08:29,105 --> 00:08:30,216
+That's hypotonic.
+
+162
+00:08:30,216 --> 00:08:34,070
+The empty membranes left behind are called
+red cell ghosts.
+
+163
+00:08:34,670 --> 00:08:36,364
+In the third, strong salt.
+
+164
+00:08:36,364 --> 00:08:39,947
+Water leaves, and the cell shrivels into a
+spiky shape.
+
+165
+00:08:39,947 --> 00:08:43,660
+That's hypertonic, and the spiky cell is
+called crenated.
+
+166
+00:08:43,710 --> 00:08:47,907
+Memory trick. Hypo, hippo: it swells up.
+
+167
+00:08:47,907 --> 00:08:49,900
+Hyper, it shrivels.
+
+168
+00:08:50,700 --> 00:08:51,811
+So what decides it?
+
+169
+00:08:51,811 --> 00:08:54,970
+Only the particles that can't cross the
+cell membrane.
+
+170
+00:08:55,570 --> 00:08:57,477
+If a particle can't get in,
+
+171
+00:08:57,477 --> 00:09:00,796
+it stays outside and keeps holding water
+there.
+
+172
+00:09:00,796 --> 00:09:05,598
+If a particle can cross, it simply walks
+in, the two sides even out,
+
+173
+00:09:05,598 --> 00:09:08,070
+and water ends up where it started.
+
+174
+00:09:08,670 --> 00:09:11,931
+We measure this with the reflection
+coefficient.
+
+175
+00:09:11,931 --> 00:09:13,630
+It runs from zero to one.
+
+176
+00:09:13,630 --> 00:09:17,435
+One means the membrane reflects the
+particle completely,
+
+177
+00:09:17,435 --> 00:09:19,745
+so it has its full osmotic effect.
+
+178
+00:09:19,745 --> 00:09:23,550
+Zero means it crosses freely, so in the
+end it has none.
+
+179
+00:09:24,150 --> 00:09:28,801
+For a cell, sodium chloride behaves as if
+it's close to one.
+
+180
+00:09:28,801 --> 00:09:31,980
+Urea crosses easily, so its value is low.
+
+181
+00:09:32,580 --> 00:09:37,806
+In your exam, write: tonicity is the
+effect of a solution on cell volume,
+
+182
+00:09:37,806 --> 00:09:41,170
+and it depends only on non-penetrating
+solutes.
+
+183
+00:09:41,970 --> 00:09:44,020
+This is why the choice of drip matters.
+
+184
+00:09:44,620 --> 00:09:47,151
+Normal saline stays outside the cells.
+
+185
+00:09:47,151 --> 00:09:51,080
+It's isotonic, so it adds fluid without
+changing cell size.
+
+186
+00:09:51,680 --> 00:09:54,649
+Five percent dextrose is the clever one.
+
+187
+00:09:54,649 --> 00:09:59,548
+In the bag, it's about two hundred and
+seventy-eight milliosmoles.
+
+188
+00:09:59,548 --> 00:10:01,330
+Isosmotic, more or less.
+
+189
+00:10:01,930 --> 00:10:06,849
+But once it's in the body, cells take up
+the glucose and burn it.
+
+190
+00:10:06,849 --> 00:10:08,892
+What's left is plain water.
+
+191
+00:10:08,892 --> 00:10:11,086
+And plain water is hypotonic.
+
+192
+00:10:11,086 --> 00:10:14,870
+It spreads into every cell, including
+brain cells.
+
+193
+00:10:15,470 --> 00:10:18,913
+So five percent dextrose is isosmotic in
+the bag,
+
+194
+00:10:18,913 --> 00:10:20,740
+and hypotonic in the body.
+
+195
+00:10:21,540 --> 00:10:22,285
+And the sea.
+
+196
+00:10:22,285 --> 00:10:26,690
+Seawater is roughly three to four times as
+concentrated as your plasma.
+
+197
+00:10:27,290 --> 00:10:29,644
+Drink it, and the salt gets absorbed.
+
+198
+00:10:29,644 --> 00:10:32,188
+Your kidneys then have to get rid of it.
+
+199
+00:10:32,188 --> 00:10:36,514
+But they can't make urine salty enough to
+do that without using more
+
+200
+00:10:36,514 --> 00:10:37,850
+water than you drank.
+
+201
+00:10:38,450 --> 00:10:42,235
+So every glass leaves you with less water
+than before.
+
+202
+00:10:42,235 --> 00:10:46,370
+Water chases particles, and in this case
+the particles win.
+
+203
+00:10:47,170 --> 00:10:48,300
+Exam trap.
+
+204
+00:10:48,900 --> 00:10:53,046
+A red cell is put in three hundred
+milliosmolar urea.
+
+205
+00:10:53,046 --> 00:10:56,096
+That's the same osmolarity as the cell.
+
+206
+00:10:56,096 --> 00:10:59,460
+So the tempting answer is, nothing
+happens.
+
+207
+00:10:59,510 --> 00:11:01,893
+Wrong. Urea crosses the membrane.
+
+208
+00:11:01,893 --> 00:11:05,432
+It moves into the cell until the two sides
+match.
+
+209
+00:11:05,432 --> 00:11:10,560
+Now the inside has its own particles plus
+urea, so water follows it in.
+
+210
+00:11:10,610 --> 00:11:13,172
+The cell swells and bursts.
+
+211
+00:11:13,172 --> 00:11:19,340
+Three hundred milliosmolar urea is
+isosmotic, but it's hypotonic.
+
+212
+00:11:19,390 --> 00:11:21,397
+Same idea in the blood test.
+
+213
+00:11:21,397 --> 00:11:25,268
+Urea counts in plasma osmolality, but not
+in tonicity.
+
+214
+00:11:25,268 --> 00:11:30,430
+Effective osmolality is two times sodium
+plus glucose, without the urea.
+
+215
+00:11:31,230 --> 00:11:33,330
+Checkpoint two. Pause and answer.
+
+216
+00:11:33,930 --> 00:11:39,541
+Red cells are placed in a solution of one
+hundred and fifty millimolar
+
+217
+00:11:39,541 --> 00:11:43,468
+sodium chloride plus one hundred
+millimolar urea.
+
+218
+00:11:43,468 --> 00:11:47,075
+The total is about four hundred
+milliosmoles.
+
+219
+00:11:47,075 --> 00:11:49,159
+What happens to the cells?
+
+220
+00:11:49,159 --> 00:11:51,564
+A: they shrink and stay small.
+
+221
+00:11:51,564 --> 00:11:53,488
+B: they swell and burst.
+
+222
+00:11:53,488 --> 00:11:57,656
+C: after a brief change, they return to
+normal size.
+
+223
+00:11:57,656 --> 00:11:59,900
+D: they crenate permanently.
+
+224
+00:12:03,500 --> 00:12:04,071
+It's C.
+
+225
+00:12:04,071 --> 00:12:09,785
+The sodium chloride gives about three
+hundred, which matches the cell,
+
+226
+00:12:09,785 --> 00:12:11,825
+so that part is isotonic.
+
+227
+00:12:11,825 --> 00:12:17,620
+The urea is hyperosmotic on paper, so the
+cell may shrink for a moment,
+
+228
+00:12:17,620 --> 00:12:20,966
+but urea walks in and the sides even out.
+
+229
+00:12:20,966 --> 00:12:23,170
+Hyperosmotic, but isotonic.
+
+230
+00:12:23,970 --> 00:12:25,890
+Part three. Cell volume.
+
+231
+00:12:26,490 --> 00:12:27,529
+Here's a problem.
+
+232
+00:12:27,529 --> 00:12:31,381
+Every cell is full of proteins and
+phosphates that can't leave.
+
+233
+00:12:31,381 --> 00:12:33,887
+They're particles, so they pull water in.
+
+234
+00:12:33,887 --> 00:12:37,250
+In theory, a cell should keep swelling
+until it bursts.
+
+235
+00:12:37,850 --> 00:12:38,767
+What stops it?
+
+236
+00:12:38,767 --> 00:12:40,667
+The pump from the last video.
+
+237
+00:12:40,667 --> 00:12:42,960
+Three sodium out, two potassium in.
+
+238
+00:12:43,560 --> 00:12:46,492
+Sodium leaks into the cell all the time.
+
+239
+00:12:46,492 --> 00:12:49,204
+The pump throws it straight back out.
+
+240
+00:12:49,204 --> 00:12:52,648
+So sodium behaves as if it can't get in at
+all,
+
+241
+00:12:52,648 --> 00:12:56,020
+and that balances the proteins trapped
+inside.
+
+242
+00:12:56,620 --> 00:13:00,593
+As an analogy, it's a leaky boat with a
+bilge pump.
+
+243
+00:13:00,593 --> 00:13:06,280
+The leak never stops, and the boat stays
+afloat only while the pump runs.
+
+244
+00:13:06,880 --> 00:13:11,623
+In your exam, write: the sodium–potassium
+pump maintains cell volume by
+
+245
+00:13:11,623 --> 00:13:14,161
+keeping sodium effectively impermeant.
+
+246
+00:13:14,161 --> 00:13:16,700
+That's called the pump–leak mechanism.
+
+247
+00:13:17,500 --> 00:13:19,910
+So what happens if the pump stops?
+
+248
+00:13:20,710 --> 00:13:23,740
+No oxygen, no ATP. No ATP, no pump.
+
+249
+00:13:23,740 --> 00:13:26,251
+Sodium leaks in and stays in.
+
+250
+00:13:26,251 --> 00:13:28,675
+Chloride follows the sodium.
+
+251
+00:13:28,675 --> 00:13:30,320
+Water follows both.
+
+252
+00:13:30,920 --> 00:13:32,009
+The cell swells.
+
+253
+00:13:32,009 --> 00:13:34,050
+If nothing changes, it bursts.
+
+254
+00:13:34,650 --> 00:13:38,022
+This is what happens to brain cells in a
+stroke,
+
+255
+00:13:38,022 --> 00:13:40,200
+in the first minutes and hours.
+
+256
+00:13:40,200 --> 00:13:42,237
+It's called cytotoxic oedema.
+
+257
+00:13:42,237 --> 00:13:45,820
+The swelling is inside the cells, not
+between them.
+
+258
+00:13:46,620 --> 00:13:48,287
+But cells don't just sit there.
+
+259
+00:13:48,287 --> 00:13:50,600
+They fight back, and they do it in
+minutes.
+
+260
+00:13:51,200 --> 00:13:56,103
+When a cell swells, it opens potassium
+channels and chloride channels.
+
+261
+00:13:56,103 --> 00:13:57,923
+Potassium chloride leaves.
+
+262
+00:13:57,923 --> 00:14:01,986
+It also lets out small organic molecules
+called osmolytes,
+
+263
+00:14:01,986 --> 00:14:03,806
+like taurine and inositol.
+
+264
+00:14:03,806 --> 00:14:08,359
+Water follows them out, and the cell
+shrinks back towards normal.
+
+265
+00:14:08,359 --> 00:14:10,740
+That's regulatory volume decrease.
+
+266
+00:14:11,340 --> 00:14:14,389
+When a cell shrinks, it does the opposite.
+
+267
+00:14:14,389 --> 00:14:18,600
+It brings particles in, mainly with the
+sodium, potassium,
+
+268
+00:14:18,600 --> 00:14:23,754
+two chloride cotransporter, and by
+swapping sodium in for hydrogen out.
+
+269
+00:14:23,754 --> 00:14:25,352
+Water follows them in.
+
+270
+00:14:25,352 --> 00:14:27,820
+That's regulatory volume increase.
+
+271
+00:14:28,420 --> 00:14:33,168
+Over hours to days, cells also make or
+take up extra osmolytes to hold
+
+272
+00:14:33,168 --> 00:14:34,050
+the new size.
+
+273
+00:14:34,100 --> 00:14:37,139
+Memory trick. Decrease, dump.
+
+274
+00:14:37,139 --> 00:14:38,920
+Increase, import.
+
+275
+00:14:39,720 --> 00:14:40,610
+Exam trap.
+
+276
+00:14:40,660 --> 00:14:45,200
+The tempting answer: a swollen cell pumps
+the extra water out.
+
+277
+00:14:45,800 --> 00:14:47,966
+Wrong. There's no water pump.
+
+278
+00:14:47,966 --> 00:14:50,430
+Water only ever moves by osmosis.
+
+279
+00:14:50,480 --> 00:14:53,887
+Cells control their volume by moving
+particles.
+
+280
+00:14:53,887 --> 00:14:55,700
+Water follows on its own.
+
+281
+00:14:56,500 --> 00:14:57,510
+Back to the runner.
+
+282
+00:14:58,110 --> 00:15:00,623
+They drank more water than they lost.
+
+283
+00:15:00,623 --> 00:15:03,748
+And during a long race, ADH stays switched
+on,
+
+284
+00:15:03,748 --> 00:15:06,261
+so the kidneys hold on to that water.
+
+285
+00:15:06,261 --> 00:15:09,590
+Their sodium fell to one hundred and
+twenty-five.
+
+286
+00:15:10,190 --> 00:15:12,011
+Estimate the plasma osmolality.
+
+287
+00:15:12,011 --> 00:15:14,831
+Two times one twenty-five, plus five, plus
+five.
+
+288
+00:15:14,831 --> 00:15:17,240
+Two hundred and sixty. Well below normal.
+
+289
+00:15:17,840 --> 00:15:22,588
+So the plasma is now hypotonic compared
+with the brain cells.
+
+290
+00:15:22,588 --> 00:15:24,301
+Water moves into them.
+
+291
+00:15:24,301 --> 00:15:27,882
+The brain swells, but the skull can't
+stretch.
+
+292
+00:15:27,882 --> 00:15:32,630
+Headache, confusion, vomiting, and in
+severe cases, seizures.
+
+293
+00:15:33,230 --> 00:15:34,122
+Now the twist.
+
+294
+00:15:34,122 --> 00:15:38,585
+If low sodium develops slowly, over about
+two days, brain cells adapt.
+
+295
+00:15:38,585 --> 00:15:41,900
+They dump osmolytes and settle at their
+normal size.
+
+296
+00:15:42,500 --> 00:15:45,115
+Raise the sodium too fast after that,
+
+297
+00:15:45,115 --> 00:15:48,862
+and the plasma is suddenly hypertonic to
+those cells.
+
+298
+00:15:48,862 --> 00:15:53,386
+They can't import osmolytes back quickly
+enough, so they shrink.
+
+299
+00:15:53,386 --> 00:15:57,344
+Nerve fibres lose their myelin,
+classically in the pons.
+
+300
+00:15:57,344 --> 00:16:00,030
+That's osmotic demyelination syndrome.
+
+301
+00:16:00,630 --> 00:16:04,784
+That's why treatment guidelines limit how
+fast sodium is raised in
+
+302
+00:16:04,784 --> 00:16:09,191
+chronic low sodium, to around eight to ten
+millimoles per litre in the
+
+303
+00:16:09,191 --> 00:16:09,991
+first day.
+
+304
+00:16:10,620 --> 00:16:12,610
+Checkpoint three. Pause and answer.
+
+305
+00:16:13,210 --> 00:16:16,504
+A cell placed in a hypotonic solution
+swells,
+
+306
+00:16:16,504 --> 00:16:21,116
+then over a few minutes returns partly
+towards its normal size.
+
+307
+00:16:21,116 --> 00:16:23,019
+What's mainly responsible?
+
+308
+00:16:23,019 --> 00:16:25,361
+A: aquaporins pumping water out.
+
+309
+00:16:25,361 --> 00:16:29,094
+B: potassium and chloride leaving through
+channels.
+
+310
+00:16:29,094 --> 00:16:34,218
+C: the sodium, potassium, two chloride
+cotransporter bringing ions in.
+
+311
+00:16:34,218 --> 00:16:37,000
+D: the sodium–potassium pump stopping.
+
+312
+00:16:40,600 --> 00:16:41,044
+It's B.
+
+313
+00:16:41,044 --> 00:16:44,789
+A swollen cell dumps potassium chloride,
+and water follows.
+
+314
+00:16:44,789 --> 00:16:47,645
+Aquaporins don't pump, they're just
+channels.
+
+315
+00:16:47,645 --> 00:16:51,390
+The cotransporter does the opposite job,
+in shrunken cells.
+
+316
+00:16:51,390 --> 00:16:54,500
+And a stopped pump would make the swelling
+worse.
+
+317
+00:16:55,300 --> 00:16:56,380
+Let's recap.
+
+318
+00:16:56,980 --> 00:16:58,362
+Water chases particles.
+
+319
+00:16:58,362 --> 00:17:02,447
+Osmotic pressure depends on the number of
+particles, not their size.
+
+320
+00:17:02,447 --> 00:17:04,430
+Count the pieces, not the weight.
+
+321
+00:17:05,030 --> 00:17:09,601
+Osmolarity is per litre, osmolality is per
+kilogram.
+
+322
+00:17:09,601 --> 00:17:12,062
+R for litre, L for kilogram.
+
+323
+00:17:12,062 --> 00:17:16,720
+Normal plasma is two seventy-five to two
+ninety-five.
+
+324
+00:17:17,320 --> 00:17:21,552
+Estimate it with two sodium, plus glucose,
+plus urea.
+
+325
+00:17:21,552 --> 00:17:27,061
+Normal saline works out at about two
+eighty-five to three hundred and
+
+326
+00:17:27,061 --> 00:17:27,861
+eight.
+
+327
+00:17:28,140 --> 00:17:31,823
+Tonicity only counts the particles that
+can't cross.
+
+328
+00:17:31,823 --> 00:17:34,443
+Hypo, hippo: swells. Hyper: shrivels.
+
+329
+00:17:34,443 --> 00:17:36,709
+Isosmotic isn't always isotonic.
+
+330
+00:17:36,709 --> 00:17:39,400
+Think urea, and five percent dextrose.
+
+331
+00:17:40,000 --> 00:17:43,517
+Cells keep their size with the pump–leak
+mechanism.
+
+332
+00:17:43,517 --> 00:17:46,344
+When volume changes, they move particles.
+
+333
+00:17:46,344 --> 00:17:48,620
+Decrease, dump. Increase, import.
+
+334
+00:17:49,420 --> 00:17:51,478
+Final question for the comments.
+
+335
+00:17:51,478 --> 00:17:53,729
+A patient already has a low sodium.
+
+336
+00:17:53,729 --> 00:17:58,166
+Why could giving them a lot of five
+percent dextrose make their brain
+
+337
+00:17:58,166 --> 00:18:01,317
+swelling worse, even though the bag is
+isosmotic?
+
+338
+00:18:01,317 --> 00:18:02,860
+Write your answer below.
+
+339
+00:18:03,460 --> 00:18:07,736
+Next time, we look at how cells hold on to
+each other and talk to each
+
+340
+00:18:07,736 --> 00:18:08,102
+other.
+
+341
+00:18:08,102 --> 00:18:12,500
+Tight junctions, gap junctions, and the
+signals that pass between cells.
+
+342
+00:18:13,100 --> 00:18:14,110
+See you there.

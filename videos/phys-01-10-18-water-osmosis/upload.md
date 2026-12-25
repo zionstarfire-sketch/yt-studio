@@ -8,7 +8,7 @@ Title, description (chapters as search phrases, mnemonics, free mnemonic sheet, 
 
 **Tags:** hypotonic vs hypertonic vs isotonic, isotonic hypotonic hypertonic solutions, osmosis, osmolarity vs osmolality, tonicity, osmotic pressure, van't Hoff law, how to calculate osmolarity, calculated plasma osmolality, osmolar gap, normal saline osmolarity, 5% dextrose hypotonic, isosmotic vs isotonic, urea tonicity, red blood cell lysis crenation, reflection coefficient, aquaporins ADH, why can't you drink seawater, cell volume regulation, pump leak mechanism, regulatory volume decrease, cytotoxic edema, hyponatremia, osmotic demyelination syndrome, IV fluids nursing, USMLE step 1, MBBS, PLAB, NCLEX, MCAT, A level biology, medical student
 
-**Settings:** Not made for kids · Category: Education · Language: English · Captions: upload the edited auto-captions (check "osmolality", "tonicity", "osmolytes", "myelinolysis").
+**Settings:** Not made for kids · Category: Education · Language: English · Captions: upload `captions.srt` (Subtitles → Upload file → With timing).
 **Altered or synthetic content:** **No** for the main video (the creator's own recorded voice; no AI-voice line in the description). **Yes** for Shorts 1 and 2 (AI text-to-speech voice B; their descriptions carry "Narrated with an AI text-to-speech voice. Written & reviewed by an MBBS medical student."). **No** for Short 3 (cut from the owner's recording).
 **Playlists (named for search):** "Physiology · 1 · General and Cell Physiology" and "Membrane Transport & Osmosis Physiology".
 

@@ -26,29 +26,29 @@ Hypo, hippo: swells · Hyper: shrivels
 Cell volume: Decrease = Dump · Increase = Import
 
 0:00 Why a wilting plant stands back up (osmosis hook)
-0:00 Quick recall: Na/K pump, SGLT, Fick's law
-0:00 What is osmosis? Water chases particles
-0:00 Aquaporins and ADH
-0:00 Osmotic pressure and van 't Hoff's law
-0:00 How to calculate osmolarity (osmoles, NaCl vs glucose)
-0:00 Osmolarity vs osmolality
-0:00 Normal saline osmolarity calculation (0.9% NaCl)
-0:00 Calculated plasma osmolality and the osmolar gap
-0:00 Does albumin affect osmolality? (exam trap)
-0:00 Checkpoint 1
-0:00 Hypotonic vs hypertonic vs isotonic: red blood cells
-0:00 Tonicity and the reflection coefficient
-0:00 Normal saline vs 5% dextrose: IV fluid tonicity
-0:00 Why can't you drink seawater?
-0:00 Isosmotic vs isotonic: the urea trap
-0:00 Checkpoint 2
-0:00 Cell volume regulation: the pump–leak mechanism
-0:00 Cytotoxic oedema: when the Na/K pump stops
-0:00 Regulatory volume decrease vs increase (RVD vs RVI)
-0:00 Do cells pump water? (exam trap)
-0:00 Exercise-associated hyponatremia and osmotic demyelination syndrome
-0:00 Checkpoint 3
-0:00 Recap and final question
+0:25 Quick recall: Na/K pump, SGLT, Fick's law
+0:59 What is osmosis? Water chases particles
+1:44 Aquaporins and ADH
+2:40 Osmotic pressure and van 't Hoff's law
+3:04 How to calculate osmolarity (osmoles, NaCl vs glucose)
+3:52 Osmolarity vs osmolality
+4:24 Normal saline osmolarity calculation (0.9% NaCl)
+5:05 Calculated plasma osmolality and the osmolar gap
+5:56 Does albumin affect osmolality? (exam trap)
+6:47 Checkpoint 1
+7:24 Hypotonic vs hypertonic vs isotonic: red blood cells
+8:03 Tonicity and the reflection coefficient
+8:50 Normal saline vs 5% dextrose: IV fluid tonicity
+9:41 Why can't you drink seawater?
+10:21 Isosmotic vs isotonic: the urea trap
+10:47 Checkpoint 2
+11:31 Cell volume regulation: the pump–leak mechanism
+12:23 Cytotoxic oedema: when the Na/K pump stops
+13:17 Regulatory volume decrease vs increase (RVD vs RVI)
+13:46 Do cells pump water? (exam trap)
+14:39 Exercise-associated hyponatremia and osmotic demyelination syndrome
+14:56 Checkpoint 3
+16:10 Recap and final question
 
 Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-10-18-water-osmosis
 Previous: Transport II, pumps, cotransport and vesicles [link] · Next: Junctions and cell signalling.

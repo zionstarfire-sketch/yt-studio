@@ -48,7 +48,7 @@ Videos 2–3's per-video practice exams are already made: hold them back, or pos
 | 2 | Cell & membrane | 4–5 | done (owner fact-check pending) | done | done | main, 6 Shorts, practice exam delivered (exam reviewed) |
 | 3 | Transport I: diffusion, Fick, channels & carriers | 6–7 | done (owner fact-check pending) | done | done | main delivered (15:38) · Shorts + exam in the queue |
 | 4 | Transport II: pumps, secondary active, vesicles | 8, 9, 11 | done (Lecture v2; owner fact-check pending) | done | owner to record | — |
-| 5 | Water: osmosis, tonicity, cell volume | 10, 18 | done (Lecture v2; owner fact-check pending) | done | recorded 25 Dec, 6 lines to redo (`voice/FIXES.md`) | — |
+| 5 | Water: osmosis, tonicity, cell volume | 10, 18 | done (Lecture v2; owner fact-check pending) | done | recorded 25 Dec, redos in; rendered 25 Dec with 3 Shorts, Spotify episode and captions | — |
 | 6 | Junctions and signalling | 12–14 | rewritten as a lecture 25 Dec (owner fact-check pending) | prompts ready | owner to record | — |
 | 7 | Membrane potentials | 15–17 | done (Lecture v2; owner fact-check pending) | prompts ready | owner to record | — |
 | 8 | Nerve & Muscle 1: the action potential | N&M 2–4 | done (Lecture v2; owner fact-check pending) | prompts ready | owner to record | — |
