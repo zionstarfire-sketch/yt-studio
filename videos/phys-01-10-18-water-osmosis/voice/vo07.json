@@ -9,30 +9,30 @@
   "text": "Glucose doesn't split up in water. One millimole of glucose gives one milliosmole.",
   "who": null,
   "start": 4.5,
-  "end": 4.69
+  "end": 10.91
  },
  {
   "text": "Salt does split. One millimole of sodium chloride gives one sodium and one chloride. Two milliosmoles.",
   "who": null,
-  "start": 5.29,
-  "end": 13.09
+  "start": 10.96,
+  "end": 18.16
  },
  {
   "text": "Calcium chloride gives three. One calcium, two chlorides.",
   "who": null,
-  "start": 13.69,
-  "end": 17.13
+  "start": 18.76,
+  "end": 22.39
  },
  {
   "text": "And albumin, a giant protein, still counts as one.",
   "who": null,
-  "start": 17.18,
-  "end": 22.0
+  "start": 22.99,
+  "end": 27.07
  },
  {
   "text": "Memory trick: count the pieces, not the weight.",
   "who": null,
-  "start": 22.6,
-  "end": 25.18
+  "start": 27.12,
+  "end": 30.25
  }
 ]

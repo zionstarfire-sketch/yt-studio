@@ -1,9 +1,0 @@
-# Lines for the owner to record again; the teleprompter page shows only these. Delete this file once they are in.
-# format: voNN line | must or check | why
-since = 2026-12-25T15:00:00Z
-vo07 2 | must | This one saved blank
-vo10 3 | must | This one saved blank
-vo14 4 | check | It sounded like "so it's falling easily". Say "its value is low"
-vo22 3 | check | It sounded like "moves by oil". Say "moves by osmosis"
-vo22 4 | check | It sounded like "portals follows". Say "water follows"
-vo25 6 | check | It sounded like "increase, increase". Say "increase, import"

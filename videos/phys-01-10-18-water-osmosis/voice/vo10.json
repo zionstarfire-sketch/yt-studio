@@ -15,24 +15,24 @@
   "text": "Why double the sodium? Because every sodium has a negative partner with it, mostly chloride and bicarbonate. Doubling counts them too.",
   "who": null,
   "start": 9.71,
-  "end": 9.97
+  "end": 18.99
  },
  {
   "text": "Normal numbers. Sodium one hundred and forty, glucose five, urea five. Two eighty, plus five, plus five. Two hundred and ninety. Normal.",
   "who": null,
-  "start": 10.57,
-  "end": 19.7
+  "start": 19.04,
+  "end": 27.45
  },
  {
   "text": "If your lab reports glucose and urea in milligrams per decilitre, divide glucose by eighteen and urea nitrogen by two point eight first.",
   "who": null,
-  "start": 20.3,
-  "end": 29.22
+  "start": 27.5,
+  "end": 37.26
  },
  {
   "text": "And if the measured value is more than about ten above your estimate, something else is dissolved in the blood. Alcohols, like ethanol or methanol, are the classic exam answer. That difference is the osmolar gap.",
   "who": null,
-  "start": 29.82,
-  "end": 42.9
+  "start": 37.86,
+  "end": 50.94
  }
 ]
