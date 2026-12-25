@@ -3,24 +3,24 @@
   "text": "So what happens if the pump stops?",
   "who": null,
   "start": 0.0,
-  "end": 2.857
+  "end": 2.41
  },
  {
   "text": "No oxygen, no ATP. No ATP, no pump. Sodium leaks in and stays in. Chloride follows the sodium. Water follows both.",
   "who": null,
-  "start": 3.657,
-  "end": 12.229
+  "start": 3.21,
+  "end": 12.82
  },
  {
   "text": "The cell swells. If nothing changes, it bursts.",
   "who": null,
-  "start": 12.829,
-  "end": 16.094
+  "start": 13.42,
+  "end": 16.55
  },
  {
   "text": "This is what happens to brain cells in a stroke, in the first minutes and hours. It's called cytotoxic oedema. The swelling is inside the cells, not between them.",
   "who": null,
-  "start": 16.694,
-  "end": 28.531
+  "start": 17.15,
+  "end": 28.32
  }
 ]

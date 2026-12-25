@@ -3,30 +3,30 @@
   "text": "This is why the choice of drip matters.",
   "who": null,
   "start": 0.0,
-  "end": 3.265
+  "end": 2.05
  },
  {
   "text": "Normal saline stays outside the cells. It's isotonic, so it adds fluid without changing cell size.",
   "who": null,
-  "start": 3.865,
-  "end": 10.396
+  "start": 2.65,
+  "end": 9.11
  },
  {
   "text": "Five percent dextrose is the clever one. In the bag, it's about two hundred and seventy-eight milliosmoles. Isosmotic, more or less.",
   "who": null,
-  "start": 10.996,
-  "end": 19.567
+  "start": 9.71,
+  "end": 19.36
  },
  {
   "text": "But once it's in the body, cells take up the glucose and burn it. What's left is plain water. And plain water is hypotonic. It spreads into every cell, including brain cells.",
   "who": null,
-  "start": 20.167,
-  "end": 33.229
+  "start": 19.96,
+  "end": 32.9
  },
  {
   "text": "So five percent dextrose is isosmotic in the bag, and hypotonic in the body.",
   "who": null,
-  "start": 33.829,
-  "end": 39.543
+  "start": 33.5,
+  "end": 38.77
  }
 ]

@@ -3,18 +3,18 @@
   "text": "And the sea. Seawater is roughly three to four times as concentrated as your plasma.",
   "who": null,
   "start": 0.0,
-  "end": 6.122
+  "end": 5.15
  },
  {
   "text": "Drink it, and the salt gets absorbed. Your kidneys then have to get rid of it. But they can't make urine salty enough to do that without using more water than you drank.",
   "who": null,
-  "start": 6.722,
-  "end": 20.192
+  "start": 5.75,
+  "end": 16.31
  },
  {
   "text": "So every glass leaves you with less water than before. Water chases particles, and in this case the particles win.",
   "who": null,
-  "start": 20.792,
-  "end": 28.955
+  "start": 16.91,
+  "end": 24.83
  }
 ]

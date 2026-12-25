@@ -3,30 +3,30 @@
   "text": "So what decides it? Only the particles that can't cross the cell membrane.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 4.27
  },
  {
   "text": "If a particle can't get in, it stays outside and keeps holding water there. If a particle can cross, it simply walks in, the two sides even out, and water ends up where it started.",
   "who": null,
-  "start": 5.906,
-  "end": 20.192
+  "start": 4.87,
+  "end": 17.37
  },
  {
   "text": "We measure this with the reflection coefficient. It runs from zero to one. One means the membrane reflects the particle completely, so it has its full osmotic effect. Zero means it crosses freely, so in the end it has none.",
   "who": null,
-  "start": 20.792,
-  "end": 37.118
+  "start": 17.97,
+  "end": 32.85
  },
  {
   "text": "For a cell, sodium chloride behaves as if it's close to one. Urea crosses easily, so its value is low.",
   "who": null,
-  "start": 37.718,
-  "end": 45.882
+  "start": 33.45,
+  "end": 40.39
  },
  {
   "text": "In your exam, write: tonicity is the effect of a solution on cell volume, and it depends only on non-penetrating solutes.",
   "who": null,
-  "start": 46.482,
-  "end": 55.053
+  "start": 40.99,
+  "end": 49.58
  }
 ]

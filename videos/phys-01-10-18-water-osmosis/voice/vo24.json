@@ -3,23 +3,23 @@
   "text": "Checkpoint three. Pause and answer.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 1.99
  },
  {
   "text": "A cell placed in a hypotonic solution swells, then over a few minutes returns partly towards its normal size. What's mainly responsible? A: aquaporins pumping water out. B: potassium and chloride leaving through channels. C: the sodium, potassium, two chloride cotransporter bringing ions in. D: the sodium–potassium pump stopping.",
   "who": null,
-  "start": 2.641,
-  "end": 22.641
+  "start": 2.59,
+  "end": 26.38
  },
  {
   "pause": true,
-  "start": 23.241,
-  "end": 26.241
+  "start": 26.98,
+  "end": 29.98
  },
  {
   "text": "It's B. A swollen cell dumps potassium chloride, and water follows. Aquaporins don't pump, they're just channels. The cotransporter does the opposite job, in shrunken cells. And a stopped pump would make the swelling worse.",
   "who": null,
-  "start": 26.241,
-  "end": 40.527
+  "start": 29.98,
+  "end": 43.88
  }
 ]

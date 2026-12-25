@@ -3,30 +3,30 @@
   "text": "Exam trap.",
   "who": null,
   "start": 0.0,
-  "end": 0.816
+  "end": 1.13
  },
  {
   "text": "A red cell is put in three hundred milliosmolar urea. That's the same osmolarity as the cell. So the tempting answer is, nothing happens.",
   "who": null,
-  "start": 1.416,
-  "end": 11.212
+  "start": 1.73,
+  "end": 12.29
  },
  {
   "text": "Wrong. Urea crosses the membrane. It moves into the cell until the two sides match. Now the inside has its own particles plus urea, so water follows it in.",
   "who": null,
-  "start": 11.812,
-  "end": 23.649
+  "start": 12.34,
+  "end": 23.39
  },
  {
   "text": "The cell swells and bursts. Three hundred milliosmolar urea is isosmotic, but it's hypotonic.",
   "who": null,
-  "start": 24.249,
-  "end": 29.963
+  "start": 23.44,
+  "end": 32.17
  },
  {
   "text": "Same idea in the blood test. Urea counts in plasma osmolality, but not in tonicity. Effective osmolality is two times sodium plus glucose, without the urea.",
   "who": null,
-  "start": 30.563,
-  "end": 41.176
+  "start": 32.22,
+  "end": 43.26
  }
 ]

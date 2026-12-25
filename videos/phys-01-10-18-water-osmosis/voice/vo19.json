@@ -3,36 +3,36 @@
   "text": "Part three. Cell volume.",
   "who": null,
   "start": 0.0,
-  "end": 1.633
+  "end": 1.92
  },
  {
   "text": "Here's a problem. Every cell is full of proteins and phosphates that can't leave. They're particles, so they pull water in. In theory, a cell should keep swelling until it bursts.",
   "who": null,
-  "start": 2.233,
-  "end": 14.886
+  "start": 2.52,
+  "end": 13.28
  },
  {
   "text": "What stops it? The pump from the last video. Three sodium out, two potassium in.",
   "who": null,
-  "start": 15.486,
-  "end": 21.608
+  "start": 13.88,
+  "end": 18.99
  },
  {
   "text": "Sodium leaks into the cell all the time. The pump throws it straight back out. So sodium behaves as if it can't get in at all, and that balances the proteins trapped inside.",
   "who": null,
-  "start": 22.208,
-  "end": 35.678
+  "start": 19.59,
+  "end": 32.05
  },
  {
   "text": "As an analogy, it's a leaky boat with a bilge pump. The leak never stops, and the boat stays afloat only while the pump runs.",
   "who": null,
-  "start": 36.278,
-  "end": 46.482
+  "start": 32.65,
+  "end": 42.31
  },
  {
   "text": "In your exam, write: the sodium–potassium pump maintains cell volume by keeping sodium effectively impermeant. That's called the pump–leak mechanism.",
   "who": null,
-  "start": 47.082,
-  "end": 55.245
+  "start": 42.91,
+  "end": 52.73
  }
 ]

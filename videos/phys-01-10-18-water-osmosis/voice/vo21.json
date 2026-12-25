@@ -3,30 +3,30 @@
   "text": "But cells don't just sit there. They fight back, and they do it in minutes.",
   "who": null,
   "start": 0.0,
-  "end": 6.122
+  "end": 3.98
  },
  {
   "text": "When a cell swells, it opens potassium channels and chloride channels. Potassium chloride leaves. It also lets out small organic molecules called osmolytes, like taurine and inositol. Water follows them out, and the cell shrinks back towards normal. That's regulatory volume decrease.",
   "who": null,
-  "start": 6.722,
-  "end": 23.865
+  "start": 4.58,
+  "end": 24.12
  },
  {
   "text": "When a cell shrinks, it does the opposite. It brings particles in, mainly with the sodium, potassium, two chloride cotransporter, and by swapping sodium in for hydrogen out. Water follows them in. That's regulatory volume increase.",
   "who": null,
-  "start": 24.465,
-  "end": 39.159
+  "start": 24.72,
+  "end": 41.2
  },
  {
   "text": "Over hours to days, cells also make or take up extra osmolytes to hold the new size.",
   "who": null,
-  "start": 39.759,
-  "end": 46.698
+  "start": 41.8,
+  "end": 47.43
  },
  {
   "text": "Memory trick. Decrease, dump. Increase, import.",
   "who": null,
-  "start": 47.298,
-  "end": 49.747
+  "start": 47.48,
+  "end": 52.3
  }
 ]
