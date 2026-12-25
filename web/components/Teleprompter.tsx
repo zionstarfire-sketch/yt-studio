@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { getJSON } from '@/lib/base';
 import {
   type FlatLine, type RecIndexItem, type RecVideo, type Ref, type Take,
-  allTakeIds, buildZip, deleteTakes, extFor, fileName, flatten, getTakes, parseRedo, pickMime, putTake, takeId,
+  allTakeIds, badTake, buildZip, deleteTakes, extFor, fileName, flatten, getTakes, parseRedo, pickMime, putTake, takeId,
 } from '@/lib/record';
 
 type Screen = 'pick' | 'video' | 'redo' | 'check' | 'rec' | 'export';
@@ -76,6 +76,8 @@ function LineText({ line, big }: { line: FlatLine; big?: boolean }) {
   );
 }
 
+const shortTitle = (v: { title: string; num?: number | null }) => v.title.split(' · ').slice(0, v.num ? 2 : 1).join(' · ');
+
 export default function Teleprompter() {
   const [screen, setScreen] = useState<Screen>('pick');
   const [index, setIndex] = useState<RecIndexItem[] | null>(null);
@@ -84,6 +86,7 @@ export default function Teleprompter() {
   const [takes, setTakes] = useState<Record<string, Take>>({});
   const [mode, setMode] = useState<Mode>('full');
   const [redo, setRedo] = useState<{ refs: Ref[]; created: number } | null>(null);
+  const [only, setOnly] = useState<Set<string> | null>(null); // full mode: just the lines without a take
   const [pos, setPos] = useState(0);
   const [err, setErr] = useState('');
   const [checked, setChecked] = useState(false);
@@ -110,14 +113,22 @@ export default function Teleprompter() {
 
   const flat = useMemo(() => (video ? flatten(video) : []), [video]);
   const list: FlatLine[] = useMemo(() => {
-    if (mode === 'full' || !redo) return flat;
+    if (mode === 'full' || !redo) return only ? flat.filter((l) => only.has(`${l.section}/${l.n}`)) : flat;
     const want = new Set(redo.refs.map((r) => `${r.section}/${r.line}`));
     return flat.filter((l) => want.has(`${l.section}/${l.n}`));
-  }, [flat, mode, redo]);
+  }, [flat, mode, redo, only]);
   const isDone = useCallback((l: FlatLine) => {
     const t = video && takes[takeId(video.folder, l.section, l.n)];
     return !!t && (mode === 'full' || !redo || t.ts >= redo.created);
   }, [takes, video, mode, redo]);
+
+  const redoLines = useMemo(() => {
+    const want = new Set((redo?.refs || []).map((r) => `${r.section}/${r.line}`));
+    return flat.filter((l) => want.has(`${l.section}/${l.n}`));
+  }, [flat, redo]);
+  const redoDone = (l: FlatLine) => { const t = video && takes[takeId(video.folder, l.section, l.n)]; return !!t && !!redo && t.ts >= redo.created; };
+  const redoLeft = redoLines.filter((l) => !redoDone(l)).length;
+  const why = (l: { section: string; n: number }) => video?.redo?.lines.find((r) => r.section === l.section && r.line === l.n);
 
   async function openVideo(folder: string) {
     setErr('');
@@ -126,23 +137,27 @@ export default function Teleprompter() {
       const ts = await getTakes(folder);
       setTakes(Object.fromEntries(ts.map((t) => [t.id, t])));
       setVideo(v);
-      setRedo(ls.get(`rec:redo:${folder}`, null));
+      // Claude's list (from the repo) wins over an older list pasted on this phone
+      const mine = ls.get<{ refs: Ref[]; created: number } | null>(`rec:redo:${folder}`, null);
+      const ask = v.redo ? { refs: v.redo.lines.map((l) => ({ section: l.section, line: l.line })), created: v.redo.since } : null;
+      setRedo(ask && (!mine || mine.created < ask.created) ? ask : mine);
       setScreen('video');
     } catch (e) { setErr(String((e as Error).message || e)); }
   }
-  function begin(m: Mode) {
+  function begin(m: Mode, all = false) {
     if (!video) return;
     setMode(m);
-    const saved = ls.get(`rec:pos:${video.folder}:${m}`, -1);
-    const want = new Set((redo?.refs || []).map((r) => `${r.section}/${r.line}`));
-    const l = m === 'full' ? flat : flat.filter((x) => want.has(`${x.section}/${x.n}`));
-    // resume where you left off, else at the first line without a take
-    let p = saved >= 0 ? saved : 0;
-    if (saved < 0 && m === 'full') { const k = flat.findIndex((x) => !takes[takeId(video.folder, x.section, x.n)]); p = k < 0 ? 0 : k; }
-    setPos(Math.min(p, Math.max(0, l.length - 1)));
+    if (m === 'full') {
+      // only the lines still to record, unless the owner asks for all of them
+      const left = flat.filter((x) => !takes[takeId(video.folder, x.section, x.n)]);
+      setOnly(!all && left.length ? new Set(left.map((x) => `${x.section}/${x.n}`)) : null);
+      setPos(0);
+    } else {
+      const k = redoLines.findIndex((x) => !redoDone(x));
+      setPos(Math.max(0, k));
+    }
     setScreen(checked ? 'rec' : 'check');
   }
-  useEffect(() => { if (video && screen === 'rec') ls.set(`rec:pos:${video.folder}:${mode}`, pos); }, [pos, video, mode, screen]);
 
   const kept = video ? flat.filter((l) => takes[takeId(video.folder, l.section, l.n)]).length : 0;
 
@@ -165,33 +180,77 @@ export default function Teleprompter() {
             <h1 className="tp-h">Which video?</h1>
             {!index && !err && <p className="muted">Loading…</p>}
             {index?.length === 0 && <p className="muted">No reading sheets yet (videos/&lt;folder&gt;/voice/RECORD.md).</p>}
+            {index && index.some((v) => v.status === 'redo') && (
+              <>
+                <h2 className="tp-group">Record again</h2>
+                <ul className="tp-videos">
+                  {index.filter((v) => v.status === 'redo').map((v) => (
+                    <li key={v.folder}>
+                      <button className="tp-video redo" onClick={() => openVideo(v.folder)}>
+                        <span className="tp-video-t">{shortTitle(v)}</span>
+                        <small><b>{v.redo} lines</b> to record again. The rest is done.</small>
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+            {index && index.some((v) => v.status === 'new') && <h2 className="tp-group">New to record</h2>}
             <ul className="tp-videos">
-              {index?.map((v) => (
+              {index?.filter((v) => v.status === 'new').map((v) => (
                 <li key={v.folder}>
                   <button className="tp-video" onClick={() => openVideo(v.folder)}>
-                    <span className="tp-video-t">{v.title.split(' · ').slice(0, v.num ? 2 : 1).join(' · ')}</span>
-                    <small>{v.folder}</small>
+                    <span className="tp-video-t">{shortTitle(v)}</span>
                     <span className="tp-bar"><i style={{ width: `${Math.min(100, ((counts[v.folder] || 0) / v.lines) * 100)}%` }} /></span>
                     <small>{counts[v.folder] || 0}/{v.lines} lines kept · {v.sections} sections</small>
                   </button>
                 </li>
               ))}
             </ul>
+            {index && index.some((v) => v.status === 'done') && (
+              <details className="tp-card">
+                <summary>Finished ({index.filter((v) => v.status === 'done').length})</summary>
+                <ul className="tp-missing">
+                  {index.filter((v) => v.status === 'done').map((v) => <li key={v.folder}><button className="linkish" onClick={() => openVideo(v.folder)}>{shortTitle(v)}</button></li>)}
+                </ul>
+              </details>
+            )}
             <p className="tp-note">Private page. Takes stay on this phone until you export them.</p>
           </section>
         )}
 
         {screen === 'video' && video && (
           <section>
-            <h1 className="tp-h">{video.title.split(' · ').slice(0, video.num ? 2 : 1).join(' · ')}</h1>
+            <h1 className="tp-h">{shortTitle(video)}</h1>
+            {redoLines.length > 0 && (
+              <div className="tp-card tp-redo">
+                <h2 className="tp-group">Record again: {redoLines.length} lines</h2>
+                <ol className="tp-redolist">
+                  {redoLines.map((l) => (
+                    <li key={`${l.section}-${l.n}`} className={redoDone(l) ? 'done' : ''}>
+                      <span>{redoDone(l) ? '✓ ' : ''}{l.say}</span>
+                      {why(l) && <small>{why(l)!.why}{why(l)!.must ? '' : ' (skip it if your take sounds right)'}</small>}
+                    </li>
+                  ))}
+                </ol>
+                {redoLeft > 0
+                  ? <button className="btn primary block" onClick={() => begin('redo')} disabled={support !== 'ok'}>{redoLeft === redoLines.length ? `Record these ${redoLeft} lines` : `Carry on: ${redoLeft} left`}</button>
+                  : <p><b>All recorded ✓</b></p>}
+                {redoLeft < redoLines.length && <button className="btn block" onClick={() => { setMode('redo'); setScreen('export'); }}>Export the {redoLines.length - redoLeft} new lines</button>}
+              </div>
+            )}
+            {!video.redo && <>
             <p className="muted">{kept} of {flat.length} lines kept · {video.sections.length} sections</p>
-            <span className="tp-bar big"><i style={{ width: `${(kept / Math.max(1, flat.length)) * 100}%` }} /></span>
+            <span className="tp-bar big"><i style={{ width: `${(kept / Math.max(1, flat.length)) * 100}%` }} /></span></>}
             <div className="tp-stack">
-              <button className="btn primary block" onClick={() => begin('full')} disabled={support !== 'ok'}>
-                {kept === 0 ? 'Start recording' : kept === flat.length ? 'Review / re-record lines' : 'Resume recording'}
-              </button>
+              {!video.redo && kept < flat.length && (
+                <button className="btn primary block" onClick={() => begin('full')} disabled={support !== 'ok'}>
+                  {kept === 0 ? 'Start recording' : `Carry on: ${flat.length - kept} lines left`}
+                </button>
+              )}
+              {(kept > 0 || video.redo) && <button className="btn block" onClick={() => begin('full', true)} disabled={support !== 'ok'}>Go through every line</button>}
               <button className="btn block" onClick={() => setScreen('redo')} disabled={support !== 'ok'}>
-                Redo list{redo ? ` (${redo.refs.length} lines)` : ''}
+                Choose other lines to redo
               </button>
               <button className="btn block" onClick={() => { setMode('full'); setScreen('export'); }}>Export takes</button>
               <button className="btn ghost block" onClick={() => setScreen('check')} disabled={support !== 'ok'}>Sound check</button>
@@ -202,7 +261,7 @@ export default function Teleprompter() {
         {screen === 'redo' && video && (
           <RedoSetup video={video} current={redo} onUse={(refs) => {
             const r = { refs, created: Date.now() };
-            setRedo(r); ls.set(`rec:redo:${video.folder}`, r); ls.set(`rec:pos:${video.folder}:redo`, 0);
+            setRedo(r); ls.set(`rec:redo:${video.folder}`, r);
             setMode('redo'); setPos(0); setScreen(checked ? 'rec' : 'check');
           }} onResume={() => begin('redo')} onExport={() => { setMode('redo'); setScreen('export'); }} />
         )}
@@ -214,6 +273,7 @@ export default function Teleprompter() {
 
         {screen === 'rec' && video && list.length > 0 && (
           <Recorder key={`${video.folder}:${mode}`} video={video} list={list} total={flat.length} kept={kept} mode={mode}
+            note={mode === 'redo' ? why(list[Math.min(pos, list.length - 1)])?.why : undefined}
             pos={pos} setPos={setPos} takes={takes} isDone={isDone} mic={mic.current} noise={noise}
             onKeep={(t) => { setTakes((x) => ({ ...x, [t.id]: t })); setCounts((c) => ({ ...c, [video.folder]: (c[video.folder] || 0) + (takes[t.id] ? 0 : 1) })); }}
             onFinish={() => setScreen('export')} />
@@ -222,7 +282,7 @@ export default function Teleprompter() {
 
         {screen === 'export' && video && (
           <Exporter video={video} flat={flat} list={list} mode={mode} takes={takes} isDone={isDone}
-            onJump={(i) => { setPos(i); setScreen('rec'); }}
+            onJump={(i) => { if (mode === 'full') setOnly(null); setPos(i); setScreen('rec'); }}
             onDeleted={() => { setTakes({}); setCounts((c) => ({ ...c, [video.folder]: 0 })); }} />
         )}
       </div>
@@ -339,15 +399,15 @@ function SoundCheck({ mic, onDone, onSkip }: { mic: Mic; onDone: (noise: number)
   );
 }
 
-function Recorder({ video, list, total, kept, mode, pos, setPos, takes, isDone, mic, noise, onKeep, onFinish }: {
-  video: RecVideo; list: FlatLine[]; total: number; kept: number; mode: Mode; pos: number; setPos: (n: number) => void;
+function Recorder({ video, list, total, kept, mode, note, pos, setPos, takes, isDone, mic, noise, onKeep, onFinish }: {
+  video: RecVideo; list: FlatLine[]; total: number; kept: number; mode: Mode; note?: string; pos: number; setPos: (n: number) => void;
   takes: Record<string, Take>; isDone: (l: FlatLine) => boolean; mic: Mic; noise: number;
   onKeep: (t: Take) => void; onFinish: () => void;
 }) {
   const [state, setState] = useState<RecState>('idle');
   const [level, setLevel] = useState(-100);
   const [heard, setHeard] = useState(false);
-  const [pending, setPending] = useState<{ blob: Blob; url: string; mime: string; dur: number } | null>(null);
+  const [pending, setPending] = useState<{ blob: Blob; url: string; mime: string; dur: number; bad: string } | null>(null);
   const [oldUrl, setOldUrl] = useState('');
   const [err, setErr] = useState('');
   const recRef = useRef<MediaRecorder | null>(null);
@@ -388,20 +448,21 @@ function Recorder({ video, list, total, kept, mode, pos, setPos, takes, isDone, 
     let r: MediaRecorder;
     try { r = new MediaRecorder(mic.stream!, mime ? { mimeType: mime } : undefined); } catch (e) { setErr(String((e as Error).message)); setState('idle'); return; }
     const chunks: Blob[] = [];
-    let t0 = 0;
+    let t0 = 0, spoke = false;
     r.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
     r.onstop = () => {
       const type = r.mimeType || mime || 'audio/webm';
       const blob = new Blob(chunks, { type });
       const url = URL.createObjectURL(blob);
-      setPending({ blob, url, mime: type, dur: (performance.now() - t0) / 1000 });
+      const dur = (performance.now() - t0) / 1000;
+      setPending({ blob, url, mime: type, dur, bad: badTake(line.say, dur, spoke) });
       setState('review');
       setTimeout(() => audio.current?.play().catch(() => {}), 50);
     };
     r.onstart = () => {
       t0 = performance.now();
       setState('recording');
-      let speechMs = 0, lastLoud = 0, spoke = false;
+      let speechMs = 0, lastLoud = 0;
       timer.current = window.setInterval(() => {
         const now = performance.now();
         const d = db(mic.level().rms);
@@ -438,7 +499,7 @@ function Recorder({ video, list, total, kept, mode, pos, setPos, takes, isDone, 
         <span className="tp-pos"><b>{line.section.toUpperCase()}</b> · line {line.n}/{line.secLines} · {mode === 'redo' ? `redo ${doneInList}/${list.length}` : `${kept}/${total} lines`}</span>
         {mode === 'full' && (
           <select aria-label="Jump to section" value={line.section} onChange={(e) => { const i = list.findIndex((l) => l.section === e.target.value); if (i >= 0) go(i - pos); }}>
-            {video.sections.map((s) => <option key={s.id} value={s.id}>{s.id.toUpperCase()} {s.heading.slice(0, 28)}</option>)}
+            {video.sections.filter((s) => list.some((l) => l.section === s.id)).map((s) => <option key={s.id} value={s.id}>{s.id.toUpperCase()} {s.heading.slice(0, 28)}</option>)}
           </select>
         )}
       </div>
@@ -447,7 +508,8 @@ function Recorder({ video, list, total, kept, mode, pos, setPos, takes, isDone, 
 
       <div className="tp-prompt">
         <LineText line={line} big />
-        {next && <LineText line={next} />}
+        {note && <p className="tp-small">{note}</p>}
+        {mode === 'full' && next && <LineText line={next} />}
       </div>
 
       {err && <p className="tp-warn bad">{err}</p>}
@@ -456,9 +518,12 @@ function Recorder({ video, list, total, kept, mode, pos, setPos, takes, isDone, 
         {state === 'review' && pending ? (
           <>
             <audio ref={audio} controls src={pending.url} className="tp-audio" />
+            {pending.bad && <p className="tp-warn bad" role="alert">{pending.bad}</p>}
             <div className="tp-row">
-              <button className="btn block" onClick={redo}>↺ Redo</button>
-              <button className="btn primary block" onClick={keep}>✓ Keep · next</button>
+              <button className={`btn block${pending.bad ? ' primary' : ''}`} onClick={redo}>↺ Redo</button>
+              {pending.bad
+                ? <button className="btn ghost small" onClick={() => { if (confirm('Play it first. Keep this take anyway?')) void keep(); }}>Keep anyway</button>
+                : <button className="btn primary block" onClick={keep}>✓ Keep · next</button>}
             </div>
           </>
         ) : (

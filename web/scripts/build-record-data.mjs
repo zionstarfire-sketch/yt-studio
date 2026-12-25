@@ -83,6 +83,23 @@ if (fs.existsSync(orderFile)) for (const l of fs.readFileSync(orderFile, 'utf8')
 const holdFile = path.join(WEB, 'content', 'record-hold.txt');
 const HOLD = new Set(fs.existsSync(holdFile) ? fs.readFileSync(holdFile, 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')) : []);
 
+/** voice/redo.txt: lines Claude asks the owner to record again ("vo07 2 | must | why", plus "since = <ISO time>"). */
+function readRedo(file, secs) {
+  if (!fs.existsSync(file)) return null;
+  let since = NaN;
+  const lines = [];
+  for (const l of fs.readFileSync(file, 'utf8').split('\n').map((x) => x.trim())) {
+    if (!l || l.startsWith('#')) continue;
+    const t = l.match(/^since\s*=\s*(\S+)$/);
+    if (t) { since = Date.parse(t[1]); continue; }
+    const m = l.match(/^(vo\d+)\s+(\d+)\s*\|\s*(must|check)\s*\|\s*(.*)$/);
+    if (!m || !secs.find((s) => s.id === m[1])?.lines[Number(m[2]) - 1]) throw new Error(`${file}: bad line "${l}"`);
+    lines.push({ section: m[1], line: Number(m[2]), must: m[3] === 'must', why: m[4] });
+  }
+  if (lines.length && Number.isNaN(since)) throw new Error(`${file}: needs "since = <ISO time>"`);
+  return lines.length ? { since, lines } : null;
+}
+
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 const index = [];
@@ -114,8 +131,12 @@ for (const folder of folders) {
     secs.push({ id, heading, lines });
   }
   if (!total) continue;
-  fs.writeFileSync(path.join(OUT, `${folder}.json`), JSON.stringify({ folder, num, title: name, sections: secs }));
-  index.push({ folder, num, title: name, sections: secs.length, lines: total });
+  const redo = readRedo(path.join(dir, 'voice', 'redo.txt'), secs);
+  // a finished recording = the owner's aligned voice is in the repo and nothing is left to redo
+  const recorded = fs.existsSync(path.join(dir, 'voice', 'vo01.mp3')) && !fs.existsSync(path.join(dir, 'voice', 'PLACEHOLDER'));
+  const status = redo ? 'redo' : recorded ? 'done' : 'new';
+  fs.writeFileSync(path.join(OUT, `${folder}.json`), JSON.stringify({ folder, num, title: name, sections: secs, ...(redo ? { redo } : {}) }));
+  index.push({ folder, num, title: name, sections: secs.length, lines: total, status, ...(redo ? { redo: redo.lines.length } : {}) });
 }
 index.sort((a, b) => (a.num ?? 1e9) - (b.num ?? 1e9) || a.folder.localeCompare(b.folder));
 fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify(index));

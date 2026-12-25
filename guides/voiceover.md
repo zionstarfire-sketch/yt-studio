@@ -18,7 +18,7 @@ Fewer stutters and no hunting for retakes: the phone shows one line at a time an
 3. Tap the big yellow button and read the line. It stops by itself a moment after you finish (or tap to stop) and plays it back. **Keep · next** if it's good, **Redo** if you stumbled. Highlighted words show how to say them.
 4. You can stop any time: takes stay on the phone and it reopens at the same line.
 5. **Export** → save the zip to the video's Google Drive folder (on Android it downloads the zip; upload it from Downloads, or use "Share audio files"). Then tell Claude.
-6. If Claude sends you lines to fix (from `align-report.md`), open **Redo list**, paste them and record only those. Export again.
+6. If a recording needs fixes, the video moves to **Record again** at the top of the page, with only the lines Claude asks for and why. Record those and export again. (To redo other lines: **Choose other lines to redo**.) Empty or cut-off takes are now caught before you can keep them.
 
 **File contract:** the files are `voNN-LL.<ext>` (section, line number in that section counting spoken lines only, from 1; `webm` on Android, `m4a` on iPhone) plus `manifest.json`. They go in `videos/<folder>/voice/raw/lines/`; Claude unzips them there and runs `python3 tools/tts/align.py videos/<folder>` as usual. Recording whole sections into `vo01.m4a`… still works if you prefer it.
 

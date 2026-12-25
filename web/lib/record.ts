@@ -5,8 +5,10 @@ import { zipSync } from 'fflate';
 export type Hint = { i: number; n: number; w: string; say: string };
 export type Line = { n: number; text: string; say: string; who?: string; hints: Hint[] };
 export type Section = { id: string; heading: string; lines: Line[] };
-export type RecVideo = { folder: string; num?: number | null; title: string; sections: Section[] };
-export type RecIndexItem = { folder: string; num?: number | null; title: string; sections: number; lines: number };
+/** Lines Claude asks for again (videos/<folder>/voice/redo.txt). Takes made before `since` don't count. */
+export type RedoAsk = { since: number; lines: { section: string; line: number; must: boolean; why: string }[] };
+export type RecVideo = { folder: string; num?: number | null; title: string; sections: Section[]; redo?: RedoAsk };
+export type RecIndexItem = { folder: string; num?: number | null; title: string; sections: number; lines: number; status: 'redo' | 'new' | 'done'; redo?: number };
 export type FlatLine = Line & { section: string; heading: string; secLines: number };
 export type Ref = { section: string; line: number };
 export type Take = {
@@ -50,6 +52,15 @@ export const putTake = (t: Take) => req<IDBValidKey>('readwrite', (s) => s.put(t
 export const getTakes = (folder: string) => req<Take[]>('readonly', (s) => s.getAll(folderRange(folder)));
 export const deleteTakes = (folder: string) => req<undefined>('readwrite', (s) => s.delete(folderRange(folder)));
 export const allTakeIds = () => req<IDBValidKey[]>('readonly', (s) => s.getAllKeys());
+
+// ---------- blank or cut-off takes ----------
+/** Why a take can't be kept (nothing heard, or far too short for its words), or '' when it is fine. */
+export function badTake(text: string, seconds: number, heard: boolean): string {
+  const n = text.trim().split(/\s+/).length;
+  if (!heard) return "I didn't hear any words in that take. Record it again.";
+  if (seconds < Math.max(0.6, n * 0.15)) return `That take is only ${seconds.toFixed(1)} s, too short for this line. It was probably cut off. Record it again.`;
+  return '';
+}
 
 // ---------- recorder format ----------
 /** Best format this browser can record: Opus in WebM on Android/Chrome, AAC in MP4 on iOS Safari. */

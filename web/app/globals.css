@@ -263,3 +263,8 @@ ol.steps li { margin-bottom: .4em; }
 .linkish { background: none; border: 0; padding: 0; font: 700 1rem var(--body); color: var(--ink); text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 3px; cursor: pointer; }
 .tp-small { font-size: .9rem; color: var(--ink-soft); overflow-wrap: anywhere; }
 .tp-small code { font-size: .85em; }
+.tp-group { font: 700 1.25rem var(--head); margin: 18px 0 8px; }
+.tp-video.redo { background: var(--yellow); }
+.tp-redolist { margin: 8px 0 14px; padding-left: 1.3em; display: grid; gap: 12px; }
+.tp-redolist small { display: block; color: var(--ink-soft); }
+.tp-redolist li.done { color: var(--ink-soft); }
