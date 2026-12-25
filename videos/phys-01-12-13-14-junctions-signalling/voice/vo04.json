@@ -1,26 +1,44 @@
 [
  {
-  "text": "Part one. Junctions.",
+  "text": "And it isn't one cell doing it. It's millions of them. So something must be telling them to.",
   "who": null,
   "start": 0.0,
-  "end": 1.224
+  "end": 7.347
  },
  {
-  "text": "Your gut lining is a single layer of cells. On one side, food and bacteria. On the other side, your blood.",
+  "text": "Some cells can pass a message straight to the cell next door. They have tiny tunnels between them, called gap junctions, made of proteins called connexins. Charge can run through the tunnels, and so can small molecules. That's how your heart muscle beats together. One cell fires, and the next one gets it directly.",
   "who": null,
-  "start": 1.824,
-  "end": 10.396
+  "start": 7.947,
+  "end": 29.988
  },
  {
-  "text": "If those cells just sat next to each other, everything would leak through the gaps. And every time you swallowed, the layer would tear.",
+  "text": "But most messages have to travel, and what changes is how far.",
   "who": null,
-  "start": 10.996,
-  "end": 20.792
+  "start": 30.588,
+  "end": 35.486
  },
  {
-  "text": "So neighbouring cells are joined in three ways. Some junctions seal. Some stick. Some share.",
+  "text": "If I write a note to myself, that's a cell releasing something that acts back on itself. We call that autocrine.",
   "who": null,
-  "start": 21.392,
-  "end": 27.514
+  "start": 36.086,
+  "end": 44.657
+ },
+ {
+  "text": "If I speak to the people in this room, that's paracrine. The message reaches the neighbours and no further. When a mosquito bites you, the histamine that makes the skin around it red is doing that.",
+  "who": null,
+  "start": 45.257,
+  "end": 59.951
+ },
+ {
+  "text": "If I phone one person, that's a nerve. It has one private line to one cell, and the message gets there in milliseconds.",
+  "who": null,
+  "start": 60.551,
+  "end": 69.939
+ },
+ {
+  "text": "And if I go on the radio, that's a hormone. It goes out in the blood, and every cell in the body gets it.",
+  "who": null,
+  "start": 70.539,
+  "end": 80.335
  }
 ]

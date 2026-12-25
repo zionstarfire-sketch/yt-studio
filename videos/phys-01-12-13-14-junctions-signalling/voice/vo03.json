@@ -1,49 +1,55 @@
 [
  {
-  "text": "Quick recall first. Three questions.",
+  "text": "Second guess. Maybe the cells are coming apart from each other.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 4.49
  },
  {
-  "text": "One. Osmolarity and osmolality. What's the difference?",
+  "text": "That does happen in some diseases, so let's look at what it's like. Your skin gets pulled around all day, and a zip isn't strong enough for that. So skin cells are also riveted together.",
   "who": null,
-  "start": 2.641,
-  "end": 5.498
+  "start": 5.09,
+  "end": 19.376
  },
  {
-  "text": "Two. You drop a red cell into a hypotonic solution. What happens to it?",
+  "text": "Each rivet is called a desmosome. It's a tough spot on each cell, joined across the gap by sticky proteins called cadherins. On the inside it's tied to the strong fibres of the cell, so when you pull on one cell, the whole sheet takes the strain.",
   "who": null,
-  "start": 6.298,
-  "end": 12.012
+  "start": 19.976,
+  "end": 39.159
  },
  {
-  "text": "Three. From the diffusion video. Acetylcholine opens its receptor at the nerve–muscle junction. What kind of channel is that?",
+  "text": "Now imagine that your own immune system attacks those rivets. What would you see on the skin?",
   "who": null,
-  "start": 12.812,
-  "end": 20.567
+  "start": 39.759,
+  "end": 46.698
  },
  {
   "pause": true,
-  "start": 21.367,
-  "end": 24.367
+  "start": 47.498,
+  "end": 51.498
  },
  {
-  "text": "One. Osmolarity is per litre of solution. Osmolality is per kilogram of water.",
+  "text": "Blisters. The cells let go of each other and fluid fills the gap. The blisters are soft, and they burst when you rub them, because the roof is only a few cells thick. That's called pemphigus vulgaris.",
   "who": null,
-  "start": 24.367,
-  "end": 29.673
+  "start": 51.498,
+  "end": 66.6
  },
  {
-  "text": "Two. Water rushes in, the cell swells, and it can burst. That's haemolysis.",
+  "text": "There's a cousin with a very similar name, pemphigoid. There the attack is on the rivets underneath, the ones that hold the skin down to its base. So the whole outer layer lifts off in one piece, and those blisters are tense, because their roof is thick.",
   "who": null,
-  "start": 30.273,
-  "end": 35.58
+  "start": 67.2,
+  "end": 86.384
  },
  {
-  "text": "Three. Ligand-gated. The chemical is the key. Keep that one in mind, because receptors are today's main event.",
+  "text": "So that's what a torn sheet looks like. And our man's gut looks nothing like that. The zips and the rivets are holding, and the cells are healthy.",
   "who": null,
-  "start": 36.18,
-  "end": 43.527
+  "start": 86.984,
+  "end": 98.412
+ },
+ {
+  "text": "Which leaves us with one uncomfortable possibility. Those healthy cells are pushing the water out themselves.",
+  "who": null,
+  "start": 99.012,
+  "end": 105.543
  }
 ]

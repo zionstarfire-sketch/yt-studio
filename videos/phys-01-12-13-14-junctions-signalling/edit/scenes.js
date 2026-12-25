@@ -1,5 +1,6 @@
-// Junctions and signalling: junctions, four ways cells talk, receptor families + second messengers (VO01-VO27). Data only: builders live in tools/kit.js.
-// Main look = Notebook (2D drawings that build with the words). Breaks: Cinema (K.full + K.cine, white ink on Flow / 3D) and Case file (pemphigus, cholera).
+// Junctions and signalling as one lecture (VO01-VO14): how a healthy-looking gut can drain you of litres of water.
+// Data only: builders live in tools/kit.js. One picture runs through part two: the stairwell light with a button outside and a timer in the wall.
+// Every "pause" line gets think(v, line): the question stays up with a countdown before the answer.
 // Flow frame sets (renders/phys-01-12-13-14-junctions-signalling/flow, 24 fps; placeholders until the owner's clips arrive):
 //   01 hands filling a cup from a cloudy stream · 02 cobblestone sheet of cells · 03 tunnels joining two cells · 04 one receptor, signal multiplying · 05 radio mast at dusk
 // 3D frame sets (renders/p01121314/3d, 24 fps) come from edit/3d.html (beats in its header):
@@ -11,7 +12,7 @@
 // Label targets: AN below holds anchor positions (1920×1080) from `node tools/proj3d.js "<3d.html>?s=A" <times>`; F3 returns f(x) = the video time
 // at which the 3D clip reaches its own second x (f.inv(t) = the clip second at video time t), so labels follow the 3D beats whatever the voice timing.
 Kit({
-  vid: '/videos/phys-01-12-13-14-junctions-signalling', n: 27,
+  vid: '/videos/phys-01-12-13-14-junctions-signalling', n: 14,
   sets: {
     flow: { frames: '/renders/phys-01-12-13-14-junctions-signalling/flow', clips: 'videos/phys-01-12-13-14-junctions-signalling/clips' },
     '3d': { frames: '/renders/p01121314/3d', clips: null },
@@ -73,625 +74,137 @@ Kit({
     else { sx = Math.min(Math.max(tx, x + 20), x + wd - 20); sy = ty > y ? y + size * 1.2 : y - 8; }
     return K.arrow(sx, sy, tx, ty, t + 0.4, { width: 5, sfx: false, out: o.out, color: o.color }); };
   const lab3 = (f, sc, nm, x, y, s, t, o = {}) => { const [tx, ty] = at(sc, nm, f.inv(t + 0.6)); return ptr(x, y, s, tx + (o.dx || 0), ty + (o.dy || 0), t, o); };
-  const ring3 = (f, sc, nm, t, o = {}) => { const [cx, cy] = at(sc, nm, f.inv(t + 0.3)); return K.circle(cx, cy, o.rx || 70, o.ry || 52, t, { color: WH, hl: false, width: 6, out: o.out }); };
-  const clamp = (t, f, lead = 1.4) => Math.min(t, f.end - lead);   // keep a cue inside its 3D segment
-  const dot = (cx, cy, r) => `M${cx + r} ${cy} a${r} ${r} 0 1 0 ${-2 * r} 0 a${r} ${r} 0 1 0 ${2 * r} 0 `;
+  const ell = (cx, cy, rx, ry) => `M${cx - rx} ${cy} a${rx} ${ry} 0 1 0 ${2 * rx} 0 a${rx} ${ry} 0 1 0 ${-2 * rx} 0 `;
+  const dot = (cx, cy, r, t, fill, o = {}) => K.path(ell(cx, cy, r, r), { t, dur: 0.25, width: 3, fill, sfx: false, ...o });
+  const wide = (t0, t1, fn) => { K.theoOut(t0 - 0.3, t1 + 0.1); return K.page(t0, t1, fn); };
+  const N = (x, y, s, t, size = 60, o = {}) => K.txt(x, y, s, { t, size, ...o });                            // Caveat, left
+  const NK = (x, y, s, t, size = 80, o = {}) => K.txt(x, y, s, { t, size, font: 'k', ...o });                 // Kalam, left
+  const T = (x, y, s, t, size = 60, o = {}) => N(x, y, s, t, size, { align: 'center', ...o });
+  const B = (x, y, s, t, size = 80, o = {}) => NK(x, y, s, t, size, { align: 'center', ...o });
+  const think = (v, i, x = 1790, y = 300) => { const p = K.T[v][i], t0 = K.S[v] + p.start, n = Math.round(p.end - p.start);
+    for (let k = 0; k < n; k++) { K.txt(x, y, String(n - k), { t: t0 + k, size: 200, font: 'k', pop: true, out: t0 + k + 0.72, silent: true, align: 'center' }); K.sfx.push({ t: t0 + k, s: 'ui/soft-tick', v: 0.5 }); } };
+  const GUT = '#F6D9C8', SKIN = '#F1D2B0', WAT = '#4F8FC0', GO = '#FFD45C';
+  // a row of n cells: x, y = top left; gap between cells; zips on top, rivets between
+  const row = (x, y, n, cw, ch, t, fill, o = {}) => { for (let i = 0; i < n; i++) { const X0 = x + i * (cw + (o.gap ?? 6));
+    K.path(`M${X0} ${y} L${X0 + cw} ${y} L${X0 + cw} ${y + ch} L${X0} ${y + ch} Z`, { t: t + i * 0.06, dur: 0.4, width: 5, fill, sfx: false }); dot(X0 + cw / 2, y + ch * 0.62, Math.min(cw, ch) * 0.17, t + 0.3 + i * 0.06, '#C98F86'); } };
+  const drop = (x, y, t, s = 1) => K.path(`M${x} ${y} C ${x - 26 * s} ${y + 40 * s}, ${x - 24 * s} ${y + 62 * s}, ${x} ${y + 64 * s} C ${x + 24 * s} ${y + 62 * s}, ${x + 26 * s} ${y + 40 * s}, ${x} ${y} Z`, { t, dur: 0.35, width: 4, color: WAT, fill: '#CFE5F5', sfx: false });
+  // stairwell light: button (left), bulb (top), timer (right). on = light comes on; off = goes off; tT = timer arc
+  const stairs = (x, y, t, o = {}) => { K.path(`M${x} ${y + 520} h110 v-80 h110 v-80 h110 v-80 h110 v-80 h110`, { t, dur: 0.9, width: 7, sfx: false });
+    K.box(x - 10, y + 250, 70, 100, t + 0.4, { sfx: false, fill: '#FFFFFF' }); dot(x + 25, y + 300, 17, t + 0.5, '#D9CBB4');
+    if (o.on) K.path(ell(x + 300, y + 60, 150, 105), { t: o.on, dur: 0.3, width: 1, color: GO, fill: 'rgba(255,212,92,.45)', out: o.off, sfx: false });
+    K.path(`M${x + 300} ${y - 40} V ${y + 20} ` + ell(x + 300, y + 58, 40, 40), { t: t + 0.3, dur: 0.5, width: 6, sfx: false });
+    if (o.timer) { K.path(ell(x + 640, y + 70, 62, 62), { t: o.timer, dur: 0.5, width: 6, fill: '#FFFFFF', sfx: false }); K.path(`M${x + 640} ${y + 70} L${x + 640} ${y + 26} M${x + 640} ${y + 70} L${x + 672} ${y + 88}`, { t: o.timer + 0.3, dur: 0.3, width: 6, sfx: false }); } };
 
-  // skin cross-section: basement membrane + 4 rows of cells; kind 'intra' = split above the basal row (pemphigus), 'sub' = whole epidermis lifted (pemphigoid)
-  const skin = (x, y, wd, kind, t, tSplit) => { const r = 20, cols = Math.floor(wd / (2 * r + 6)), base = y + 270;
-    K.path(`M${x} ${base} C ${x + wd * .3} ${base + 8}, ${x + wd * .6} ${base - 8}, ${x + wd} ${base}`, { t, dur: 0.5, width: 7, sfx: false });
-    const lift = row => (kind === 'sub' ? 62 : row >= 1 ? 62 : 0);
-    for (let row = 0; row < 4; row++) { let d = ''; const cy = base - 26 - row * 44 - lift(row);
-      for (let i = 0; i < cols; i++) { if (kind === 'intra' && row === 1 && (i === 3 || i === 4)) continue; d += dot(x + r + 4 + i * (2 * r + 6) + (row % 2) * 10, cy, r); }
-      K.path(d, { t: (row === 0 || kind === 'none') ? t + 0.2 : tSplit, dur: 0.6, width: 3, fill: PEACH, sfx: false }); }
-    const fy = kind === 'sub' ? base - 30 : base - 26 - 44 - 30;
-    K.path(`M${x + wd * .22} ${fy} C ${x + wd * .3} ${fy - 34}, ${x + wd * .7} ${fy - 34}, ${x + wd * .78} ${fy} C ${x + wd * .7} ${fy + 26}, ${x + wd * .3} ${fy + 26}, ${x + wd * .22} ${fy} Z`,
-      { t: tSplit + 0.5, dur: 0.6, width: 3, color: '#3E8FB0', fill: K.BLUE, sfx: false });
-    if (kind === 'intra') K.path(dot(x + 3.5 * (2 * r + 6) + r, fy - 4, r - 3) + dot(x + 4.6 * (2 * r + 6) + r, fy + 6, r - 4), { t: tSplit + 0.8, dur: 0.4, width: 3, fill: PEACH, sfx: false }); };
-  const PEACH = K.PEACH;
+  // ===== VO01 the gut that looks fine [Flow 01 → 2D row] =====
+  FL(K.S[1], c(1, 1), 1);
+  K.cine(K.S[1], c(1, 1) - 0.1, () => { NK(120, 760, 'next day: litres of watery stool', w(1, 0, 'litres of it'), 72); N(120, 870, 'he can die within [hours]', w(1, 0, 'he can die'), 66); });
+  wide(c(1, 1), next(1), () => { N(200, 130, 'you\'d expect: ulcers, bleeding, holes', w(1, 1, "You'd expect ulcers"), 64); K.path(ell(960, 520, 620, 215), { t: w(1, 2, 'under a microscope'), dur: 0.8, width: 8, sfx: false, fill: '#FFFDF7' });
+    row(505, 420, 7, 124, 200, w(1, 2, 'The cells are all'), GUT); B(960, 212, 'almost normal', w(1, 2, 'almost normal'), 60); B(960, 820, 'How does a healthy lining lose [litres]?', w(1, 3, 'How does'), 88); });
 
-  // ===== VO01 hook: one jammed switch [Cinema] =====
-  FL(K.S[1], next(1), 1);
-  K.cine(K.S[1], next(1), () => {
-    K.cineTitle(K.S[1] + 0.3, 'One jammed [switch]', { part: 'Case', y: 160 });
-    K.txt(120, 330, 'water from a contaminated stream', { t: w(1, 0, 'contaminated'), size: 56 });
-    K.txt(120, 420, '→ litres of watery stool', { t: w(1, 0, 'losing litres'), size: 56 });
-    K.txt(120, 510, '→ can die of dehydration in hours', { t: w(1, 0, 'die of'), size: 56 });
-    K.txt(120, 650, 'gut lining: [almost normal]', { t: w(1, 1, 'almost normal'), size: 64, font: 'k' });
-    K.txt(120, 800, 'one switch, jammed ON', { t: w(1, 2, 'jams it'), size: 64, font: 'k' });
-    K.txt(120, 900, 'which switch? by the end you\'ll know', { t: w(1, 2, 'By the end'), size: 50 });
-    K.theo('surprised', 1440, 560, 480, { t: w(1, 1, 'strange') });
-  });
+  // ===== VO02 first guess: leaking [Flow 02 → 2D → 3D A tight → 2D] =====
+  cardF(K.S[2], c(2, 2), 2);
+  K.page(K.S[2], c(2, 2) - 0.1, () => { NK(X, 160, 'Guess 1: it leaks', c(2, 0), 84); N(X, 280, '[between] the cells', w(2, 0, 'between the cells'), 64); N(X, 480, 'one single layer', w(2, 1, 'one single'), 62); N(X, 580, 'food, bacteria | your blood', w(2, 1, "there's food"), 62); });
+  { const f = F3(c(2, 2), c(2, 3), 1, 8, 14); K.cine(c(2, 2), c(2, 3) - 0.1, () => { NK(120, 120, 'the zip = [tight junction]', w(2, 2, 'tight junction'), 76); lab3(f, 'A', 'claudins', 700, 860, 'claudins', w(2, 2, 'the claudins')); }); }
+  wide(c(2, 3), c(2, 4) - 0.1, () => { row(330, 330, 3, 380, 400, c(2, 3), GUT, { gap: 60 }); K.arrow(740, 200, 740, 860, w(2, 3, 'between the cells'), { bend: 0, width: 9, head: 30, color: WAT, sfx: false }); B(740, 110, 'between', w(2, 3, 'between the cells'), 64);
+    K.arrow(1395, 200, 1395, 860, w(2, 3, 'through a cell'), { bend: 0, width: 9, head: 30, color: WAT, sfx: false }); B(1395, 110, 'through: [the cell is in charge]', w(2, 3, 'in charge'), 60); });
+  wide(c(2, 4), c(2, 6) - 0.1, () => { NK(200, 180, 'kidney tubule: loose', w(2, 4, "they're loose"), 80); N(200, 300, 'takes back lots of salt and water', w(2, 4, 'take back'), 62); NK(200, 520, 'bladder: very [tight]', w(2, 4, 'very tight'), 80); N(200, 640, 'why?', w(2, 4, 'Why would'), 70, { out: c(2, 6) }); think(2, 5, 1400, 480); });
+  wide(c(2, 6), next(2), () => { NK(200, 180, 'bladder: very [tight]', c(2, 6), 80); N(200, 310, 'so urine can\'t seep back into the blood', w(2, 6, 'would seep'), 64); NK(200, 570, 'Guess 1: it leaks between the cells', c(2, 7), 72); K.cross(1540, 620, w(2, 7, "isn't the main"), { width: 12 }); N(200, 700, 'the zips are mostly holding', w(2, 7, 'The zips'), 66); });
 
-  // ===== VO02 what you'll be able to do [Notebook] =====
-  card3(K.S[2], next(2), 1, 2);
-  K.page(K.S[2], next(2), () => {
-    K.heading('By the end you can…', c(2, 0));
-    [['1', 'Name the 3 junctions', '+ the disease that attacks each one', 1], ['2', 'Explain the 4 ways cells talk', '+ why the receiving cell decides', 2],
-      ['3', 'Trace hormone → second messenger', 'Gs · Gi · Gq, without mixing them up', 3]]
-      .forEach(([n, s, sub, l], i) => { const y = 250 + i * 150; K.txt(X, y, n, { t: c(2, l), size: 72, font: 'k' });
-        K.txt(X + 70, y + 8, s, { t: c(2, l) + 0.1, size: 58 }); K.txt(X + 70, y + 78, sub, { t: c(2, l) + 0.8, size: 44, color: SOFT }); });
-    K.boxes(X, 760, [{ title: 'Junctions', t: w(2, 4, 'Part one') }, { title: 'Signalling', t: w(2, 4, 'Part two') }, { title: 'Receptors', t: w(2, 4, 'Part three') }],
-      { w: 250, h: 100, gap: 16, size: 42, titleY: 22 });
-    K.theo('point', 1610, 690, 350, { t: c(2, 4) });
-  });
+  // ===== VO03 second guess: torn [2D → 3D A desmosome → 2D blisters] =====
+  { const f = F3(c(3, 2), c(3, 3), 1, 14, 20);
+    wide(K.S[3], c(3, 2) - 0.1, () => { NK(200, 180, 'Guess 2: the wall is torn', c(3, 0), 92); N(200, 380, 'skin gets pulled all day', w(3, 1, 'gets pulled'), 66); N(200, 490, 'a zip isn\'t enough → [rivets]', w(3, 1, 'riveted'), 66); row(420, 690, 6, 170, 170, c(3, 1), SKIN); });
+    K.cine(c(3, 2), c(3, 3) - 0.1, () => { NK(120, 110, 'the rivet = [desmosome]', w(3, 2, 'desmosome'), 76); lab3(f, 'A', 'cadherins', 1330, 860, 'cadherins', w(3, 2, 'cadherins')); N(120, 880, 'tied to strong fibres inside', w(3, 2, 'strong fibres'), 58); }); }
+  wide(c(3, 3), c(3, 5) - 0.1, () => { row(420, 330, 6, 170, 170, c(3, 3), SKIN); row(420, 506, 6, 170, 170, c(3, 3) + 0.2, SKIN); B(960, 130, 'the immune system attacks the rivets', w(3, 3, 'attacks'), 72); B(960, 800, 'What would you see?', w(3, 3, 'What would'), 84); think(3, 4, 1700, 380); });
+  wide(c(3, 5), c(3, 7) - 0.1, () => { const sheet = (x0, y, n, t) => row(x0, y, n, 118, 92, t, SKIN);
+    sheet(140, 330, 6, c(3, 5)); K.path('M170 520 Q 510 410 850 520 Q 510 580 170 520 Z', { t: w(3, 5, 'fluid fills'), dur: 0.6, width: 5, color: WAT, fill: '#CFE5F5', sfx: false }); sheet(140, 580, 6, c(3, 5) + 0.2);
+    NK(140, 730, '[pemphigus] vulgaris', w(3, 5, 'pemphigus'), 64); N(140, 830, 'cell lets go of cell: soft, bursts', w(3, 5, 'soft'), 56);
+    sheet(1040, 290, 6, w(3, 6, 'There the attack')); sheet(1040, 388, 6, w(3, 6, 'There the attack') + 0.1); K.path('M1070 570 Q 1410 480 1750 570 Q 1410 630 1070 570 Z', { t: w(3, 6, 'lifts off'), dur: 0.6, width: 5, color: WAT, fill: '#CFE5F5', sfx: false }); K.path('M1040 640 H 1790', { t: w(3, 6, 'its base'), dur: 0.5, width: 10, sfx: false });
+    NK(1040, 730, 'pemphig[oid]', w(3, 6, 'pemphigoid'), 64); N(1040, 830, 'sheet lifts off its base: tense', w(3, 6, 'tense'), 56); });
+  wide(c(3, 7), next(3), () => { NK(200, 160, 'Guess 2: the wall is torn', c(3, 7), 76); K.cross(1240, 205, w(3, 7, 'looks nothing'), { width: 12 }); row(330, 400, 8, 150, 210, w(3, 7, 'the cells are healthy'), GUT);
+    [420, 732, 1044, 1356].forEach((x, i) => { K.arrow(x, 390, x, 290, w(3, 8, 'pushing the water') + i * 0.15, { bend: 0, width: 9, head: 28, color: WAT, sfx: false }); }); B(960, 770, 'the healthy cells push it out [themselves]', w(3, 8, 'pushing the water'), 80); });
 
-  // ===== VO03 quick recall [Notebook] =====
-  card3(K.S[3], next(3), 1, 26);
-  K.recall({ v: 3, t0: K.S[3], t1: next(3), sub: 'from earlier videos: answer before I do', items: [
-    ['Osmolarity vs osmolality: the difference?', c(3, 1), 'per L of solution vs per kg of water', c(3, 5)],
-    ['Red cell in a hypotonic solution?', c(3, 2), 'water in → swells → bursts = haemolysis', c(3, 6)],
-    ['ACh opens its receptor: what kind of channel?', c(3, 3), 'ligand-gated (Volts, Keys and Pokes)', c(3, 7)]] });
-  K.page(K.S[3], next(3), () => {
-    [['video 5', 1], ['video 5', 2], ['video 3', 3]].forEach(([s, l], i) => K.txt(1720, 336 + i * 230, s, { t: Math.max(c(3, l) + 0.5, K.pause(3).t1 + 0.2), size: 40, color: SOFT }));
-    K.txt(X, 990, 'receptors = today\'s main event', { t: w(3, 7, 'Keep that'), size: 48 });
-  });
+  // ===== VO04 who told them to? [Theo → 3D A gap → 2D four ways → Flow 05] =====
+  K.page(K.S[4], c(4, 1) - 0.1, () => { K.theoOut(K.S[4] - 0.3, c(4, 1)); K.theo('think', 1330, 440, 620, { t: K.S[4] + 0.2 }); NK(120, 330, 'Who [told] them to?', w(4, 0, 'something must'), 110); });
+  { const f = F3(c(4, 1), c(4, 2), 1, 20.5, 30); K.cine(c(4, 1), c(4, 2) - 0.1, () => { NK(120, 110, 'tunnels = [gap junctions]', w(4, 1, 'gap junctions'), 76); lab3(f, 'A', 'connexon', 380, 860, 'connexins', w(4, 1, 'connexins')); N(1200, 900, 'heart cells fire together', w(4, 1, 'heart muscle'), 56); }); }
+  wide(c(4, 2), c(4, 6) - 0.1, () => { B(960, 90, 'How [far] does the message travel?', w(4, 2, 'how far'), 76);
+    [['a note to myself', 'autocrine', 3, 'a note', 'autocrine'], ['this room', 'paracrine', 4, 'the people', 'paracrine'], ['one phone line', 'a nerve', 5, 'phone one', 'a nerve']].forEach(([a, b, l, q1, q2], i) => { const y = 280 + i * 210; NK(240, y, a, w(4, l, q1), 72); K.arrow(880, y + 55, 1080, y + 55, w(4, l, q2) - 0.2, { bend: 0, sfx: false }); NK(1130, y, '[' + b + ']', w(4, l, q2), 78); });
+    N(1130, 592, 'histamine from a mosquito bite', w(4, 4, 'a mosquito'), 50, { color: SOFT }); });
+  FL(c(4, 6), next(4), 5);
+  K.cine(c(4, 6), next(4), () => { NK(120, 760, 'the radio = a [hormone]', w(4, 6, 'a hormone'), 88); N(120, 880, 'in the blood: every cell gets it', w(4, 6, 'every cell'), 62); });
 
-  // ===== VO04 Part 1: why cells need junctions [Cinema: Flow 02 → 3D A overview] =====
-  FL(K.S[4], c(4, 3) - 0.1, 2);
-  K.cine(K.S[4], c(4, 3) - 0.2, () => {
-    K.cineTitle(K.S[4] + 0.2, '[Junctions]', { part: 'Part 1', y: 160 });
-    K.txt(120, 340, 'gut lining = ONE layer of cells', { t: w(4, 1, 'single layer'), size: 60 });
-    K.txt(120, 450, '↑ food + bacteria', { t: w(4, 1, 'food and'), size: 56 });
-    K.txt(120, 530, '↓ blood', { t: w(4, 1, 'your blood'), size: 56 });
-    K.txt(120, 680, 'no joins → leaks through the gaps', { t: w(4, 2, 'leak'), size: 54 });
-    K.txt(120, 770, '→ tears every time you swallow', { t: w(4, 2, 'swallowed'), size: 54 });
-  });
-  const a4 = F3(c(4, 3), next(4), 1, 0.3, 7.9);
-  K.cine(c(4, 3), next(4), () => {
-    K.txt(120, 60, 'three ways to join', { t: c(4, 3) + 0.1, size: 62, font: 'k' });
-    lab3(a4, 'A', 'tight', 160, 200, 'SEAL', clamp(Math.max(w(4, 3, 'seal'), a4(2.0)), a4, 2.4), { size: 76, dx: -20 });
-    lab3(a4, 'A', 'desmo', 160, 450, 'STICK', clamp(Math.max(w(4, 3, 'stick'), a4(3.5)), a4, 2.0), { size: 76, dx: -40 });
-    lab3(a4, 'A', 'gap', 160, 680, 'SHARE', clamp(Math.max(w(4, 3, 'share'), a4(5.0)), a4, 1.6), { size: 76, dx: -40 });
-  });
+  // ===== VO05 who listens? =====
+  wide(K.S[5], c(5, 3) - 0.1, () => { const xs = [360, 660, 960, 1260, 1560]; xs.forEach((x, i) => { K.path(ell(x, 480, 105, 95), { t: K.S[5] + 0.3 + i * 0.08, dur: 0.4, width: 5, fill: '#F3E7D3', sfx: false }); dot(x, 500, 26, K.S[5] + 0.6, '#C98F86'); [[-60, 0], [10, -30], [70, 10]].forEach(([a, b2], k) => dot(x + a, 270 + b2, 10, w(5, 0, 'every cell') + k * 0.1, '#E88A6A')); });
+    B(960, 100, "Why doesn't [every] cell react?", w(5, 0, 'why doesn'), 84, { out: c(5, 2) }); think(5, 1, 1790, 420); B(960, 100, 'no receptor = no message', w(5, 2, "doesn't have"), 84);
+    K.path('M935 395 v-34 h-22 v-26 M985 395 v-34 h22 v-26 M935 361 h50', { t: w(5, 2, 'the right receiver'), dur: 0.5, width: 9, sfx: false }); K.path(ell(960, 480, 120, 110), { t: w(5, 2, 'the right receiver') + 0.3, dur: 0.5, width: 12, color: GO, hl: true }); T(960, 640, '[receptor]', w(5, 2, 'a receptor'), 72, { font: 'k' }); });
+  const tube = (cx, cy, r0, r1, t0, t1) => { K.path(ell(cx, cy, r0, r0), { t: t0, dur: 0.5, width: 6, color: SOFT, dash: '12 10' }); K.path(ell(cx, cy, r1, r1), { t: t1, dur: 0.5, width: 12, color: '#B5483E', fill: '#F7DAD3', sfx: false }); };
+  wide(c(5, 3), c(5, 7) - 0.1, () => { B(960, 60, 'the same adrenaline', w(5, 3, 'Take adrenaline'), 80); tube(520, 400, 130, 70, w(5, 3, 'the vessels in your skin') - 0.4, w(5, 3, 'narrower')); tube(1400, 400, 130, 185, w(5, 3, 'the vessels in the muscles') - 0.4, w(5, 3, 'wider'));
+    T(520, 610, 'skin: narrower', w(5, 3, 'narrower'), 62); T(1400, 610, 'leg muscle: wider', w(5, 3, 'wider'), 62); B(960, 790, 'How can it do two [opposite] things?', w(5, 4, 'how can'), 76, { out: c(5, 6) }); think(5, 5, 960, 300);
+    B(520, 720, '[alpha 1]', w(5, 6, 'alpha one'), 80); B(1400, 720, '[beta 2]', w(5, 6, 'beta two'), 80); T(960, 890, 'different receptor, different wiring', w(5, 6, 'wired to do'), 62); });
+  wide(c(5, 7), next(5), () => { K.path('M960 120 V 900', { t: c(5, 7), dur: 0.6, width: 16, sfx: false }); T(560, 130, 'outside', c(5, 7) + 0.4, 56, { color: SOFT }); T(1360, 130, 'inside', c(5, 7) + 0.4, 56, { color: SOFT }); K.box(850, 380, 90, 130, w(5, 7, 'a button'), { fill: '#FFFFFF', sfx: false }); dot(895, 445, 28, w(5, 7, 'a button') + 0.2, GO);
+    B(480, 400, 'the button', w(5, 7, 'a button'), 80); K.path('M980 445 C 1120 445, 1080 300, 1220 300 S 1330 520, 1460 520', { t: w(5, 7, 'The wiring'), dur: 0.9, width: 7, sfx: false }); B(1400, 580, 'the [wiring] decides', w(5, 7, 'The wiring'), 72); });
 
-  // ===== VO05 tight junctions: the seal [Cinema 3D A close-up → 2D gate + fence on the overview → exam tip] =====
-  const a5 = F3(K.S[5], c(5, 3) - 0.1, 1, 8.2, 13.9);
-  K.cine(K.S[5], c(5, 3) - 0.2, () => {
-    K.cineTitle(K.S[5] + 0.2, 'Tight junction: the [seal]', { part: 'Part 1 · seal', y: 140, size: 84 });
-    K.txt(120, 290, 'like a zip-lock bag (analogy)', { t: w(5, 1, 'zip-lock'), size: 54 });
-    K.txt(120, 380, 'rows of proteins zip the gap shut', { t: w(5, 1, 'zip the gap'), size: 54 });
-    K.txt(120, 470, 'a belt near the top of each cell', { t: w(5, 1, 'belt'), size: 54 });
-    lab3(a5, 'A', 'claudins', 120, 640, 'claudins · occludin', w(5, 2, 'claudins'), { size: 64, font: 'k', dx: -30 });
-    K.txt(120, 860, 'two jobs →', { t: w(5, 2, 'two jobs'), size: 64, font: 'k' });
-  });
-  const a5b = F3(c(5, 3), c(5, 5) - 0.1, 1, 6.0, 7.9);
-  K.cine(c(5, 3), c(5, 5) - 0.2, () => {
-    const tg = c(5, 3), tf = c(5, 4), [jx, jy] = at('A', 'tight', a5b.inv(tg + 1)), [ax, ay] = at('A', 'apical', a5b.inv(tf + 2)), [bx, by] = at('A', 'basolateral', a5b.inv(tf + 4));
-    K.txt(120, 60, 'Job 1: [GATE]', { t: tg, size: 72, font: 'k' });
-    K.txt(120, 160, 'controls what slips', { t: w(5, 3, 'controls'), size: 50 });
-    K.txt(120, 220, 'between the cells', { t: w(5, 3, 'between the cells'), size: 50 });
-    K.arrow(jx, 30, jx, jy - 30, tg + 0.4, { bend: 0, width: 7, color: WH });
-    K.path(`M${jx - 40} ${jy - 14} L${jx + 40} ${jy - 16}`, { t: tg + 0.9, dur: 0.3, width: 12, color: YEL, sfx: false });
-    // FENCE: pumps on the apical surface (yellow dots), carriers on the basolateral sides (white squares), a fence line at the tight-junction belt
-    K.txt(120, 330, 'Job 2: [FENCE]', { t: tf, size: 72, font: 'k' });
-    K.txt(120, 430, 'top proteins can\'t', { t: w(5, 4, 'stops proteins'), size: 50 });
-    K.txt(120, 490, 'drift to the bottom', { t: w(5, 4, 'drifting'), size: 50 });
-    K.txt(120, 575, '→ stays [polarised]', { t: w(5, 4, 'polarised'), size: 56, font: 'k' });
-    K.path(`M${ax - 230} ${jy + 4} L${jx - 20} ${jy} M${jx + 20} ${jy} L${jx + 420} ${jy - 6}`, { t: tf + 0.3, dur: 0.6, width: 7, dash: '20 14', color: WH, sfx: false });
-    let d = ''; for (let i = 0; i < 7; i++) d += dot(ax - 210 + i * 95, ay + 78, 13);
-    K.path(d, { t: w(5, 4, 'top part'), dur: 0.5, width: 3, color: '#8a6a10', fill: YEL, instantFill: true, sfx: false });
-    let q = ''; for (let i = 0; i < 5; i++) { const yy = jy + 120 + i * 110; q += `M${bx + 28} ${yy - 12} l24 0 l0 24 l-24 0 Z `; }
-    K.path(q, { t: w(5, 4, 'bottom part'), dur: 0.5, width: 5, color: WH, sfx: false });
-    const tx = w(5, 4, 'drifting');
-    K.arrow(ax - 115, ay + 100, ax - 115, jy - 8, tx, { bend: 0, width: 6, color: WH });
-    K.cross(ax - 115, jy + 4, tx + 0.5);
-    K.path(dot(140, 718, 13), { t: w(5, 4, 'top part'), dur: 0.3, width: 3, color: '#8a6a10', fill: YEL, instantFill: true, sfx: false });
-    K.txt(175, 690, 'apical (top)', { t: w(5, 4, 'top part'), size: 50 });
-    K.path('M128 788 l24 0 l0 24 l-24 0 Z', { t: w(5, 4, 'bottom part'), dur: 0.3, width: 5, color: WH, sfx: false });
-    K.txt(175, 770, 'basolateral', { t: w(5, 4, 'bottom part'), size: 50 });
-    K.txt(175, 830, '(sides + base)', { t: w(5, 4, 'bottom part') + 0.3, size: 44 });
-    K.txt(120, 930, 'different pumps + channels', { t: w(5, 4, 'different set'), size: 50 });
-    K.txt(120, 990, 'on each side', { t: w(5, 4, 'each side'), size: 50 });
-  });
-  K.tipPage(c(5, 5), next(5), { title: 'IN YOUR EXAM', h: 560, lines: [
-    ['tight junctions seal the space', c(5, 5) + 0.4], ['between epithelial cells', w(5, 5, 'between epithelial')],
-    ['→ a GATE for the paracellular route', w(5, 5, 'gate'), { size: 52 }], ['→ a FENCE that keeps cell polarity', w(5, 5, 'fence'), { size: 52 }]] });
+  // ===== VO06 what the button is wired to [stairs → 3D B] =====
+  wide(K.S[6], c(6, 2) - 0.1, () => { stairs(420, 260, w(6, 1, 'the light on'), { on: w(6, 1, 'the light comes on'), off: w(6, 1, 'goes off'), timer: w(6, 1, "there's a timer") }); N(150, 640, 'button', w(6, 1, 'You press'), 60); N(1150, 300, 'timer', w(6, 1, "there's a timer"), 60); NK(1150, 600, 'goes off [by itself]', w(6, 1, 'by itself'), 76); });
+  { const pts = [[c(6, 2), 0], [c(6, 3), 4], [c(6, 4), 12.5], [next(6), 22]]; const f1 = F3(pts[0][0], pts[1][0], 2, 0, 4), f2 = F3(pts[1][0], pts[2][0], 2, 4, 12.6), f3 = F3(pts[2][0], pts[3][0], 2, 12.6, 21);
+    K.cine(c(6, 2), c(6, 3) - 0.1, () => { lab3(f1, 'B', 'receptor', 420, 160, 'the button (receptor)', w(6, 2, 'The button'), { size: 58 }); lab3(f1, 'B', 'alpha', 1330, 920, 'the switch: [G protein]', w(6, 2, 'G protein'), { size: 60 }); });
+    K.cine(c(6, 3), c(6, 4) - 0.1, () => { NK(120, 160, 'off = GDP', w(6, 3, 'called GDP'), 76); NK(120, 280, 'on = [GTP]', w(6, 3, 'called GTP'), 76); N(120, 400, 'slides over, turns on an enzyme', w(6, 3, 'turns on'), 56); });
+    K.cine(c(6, 4), next(6), () => { NK(120, 160, 'the [timer]', w(6, 4, "here's the timer"), 84); N(120, 290, 'it cuts its own GTP → GDP', w(6, 4, 'cuts its own'), 60); NK(120, 860, 'the signal ends [by itself]', w(6, 5, 'ends by itself'), 80); }); }
 
-  // ===== VO06 two routes, leaky vs tight [Notebook] =====
-  card3(K.S[6], next(6), 1, 6.5);
-  K.page(K.S[6], c(6, 3) - 0.1, () => {
-    K.heading('Two routes across', c(6, 0));
-    const x0 = X + 20, y0 = 330, cw = 210, ch = 380, gp = 36, t0 = c(6, 0) + 0.5, x1 = x0 + cw + gp, mx = x0 + cw + gp / 2;
-    K.txt(x0, 245, 'lumen', { t: t0, size: 44, color: SOFT });
-    K.txt(x0, y0 + ch + 30, 'blood side', { t: t0, size: 44, color: SOFT });
-    K.box(x0, y0, cw, ch, t0, { fill: '#F4EEF8', sfx: false }); K.box(x1, y0, cw, ch, t0 + 0.2, { fill: '#F4EEF8', sfx: false });
-    const tt = w(6, 1, 'through the cell');
-    K.arrow(x0 + cw / 2, y0 - 70, x0 + cw / 2, y0 + ch + 20, tt, { bend: 0, width: 8 });
-    K.path(dot(x0 + cw / 2, y0, 16) + dot(x0 + cw / 2, y0 + ch, 16), { t: w(6, 1, 'transporters'), dur: 0.4, width: 4, fill: YEL, sfx: false });
-    K.path(`M${x0 + cw} ${y0 + 18} L${x1} ${y0 + 18}`, { t: w(6, 2, 'tight junction'), dur: 0.3, width: 12, color: RED, sfx: false });
-    K.arrow(mx, y0 - 70, mx, y0 + ch + 20, w(6, 2, 'between the cells'), { bend: 0, width: 6, color: '#3E8FB0' });
-    const tx = X + 560;
-    K.txt(tx, 270, '[transcellular]', { t: w(6, 1, 'Transcellular'), size: 62, font: 'k' });
-    K.txt(tx, 360, 'through the cell', { t: tt, size: 48 });
-    K.txt(tx, 420, 'transporters', { t: w(6, 1, 'transporters'), size: 48 });
-    K.txt(tx, 480, 'the cell controls it', { t: w(6, 1, 'controls'), size: 48 });
-    K.txt(tx, 600, '[paracellular]', { t: w(6, 2, 'Paracellular'), size: 62, font: 'k' });
-    K.txt(tx, 690, 'between the cells', { t: w(6, 2, 'between the cells'), size: 48 });
-    K.txt(tx, 750, 'no transporters', { t: w(6, 2, 'No transporters'), size: 48 });
-    K.txt(tx, 810, 'gradients only', { t: w(6, 2, 'only by gradients'), size: 48, color: '#3E8FB0' });
-  });
-  K.page(c(6, 3), next(6), () => {
-    K.heading('Leaky or tight?', c(6, 3));
-    K.txt(X + 520, 128, 'the tight junction decides', { t: c(6, 3) + 0.6, size: 44, color: SOFT });
-    K.compare(X, 260, { title: 'LEAKY', t: w(6, 4, 'leaky'), items: [['proximal tubule', w(6, 4, 'proximal tubule')], ['salt + water cross easily', w(6, 4, 'cross it easily')], ['takes back ≈ [2/3] of salt + water', w(6, 4, 'two thirds')]] },
-      { title: 'TIGHT', t: w(6, 5, 'tight'), items: [['collecting duct · bladder', w(6, 5, 'collecting duct')], ['holds big gradients', w(6, 5, 'big difference')], ['concentrated urine stays', w(6, 5, 'concentrated urine')]] },
-      { w: 470, size: 46, gap: 68 });
-    whatIf(700, 300, c(6, 6), [['a tight epithelium suddenly loosens?', c(6, 6) + 0.3], ['→ things leak back between the cells', w(6, 6, 'leak back')], ['→ the gradients it held [collapse]', w(6, 6, 'collapse'), { font: 'k', size: 52 }]]);
-  });
+  // ===== VO07 one press, millions of messages [Flow 04 → 2D gut cell] =====
+  FL(K.S[7], c(7, 4), 4);
+  K.cine(K.S[7], c(7, 4) - 0.1, () => { NK(120, 110, '[cyclic AMP], lots of it', w(7, 0, 'cyclic AMP'), 80); N(120, 240, 'hormone in the blood: a whisper', w(7, 1, 'hardly any'), 58); NK(120, 690, '1 → many → many more', w(7, 2, 'One button'), 72); N(120, 800, '1 adrenaline → millions of glucose', w(7, 2, 'one molecule'), 60); NK(120, 890, '= a [second messenger]', w(7, 3, 'second messenger'), 68); });
+  const gutCell = (t) => { K.path('M560 330 q 40 -46 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 t 80 0 L1360 830 L560 830 Z', { t, dur: 0.8, width: 7, fill: GUT, sfx: false }); dot(760, 690, 60, t + 0.4, '#C98F86'); };
+  wide(c(7, 4), next(7), () => { gutCell(c(7, 4)); T(960, 40, 'inside of the gut (food)', w(7, 4, 'faces the food'), 54, { color: SOFT }); B(1090, 730, 'cyclic AMP ↑', w(7, 4, 'When cyclic'), 64); K.box(925, 292, 90, 74, w(7, 4, 'opens a channel'), { fill: '#A9D3B0', sfx: false });
+    K.arrow(970, 560, 970, 210, w(7, 4, 'chloride goes'), { bend: 0, width: 9, head: 28, sfx: false }); NK(1000, 440, 'chloride', w(7, 4, 'chloride goes'), 62); K.arrow(700, 560, 700, 210, w(7, 4, 'Sodium follows'), { bend: 0, width: 9, head: 28, sfx: false }); NK(480, 210, 'sodium', w(7, 4, 'Sodium follows'), 62);
+    N(1420, 420, 'what follows the salt?', w(7, 4, 'So what follows'), 56, { out: c(7, 6) }); think(7, 5, 1640, 520); K.arrow(1250, 560, 1250, 210, w(7, 6, 'Water'), { bend: 0, width: 16, head: 40, color: WAT, sfx: false }); NK(1290, 210, '[water]', w(7, 6, 'Water'), 80);
+    N(1420, 480, 'press → a little', w(7, 6, 'a little salt'), 58); N(1420, 570, 'timer runs down', w(7, 6, 'the timer runs'), 58); NK(1420, 660, 'it [stops]', w(7, 6, 'it stops'), 72); });
 
-  // ===== VO07 desmosomes: the stick [Cinema 3D A → Case file] =====
-  const a7 = F3(K.S[7], c(7, 3) - 0.1, 1, 14.2, 19.9);
-  K.cine(K.S[7], c(7, 3) - 0.2, () => {
-    K.txt(120, 50, 'Part 1 · stick', { t: K.S[7] + 0.1, size: 46, color: YEL, silent: true });
-    K.txt(120, 100, 'Desmosome: the [stick]', { t: K.S[7] + 0.4, size: 84, font: 'k' });
-    K.txt(120, 230, 'a spot weld (analogy)', { t: w(7, 1, 'spot weld'), size: 54 });
-    lab3(a7, 'A', 'plaque', 560, 330, 'plaque on each cell', w(7, 1, 'round plaque'), { size: 52, dx: -10, dy: -10 });
-    lab3(a7, 'A', 'cadherins', 1380, 300, 'cadherins', w(7, 1, 'cadherins'), { size: 58, font: 'k', dx: 10 });
-    lab3(a7, 'A', 'filaments', 560, 800, 'intermediate filaments (keratin)', w(7, 1, 'intermediate filaments'), { size: 52, dx: 20 });
-    K.txt(120, 930, 'pulling force → spread across the sheet', { t: w(7, 2, 'pulling force'), size: 52 });
-    K.txt(120, 1000, 'skin · heart muscle', { t: w(7, 2, 'like skin'), size: 50, font: 'k' });
-  });
-  K.casePage(c(7, 3), next(7), () => {
-    K.caseCard(120, 110, 800, 470, { title: 'Case', t: c(7, 3), lines: [
-      ['middle-aged', w(7, 3, 'middle-aged')], ['painful sores in the mouth', w(7, 3, 'sores')], ['soft blisters on the skin', w(7, 3, 'soft blisters')],
-      ['burst at the slightest rub', w(7, 3, 'burst'), { color: RED }]] });
-    K.txt(1060, 110, 'Pemphigus vulgaris', { t: w(7, 4, 'pemphigus vulgaris'), size: 72, font: 'k' });
-    K.box(1050, 230, 760, 110, w(7, 4, 'desmoglein'), { width: 7, color: RED });
-    K.txt(1080, 252, 'antibodies vs desmoglein', { t: w(7, 4, 'desmoglein') + 0.2, size: 58, font: 'k', color: RED });
-    skin(1080, 360, 700, 'intra', w(7, 4, 'desmosome\'s'), w(7, 4, 'pull apart'));
-    K.txt(1100, 650, 'split inside the epidermis', { t: w(7, 4, 'fluid fills'), size: 48 });
-    stkL(120, 760, 1700, 220, w(7, 5, 'In your exam'), [['desmosomes: cadherins ↔ intermediate filaments', w(7, 5, 'desmosomes anchor')],
-      ['anti-desmoglein → pemphigus vulgaris', w(7, 5, 'antibodies against')]], { size: 58, gap: 84 });
-  });
+  // ===== VO08 breaking the timer [3D D → stairs] =====
+  { const f = F3(K.S[8], c(8, 2), 4, 0, 5), f2 = F3(c(8, 2), c(8, 4), 4, 5, 15.5);
+    K.cine(K.S[8], c(8, 3) - 0.1, () => { NK(120, 110, '[cholera toxin]', w(8, 0, 'cholera toxin'), 88); N(120, 250, 'not the button · not the enzyme', w(8, 0, "doesn't press"), 58); NK(120, 340, 'it breaks the [timer]', w(8, 0, 'breaks the timer'), 76); N(120, 860, 'What happens next?', w(8, 1, 'What happens'), 72, { out: c(8, 3) }); think(8, 2, 960, 380); });
+    K.cine(c(8, 3), c(8, 4) - 0.1, () => { NK(120, 110, 'it stays [on]', w(8, 3, 'It stays on'), 88); ['cyclic AMP keeps rising|The enzyme', 'the channel stays open|The channel', 'chloride out → sodium → water|Chloride keeps'].forEach((s, i) => { const [a, q] = s.split('|'); N(120, 260 + i * 90, a, w(8, 3, q), 60); }); NK(120, 860, 'up to a [litre an hour]', w(8, 3, 'a litre an hour'), 80); }); }
+  wide(c(8, 4), next(8), () => { stairs(200, 230, c(8, 4), { on: c(8, 4) + 0.3, timer: c(8, 4) + 0.3 }); K.cross(840, 300, c(8, 4) + 0.9, { width: 14 }); N(1080, 200, 'zips holding ✓', w(8, 4, 'The zips'), 64); N(1080, 300, 'rivets holding ✓', w(8, 4, 'the rivets'), 64); N(1080, 400, 'nothing torn ✓', w(8, 4, 'nothing is torn'), 64);
+    NK(1080, 570, 'healthy cells,', w(8, 4, 'These cells'), 72); NK(1080, 680, 'an order that', w(8, 4, 'an order'), 72); NK(1080, 790, '[never ends]', w(8, 4, 'never ends'), 72); });
 
-  // ===== VO08 gap junctions: the share [Cinema Flow 03 → 3D A → Notebook] =====
-  FL(K.S[8], c(8, 1) - 0.1, 3);
-  K.cine(K.S[8], c(8, 1) - 0.2, () => K.cineTitle(K.S[8] + 0.2, 'Gap junction: the [share]', { part: 'Part 1 · share', size: 84 }));
-  const a8 = F3(c(8, 1), c(8, 3) - 0.1, 1, 20.3, 29.8);
-  K.cine(c(8, 1), c(8, 3) - 0.2, () => {
-    const tc = clamp(Math.max(w(8, 1, 'ring with'), a8(22)), a8, 6), tch = Math.max(w(8, 1, 'One ring from'), a8(23.6));
-    lab3(a8, 'A', 'connexon', 120, 200, '6 connexins = 1 ring (connexon)', tc, { size: 54, out: Math.max(a8(24.8), tc + 2.5) });
-    lab3(a8, 'A', 'channel', 120, 420, '2 rings = 1 channel', clamp(tch, a8, 4), { size: 58, font: 'k', dx: -40 });
-    K.txt(120, 540, 'a tunnel: cytoplasm → cytoplasm', { t: w(8, 1, 'tiny tunnel'), size: 50 });
-    K.txt(120, 780, 'ions ✓', { t: w(8, 2, 'Ions pass'), size: 60, font: 'k' });
-    K.txt(120, 870, 'small molecules (cAMP, IP3) ✓', { t: w(8, 2, 'small molecules'), size: 54 });
-    K.txt(120, 960, '(second messengers, part 3)', { t: w(8, 2, 'second messengers'), size: 44 });
-  });
-  card3(c(8, 3), next(8), 1, 27);
-  K.page(c(8, 3), next(8), () => {
-    K.heading('In the heart', c(8, 3));
-    const y0 = 300, h = 120, cw = 300, t0 = c(8, 3) + 0.3, td = w(8, 3, 'intercalated discs');
-    for (let i = 0; i < 3; i++) K.box(X + i * (cw + 14), y0, cw, h, t0 + i * 0.2, { fill: '#F6DDD3', sfx: false });
-    for (let i = 1; i < 3; i++) { const dx = X + i * (cw + 14) - 7; K.path(`M${dx} ${y0 - 6} l 12 20 l -12 20 l 12 20 l -12 20 l 12 20 l -12 20 l 6 12`, { t: td + (i - 1) * 0.2, dur: 0.4, width: 7, color: RED, sfx: false }); }
-    K.arrow(X + 30, y0 - 40, X + 900, y0 - 44, w(8, 3, 'spreads straight'), { bend: 0.02, width: 6 });
-    K.txt(X + 260, y0 + h + 30, 'intercalated discs = gap junctions', { t: td + 0.3, size: 48, color: RED });
-    K.txt(X, 560, 'charge flows cell → cell', { t: w(8, 3, 'carry charge'), size: 52 });
-    K.txt(X, 640, 'contract almost as one', { t: w(8, 3, 'as one unit'), size: 52 });
-    K.txt(X, 720, '= electrical [syncytium]', { t: w(8, 3, 'syncytium'), size: 66, font: 'k' });
-    const tw = c(8, 4);
-    whatIf(830, 200, tw, [['a scar has no gap junctions → signal crawls around', w(8, 4, 'crawls around'), { size: 44 }], ['→ abnormal rhythm (arrhythmia)', w(8, 4, 'abnormal rhythm'), { color: RED, size: 50, font: 'k' }]], { gap: 56 });
-    K.path(`M1690 640 c 40 -40 110 -20 100 30 c -8 46 -90 60 -110 20 c -12 -22 -6 -34 10 -50 Z`, { t: tw + 0.3, dur: 0.5, width: 4, color: SOFT, fill: '#C9C2B8', sfx: false });
-    K.arrow(1580, 600, 1830, 610, w(8, 4, 'crawls around'), { bend: 0.45, width: 6, color: RED });
-  });
+  // ===== VO09 how do you save him? =====
+  wide(K.S[9], c(9, 4) - 0.1, () => { NK(180, 130, 'keep him alive until new cells grow', w(9, 0, 'grow new cells'), 72); N(180, 260, 'plain water: not absorbed well enough', w(9, 1, 'plain water'), 62); K.path('M180 560 H 1740 M180 700 H 1740', { t: c(9, 2), dur: 0.6, width: 7, color: SOFT, sfx: false });
+    K.path(ell(960, 630, 150, 125), { t: w(9, 2, 'a carrier'), dur: 0.6, width: 7, fill: '#CFE0C4', sfx: false }); dot(915, 610, 32, w(9, 2, 'sodium and sugar'), '#F2A03D'); dot(1005, 610, 38, w(9, 2, 'sodium and sugar') + 0.3, '#FFFFFF'); N(1160, 440, 'sodium + sugar, [together]', w(9, 2, 'at the same time'), 60); K.arrow(960, 770, 960, 890, w(9, 2, 'takes them both'), { bend: 0, width: 9, head: 28, sfx: false });
+    N(180, 440, 'the toxin leaves it alone', w(9, 2, "doesn't switch"), 58); NK(180, 830, "What's in his drink?", w(9, 3, 'what would you'), 76); think(9, 3 + 1, 1640, 760); });
+  wide(c(9, 5), next(9), () => { K.path('M330 300 L390 800 L750 800 L810 300', { t: c(9, 5), dur: 0.6, width: 8, sfx: false }); K.path('M347 420 L390 796 L750 796 L793 420 Z', { t: c(9, 5) + 0.3, dur: 0.5, width: 2, color: '#9CC6E6', fill: '#DDEEF9', sfx: false }); B(570, 510, 'sugar', w(9, 5, 'Sugar'), 72); B(570, 620, '+ salt', w(9, 5, 'salt'), 72);
+    NK(960, 200, '[oral rehydration solution]', w(9, 5, 'oral rehydration'), 64); N(960, 330, 'sugar + sodium in → water follows', w(9, 5, 'water follows'), 62); N(960, 430, 'too sick to drink: vein first', w(9, 5, 'too sick'), 58, { color: SOFT }); NK(960, 640, 'it works [because] the', w(9, 6, 'it only works'), 72); NK(960, 750, 'cells are healthy', w(9, 6, "aren't damaged"), 72); });
 
-  // ===== VO09 junction mnemonic [Notebook] =====
-  card3(K.S[9], next(9), 1, 4);
-  K.page(K.S[9], next(9), () => {
-    K.heading('The whole part on one line', c(9, 0));
-    [['Claudins', 'Close', 'TIGHT junction = seal', 'Tight junctions'], ['Cadherins', 'Cling', 'DESMOSOME = stick', 'desmosomes stick'], ['Connexins', 'Connect', 'GAP junction = share', 'gap junctions share']]
-      .forEach(([a, b, sub, cue], i) => { const y = 250 + i * 240;
-        K.mnemonic(X, y, [a, b], [w(9, 1, a), w(9, 1, b.toLowerCase())], { size: 88 });
-        K.txt(X + 20, y + 120, sub, { t: w(9, 2, cue), size: 50, color: SOFT }); });
-  });
+  // ===== VO10 the other switches [2D pedals → 3D C] =====
+  wide(K.S[10], c(10, 5) - 0.1, () => { B(960, 60, 'cyclic AMP', c(10, 0) + 0.5, 72); K.path(ell(960, 105, 240, 70), { t: c(10, 0) + 0.5, dur: 0.5, width: 5, sfx: false }); NK(260, 260, '[Gs] stimulates', w(10, 0, 'called Gs'), 76); N(260, 370, 'the accelerator', w(10, 1, 'the accelerator'), 62); NK(1160, 260, '[Gi] inhibits', w(10, 1, 'called Gi'), 76); N(1160, 370, 'the brake', w(10, 1, 'the brake'), 62);
+    N(260, 480, 'adrenaline: heart faster', w(10, 2, 'Adrenaline'), 58); N(1160, 480, 'vagus nerve: heart slower', w(10, 2, 'The vagus'), 58); NK(260, 660, 'whooping cough: Gi stuck [off]', w(10, 3, 'whooping cough'), 72); N(260, 780, 'cyclic AMP: up or down?', w(10, 3, 'What happens to'), 66, { out: c(10, 5) }); think(10, 4, 1640, 640); });
+  wide(c(10, 5), c(10, 6) - 0.1, () => { B(960, 160, 'cyclic AMP goes [up] as well', c(10, 5), 88); NK(260, 450, 'cholera: jams the accelerator', w(10, 5, 'Cholera'), 76); NK(260, 620, 'whooping cough: cuts the [brake]', w(10, 5, 'whooping cough'), 76); });
+  { const t0 = c(10, 6), t1 = next(10), a = w(10, 6, 'IP3 goes'), b = w(10, 6, 'When adrenaline'), f = F3(t0, a, 3, 2.5, 9.5), f2 = F3(a, b, 3, 9.5, 14), f3 = F3(b, t1, 3, 14, 17.5);
+    K.cine(t0, t1, () => { NK(120, 110, '[Gq]', w(10, 6, 'called Gq'), 100); N(120, 260, 'cuts a membrane fat in two:', w(10, 6, 'cuts a fat'), 58); NK(120, 340, 'IP3 + DAG', w(10, 6, 'called IP3'), 72); N(120, 460, 'IP3 → [calcium] floods in', w(10, 6, 'calcium stores'), 62); N(120, 880, 'skin vessels: calcium → squeeze', w(10, 6, 'the vessels in your skin'), 62); }); }
 
-  // ===== VO10 exam trap 1: pemphigus or pemphigoid [Notebook] =====
-  card3(K.S[10], next(10), 1, 17);
-  K.trap({ t0: K.S[10], t1: c(10, 3) - 0.1, title: 'Exam trap 1', wrong: ['antibodies vs skin–basement anchors:', '"pemphigus vulgaris"'], wrongT: w(10, 1, 'The tempting'), rightT: c(10, 2),
-    right: ['bullous pemphigoid', '= hemidesmosomes'], why: [['hemidesmosome = half a desmosome, stuck to the base', w(10, 2, 'half a desmosome')],
-      ['whole epidermis lifts off → tense blisters (thick roof)', w(10, 2, 'lifts off')]] });
-  K.page(c(10, 3), next(10), () => {
-    K.heading('Cell to cell vs cell to base', c(10, 3), { size: 64 });
-    const tL = c(10, 3) + 0.3, tR = w(10, 3, 'Pemphigoid');
-    K.txt(X, 230, 'PEMPHIGUS', { t: tL, size: 60, font: 'k' });
-    skin(X, 300, 460, 'intra', tL + 0.2, tL + 0.6);
-    K.txt(X, 640, 'cell ↔ cell (desmosomes)', { t: w(10, 3, 'cell to cell'), size: 46 });
-    K.txt(X, 700, 'split inside · soft, bursts', { t: w(10, 3, 'soft blisters'), size: 46 });
-    K.txt(X + 540, 230, 'PEMPHIGOID', { t: tR, size: 60, font: 'k' });
-    skin(X + 540, 300, 460, 'sub', tR + 0.2, tR + 0.6);
-    K.txt(X + 540, 640, 'cell → base (hemidesmosomes)', { t: w(10, 3, 'cell to base'), size: 46 });
-    K.txt(X + 540, 700, 'split under · tense', { t: w(10, 3, 'tense blisters'), size: 46 });
-    K.path(`M${X + 510} 230 L${X + 512} 760`, { t: tL, dur: 0.4, width: 4, dash: '10 14', sfx: false });
-  });
+  // ===== VO11 fast and slow =====
+  wide(K.S[11], c(11, 5) - 0.1, () => { K.arrow(200, 520, 1760, 520, K.S[11] + 0.5, { bend: 0, width: 8, head: 34, sfx: false });
+    [[330, 'milliseconds', 'a channel', 'nerve → muscle', 1, 'in milliseconds', 'itself a channel'], [730, 'seconds', 'G protein', 'adrenaline', 2, 'in seconds', 'the G proteins'], [1140, 'minutes–hours', 'an enzyme', 'insulin', 3, 'minutes to hours', 'an enzyme'], [1560, 'hours–days', 'changes [genes]', 'steroids', 4, 'which genes', 'inside the cell']].forEach(([x, a, b2, e, l, q1, q2]) => { dot(x, 520, 16, w(11, l, q1), GO); B(x, 400, a, w(11, l, q1), 58); T(x, 570, b2, w(11, l, q2), 62); T(x, 660, e, w(11, l, q2) + 0.4, 52, { color: SOFT }); });
+    B(960, 150, 'four kinds of receiver', w(11, 0, 'other kinds'), 76); });
+  wide(c(11, 5), next(11), () => { NK(200, 200, 'steroid → gene → new protein', w(11, 5, 'switch on a gene'), 80); N(200, 340, 'how long does that take?', w(11, 5, 'how long'), 68, { out: c(11, 7) }); think(11, 6, 1600, 330); NK(200, 340, '= [hours]', c(11, 7), 100); N(200, 580, 'sudden severe allergic reaction:', w(11, 7, 'a sudden'), 64); NK(200, 680, 'adrenaline first, not a steroid', w(11, 7, 'adrenaline can'), 76); });
 
-  // ===== VO11 checkpoint 1 =====
-  card3(K.S[11], next(11), 1, 27.5);
-  K.mcq({ v: 11, t0: K.S[11], t1: next(11), title: 'Checkpoint 1', q: ['A drug blocks connexins. Which function', 'is most directly affected?'], qT: c(11, 1),
-    opts: [['A', 'the seal between gut cells'], ['B', 'current spreading between heart cells'], ['C', 'skin cells sticking to each other'], ['D', 'the epidermis sticking to its base']],
-    optT: ['A:', 'B:', 'C:', 'D:'].map(s => w(11, 1, s)), answer: 1,
-    why: [['connexins → gap junctions → current flows cell to cell', w(11, 3, 'Connexins build')], ['A claudins · C cadherins (desmosomes) · D hemidesmosomes', w(11, 3, 'A is claudins')]] });
+  // ===== VO12 now you explain it =====
+  K.page(K.S[12], c(12, 2) - 0.1, () => { K.theoOut(K.S[12] - 0.3, c(12, 2) + 0.1); K.theo('listen', 1180, 430, 630, { t: K.S[12] + 0.3 }); NK(120, 170, '[You] explain it', w(12, 0, 'you explain'), 100); N(120, 370, 'the lining looks healthy.', w(12, 0, 'looks healthy'), 68); N(120, 470, 'why is he losing litres?', w(12, 0, 'why is he'), 68); N(120, 640, 'start from the poison', w(12, 0, 'Start from'), 60, { color: SOFT }); think(12, 1, 980, 640); });
+  wide(c(12, 2), next(12), () => { K.chain(260, 100, [{ label: 'toxin breaks the [timer] on Gs', t: w(12, 2, 'The toxin') }, { label: 'the switch stays on', t: w(12, 2, 'the switch stays') }, { label: 'cyclic AMP keeps rising', t: w(12, 2, 'cyclic AMP') }, { label: 'chloride channel stays open', t: w(12, 2, 'a channel') }, { label: 'chloride → sodium → [water]', t: w(12, 2, 'Chloride leaves') }], { dir: 'v', step: 160, size: 60 });
+    N(1250, 420, 'zips fine ✓', w(12, 3, 'The zips'), 64); N(1250, 520, 'rivets fine ✓', w(12, 3, 'the rivets'), 64); });
 
-  // ===== VO12 Part 2: four ways cells talk [Notebook → Cinema Flow 05 → Notebook] =====
-  K.partTitle(K.S[12], c(12, 1) - 0.1, 2, 'Signalling', 'how cells talk', c(12, 0) + 0.8);
-  cardF(c(12, 1), c(12, 5), 5, { off: 20 });
-  K.page(c(12, 1), c(12, 5) - 0.1, () => {
-    K.heading('How far does it travel?', c(12, 1));
-    K.txt(X + 20, 220, 'sender → chemical → receiver', { t: w(12, 1, 'sender'), size: 48, color: SOFT });
-    const rows = [['AUTOCRINE', 'a note to yourself (own receptors)', w(12, 2, 'Autocrine'), w(12, 2, 'note to yourself')],
-      ['PARACRINE', 'the room · histamine → vessel next door', w(12, 3, 'Paracrine'), w(12, 3, 'Histamine')],
-      ['NEURAL', 'a private phone line · one cell · ms', w(12, 4, 'Neural'), w(12, 4, 'milliseconds')]];
-    rows.forEach(([nm, sub, t, ts], i) => { const y = 330 + i * 200, cx = X + 90, cy = y + 60;
-      K.txt(X + 300, y, nm, { t, size: 60, font: 'k' }); K.txt(X + 300, y + 80, sub, { t: ts, size: 44 });
-      K.path(dot(cx, cy, 38), { t: t - 0.1, dur: 0.4, width: 5, fill: '#F4EEF8', sfx: false });
-      if (i === 0) K.path(`M${cx + 30} ${cy - 24} C ${cx + 110} ${cy - 90}, ${cx + 120} ${cy + 60}, ${cx + 42} ${cy + 16} M${cx + 50} ${cy + 38} L${cx + 40} ${cy + 16} L${cx + 64} ${cy + 10}`, { t: t + 0.4, dur: 0.5, width: 5, sfx: false });
-      if (i === 1) { K.path(dot(cx + 130, cy - 40, 26) + dot(cx + 140, cy + 44, 26), { t: t + 0.3, dur: 0.4, width: 4, fill: '#FFFDF7', sfx: false });
-        K.arrow(cx + 40, cy - 12, cx + 98, cy - 34, t + 0.6, { bend: 0, width: 4, head: 14, sfx: false }); K.arrow(cx + 40, cy + 14, cx + 108, cy + 38, t + 0.7, { bend: 0, width: 4, head: 14, sfx: false }); }
-      if (i === 2) { K.path(`M${cx + 38} ${cy} L${cx + 120} ${cy}`, { t: t + 0.3, dur: 0.4, width: 6, sfx: false }); K.path(dot(cx + 142, cy, 22), { t: t + 0.6, dur: 0.3, width: 4, fill: '#FFFDF7', sfx: false }); } });
-  });
-  FL(c(12, 5), c(12, 6) - 0.1, 5);
-  K.cine(c(12, 5), c(12, 6) - 0.2, () => {
-    K.cineTitle(c(12, 5) + 0.1, 'ENDOCRINE = a radio [broadcast]', { part: '(analogy)', y: 160, size: 80 });
-    K.txt(120, 330, 'gland → blood → every tissue', { t: w(12, 5, 'into the blood'), size: 60 });
-    K.txt(120, 430, 'classic example: [insulin]', { t: w(12, 5, 'Insulin'), size: 60 });
-  });
-  cardF(c(12, 6), next(12), 5, { off: 60 });
-  K.page(c(12, 6), next(12), () => {
-    K.heading('Shortest → longest', c(12, 6));
-    [['[N]ote to self', 'AUTOCRINE', 'Note to self', 'autocrine'], ['[R]oom', 'PARACRINE', 'the room', 'paracrine'], ['[P]hone line', 'NEURAL', 'phone line', 'neural'], ['[R]adio', 'ENDOCRINE', 'the radio', 'endocrine']]
-      .forEach(([a, b, ca, cb], i) => { const y = 260 + i * 150;
-        K.txt(X, y, a, { t: w(12, 6, ca), size: 70, font: 'k' }); K.txt(X + 540, y + 14, '→ ' + b, { t: w(12, 6, cb), size: 60 }); });
-    K.arrow(X + 1000, 270, X + 1000, 820, w(12, 6, 'Note to self'), { bend: 0, width: 5, color: SOFT });
-  });
+  // ===== VO13 exam words =====
+  cardF(K.S[13], c(13, 4), 2);
+  K.page(K.S[13], c(13, 2) - 0.1, () => { K.heading('Tight junctions', w(13, 1, 'Tight')); N(X, 270, '[gate]: the paracellular route (between)', w(13, 1, 'a gate'), 56); N(X, 370, '[fence]: keeps top and bottom different', w(13, 1, 'a fence'), 56); N(X, 520, 'transcellular = through the cell', w(13, 1, 'transcellular'), 56); });
+  K.page(c(13, 2), c(13, 3) - 0.1, () => { K.heading('Desmosomes', c(13, 2)); N(X, 270, 'cadherins + intermediate filaments', w(13, 2, 'cadherins'), 58); N(X, 440, 'anti-[desmoglein] → pemphigus vulgaris', w(13, 2, 'Antibodies against desmoglein'), 56); N(X, 550, 'anti-[hemidesmosome] → pemphigoid', w(13, 2, 'Antibodies against hemi'), 56); });
+  K.page(c(13, 3), c(13, 4) - 0.1, () => { K.heading('Gap junctions', c(13, 3)); N(X, 270, '[connexins]: join two cytoplasms', w(13, 3, 'connexins'), 60); });
+  card3(c(13, 4), next(13), 2, 9.5);
+  K.page(c(13, 4), c(13, 6) - 0.1, () => { K.heading('G proteins', c(13, 4)); N(X, 230, 'on: alpha swaps GDP for GTP', w(13, 4, 'its alpha'), 56); N(X, 320, 'off: its own GTPase', w(13, 4, 'its own GTPase'), 56); N(X, 430, 'Gs: cAMP ↑ · Gi: cAMP ↓', w(13, 4, 'Gs raises'), 56); N(X, 520, 'Gq: phospholipase C → IP3 → Ca²⁺', w(13, 4, 'Gq works'), 56);
+    stk(X - 20, 660, 1010, 230, w(13, 5, 'Cholera toxin'), 'cholera toxin blocks Gsα\'s GTPase\n→ cAMP stays high → CFTR open', { size: 52, gap: 80, ding: true }); });
+  K.page(c(13, 6), next(13), () => { NK(X, 130, 'block the enzyme that', w(13, 6, 'A drug blocks'), 68); NK(X, 230, 'breaks down cyclic AMP', w(13, 6, 'breaks down'), 68); N(X, 390, 'heart: like adrenaline, or the vagus?', w(13, 6, 'does it act'), 60); think(13, 7, 1300, 520); NK(X, 540, 'like [adrenaline]', c(13, 8), 92); N(X, 690, 'cAMP stays high → stronger squeeze', w(13, 8, 'it stays high'), 60); N(X, 790, '(milrinone)', w(13, 8, 'milrinone'), 58, { color: SOFT }); });
 
-  // ===== VO13 only tuned-in cells respond [Notebook] =====
-  card3(K.S[13], next(13), 2, 6);
-  K.page(K.S[13], c(13, 2) - 0.1, () => {
-    K.heading('Only tuned-in cells respond', c(13, 0));
-    const tc = c(13, 0) + 0.6, tr = w(13, 1, 'receptor for'), on = [1, 4, 6];
-    for (let i = 0; i < 8; i++) { const cx = X + 110 + (i % 4) * 250, cy = 340 + Math.floor(i / 4) * 210;
-      K.path(dot(cx, cy, 72), { t: tc + i * 0.08, dur: 0.4, width: 5, fill: '#F4EEF8', sfx: false });
-      if (on.includes(i)) { K.path(`M${cx} ${cy - 72} L${cx} ${cy - 96} M${cx} ${cy - 96} L${cx - 16} ${cy - 116} M${cx} ${cy - 96} L${cx + 16} ${cy - 116}`, { t: tr + 0.2, dur: 0.3, width: 6, color: RED, sfx: false });
-        K.circle(cx, cy, 92, 88, w(13, 1, 'tuned in') + on.indexOf(i) * 0.2, { sfx: on.indexOf(i) ? false : undefined }); } }
-    let d = ''; [[40, 230], [300, 250], [520, 225], [760, 245], [960, 235], [180, 455], [640, 450], [880, 460]].forEach(([dx, dy]) => d += dot(X + dx, dy, 9));
-    K.path(d, { t: w(13, 0, 'receives'), dur: 0.4, width: 3, color: RED, fill: '#E86F5A', instantFill: true, sfx: false });
-    K.txt(X, 700, 'no receptor → no effect', { t: w(13, 1, 'No receptor'), size: 66, font: 'k' });
-    K.txt(X, 810, 'receptor = the radio that\'s tuned in', { t: w(13, 1, 'tuned in'), size: 52 });
-  });
-  K.page(c(13, 2), next(13), () => {
-    K.heading('Where is the receptor?', c(13, 2));
-    K.compare(X, 240, { title: 'Water-soluble', t: w(13, 2, 'Water-soluble'), items: [['peptides · adrenaline', w(13, 2, 'peptide')], ["can't cross the bilayer", w(13, 2, "can't cross")], ['→ receptor on the SURFACE', w(13, 2, 'cell surface')]] },
-      { title: 'Fat-soluble', t: w(13, 3, 'Steroids'), items: [['steroids slip through', w(13, 3, 'slip')], ['thyroid hormone is carried in', w(13, 3, 'carried in')], ['→ receptor INSIDE', w(13, 3, 'inside the cell')]] },
-      { w: 470, size: 44, gap: 64, titleSize: 60 });
-    stkL(X - 20, 650, 1040, 330, w(13, 4, 'In your exam'), [['ligand → its specific receptor', w(13, 4, 'a ligand')], ['water-soluble → membrane receptor', w(13, 4, 'water-soluble ligands')],
-      ['lipid-soluble → receptor inside', w(13, 4, 'lipid-soluble')]], { size: 52, gap: 78 });
-  });
-
-  // ===== VO14 amplification [Cinema Flow 04 → Notebook] =====
-  FL(K.S[14], c(14, 2) - 0.1, 4);
-  K.cine(K.S[14], c(14, 2) - 0.2, () => {
-    K.cineTitle(K.S[14] + 0.2, '[Amplification]', { y: 160 });
-    K.txt(120, 330, 'hormones circulate at tiny levels', { t: c(14, 1), size: 54 });
-    K.txt(120, 430, '≈ 1 pg/mL', { t: w(14, 1, 'one picogram'), size: 90, font: 'k' });
-    K.txt(120, 560, '= 10⁻¹² g in each mL', { t: w(14, 1, 'millionth'), size: 58 });
-  });
-  card3(c(14, 2), next(14), 2, 15);
-  K.page(c(14, 2), next(14), () => {
-    K.heading('One signal → millions', c(14, 2));
-    const cx = X + 745;
-    [['1 hormone + receptor', 1, w(14, 2, 'One active receptor')], ['G proteins', 4, w(14, 2, 'many relay')], ['cAMP', 8, w(14, 2, 'many messenger')],
-      ['enzymes', 13, w(14, 2, 'many more enzymes')], ['millions of glucose', 20, w(14, 3, 'millions')]]
-      .forEach(([s, n, t], i) => { const y = 240 + i * 105; K.txt(X, y, s, { t, size: 50, font: i === 4 ? 'k' : 'c', color: i === 4 ? RED : undefined });
-        let d = ''; for (let k = 0; k < n; k++) d += dot(cx + (k - (n - 1) / 2) * 26, y + 32, 10);
-        K.path(d, { t: t + 0.2, dur: 0.5, width: 3, fill: i === 4 ? YEL : '#CFC8F2', instantFill: true, sfx: false });
-        if (i) K.arrow(cx, y - 40, cx, y + 8, t, { bend: 0, width: 4, head: 14, sfx: false }); });
-    K.txt(cx, 720, 'liver: glucose released from glycogen', { t: w(14, 3, 'In the liver') + 0.5, size: 42, color: SOFT, align: 'center' });
-    whatIf(800, 220, c(14, 4), [['one step in the middle breaks?', c(14, 4) + 0.3], ['→ no response, even with plenty of hormone', w(14, 4, 'whole response'), { font: 'k', size: 46 }]], { gap: 62 });
-    K.txt(X + 640, 820, '(remember for cholera)', { t: w(14, 4, 'cholera'), size: 42, color: SOFT });
-  });
-
-  // ===== VO15 exam trap 2: the receptor decides [Notebook] =====
-  card3(K.S[15], next(15), 2, 7);
-  K.trap({ t0: K.S[15], t1: next(15), title: 'Exam trap 2', wrong: ['"Adrenaline constricts blood vessels"'], wrongT: w(15, 1, 'The tempting'), rightT: c(15, 2),
-    right: ['half right: the RECEPTOR decides'], why: [['same hormone · same moment · opposite effects', w(15, 3, 'Same hormone')]] });
-  K.page(K.S[15], next(15), () => {
-    const t1 = w(15, 2, 'alpha one'), t2 = w(15, 2, 'beta two'), dx = X + 70, dy = 860;
-    K.path(`M${dx} ${dy - 60} C ${dx + 30} ${dy - 10}, ${dx + 36} ${dy + 30}, ${dx} ${dy + 34} C ${dx - 36} ${dy + 30}, ${dx - 30} ${dy - 10}, ${dx} ${dy - 60} Z`, { t: t1 - 0.5, dur: 0.4, width: 4, fill: '#E86F5A', sfx: false });
-    K.txt(dx - 60, dy + 50, 'adrenaline', { t: t1 - 0.4, size: 40, color: SOFT });
-    K.arrow(dx + 50, dy - 30, X + 270, 765, t1, { bend: 0.1, width: 5 });
-    K.path(`M${X + 300} 735 L${X + 560} 755 M${X + 300} 805 L${X + 560} 785`, { t: t1 + 0.3, dur: 0.5, width: 6, color: RED, sfx: false });
-    K.txt(X + 600, 735, 'α1 (skin, gut): constrict', { t: t1 + 0.3, size: 50 });
-    K.arrow(dx + 50, dy + 10, X + 270, 935, t2, { bend: -0.1, width: 5 });
-    K.path(`M${X + 300} 915 L${X + 560} 895 M${X + 300} 955 L${X + 560} 975`, { t: t2 + 0.3, dur: 0.5, width: 6, color: '#3E8FB0', sfx: false });
-    K.txt(X + 600, 905, 'β2 (skeletal muscle): dilate', { t: t2 + 0.3, size: 50 });
-  });
-
-  // ===== VO16 checkpoint 2 =====
-  card3(K.S[16], next(16), 2, 9);
-  K.mcq({ v: 16, t0: K.S[16], t1: next(16), title: 'Checkpoint 2', q: ['Vessel-lining cells release nitric oxide.', 'It diffuses a few µm into the muscle', 'next to it, which relaxes. Which type?'], qT: c(16, 1), qSize: 48,
-    opts: [['A', 'autocrine'], ['B', 'paracrine'], ['C', 'endocrine'], ['D', 'neural']], optT: ['A:', 'B:', 'C:', 'D:'].map(s => w(16, 1, s)), answer: 1, optGap: 80,
-    why: [['acts on nearby cells · never travels in the blood', w(16, 3, 'nearby cells')], ['= "the room"', w(16, 3, 'never travels')]],
-    extra: () => { const t = c(16, 1) + 1, x0 = 1290, y0 = 470;
-      let d = ''; for (let i = 0; i < 5; i++) d += `M${x0 + i * 96} ${y0} l 88 0 l 0 30 l -88 0 Z `;
-      K.path(d, { t, dur: 0.5, width: 4, fill: '#F6DDD3', sfx: false });
-      let m = ''; for (let i = 0; i < 4; i++) m += `M${x0 + 20 + i * 116} 650 C ${x0 + 60 + i * 116} 620, ${x0 + 100 + i * 116} 620, ${x0 + 130 + i * 116} 650 C ${x0 + 100 + i * 116} 680, ${x0 + 60 + i * 116} 680, ${x0 + 20 + i * 116} 650 Z `;
-      K.path(m, { t: t + 0.3, dur: 0.5, width: 4, fill: '#E8C9C0', sfx: false });
-      [0, 1, 2].forEach(i => K.arrow(x0 + 80 + i * 150, y0 + 40, x0 + 80 + i * 150, 610, t + 0.6 + i * 0.1, { bend: 0, width: 4, head: 14, color: '#3E8FB0', sfx: false }));
-      K.txt(x0, y0 - 60, 'endothelium', { t, size: 40, color: SOFT }); K.txt(x0 + 120, 540, 'NO', { t: t + 0.6, size: 40, color: '#3E8FB0', font: 'k' });
-      K.txt(x0, 700, 'smooth muscle', { t: t + 0.3, size: 40, color: SOFT }); } });
-
-  // ===== VO17 Part 3: four receptor families [Notebook] =====
-  K.partTitle(K.S[17], c(17, 2) - 0.1, 3, 'Receptors', 'four families, by speed', w(17, 1, 'four families'));
-  card3(c(17, 2), next(17), 2, 3);
-  K.page(c(17, 2), next(17), () => {
-    K.heading('Four families, by speed', c(17, 2));
-    const icon = {
-      pore: (cx, cy) => `M${cx - 34} ${cy - 40} l 20 0 l 0 80 l -20 0 Z M${cx + 14} ${cy - 40} l 20 0 l 0 80 l -20 0 Z`,
-      snake: (cx, cy) => { let d = `M${cx - 62} ${cy + 36}`; for (let k = 0; k < 7; k++) d += ` L${cx - 54 + k * 18} ${k % 2 ? cy + 36 : cy - 36}`; return d + ` L${cx + 70} ${cy + 36}`; },
-      pair: (cx, cy) => `M${cx - 18} ${cy + 42} L${cx - 18} ${cy - 6} L${cx - 40} ${cy - 40} M${cx - 18} ${cy - 6} L${cx - 2} ${cy - 40} M${cx + 18} ${cy + 42} L${cx + 18} ${cy - 6} L${cx + 2} ${cy - 40} M${cx + 18} ${cy - 6} L${cx + 40} ${cy - 40}`,
-      dna: (cx, cy) => { let a = '', b = '', r = ''; for (let k = 0; k <= 24; k++) { const x = cx - 60 + k * 5, s = Math.sin(k / 24 * Math.PI * 2) * 30; a += (k ? ' L' : 'M') + `${x} ${cy + s}`; b += (k ? ' L' : 'M') + `${x} ${cy - s}`; if (k % 4 === 2) r += ` M${x} ${cy + s} L${x} ${cy - s}`; } return a + ' ' + b + r; } };
-    [['ION CHANNEL', 'ms', c(17, 2), 'pore', 'ACh receptor', w(17, 2, 'acetylcholine')], ['G PROTEIN', 'seconds', c(17, 3), 'snake', '(GPCR)', c(17, 3) + 0.6],
-      ['KINASE', 'min – hours', c(17, 4), 'pair', 'insulin receptor', w(17, 4, 'insulin')], ['NUCLEAR', 'hours – days', c(17, 5), 'dna', 'changes genes', w(17, 5, 'genes')]]
-      .forEach(([nm, sp, t, ic, sub, ts], i) => { const y = 240 + i * 150;
-        K.path(icon[ic](X + 60, y + 40), { t, dur: 0.5, width: 5, sfx: false });
-        K.txt(X + 160, y, nm, { t, size: 58, font: 'k' }); K.txt(X + 160, y + 72, sub, { t: ts, size: 40, color: SOFT });
-        K.txt(X + 640, y + 6, sp, { t: t + 0.4, size: 58 }); });
-    K.arrow(X + 990, 250, X + 990, 800, c(17, 3), { bend: 0, width: 5, color: SOFT });
-    K.txt(X + 960, 815, 'slower', { t: c(17, 3) + 0.3, size: 40, color: SOFT, align: 'center' });
-    K.mnemonic(X, 880, ['I', 'Get', 'Kinda', 'Nervous'], [w(17, 6, 'I Get'), w(17, 6, 'Get'), w(17, 6, 'Kinda'), w(17, 6, 'Nervous')], { size: 84 });
-  });
-
-  // ===== VO18 how a G-protein switch works [Cinema 3D B in three segments → viva] =====
-  const L18 = K.T[18].length - 1, p18 = K.pause(18);
-  const a18a = F3(K.S[18], c(18, 3) - 0.1, 2, 0.2, 4.0);
-  K.cine(K.S[18], c(18, 3) - 0.2, () => {
-    K.txt(120, 50, 'Part 3 · GPCRs', { t: K.S[18] + 0.1, size: 46, color: YEL, silent: true });
-    K.txt(120, 100, 'The G-protein [switch]', { t: K.S[18] + 0.4, size: 84, font: 'k' });
-    K.txt(120, 220, 'biggest family · many drugs act here', { t: w(18, 0, 'Many drugs'), size: 50 });
-    lab3(a18a, 'B', 'receptor', 120, 330, 'one protein, 7 × through the membrane', w(18, 1, 'seven times'), { size: 50, dx: -40, dy: 40 });
-    const tg = w(18, 1, 'three parts');
-    lab3(a18a, 'B', 'beta', 120, 540, 'G protein (inside):', tg, { size: 56, font: 'k', dx: -40, dy: -20 });
-    [['α alpha', 'alpha'], ['β beta', 'beta'], ['γ gamma', 'gamma']].forEach(([s, cue], i) => K.txt(140 + i * 200, 630, s, { t: w(18, 1, cue), size: 54 }));
-    lab3(a18a, 'B', 'gdp', 120, 880, 'GDP = OFF', w(18, 2, 'GDP'), { size: 72, font: 'k', dx: 0, dy: 20 });
-  });
-  const a18b = F3(c(18, 3), c(18, 4) - 0.1, 2, 4.0, 12.6);
-  K.cine(c(18, 3), c(18, 4) - 0.2, () => {
-    const th = clamp(Math.max(w(18, 3, 'hormone binds'), a18b(5.5)), a18b, 6), tsw = clamp(Math.max(w(18, 3, 'swap'), a18b(8.2)), a18b, 4), ton = clamp(Math.max(w(18, 3, "it's on"), a18b(9.6)), a18b, 3);
-    lab3(a18b, 'B', 'hormone', 120, 200, 'hormone binds', th, { size: 60, font: 'k', dx: -30 });
-    K.txt(120, 420, 'α swaps GDP → GTP', { t: tsw, size: 58 });
-    ring3(a18b, 'B', 'gtp', ton, { out: Math.max(a18b(10.3), ton + 1.5), rx: 80, ry: 56 });
-    ptr(120, 680, 'GTP = ON', ...at('B', 'gtp', a18b.inv(ton + 0.4)), ton, { size: 76, font: 'k', out: Math.max(a18b(10.3), ton + 1.5) });
-    const tsl = clamp(Math.max(w(18, 3, 'slides along'), a18b(11.2)), a18b, 1.6);
-    K.txt(120, 860, 'α lets go, slides to an enzyme', { t: tsl, size: 54 });
-    lab3(a18b, 'B', 'cyclase', 1240, 980, 'adenylyl cyclase', clamp(tsl + 0.6, a18b, 1.0), { size: 52, dy: 30 });
-  });
-  const a18c = F3(c(18, 4), c(18, L18) - 0.1, 2, 12.6, 21);
-  K.cine(c(18, 4), c(18, L18) - 0.2, () => {
-    K.txt(120, 60, 'the clever part', { t: c(18, 4), size: 56 });
-    lab3(a18c, 'B', 'timer', 120, 200, 'α has its own timer (GTPase)', w(18, 4, 'own timer'), { size: 56, dx: -60, dy: 10 });
-    lab3(a18c, 'B', 'camp', 1180, 960, 'cAMP keeps pouring', Math.min(w(18, 4, 'own timer'), a18c(14)) + 0.3, { size: 50, dx: -40, dy: -20 });
-    const tc = clamp(Math.max(w(18, 4, 'cuts GTP'), a18c(18.6)), a18c, 1.2);
-    K.txt(120, 420, 'GTP → GDP', { t: tc, size: 76, font: 'k' });
-    K.txt(120, 530, '= switches itself [OFF]', { t: clamp(Math.max(w(18, 4, 'switches itself'), tc + 0.5), a18c, 0.8), size: 64, font: 'k' });
-  });
-  // viva moment: question card + marking points tick on as the exam sentence is said.
-  // The 5-second countdown appears only if the script gets a "*(pause 5 seconds)*" line before the exam line in VO18.
-  const vT = p18 ? p18.t0 - 1.2 : c(18, L18);
-  K.theoOut(vT - 0.2, next(18));
-  K.page(vT - 0.2, next(18), () => {
-    K.theo('think', 90, 1060 - 520 * 1.45 - 20, 520 * 1.45, { t: vT - 0.1 });
-    K.txt(860, 80, 'VIVA', { t: vT, size: 56, font: 'k', color: RED });
-    K.box(860, 160, 960, 190, vT + 0.1, { fill: '#FFFDF7' });
-    K.txt(900, 185, 'How does a G protein switch', { t: vT + 0.2, size: 58, font: 'k' });
-    K.txt(900, 260, 'on, then off again?', { t: vT + 0.6, size: 58, font: 'k', silent: true });
-    if (p18) ['5', '4', '3', '2', '1'].forEach((n, i) => { K.txt(1790, 420, n, { t: p18.t0 + i, size: 160, font: 'k', pop: true, out: p18.t0 + i + 0.72, silent: true, align: 'center' }); K.sfx.push({ t: p18.t0 + i, s: 'ui/soft-tick', v: 0.6 }); });
-    K.txt(860, 400, 'marking points', { t: vT + 0.8, size: 46, color: SOFT });
-    [['ligand binds the receptor', 'ligand binding'], ['α swaps GDP for GTP → ON', 'exchange GDP'], ['α\'s intrinsic GTPase → OFF', 'intrinsic GTPase']]
-      .forEach(([s, cue], i) => { const t = w(18, L18, cue); K.tick(880, 520 + i * 120, t); K.txt(950, 480 + i * 120, s, { t: t + 0.1, size: 56 }); });
-    K.txt(860, 880, '→ the GTPase terminates the signal', { t: w(18, L18, 'terminates'), size: 58, font: 'k' });
-  });
-
-  // ===== VO19 Gs, Gi and Gq [Notebook → Cinema 3D C → Notebook] =====
-  card3(K.S[19], c(19, 3), 2, 15);
-  K.page(K.S[19], c(19, 3) - 0.1, () => {
-    K.heading('Three α types', c(19, 0));
-    K.txt(X + 480, 132, 'each → a different second messenger', { t: w(19, 0, 'second messenger'), size: 42, color: SOFT });
-    const row = (y, items) => { let x = X; items.forEach(([s, t, o = {}], i) => { const sz = i ? 50 : 66, f = 'k';
-      if (i) { K.arrow(x + 8, y + sz * 0.62, x + 58, y + sz * 0.62, t - 0.2, { bend: 0, width: 5, head: 16, sfx: false }); x += 74; }
-      K.txt(x, i ? y + 10 : y, s, { t, size: sz, font: f, color: o.color }); x += K.measure(s, sz, f) + 8; }); };
-    row(290, [['Gs', c(19, 1)], ['adenylyl cyclase ↑', w(19, 1, 'adenylyl cyclase')], ['cAMP ↑', w(19, 1, 'cyclic AMP')], ['PKA', w(19, 1, 'protein kinase A')]]);
-    K.txt(X + 90, 390, 's = stimulates', { t: w(19, 1, 'stimulates'), size: 42, color: SOFT });
-    row(520, [['Gi', c(19, 2)], ['adenylyl cyclase ✗', w(19, 2, 'inhibits')], ['cAMP ↓', w(19, 2, 'falls'), { color: RED }]]);
-    K.txt(X + 90, 620, 'i = inhibits', { t: w(19, 2, 'inhibits'), size: 42, color: SOFT });
-    K.txt(X, 780, 'Gq → ?', { t: w(19, 2, 'falls') + 0.8, size: 66, font: 'k', color: SOFT });
-  });
-  const a19 = F3(c(19, 3), c(19, 4) - 0.1, 3, 0.3, 21, { max: 1.25 });
-  K.cine(c(19, 3), c(19, 4) - 0.2, () => {
-    K.txt(120, 40, 'Gq pathway', { t: c(19, 3) + 0.1, size: 46, color: YEL, silent: true });
-    const tP = clamp(Math.max(w(19, 3, 'phospholipase C'), a19(4.6)), a19, 12), tPip = clamp(Math.max(w(19, 3, 'PIP2'), a19(5.6)), a19, 11);
-    lab3(a19, 'C', 'gq', 120, 560, 'Gq α (GTP)', c(19, 3) + 0.2, { size: 56, font: 'k', out: tP + 2 });
-    lab3(a19, 'C', 'plc', 120, 300, 'phospholipase C (PLC)', tP, { size: 56, out: a19(9.4), dx: -40 });
-    lab3(a19, 'C', 'pip2', 1460, 260, 'PIP2', tPip, { size: 60, font: 'k', out: a19(9.4) });
-    const tSplit = clamp(Math.max(w(19, 3, 'two messengers'), a19(8.6)), a19, 9);
-    lab3(a19, 'C', 'ip3', 120, 760, 'IP3', tSplit, { size: 64, font: 'k', out: Math.max(a19(9.5), tSplit + 1.5), dx: -30 });
-    ring3(a19, 'C', 'dag', tSplit + 0.3, { rx: 60, ry: 70, out: Math.max(a19(9.5), tSplit + 1.8) });
-    K.txt(1420, 330, 'DAG', { t: tSplit + 0.4, size: 64, font: 'k', out: Math.max(a19(9.5), tSplit + 1.8) });
-    const tEr = clamp(Math.max(w(19, 3, 'IP3 opens'), a19(12.6)), a19, 6), tCa = clamp(Math.max(w(19, 3, 'calcium floods'), a19(13.6)), a19, 5);
-    lab3(a19, 'C', 'er', 900, 960, 'ER = calcium store', tEr, { size: 54, out: a19(17), dx: -60 });
-    lab3(a19, 'C', 'calcium', 120, 240, 'Ca²⁺ floods the cytoplasm', tCa, { size: 58, out: a19(17.5) });
-    const tK = clamp(Math.max(w(19, 3, 'protein kinase C'), a19(20.2)), a19, 1.2);
-    ring3(a19, 'C', 'dag', tK - 0.4, { rx: 60, ry: 70 });
-    lab3(a19, 'C', 'pkc', 120, 820, 'PKC on (DAG + Ca²⁺)', tK, { size: 60, font: 'k' });
-  });
-  card3(c(19, 4), next(19), 3, 20);
-  K.page(c(19, 4), next(19), () => {
-    K.heading('Memory line', c(19, 4));
-    [['[Gs] says YES', '→ cAMP ↑', w(19, 4, 'Gs says')], ['[Gi] says NO', '→ cAMP ↓', w(19, 4, 'Gi says')], ['[Gq] calls CALCIUM', '→ IP3 + DAG', w(19, 4, 'Gq calls')]]
-      .forEach(([a, b, t], i) => { const y = 240 + i * 100; K.txt(X, y, a, { t, size: 64, font: 'k' }); K.txt(X + 640, y + 10, b, { t: t + 0.4, size: 54 }); });
-    whatIf(600, 400, c(19, 5), [['PDE (breaks cAMP down) is blocked?', c(19, 5) + 0.3], ['→ cAMP stays ↑ · Gs effect lasts longer', w(19, 5, 'stays high')],
-      ['→ heart: stronger squeeze', w(19, 5, 'stronger squeeze')], ['= milrinone', w(19, 5, 'milrinone'), { font: 'k', size: 64 }]], { gap: 70 });
-    K.highlight(X + 15, 600 + 90 + 3 * 70 + 66, K.measure('= milrinone', 64, 'k') + 10, w(19, 5, 'milrinone') + 0.4, 18);
-  });
-
-  // ===== VO20 which receptor uses which G protein [Notebook] =====
-  card3(K.S[20], next(20), 2, 13);
-  K.page(K.S[20], next(20), () => {
-    K.heading('Receptor → G protein', c(20, 0));
-    K.txt(X + 720, 128, 'pharmacology!', { t: w(20, 0, 'pharmacology'), size: 44, color: SOFT });
-    K.txt(X, 210, '(adrenergic + muscarinic receptors only)', { t: w(20, 1, 'one rule'), size: 42, color: SOFT });
-    const t2 = w(20, 2, 'Alpha two'), t3 = w(20, 3, 'All beta'), t4 = w(20, 4, 'Alpha one'), ty = 280, rh = 74;
-    K.table(X, ty, [{ cells: ['receptor', 'G'], t: c(20, 1) }, { cells: ['α1', 'q'], t: t4 }, { cells: ['α2', 'i'], t: t2 }, { cells: ['β1 · β2', 's'], t: t3 },
-      { cells: ['M1', 'q'], t: t4 + 0.4 }, { cells: ['M2', 'i'], t: t2 + 0.4 }, { cells: ['M3', 'q'], t: t4 + 0.8 }], { cols: [230, 190], rowH: rh, size: 50 });
-    const rx = X + 470;
-    [['The [twos] say NO', '→ Gi', w(20, 2, 'twos'), 300], ['[Betas] BOOST', '→ Gs', w(20, 3, 'Betas'), 470], ['The rest go through [Q]', '→ Gq', w(20, 4, 'rest'), 640]]
-      .forEach(([a, b, t, y]) => { K.txt(rx, y, a, { t, size: 52, font: 'k' }); K.txt(rx + 20, y + 74, b, { t: t + 0.5, size: 50 }); });
-    const t5 = w(20, 5, 'vagus');
-    K.highlight(X, ty + 5 * rh + 44, 420, w(20, 5, 'M two'), 40);
-    K.highlight(X, ty + 3 * rh + 44, 420, w(20, 5, 'beta one'), 40);
-    K.txt(X, 850, 'vagus → M2 → Gi → heart slows ↓', { t: t5, size: 50 });
-    K.txt(X, 930, 'adrenaline → β1 → Gs → heart speeds up ↑', { t: w(20, 5, 'beta one'), size: 50 });
-    K.txt(X, 1005, 'same organ, opposite messengers', { t: w(20, 5, 'Same organ'), size: 42, color: SOFT });
-    K.path('M1740 1000 C 1690 960, 1650 930, 1660 895 C 1670 862, 1715 860, 1740 892 C 1765 860, 1810 862, 1820 895 C 1830 930, 1790 960, 1740 1000 Z', { t: t5, dur: 0.6, width: 5, color: RED, fill: '#F2B6A0', sfx: false });
-  });
-
-  // ===== VO21 kinase-linked receptors: insulin [Notebook] =====
-  cardF(K.S[21], next(21), 4);
-  K.page(K.S[21], next(21), () => {
-    K.heading('Kinase-linked receptors', c(21, 0));
-    const t0 = c(21, 1), lx = X + 220, rx = X + 300, ti = w(21, 1, 'insulin binds'), tp = w(21, 1, 'phosphate groups'), tr = w(21, 2, 'Relay proteins');
-    K.path(`M${X} 430 L${X + 540} 427 M${X} 485 L${X + 540} 482`, { t: t0, dur: 0.5, width: 5, sfx: false });
-    K.txt(X, 360, 'outside', { t: t0 + 0.2, size: 40, color: SOFT }); K.txt(X, 500, 'inside', { t: t0 + 0.2, size: 40, color: SOFT });
-    const tu = w(21, 1, 'pair of units');
-    K.path(`M${lx} 650 L${lx} 340 L${lx - 46} 270 M${rx} 650 L${rx} 340 L${rx + 46} 270`, { t: tu, dur: 0.6, width: 14, color: '#7a6fd0', sfx: false });
-    K.path(dot((lx + rx) / 2, 300, 26), { t: ti, dur: 0.3, width: 4, color: RED, fill: '#E86F5A', instantFill: true, sfx: false });
-    K.txt((lx + rx) / 2, 210, 'insulin', { t: ti, size: 44, align: 'center', color: RED });
-    [[lx - 44, 545], [rx + 44, 575], [lx - 44, 620], [rx + 44, 645]].forEach(([px, py], i) => {
-      K.path(dot(px, py, 22), { t: tp + i * 0.3, dur: 0.3, width: 4, fill: YEL, instantFill: true, sfx: false });
-      K.txt(px, py - 26, 'P', { t: tp + i * 0.3, size: 38, font: 'k', align: 'center', silent: true }); });
-    K.path(dot(lx - 120, 600, 34) + dot(rx + 120, 620, 34), { t: tr, dur: 0.4, width: 4, fill: '#BFE3CC', sfx: false });
-    const tg = w(21, 2, 'GLUT4'), tw = w(21, 2, 'drives growth');
-    K.arrow(lx - 120, 645, X + 40, 780, tg, { bend: 0.1, width: 5 });
-    K.txt(X - 10, 800, 'GLUT4 → membrane', { t: tg, size: 50, font: 'k' });
-    K.txt(X - 10, 870, 'glucose in (video 3)', { t: w(21, 2, 'You met'), size: 42, color: SOFT });
-    K.arrow(rx + 120, 665, X + 600, 780, tw, { bend: -0.1, width: 5 });
-    K.txt(X + 560, 800, 'growth', { t: tw, size: 50, font: 'k' });
-    const cx = X + 640;
-    K.txt(cx, 250, 'receptor = enzyme', { t: w(21, 1, 'receptor is the enzyme'), size: 52, font: 'k' });
-    K.txt(cx, 340, 'a pair of units', { t: tu, size: 46 });
-    K.txt(cx, 420, 'P on [tyrosine]', { t: w(21, 1, 'tyrosine'), size: 50 });
-    K.txt(cx, 500, '= receptor tyrosine kinase', { t: w(21, 1, "That's why"), size: 42, color: SOFT });
-    K.txt(cx, 600, 'P = docking points', { t: w(21, 2, 'docking points'), size: 48 });
-    K.txt(X, 980, 'most growth factor receptors work the same way', { t: c(21, 3), size: 46, color: SOFT });
-  });
-
-  // ===== VO22 nuclear receptors: the slow ones [Notebook] =====
-  card3(K.S[22], next(22), 1, 3);
-  K.page(K.S[22], next(22), () => {
-    K.heading('Nuclear receptors: the slow ones', c(22, 0), { size: 64 });
-    const t0 = c(22, 0) + 0.5, cx = X + 290, cy = 520, tx = w(22, 1, 'cross the membrane'), tb = w(22, 1, 'bind receptors'), tD = w(22, 2, 'bind to DNA'), tn = w(22, 2, 'new proteins');
-    K.doodle.cell(cx, cy, 270, 210, t0, { fill: '#F4EEF8' });
-    K.doodle.cell(cx + 60, cy + 40, 115, 85, t0 + 0.4, { width: 5, fill: '#E9E1F4' });
-    K.txt(cx + 60, cy + 130, 'nucleus', { t: t0 + 0.6, size: 38, color: SOFT, align: 'center' });
-    K.path(dot(X + 30, 270, 16), { t: tx - 0.3, dur: 0.3, width: 4, fill: YEL, instantFill: true, sfx: false });
-    K.arrow(X + 45, 285, cx - 120, cy - 80, tx, { bend: 0.1, width: 5 });
-    K.txt(X + 60, 230, 'steroid', { t: tx - 0.3, size: 42 });
-    K.path(`M${cx - 120} ${cy - 54} a 22 22 0 1 0 44 0`, { t: tb, dur: 0.3, width: 6, color: RED, sfx: false });
-    K.arrow(cx - 80, cy - 40, cx + 10, cy + 20, tD, { bend: 0.15, width: 5 });
-    K.path((() => { let a = '', b = ''; for (let k = 0; k <= 20; k++) { const x = cx + 20 + k * 4, s = Math.sin(k / 20 * Math.PI * 2) * 16; a += (k ? ' L' : 'M') + `${x} ${cy + 40 + s}`; b += (k ? ' L' : 'M') + `${x} ${cy + 40 - s}`; } return a + ' ' + b; })(), { t: tD + 0.3, dur: 0.5, width: 4, sfx: false });
-    K.arrow(cx - 40, cy + 60, cx - 150, cy + 110, tn, { bend: -0.1, width: 5 });
-    K.path(`M${cx - 200} ${cy + 120} c 10 -30 50 -30 60 -4 c 14 30 -30 44 -50 30 c -10 -6 -14 -14 -10 -26 Z`, { t: tn + 0.3, dur: 0.4, width: 4, fill: YEL, sfx: false });
-    K.txt(cx - 250, cy + 170, 'new protein', { t: tn + 0.4, size: 40, color: SOFT });
-    const lx = X + 630;
-    [['cortisol', 'cortisol'], ['aldosterone', 'aldosterone'], ['thyroid hormone', 'thyroid'], ['vitamin D', 'Vitamin D']].forEach(([s, cue], i) => K.txt(lx, 250 + i * 70, s, { t: w(22, 1, cue), size: 54 }));
-    const th = w(22, 2, 'takes hours');
-    K.path(dot(lx + 60, 660, 55) + `M${lx + 60} 660 L${lx + 60} 622 M${lx + 60} 660 L${lx + 90} 676`, { t: th - 0.3, dur: 0.5, width: 5, sfx: false });
-    K.txt(lx + 140, 620, 'hours', { t: th, size: 70, font: 'k', color: RED });
-    whatIf(770, 270, c(22, 3), [['a steroid shot for a severe allergic reaction?', c(22, 3) + 0.3, { size: 46 }], ['→ works in hours, not minutes', w(22, 3, 'takes hours'), { font: 'k', size: 48 }],
-      ['→ never the first drug in that emergency', w(22, 3, 'never the first'), { size: 44, color: SOFT }]], { gap: 58 });
-  });
-
-  // ===== VO23 case: back to the jammed switch [Case file → Cinema 3D D → Case file] =====
-  K.casePage(K.S[23], c(23, 1) - 0.1, () => {
-    K.caseCard(120, 110, 820, 430, { title: 'Case · from the start', t: K.S[23] + 0.2, lines: [
-      ['drank stream water', K.S[23] + 0.6], ['litres of watery stool', K.S[23] + 1.0], ['gut lining: almost normal', K.S[23] + 1.4, { color: RED }]] });
-    K.txt(1080, 140, 'Vibrio cholerae', { t: w(23, 0, 'Vibrio cholerae'), size: 80, font: 'k' });
-    K.polaroid(1120, 330, 560, 315, 'flow:01', c(23, 0) + 0.6, { caption: 'contaminated water', rot: 3 });
-  });
-  const a23 = F3(c(23, 1), c(23, 3) - 0.1, 4, 0.3, 15.8);
-  K.cine(c(23, 1), c(23, 3) - 0.2, () => {
-    K.txt(120, 40, 'Case · cholera toxin', { t: c(23, 1) + 0.1, size: 46, color: YEL, silent: true });
-    const tt = clamp(Math.max(w(23, 1, 'Its toxin'), a23(3.4)), a23, 10);
-    lab3(a23, 'D', 'toxin', 120, 120, 'toxin locks onto α of Gs', tt, { size: 58, dx: 10 });
-    const tg = clamp(Math.max(w(23, 1, 'Remember the timer'), a23(4)), a23, 8);
-    ring3(a23, 'D', 'gtp', tg, { rx: 64, ry: 46, out: Math.max(a23(6.2), tg + 1.5) });
-    K.txt(120, 280, 'the GTPase timer that cuts GTP…', { t: tg, size: 52 });
-    lab3(a23, 'D', 'timer', 120, 370, '…is [broken]', clamp(Math.max(w(23, 1, 'toxin breaks'), a23(6.5)), a23, 6), { size: 64, font: 'k', dx: -30 });
-    K.txt(120, 640, 'Gs stuck ON', { t: w(23, 2, 'stuck on'), size: 76, font: 'k' });
-    K.txt(120, 760, 'adenylyl cyclase never stops', { t: w(23, 2, 'never stops'), size: 54 });
-    K.txt(120, 850, 'cAMP climbs and [stays high]', { t: w(23, 2, 'climbs'), size: 58 });
-  });
-  K.casePage(c(23, 3), next(23), () => {
-    const t0 = c(23, 3);
-    K.chain(120, 90, [{ label: 'cholera toxin', t: t0 + 0.2 }, { label: 'Gs stuck ON', t: t0 + 0.5 }, { label: 'cAMP ↑', t: t0 + 0.8 }, { label: 'PKA', t: w(23, 3, 'Protein kinase A') }], { dir: 'v', step: 115, size: 54 });
-    K.arrow(270, 470, 690, 130, w(23, 3, 'opens a chloride'), { bend: -0.15, width: 5, sfx: false });
-    K.chain(720, 90, [{ label: 'CFTR opens', t: w(23, 3, 'CFTR'), sub: '(the CF channel)', subT: w(23, 3, 'cystic fibrosis') }, { label: 'Cl⁻ pours into the gut', t: w(23, 3, 'Chloride pours') },
-      { label: 'Na⁺ + water follow', t: w(23, 3, 'sodium follows') }, { label: 'rice-water diarrhoea', t: w(23, 4, 'rice-water'), color: RED }], { dir: 'v', step: 115, size: 54 });
-    const ts = w(23, 4, 'up to a litre');
-    K.box(1290, 600, 570, 120, ts - 0.2, { width: 7, color: RED });
-    K.txt(1320, 625, 'up to ~1 L / hour', { t: ts, size: 58, font: 'k', color: RED, pop: true });
-    K.txt(720, 610, 'cells not damaged,', { t: w(23, 4, "aren't damaged"), size: 50 });
-    K.txt(720, 670, 'just stuck ON', { t: w(23, 4, 'just stuck'), size: 50 });
-    stkL(120, 790, 1180, 200, c(23, 5), [['ORS: SGLT1 still works (video 4)', w(23, 5, 'sodium–glucose')], ['Na⁺ + glucose pull water back in', w(23, 5, 'pulls salt')]], { size: 54, gap: 76 });
-    K.txt(1360, 860, 'mechanism, not', { t: c(23, 5) + 1, size: 40, color: SOFT });
-    K.txt(1360, 910, 'treatment advice', { t: c(23, 5) + 1, size: 40, color: SOFT });
-  });
-
-  // ===== VO24 exam trap 3: pertussis toxin [Notebook] =====
-  card3(K.S[24], next(24), 4, 12);
-  K.trap({ t0: K.S[24], t1: next(24), title: 'Exam trap 3', wrong: ['"Pertussis toxin switches on Gs"'], wrongT: w(24, 1, 'So students'), rightT: c(24, 2),
-    right: ['pertussis = Gi locked OFF', '(the brake is cut)'], why: [['cAMP rises either way', w(24, 2, 'either way')]] });
-  K.page(K.S[24], next(24), () => {
-    const pedal = (x, y, t, col) => K.path(`M${x} ${y} L${x + 60} ${y - 6} L${x + 74} ${y + 96} L${x + 8} ${y + 100} Z M${x + 30} ${y + 100} L${x + 34} ${y + 140}`, { t, dur: 0.5, width: 5, color: col, fill: '#E9E1D2', sfx: false });
-    const t1 = w(24, 3, 'Cholera'), t2 = w(24, 3, 'Pertussis');
-    pedal(X + 10, 770, t1, INK); K.txt(X + 120, 780, 'cholera = accelerator jammed (Gs ON)', { t: t1 + 0.2, size: 50 });
-    pedal(X + 10, 900, t2, INK); K.txt(X + 120, 910, 'pertussis = brake cut (Gi OFF)', { t: t2 + 0.2, size: 50 });
-    K.cross(X + 44, 1020, t2 + 0.5);
-  });
-
-  // ===== VO25 checkpoint 3 =====
-  card3(K.S[25], next(25), 3, 15);
-  K.mcq({ v: 25, t0: K.S[25], t1: next(25), title: 'Checkpoint 3', q: ['A toxin locks Gq α in its active state.', 'What rises first inside the cell?'], qT: c(25, 1),
-    opts: [['A', 'cyclic AMP'], ['B', 'IP3 and calcium'], ['C', 'insulin receptor phosphorylation'], ['D', 'steroid-responsive gene transcription']], optT: ['A:', 'B:', 'C:', 'D:'].map(s => w(25, 1, s)), answer: 1,
-    why: [['Gq → PLC → PIP2 → IP3 + DAG → Ca²⁺ from the ER', w(25, 3, 'Gq switches')], ['Gq calls calcium', w(25, 3, 'Gq calls')]] });
-
-  // ===== VO26 recap + final question [one screenshot page] =====
-  K.theoOut(K.S[26] - 0.2, c(26, 6));
-  K.page(K.S[26] - 0.2, c(26, 6) - 0.1, () => {
-    K.heading('Recap', K.S[26], { x: 120, y: 50 });
-    [['junctions: tight seal · desmosome sticks · gap shares', c(26, 1)], ['anti-desmoglein → pemphigus (soft)', w(26, 1, 'Desmoglein')], ['anti-hemidesmosome → pemphigoid (tense)', w(26, 1, 'Hemidesmosome')],
-      ['gap junctions: the heart beats as one', w(26, 1, 'Gap junctions')], ['leaky PCT: bulk flow · tight CD: gradients', c(26, 2)], ['the receptor decides what it means', w(26, 3, 'The receptor decides')],
-      ['cholera: Gs locked ON · pertussis: Gi OFF', c(26, 5), { font: 'k', size: 50 }]]
-      .forEach(([s, t, o = {}], i) => K.txt(120, 200 + i * 112, s, { t, size: 48, ...o }));
-    [['Claudins Close · Cadherins\nCling · Connexins Connect', c(26, 1) + 0.4], ['Note · Room ·\nPhone line · Radio', c(26, 3) + 0.4], ['I Get Kinda Nervous\nion · G · kinase · nuclear', c(26, 4) + 0.4],
-      ['Gs YES · Gi NO · Gq CALCIUM\ntwos NO · betas BOOST · rest Q', w(26, 4, 'Gs says')]]
-      .forEach(([s, t], i) => stk(1130, 120 + i * 230, 700, 180, t, s, { size: 42, gap: 60 }));
-  });
-  card3(c(26, 6), next(26), 2, 5);
-  K.page(c(26, 6), next(26), () => {
-    const s = K.sticky(X + 20, 180, 1000, 520, c(26, 6), { title: 'Final question' });
-    K.txt(s.x, s.y + 20, 'Adrenaline works in seconds.', { t: w(26, 6, 'Adrenaline'), size: 56, font: 'k', silent: true });
-    K.txt(s.x, s.y + 110, 'Cortisol takes hours.', { t: w(26, 6, 'Cortisol'), size: 56, font: 'k', silent: true });
-    K.txt(s.x, s.y + 200, 'Why? (where is each receptor?)', { t: w(26, 6, 'Explain why'), size: 56, font: 'k', silent: true });
-    K.txt(X + 20, 800, 'answer in the comments ↓', { t: w(26, 6, 'for the comments'), size: 60 });
-  });
-
-  // ===== VO27 next video + end screen =====
-  card3(K.S[27], c(27, 1) - 0.3, 1, 26);
-  K.page(K.S[27], c(27, 1) - 0.4, () => {
-    K.txt(X, 220, 'gap junctions pass charge cell → cell', { t: c(27, 0) + 0.3, size: 54 });
-    K.txt(X, 380, 'but where does the charge', { t: w(27, 0, 'But where'), size: 74, font: 'k' });
-    K.txt(X, 480, 'come from [in the first place]?', { t: w(27, 0, 'first place'), size: 74, font: 'k' });
-  });
-  K.endScreen(c(27, 1) - 0.3, { title: 'Membrane\npotentials', titleT: w(27, 1, 'membrane potentials'), sub: 'Nernst · resting potential · Gibbs–Donnan', bye: 'See you there.', byeT: c(27, 2),
-    sources: 'Guyton & Hall 14e · Ganong 26e · Boron & Boulpaep 3e · Rang & Dale 9e · Robbins · WHO' });
-  K.page(c(27, 1), K.END + 1, () => K.txt(960, 872, 'free mnemonic sheet in the description', { t: c(27, 1) + 1.2, size: 38, color: SOFT, align: 'center', silent: true }));
+  // ===== VO14 close =====
+  wide(K.S[14], c(14, 1) - 0.1, () => { stk(300, 230, 1320, 300, c(14, 0) + 0.3, 'Cells do what their switches tell them,\nand every switch turns itself off.', { size: 66, gap: 115 }); B(960, 680, 'cholera only had to break one [timer]', w(14, 0, 'Cholera'), 76); });
+  { const tE = w(14, 1, "That's what we'll do");
+    cardF(c(14, 1), tE - 0.2, 3); K.page(c(14, 1), tE - 0.3, () => { N(X, 300, 'charge runs through the tunnels', w(14, 1, 'charge runs'), 62); NK(X, 450, 'where does it [come from]?', w(14, 1, 'where the charge'), 76); });
+    K.endScreen(tE, { title: 'Membrane\npotential', titleT: w(14, 1, 'the membrane potential'), sub: 'where the charge comes from', bye: 'See you there.', byeT: c(14, 2), sources: 'Guyton & Hall · Ganong · Boron · Rang & Dale · Harris 2012' });
+    K.page(tE + 1.8, K.END + 1, () => K.txt(960, 875, 'free summary sheet: link in the description', { t: w(14, 1, 'summary sheet'), size: 44, color: SOFT, align: 'center', silent: true })); }
 });

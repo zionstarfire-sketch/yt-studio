@@ -1,25 +1,49 @@
 [
  {
-  "text": "Checkpoint one. Pause and answer.",
+  "text": "All of this takes seconds. But not every message needs to be that fast, so there are other kinds of receiver.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 8.571
  },
  {
-  "text": "A drug blocks connexins. Which function is most directly affected? A: the seal between gut cells. B: the spread of electrical activity between heart muscle cells. C: attachment of skin cells to each other. D: attachment of the epidermis to its basement membrane.",
+  "text": "At the fast end, the receptor is itself a channel. The messenger lands, the channel opens, and it's done in milliseconds. Your nerves use that to move your muscles.",
   "who": null,
-  "start": 2.641,
-  "end": 20.192
+  "start": 9.171,
+  "end": 21.008
+ },
+ {
+  "text": "Then come the G proteins, in seconds.",
+  "who": null,
+  "start": 21.608,
+  "end": 24.465
+ },
+ {
+  "text": "Then there's insulin. Its receptor is an enzyme. When insulin lands on the outside, the inside parts add phosphates to each other, and other proteins gather on those phosphates and carry the message on. That takes minutes to hours.",
+  "who": null,
+  "start": 25.065,
+  "end": 40.984
+ },
+ {
+  "text": "And the slowest don't use a button on the outside at all. Steroid hormones are fatty, so they slip straight through the membrane. Thyroid hormone is carried in. Their receptors are inside the cell, and they change which genes are being read.",
+  "who": null,
+  "start": 41.584,
+  "end": 58.727
+ },
+ {
+  "text": "So if a steroid has to switch on a gene, and the cell then has to build a new protein, how long do you think that takes?",
+  "who": null,
+  "start": 59.327,
+  "end": 70.347
  },
  {
   "pause": true,
-  "start": 20.792,
-  "end": 23.792
+  "start": 71.147,
+  "end": 74.147
  },
  {
-  "text": "It's B. Connexins build gap junctions, and gap junctions let current flow from one heart cell to the next. A is claudins. C is cadherins in desmosomes. D is hemidesmosomes.",
+  "text": "Hours. So in a sudden, severe allergic reaction, a steroid can't rescue anybody in the first few minutes, and adrenaline can. You don't have to memorise that. It comes straight from where the receptor is.",
   "who": null,
-  "start": 23.792,
-  "end": 36.037
+  "start": 74.147,
+  "end": 88.433
  }
 ]

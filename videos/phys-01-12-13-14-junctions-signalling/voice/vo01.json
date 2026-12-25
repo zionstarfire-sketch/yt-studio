@@ -1,20 +1,26 @@
 [
  {
-  "text": "Someone drinks water from a contaminated stream. By the next day they're losing litres of watery stool, and they can die of dehydration within hours.",
+  "text": "A man fills a cup from a stream and drinks it. By the next day he's passing watery stool, litres of it, and it's almost clear, like the water you've rinsed rice in. If nobody replaces that fluid, he can die within hours.",
   "who": null,
   "start": 0.0,
-  "end": 10.204
+  "end": 17.551
  },
  {
-  "text": "The strange part? Their gut lining isn't destroyed. Under the microscope, it looks almost normal.",
+  "text": "So you'd expect his gut to be a mess. You'd expect ulcers, bleeding, big holes in the lining.",
   "who": null,
-  "start": 10.804,
-  "end": 16.927
+  "start": 18.151,
+  "end": 25.498
  },
  {
-  "text": "The bacterium does one thing. It finds a single switch inside the gut cells and jams it in the on position. By the end of this video, you'll know exactly which switch.",
+  "text": "But if you take a piece of it and look under a microscope, it looks almost normal. The cells are all there, sitting side by side, and they look healthy.",
   "who": null,
-  "start": 17.527,
-  "end": 30.588
+  "start": 26.098,
+  "end": 38.343
+ },
+ {
+  "text": "So here's what I want us to work out. How does a lining that looks healthy lose litres of water in a day?",
+  "who": null,
+  "start": 38.943,
+  "end": 48.331
  }
 ]

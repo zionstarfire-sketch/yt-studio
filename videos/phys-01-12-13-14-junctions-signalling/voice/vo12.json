@@ -1,44 +1,25 @@
 [
  {
-  "text": "Part two. How cells talk to each other.",
+  "text": "Let's go back to our man, and this time you explain him to me. His gut lining looks healthy, so why is he losing litres of water? Start from the poison, and go one step at a time.",
   "who": null,
   "start": 0.0,
-  "end": 3.265
+  "end": 15.51
  },
  {
-  "text": "Every message has a sender, a chemical, and a receiver. What changes is how far the chemical travels.",
-  "who": null,
-  "start": 3.865,
-  "end": 11.212
+  "pause": true,
+  "start": 16.11,
+  "end": 21.11
  },
  {
-  "text": "Here's an analogy. Autocrine is a note to yourself. The cell releases a chemical that acts back on its own receptors.",
+  "text": "Here's what I'd hope to hear. The toxin breaks the timer on a switch called Gs. So the switch stays on, the enzyme keeps making cyclic AMP, and a channel stays open. Chloride leaves, sodium follows, and water follows the salt.",
   "who": null,
-  "start": 11.812,
-  "end": 20.384
+  "start": 21.11,
+  "end": 37.845
  },
  {
-  "text": "Paracrine is talking to people in the same room. The chemical spreads to nearby cells only. Histamine from a mast cell, acting on the blood vessels next to it, is paracrine.",
+  "text": "And the lining looks healthy because it is. The zips and the rivets are fine. If you missed a step, think of the stairs with the light that never goes off, and walk through it again.",
   "who": null,
-  "start": 20.984,
-  "end": 33.637
- },
- {
-  "text": "Neural is a private phone line. A neuron releases its transmitter across a tiny gap, onto one specific cell, in milliseconds.",
-  "who": null,
-  "start": 34.237,
-  "end": 42.808
- },
- {
-  "text": "Endocrine is a radio broadcast. A gland releases a hormone into the blood, and it reaches every tissue. Insulin is the classic example.",
-  "who": null,
-  "start": 43.408,
-  "end": 52.796
- },
- {
-  "text": "Note to self, the room, the phone line, the radio. That's autocrine, paracrine, neural, endocrine.",
-  "who": null,
-  "start": 53.396,
-  "end": 59.518
+  "start": 38.445,
+  "end": 53.139
  }
 ]

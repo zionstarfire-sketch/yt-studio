@@ -1,32 +1,20 @@
 [
  {
-  "text": "One more thing makes signalling work. Amplification.",
+  "text": "So a cell does what its switches tell it, and what keeps you safe is that every switch turns itself off. Cholera only had to break one timer.",
   "who": null,
   "start": 0.0,
-  "end": 2.857
+  "end": 11.429
  },
  {
-  "text": "Many hormones circulate at tiny levels. Some at about one picogram per millilitre. That's a millionth of a millionth of a gram.",
+  "text": "We said today that charge runs from one heart cell to the next through those little tunnels. But we never asked where the charge comes from. That's what we'll do next time, with the membrane potential. The summary sheet for this lesson is free, and the link is in the description.",
   "who": null,
-  "start": 3.457,
-  "end": 12.437
+  "start": 12.029,
+  "end": 32.845
  },
  {
-  "text": "So the cell multiplies the signal. One active receptor switches on many relay proteins. Each of those switches on an enzyme that makes many messenger molecules. Each messenger activates many more enzymes.",
+  "text": "See you there.",
   "who": null,
-  "start": 13.037,
-  "end": 26.098
- },
- {
-  "text": "In the liver, a single adrenaline molecule at the surface can end with millions of glucose molecules released from glycogen.",
-  "who": null,
-  "start": 26.698,
-  "end": 34.861
- },
- {
-  "text": "What happens if you break one step in the middle of that cascade? The whole response fails, even with plenty of hormone outside. Keep that thought for the cholera case.",
-  "who": null,
-  "start": 35.461,
-  "end": 47.706
+  "start": 33.445,
+  "end": 34.669
  }
 ]

@@ -1,38 +1,48 @@
 [
  {
-  "text": "Start with the seal. The tight junction.",
+  "text": "But that gives us a problem. If a hormone reaches every cell, why doesn't every cell react?",
   "who": null,
   "start": 0.0,
-  "end": 2.857
+  "end": 6.939
  },
  {
-  "text": "Picture a zip-lock bag. It's an analogy. Rows of proteins from two neighbouring cells meet and zip the gap shut, in a belt near the top of each cell.",
-  "who": null,
-  "start": 3.457,
-  "end": 15.294
+  "pause": true,
+  "start": 7.739,
+  "end": 10.739
  },
  {
-  "text": "Those proteins are called claudins and occludin. And the junction has two jobs.",
+  "text": "Because a cell can only hear a message if it has the right receiver. We call it a receptor. If a cell doesn't have the receptor, then for that cell the message doesn't exist.",
   "who": null,
-  "start": 15.894,
-  "end": 21.2
+  "start": 10.739,
+  "end": 24.616
  },
  {
-  "text": "First, it's a gate. It controls what can slip between the cells.",
+  "text": "And it goes further than that. The receptor even decides what the message means. Take adrenaline. When you're frightened, the vessels in your skin get narrower, and the vessels in the muscles of your legs get wider. It's the same adrenaline, at the same moment.",
   "who": null,
-  "start": 21.8,
-  "end": 26.698
+  "start": 25.216,
+  "end": 43.584
  },
  {
-  "text": "Second, it's a fence. It stops proteins in the top part of the membrane drifting into the bottom part. That keeps the cell polarised, with a different set of pumps and channels on each side.",
+  "text": "So how can it do two opposite things?",
   "who": null,
-  "start": 27.298,
-  "end": 41.584
+  "start": 44.184,
+  "end": 47.449
  },
  {
-  "text": "In your exam, write: tight junctions seal the space between epithelial cells, acting as a gate for the paracellular route and a fence that maintains cell polarity.",
+  "pause": true,
+  "start": 48.249,
+  "end": 52.249
+ },
+ {
+  "text": "The two vessels have different receptors. In the skin it's mostly one called alpha one, and in the leg muscles it's one called beta two. Adrenaline presses both of them, and each one is wired to do something different on the inside.",
   "who": null,
-  "start": 42.184,
-  "end": 53.204
+  "start": 52.249,
+  "end": 69.392
+ },
+ {
+  "text": "So a receptor is like a button on the outside of a building. The person pressing it doesn't choose what happens. The wiring does.",
+  "who": null,
+  "start": 69.992,
+  "end": 79.788
  }
 ]

@@ -1,221 +1,138 @@
-# Read-aloud sheet: Script: Junctions and signalling · intercellular connections, cell signalling, receptors and second messengers (topics 12–14)
+# Read-aloud sheet: Script: Junctions and signalling, taught as one lecture · how a healthy-looking gut can drain you of litres of water (topics 12–14)
 
 Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–20 cm from your mouth, slightly to the side. Say each line once; if you stumble, pause and say the **whole line** again, the edit keeps the last take. Leave a breath between lines. Save as `voice/raw/vo01.m4a`, `vo02.m4a`... (one file per section) or one long `take1.m4a`.
 
 ## VO01
 
-1. Someone drinks water from a contaminated stream. By the next day they're losing litres of watery stool, and they can die of dehydration within hours.
-2. The strange part? Their gut lining isn't destroyed. Under the microscope, it looks almost normal.
-3. The bacterium does one thing. It finds a single switch inside the gut cells and jams it in the on position. By the end of this video, you'll know exactly which switch.
+1. A man fills a cup from a stream and drinks it. By the next day he's passing watery stool, litres of it, and it's almost clear, like the water you've rinsed rice in. If nobody replaces that fluid, he can die within hours.
+2. So you'd expect his gut to be a mess. You'd expect ulcers, bleeding, big holes in the lining.
+3. But if you take a piece of it and look under a microscope, it looks almost normal. The cells are all there, sitting side by side, and they look healthy.
+4. So here's what I want us to work out. How does a lining that looks healthy lose litres of water in a day?
 
 ## VO02
 
-1. By the end, you'll be able to do three things.
-2. Name the three junctions that hold cells together, and the disease that attacks each one.
-3. Explain the four ways cells send messages, and why the receiving cell decides what a message means.
-4. And trace a hormone from its receptor to its second messenger. Gs, Gi and Gq, without mixing them up.
-5. Part one is junctions. Part two is signalling. Part three is receptors.
+1. Let's start with the obvious guess. Maybe water is getting out between the cells.
+2. The lining of your gut is one single layer of cells. On one side there's food and bacteria, and on the other side there's your blood. So something has to seal the gaps.
+3. Think of the zip on a plastic food bag. Near the top of every cell, proteins from two neighbours meet and zip together, all the way around. That's called a tight junction, and the main proteins are the claudins.
+4. So anything crossing your gut has two choices. It can go between the cells, if the zip lets it past. Or it can go through a cell, in one side and out the other, and then the cell is in charge, because it owns the channels and the pumps.
+5. And not every zip is closed equally tightly. In the first part of the kidney tubule they're loose, because the job there is to take back a huge amount of salt and water. In your bladder they're very tight. Why would the bladder need that?
+> [stop: no need to wait, the pause is added in the edit]
+6. Because it stores urine for hours. If the zips were loose, what your kidneys had just thrown away would seep straight back into your blood.
+7. So could cholera be opening the zips? It's a fair guess, but that isn't the main problem here. The zips are mostly holding.
 
 ## VO03
 
-1. Quick recall first. Three questions.
-2. One. Osmolarity and osmolality. What's the difference?
-3. Two. You drop a red cell into a hypotonic solution. What happens to it?
-4. Three. From the diffusion video. Acetylcholine opens its receptor at the nerve–muscle junction. What kind of channel is that?
+1. Second guess. Maybe the cells are coming apart from each other.
+2. That does happen in some diseases, so let's look at what it's like. Your skin gets pulled around all day, and a zip isn't strong enough for that. So skin cells are also riveted together.
+3. Each rivet is called a desmosome. It's a tough spot on each cell, joined across the gap by sticky proteins called cadherins. On the inside it's tied to the strong fibres of the cell, so when you pull on one cell, the whole sheet takes the strain.
+4. Now imagine that your own immune system attacks those rivets. What would you see on the skin?
 > [stop: no need to wait, the pause is added in the edit]
-5. One. Osmolarity is per litre of solution. Osmolality is per kilogram of water.
-6. Two. Water rushes in, the cell swells, and it can burst. That's haemolysis.
-7. Three. Ligand-gated. The chemical is the key. Keep that one in mind, because receptors are today's main event.
+5. Blisters. The cells let go of each other and fluid fills the gap. The blisters are soft, and they burst when you rub them, because the roof is only a few cells thick. That's called pemphigus vulgaris.
+6. There's a cousin with a very similar name, pemphigoid. There the attack is on the rivets underneath, the ones that hold the skin down to its base. So the whole outer layer lifts off in one piece, and those blisters are tense, because their roof is thick.
+7. So that's what a torn sheet looks like. And our man's gut looks nothing like that. The zips and the rivets are holding, and the cells are healthy.
+8. Which leaves us with one uncomfortable possibility. Those healthy cells are pushing the water out themselves.
 
 ## VO04
 
-1. Part one. Junctions.
-2. Your gut lining is a single layer of cells. On one side, food and bacteria. On the other side, your blood.
-3. If those cells just sat next to each other, everything would leak through the gaps. And every time you swallowed, the layer would tear.
-4. So neighbouring cells are joined in three ways. Some junctions seal. Some stick. Some share.
+1. And it isn't one cell doing it. It's millions of them. So something must be telling them to.
+2. Some cells can pass a message straight to the cell next door. They have tiny tunnels between them, called gap junctions, made of proteins called connexins. Charge can run through the tunnels, and so can small molecules. That's how your heart muscle beats together. One cell fires, and the next one gets it directly.
+3. But most messages have to travel, and what changes is how far.
+4. If I write a note to myself, that's a cell releasing something that acts back on itself. We call that autocrine.
+5. If I speak to the people in this room, that's paracrine. The message reaches the neighbours and no further. When a mosquito bites you, the histamine that makes the skin around it red is doing that.
+6. If I phone one person, that's a nerve. It has one private line to one cell, and the message gets there in milliseconds.
+7. And if I go on the radio, that's a hormone. It goes out in the blood, and every cell in the body gets it.
 
 ## VO05
 
-1. Start with the seal. The tight junction.
-2. Picture a zip-lock bag. It's an analogy. Rows of proteins from two neighbouring cells meet and zip the gap shut, in a belt near the top of each cell.
-3. Those proteins are called claudins and occludin. And the junction has two jobs.
-4. First, it's a gate. It controls what can slip between the cells.
-5. Second, it's a fence. It stops proteins in the top part of the membrane drifting into the bottom part. That keeps the cell polarised, with a different set of pumps and channels on each side.
-6. In your exam, write: tight junctions seal the space between epithelial cells, acting as a gate for the paracellular route and a fence that maintains cell polarity.
+1. But that gives us a problem. If a hormone reaches every cell, why doesn't every cell react?
+> [stop: no need to wait, the pause is added in the edit]
+2. Because a cell can only hear a message if it has the right receiver. We call it a receptor. If a cell doesn't have the receptor, then for that cell the message doesn't exist.
+3. And it goes further than that. The receptor even decides what the message means. Take adrenaline. When you're frightened, the vessels in your skin get narrower, and the vessels in the muscles of your legs get wider. It's the same adrenaline, at the same moment.
+4. So how can it do two opposite things?
+> [stop: no need to wait, the pause is added in the edit]
+5. The two vessels have different receptors. In the skin it's mostly one called alpha one, and in the leg muscles it's one called beta two. Adrenaline presses both of them, and each one is wired to do something different on the inside.
+6. So a receptor is like a button on the outside of a building. The person pressing it doesn't choose what happens. The wiring does.
 
 ## VO06
 
-1. That gives anything crossing an epithelium two routes.
-2. Transcellular means through the cell. In one membrane, out the other, using transporters, so the cell controls it.
-3. Paracellular means between the cells, through the tight junction. No transporters, so it's driven only by gradients.
-4. How tight the junction is decides what kind of epithelium you have.
-5. The proximal tubule of the kidney is leaky. Salt and water cross it easily, and it reabsorbs about two thirds of the filtered salt and water.
-6. The collecting duct and the bladder are tight. They can hold a big difference between urine and blood. That's what lets your bladder store concentrated urine without it seeping back.
-7. What happens if the junctions in a tight epithelium suddenly loosen? The gradients it was holding collapse, because things simply leak back between the cells.
+1. So let's follow the wiring, because this is where cholera is going to strike.
+2. Think of the light on the stairs in an old apartment building. You press the button downstairs, the light comes on, and there's a timer in the wall. After a minute it goes off by itself. Nobody has to come back and switch it off.
+3. The most common kind of receptor in your body works like that. The button is on the outside of the cell. On the inside, sitting next to it, there's a switch called a G protein.
+4. When the switch is off, it's holding a small molecule called GDP. When something presses the button, the switch lets go of the GDP and picks up a similar one, called GTP. Now it's on. It breaks away, slides along the membrane, and turns on an enzyme.
+5. And here's the timer. The switch slowly cuts its own GTP back down to GDP. When it's cut, the switch is off again.
+6. I'd like you to notice how clever that is. The signal ends by itself, even if nobody tells it to stop.
 
 ## VO07
 
-1. Next, the stick. The desmosome.
-2. Think of a spot weld holding two metal sheets together. That's the analogy. A desmosome is a small round plaque on each cell, joined across the gap by sticky proteins called cadherins. Inside, the plaque is tied to the cell's intermediate filaments, which in skin are keratin.
-3. So any pulling force is spread across the whole sheet of cells. That's why they're packed into tissues that get stretched, like skin and heart muscle.
-4. Now the case. A middle-aged patient has painful sores in the mouth, then soft blisters on the skin that burst at the slightest rub.
-5. This is pemphigus vulgaris. The immune system makes antibodies against desmoglein, one of the desmosome's cadherins. The welds fail, the skin cells pull apart, and fluid fills the split inside the epidermis.
-6. In your exam, write: desmosomes anchor cells to each other through cadherins linked to intermediate filaments; antibodies against desmoglein cause pemphigus vulgaris.
+1. So what does that enzyme do? It makes a small molecule called cyclic AMP, and it makes a lot of it.
+2. And it has to, because there's hardly any hormone in your blood. For some of them it's about a millionth of a millionth of a gram in a millilitre. So the cell has to turn a whisper into a shout.
+3. One button turns on several switches. Each switch turns on an enzyme. Each enzyme makes many cyclic AMPs, and those go on to turn on more enzymes. In your liver, one molecule of adrenaline can end in millions of molecules of glucose.
+4. Because cyclic AMP carries the message on from the outside to the inside, it's called a second messenger.
+5. Now let's put that in a gut cell. When cyclic AMP goes up there, it opens a channel on the side that faces the food, and chloride goes out through it. Sodium follows the chloride, because opposite charges attract. So what follows the salt?
+> [stop: no need to wait, the pause is added in the edit]
+6. Water. So a gut cell can wet the inside of your gut whenever it needs to. Someone presses the button, a little salt and water comes out, the timer runs down, and it stops.
+7. You can probably see where this is going.
 
 ## VO08
 
-1. Last, the share. The gap junction.
-2. Six proteins called connexins form a ring with a hole in the middle. One ring from each cell lines up across the gap, and together they make a tiny tunnel straight from one cell's cytoplasm into the next.
-3. Ions pass through. So do small molecules, like the second messengers we'll meet in part three.
-4. Because ions carry charge, an electrical signal in one cell spreads straight into its neighbour. In your heart, gap junctions sit in the intercalated discs, so the muscle cells contract almost as one unit. Physiologists call that an electrical syncytium.
-5. What happens if a patch of heart muscle loses its gap junctions, say after a heart attack scar? The signal crawls around the patch, slowly and unevenly. That's a classic set-up for an abnormal rhythm.
+1. The bacteria he swallowed make a poison, and it's called cholera toxin. It gets inside the gut cells, and it goes for the switch. It doesn't press the button, and it doesn't touch the enzyme. It breaks the timer.
+2. So walk it through with me. The switch is on, and it can't cut its GTP anymore. What happens next?
+> [stop: no need to wait, the pause is added in the edit]
+3. It stays on. The enzyme keeps making cyclic AMP. The channel stays open. Chloride keeps leaving, sodium follows it, and water follows the salt, hour after hour, in every cell the poison has reached. In a bad case that can be a litre an hour.
+4. And look at the cells while it's happening. The zips are holding, the rivets are holding, and nothing is torn. These cells are healthy, and they're obeying an order that never ends. That's why the lining looks normal.
 
 ## VO09
 
-1. Here's the whole part on one line.
-2. Claudins close. Cadherins cling. Connexins connect.
-3. Tight junctions seal, desmosomes stick, gap junctions share.
+1. So what do we do for him? We can't easily fix the switches. His gut will have to grow new cells, and that takes a few days. We need to keep him alive until then.
+2. The water has to go back in, and plain water isn't absorbed well enough on its own. We need something that pulls it across.
+3. Your gut has a carrier that only works when it's holding sodium and sugar at the same time. It takes them both in together. And cyclic AMP doesn't switch that carrier off.
+4. So what would you put in his drink?
+> [stop: no need to wait, the pause is added in the edit]
+5. Sugar and salt, in clean water, in the right amounts. The carrier takes the sugar and the sodium in, and water follows them. It's called oral rehydration solution, and it has saved millions of lives. If he's too sick to drink, the fluid goes into a vein first.
+6. And it only works because the cells aren't damaged. The thing that made this disease so strange is also what makes it so treatable.
 
 ## VO10
 
-1. Exam trap. The names are almost the same, and examiners know it.
-2. The question says a blistering disease is caused by antibodies against the anchors that fix the skin to its basement membrane. The tempting answer is pemphigus vulgaris.
-3. Wrong. Those anchors are hemidesmosomes, half a desmosome, stuck to the layer underneath instead of to another cell. Attack those, and the whole epidermis lifts off in one piece. That's bullous pemphigoid. The blisters are tense, because the roof is thick.
-4. Pemphigus: cell to cell, soft blisters that burst. Pemphigoid: cell to base, tense blisters.
+1. Now, that wasn't the only switch in the building. The one cholera breaks is called Gs, and the s is for stimulate, because it turns that enzyme on.
+2. There's another one called Gi, and the i is for inhibit. It holds the same enzyme back. So Gs is the accelerator and Gi is the brake, and cyclic AMP goes up or down depending on who's winning.
+3. That's how your heart rate is set. Adrenaline presses a button wired to Gs, and the heart speeds up. The vagus nerve presses one wired to Gi, and it slows down.
+4. So here's one for you. The whooping cough bacterium has a toxin too. It attacks Gi, and it leaves it stuck in the off position. What happens to cyclic AMP?
+> [stop: no need to wait, the pause is added in the edit]
+5. It goes up as well. Cholera jams the accelerator, and whooping cough cuts the brake.
+6. And there's a third one, called Gq, and it uses a different enzyme altogether. That enzyme cuts a fat in the membrane into two pieces, called IP3 and DAG. IP3 goes and opens the cell's calcium stores, so calcium floods in. When adrenaline narrowed the vessels in your skin, that was Gq. The calcium made the muscle in the wall squeeze.
 
 ## VO11
 
-1. Checkpoint one. Pause and answer.
-2. A drug blocks connexins. Which function is most directly affected? A: the seal between gut cells. B: the spread of electrical activity between heart muscle cells. C: attachment of skin cells to each other. D: attachment of the epidermis to its basement membrane.
+1. All of this takes seconds. But not every message needs to be that fast, so there are other kinds of receiver.
+2. At the fast end, the receptor is itself a channel. The messenger lands, the channel opens, and it's done in milliseconds. Your nerves use that to move your muscles.
+3. Then come the G proteins, in seconds.
+4. Then there's insulin. Its receptor is an enzyme. When insulin lands on the outside, the inside parts add phosphates to each other, and other proteins gather on those phosphates and carry the message on. That takes minutes to hours.
+5. And the slowest don't use a button on the outside at all. Steroid hormones are fatty, so they slip straight through the membrane. Thyroid hormone is carried in. Their receptors are inside the cell, and they change which genes are being read.
+6. So if a steroid has to switch on a gene, and the cell then has to build a new protein, how long do you think that takes?
 > [stop: no need to wait, the pause is added in the edit]
-3. It's B. Connexins build gap junctions, and gap junctions let current flow from one heart cell to the next. A is claudins. C is cadherins in desmosomes. D is hemidesmosomes.
+7. Hours. So in a sudden, severe allergic reaction, a steroid can't rescue anybody in the first few minutes, and adrenaline can. You don't have to memorise that. It comes straight from where the receptor is.
 
 ## VO12
 
-1. Part two. How cells talk to each other.
-2. Every message has a sender, a chemical, and a receiver. What changes is how far the chemical travels.
-3. Here's an analogy. Autocrine is a note to yourself. The cell releases a chemical that acts back on its own receptors.
-4. Paracrine is talking to people in the same room. The chemical spreads to nearby cells only. Histamine from a mast cell, acting on the blood vessels next to it, is paracrine.
-5. Neural is a private phone line. A neuron releases its transmitter across a tiny gap, onto one specific cell, in milliseconds.
-6. Endocrine is a radio broadcast. A gland releases a hormone into the blood, and it reaches every tissue. Insulin is the classic example.
-7. Note to self, the room, the phone line, the radio. That's autocrine, paracrine, neural, endocrine.
+1. Let's go back to our man, and this time you explain him to me. His gut lining looks healthy, so why is he losing litres of water? Start from the poison, and go one step at a time.
+> [stop: no need to wait, the pause is added in the edit]
+2. Here's what I'd hope to hear. The toxin breaks the timer on a switch called Gs. So the switch stays on, the enzyme keeps making cyclic AMP, and a channel stays open. Chloride leaves, sodium follows, and water follows the salt.
+3. And the lining looks healthy because it is. The zips and the rivets are fine. If you missed a step, think of the stairs with the light that never goes off, and walk through it again.
 
 ## VO13
 
-1. Now think about the radio again. Every tissue receives the broadcast, so why doesn't every tissue respond?
-2. Because a cell only responds if it has a receptor for that chemical. No receptor, no effect. The receptor is the radio that's tuned in.
-3. And where the receptor sits depends on the chemical. Water-soluble messengers, like peptide hormones and adrenaline, can't cross the lipid bilayer. Their receptors sit on the cell surface.
-4. Steroids slip straight through the membrane, and thyroid hormone is carried in. Either way, their receptors are inside the cell.
-5. In your exam, write: a ligand binds a specific receptor; water-soluble ligands use membrane receptors, lipid-soluble ligands use intracellular receptors.
+1. Now the names, the way an examiner wants them.
+2. Tight junctions seal the space between epithelial cells. They act as a gate for the paracellular route, which means between the cells, and as a fence that keeps the top and the bottom of the cell different. Going through the cell is called transcellular.
+3. Desmosomes anchor cells to each other through cadherins, linked to intermediate filaments. Antibodies against desmoglein, which is one of those cadherins, cause pemphigus vulgaris. Antibodies against hemidesmosomes cause bullous pemphigoid.
+4. Gap junctions are channels made of connexins, and they connect the cytoplasm of two cells.
+5. A G protein is activated when its alpha subunit swaps GDP for GTP, and it switches itself off through its own GTPase activity. Gs raises cyclic AMP, Gi lowers it, and Gq works through phospholipase C, IP3 and calcium.
+6. And the one that ties it together. Cholera toxin blocks the GTPase activity of Gs alpha, so cyclic AMP stays high and the CFTR chloride channel stays open.
+7. One last question, the kind they like. A drug blocks the enzyme that breaks down cyclic AMP. In the heart, does it act more like adrenaline, or more like the vagus?
+> [stop: no need to wait, the pause is added in the edit]
+8. Like adrenaline. If cyclic AMP isn't broken down, it stays high, and that's what the accelerator does. The heart squeezes harder, and that's how a drug called milrinone works.
 
 ## VO14
 
-1. One more thing makes signalling work. Amplification.
-2. Many hormones circulate at tiny levels. Some at about one picogram per millilitre. That's a millionth of a millionth of a gram.
-3. So the cell multiplies the signal. One active receptor switches on many relay proteins. Each of those switches on an enzyme that makes many messenger molecules. Each messenger activates many more enzymes.
-4. In the liver, a single adrenaline molecule at the surface can end with millions of glucose molecules released from glycogen.
-5. What happens if you break one step in the middle of that cascade? The whole response fails, even with plenty of hormone outside. Keep that thought for the cholera case.
-
-## VO15
-
-1. Exam trap two.
-2. The question asks what adrenaline does to blood vessels. The tempting answer is: it constricts them.
-3. Only half right. In the skin and gut, adrenaline acts on alpha one receptors, and those vessels constrict. In skeletal muscle, it acts on beta two receptors, and those vessels dilate.
-4. Same hormone, same moment, opposite effects. The message doesn't decide the response. The receptor does.
-
-## VO16
-
-1. Checkpoint two. Pause and answer.
-2. Cells lining a blood vessel release nitric oxide. It diffuses a few micrometres into the smooth muscle right next to them, and the vessel relaxes. What type of signalling is this? A: autocrine. B: paracrine. C: endocrine. D: neural.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's B, paracrine. The messenger acts on nearby cells, not on the cell that made it, and it never travels in the blood.
-
-## VO17
-
-1. Part three. Receptors.
-2. There are four families, and the easiest way to learn them is by speed.
-3. Ion channel receptors open in milliseconds. That's your acetylcholine receptor at the muscle.
-4. G-protein coupled receptors work in seconds.
-5. Kinase-linked receptors, like the insulin receptor, take minutes to hours.
-6. Nuclear receptors change which genes are switched on. They take hours to days.
-7. Fastest to slowest: I Get Kinda Nervous. Ion channel, G protein, Kinase, Nuclear.
-
-## VO18
-
-1. G-protein coupled receptors are the biggest family, and the one examiners love. Many drugs act on them.
-2. The receptor is one protein that weaves through the membrane seven times. On the inside sits the G protein, with three parts: alpha, beta and gamma.
-3. At rest, alpha holds a molecule called GDP. That's the off position.
-4. When a hormone binds, the receptor makes alpha swap GDP for GTP. Now it's on. Alpha lets go and slides along the membrane to switch on an enzyme.
-5. And here's the clever part. Alpha has its own timer. It slowly cuts GTP back to GDP, and switches itself off.
-6. In your exam, write: ligand binding causes the alpha subunit to exchange GDP for GTP; its intrinsic GTPase activity terminates the signal.
-
-## VO19
-
-1. There are three alpha types to learn. Each one switches on a different second messenger.
-2. Gs stimulates an enzyme called adenylyl cyclase. It makes cyclic AMP, which switches on protein kinase A.
-3. Gi does the opposite. It inhibits adenylyl cyclase, so cyclic AMP falls.
-4. Gq switches on phospholipase C. That enzyme cuts a membrane lipid called PIP2 into two messengers. IP3 opens the calcium stores in the endoplasmic reticulum, and calcium floods the cytoplasm. DAG stays in the membrane and, with calcium, switches on protein kinase C.
-5. Memory line: Gs says yes to cyclic AMP. Gi says no. Gq calls calcium.
-6. What happens if you block the enzyme that breaks cyclic AMP down, phosphodiesterase? Cyclic AMP stays high, and the Gs effect lasts longer. In the heart, that means a stronger squeeze. That's how the drug milrinone works.
-
-## VO20
-
-1. Now the bit that links straight to pharmacology. Which receptors use which G protein?
-2. For adrenaline's receptors and acetylcholine's muscarinic receptors, one rule covers it.
-3. The twos say no. Alpha two and M two are Gi.
-4. Betas boost. All beta receptors are Gs.
-5. The rest go through q. Alpha one, M one and M three are Gq.
-6. So acetylcholine from the vagus nerve, on M two receptors in the heart, is a Gi signal, and the heart slows. Adrenaline on beta one receptors is Gs, and the heart speeds up. Same organ, opposite messengers.
-
-## VO21
-
-1. Third family. Kinase-linked receptors.
-2. Here the receptor is the enzyme. The insulin receptor is a pair of units that span the membrane. When insulin binds outside, the parts inside add phosphate groups to each other, on the amino acid tyrosine. That's why it's called a receptor tyrosine kinase.
-3. Those phosphates are docking points. Relay proteins latch on and start two main cascades. One moves GLUT4 to the membrane, so glucose gets in. You met that in the diffusion video. The other drives growth.
-4. Most growth factor receptors work the same way.
-
-## VO22
-
-1. Last family. Nuclear receptors.
-2. Steroid hormones, like cortisol and aldosterone, and thyroid hormone cross the membrane and bind receptors inside the cell. Vitamin D does too.
-3. The hormone and its receptor bind to DNA and change which genes are read. The cell then has to make new proteins. That takes hours.
-4. What happens if a patient gets a steroid injection for a severe allergic reaction? Steroids work by changing genes, which takes hours, so they can't rescue anyone in the first few minutes. That's why steroids are never the first drug in that emergency.
-
-## VO23
-
-1. Now, back to the case from the start. The bacterium is Vibrio cholerae.
-2. Its toxin gets into the gut cells and chemically changes the alpha subunit of Gs. Remember the timer that cuts GTP and switches alpha off? The toxin breaks it.
-3. So Gs is stuck on. Adenylyl cyclase never stops. Cyclic AMP climbs and stays high.
-4. Protein kinase A then opens a chloride channel you already know. CFTR, the cystic fibrosis channel. Chloride pours into the gut, sodium follows, and water follows the salt.
-5. That's the rice-water diarrhoea. In severe cases, up to a litre an hour. The cells aren't damaged, they're just stuck on.
-6. And the fix comes from the pumps video. The sodium–glucose carrier in the gut still works, so oral rehydration solution pulls salt and water back in.
-
-## VO24
-
-1. Exam trap three.
-2. Whooping cough toxin, pertussis toxin, also raises cyclic AMP. So students assume it switches on Gs, like cholera.
-3. It doesn't. It targets Gi, and stops Gi from ever switching on. The brake is cut, not the accelerator jammed. Cyclic AMP rises either way.
-4. Cholera: Gs locked on. Pertussis: Gi locked off.
-
-## VO25
-
-1. Checkpoint three. Pause and answer.
-2. A toxin locks the alpha subunit of Gq in its active state. What rises first inside the cell? A: cyclic AMP. B: IP3 and calcium. C: insulin receptor phosphorylation. D: transcription of steroid-responsive genes.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's B. Gq switches on phospholipase C, which splits PIP2 into IP3 and DAG. IP3 releases calcium from the endoplasmic reticulum. Gq calls calcium.
-
-## VO26
-
-1. Let's recap.
-2. Junctions. Claudins close, cadherins cling, connexins connect. Desmoglein antibodies give pemphigus. Hemidesmosome antibodies give pemphigoid. Gap junctions make the heart beat as one.
-3. Leaky epithelia like the proximal tubule move bulk fluid between cells. Tight ones like the collecting duct hold gradients.
-4. Signalling. Note to self, the room, the phone line, the radio. The receptor decides what the message means.
-5. Receptors. I Get Kinda Nervous, fastest to slowest. Gs says yes, Gi says no, Gq calls calcium. The twos say no, betas boost, the rest go through q.
-6. Cholera jams Gs on. Pertussis cuts the Gi brake.
-7. Final question for the comments. Adrenaline works in seconds. Cortisol takes hours. Explain why, using where each receptor is.
-
-## VO27
-
-1. Today, gap junctions passed charge from cell to cell. But where does that charge come from in the first place?
-2. Next video: membrane potentials. The Nernst equation, the resting membrane potential, and the Gibbs–Donnan effect. There's a calculation in that one, so bring a pen.
+1. So a cell does what its switches tell it, and what keeps you safe is that every switch turns itself off. Cholera only had to break one timer.
+2. We said today that charge runs from one heart cell to the next through those little tunnels. But we never asked where the charge comes from. That's what we'll do next time, with the membrane potential. The summary sheet for this lesson is free, and the link is in the description.
 3. See you there.

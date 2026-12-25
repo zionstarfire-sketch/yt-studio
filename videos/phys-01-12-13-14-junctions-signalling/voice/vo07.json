@@ -1,38 +1,49 @@
 [
  {
-  "text": "Next, the stick. The desmosome.",
+  "text": "So what does that enzyme do? It makes a small molecule called cyclic AMP, and it makes a lot of it.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 8.571
  },
  {
-  "text": "Think of a spot weld holding two metal sheets together. That's the analogy. A desmosome is a small round plaque on each cell, joined across the gap by sticky proteins called cadherins. Inside, the plaque is tied to the cell's intermediate filaments, which in skin are keratin.",
+  "text": "And it has to, because there's hardly any hormone in your blood. For some of them it's about a millionth of a millionth of a gram in a millilitre. So the cell has to turn a whisper into a shout.",
   "who": null,
-  "start": 2.641,
-  "end": 21.824
+  "start": 9.171,
+  "end": 25.498
  },
  {
-  "text": "So any pulling force is spread across the whole sheet of cells. That's why they're packed into tissues that get stretched, like skin and heart muscle.",
+  "text": "One button turns on several switches. Each switch turns on an enzyme. Each enzyme makes many cyclic AMPs, and those go on to turn on more enzymes. In your liver, one molecule of adrenaline can end in millions of molecules of glucose.",
   "who": null,
-  "start": 22.424,
-  "end": 33.037
+  "start": 26.098,
+  "end": 43.241
  },
  {
-  "text": "Now the case. A middle-aged patient has painful sores in the mouth, then soft blisters on the skin that burst at the slightest rub.",
+  "text": "Because cyclic AMP carries the message on from the outside to the inside, it's called a second messenger.",
   "who": null,
-  "start": 33.637,
-  "end": 43.433
+  "start": 43.841,
+  "end": 51.188
  },
  {
-  "text": "This is pemphigus vulgaris. The immune system makes antibodies against desmoglein, one of the desmosome's cadherins. The welds fail, the skin cells pull apart, and fluid fills the split inside the epidermis.",
+  "text": "Now let's put that in a gut cell. When cyclic AMP goes up there, it opens a channel on the side that faces the food, and chloride goes out through it. Sodium follows the chloride, because opposite charges attract. So what follows the salt?",
   "who": null,
-  "start": 44.033,
-  "end": 57.094
+  "start": 51.788,
+  "end": 69.747
  },
  {
-  "text": "In your exam, write: desmosomes anchor cells to each other through cadherins linked to intermediate filaments; antibodies against desmoglein cause pemphigus vulgaris.",
+  "pause": true,
+  "start": 70.547,
+  "end": 73.547
+ },
+ {
+  "text": "Water. So a gut cell can wet the inside of your gut whenever it needs to. Someone presses the button, a little salt and water comes out, the timer runs down, and it stops.",
   "who": null,
-  "start": 57.694,
-  "end": 66.673
+  "start": 73.547,
+  "end": 87.424
+ },
+ {
+  "text": "You can probably see where this is going.",
+  "who": null,
+  "start": 88.024,
+  "end": 91.29
  }
 ]

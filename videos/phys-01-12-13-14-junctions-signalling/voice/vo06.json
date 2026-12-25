@@ -1,44 +1,38 @@
 [
  {
-  "text": "That gives anything crossing an epithelium two routes.",
+  "text": "So let's follow the wiring, because this is where cholera is going to strike.",
   "who": null,
   "start": 0.0,
-  "end": 3.265
+  "end": 5.714
  },
  {
-  "text": "Transcellular means through the cell. In one membrane, out the other, using transporters, so the cell controls it.",
+  "text": "Think of the light on the stairs in an old apartment building. You press the button downstairs, the light comes on, and there's a timer in the wall. After a minute it goes off by itself. Nobody has to come back and switch it off.",
   "who": null,
-  "start": 3.865,
-  "end": 11.212
+  "start": 6.314,
+  "end": 24.682
  },
  {
-  "text": "Paracellular means between the cells, through the tight junction. No transporters, so it's driven only by gradients.",
+  "text": "The most common kind of receptor in your body works like that. The button is on the outside of the cell. On the inside, sitting next to it, there's a switch called a G protein.",
   "who": null,
-  "start": 11.812,
-  "end": 18.751
+  "start": 25.282,
+  "end": 39.567
  },
  {
-  "text": "How tight the junction is decides what kind of epithelium you have.",
+  "text": "When the switch is off, it's holding a small molecule called GDP. When something presses the button, the switch lets go of the GDP and picks up a similar one, called GTP. Now it's on. It breaks away, slides along the membrane, and turns on an enzyme.",
   "who": null,
-  "start": 19.351,
-  "end": 24.249
+  "start": 40.167,
+  "end": 59.351
  },
  {
-  "text": "The proximal tubule of the kidney is leaky. Salt and water cross it easily, and it reabsorbs about two thirds of the filtered salt and water.",
+  "text": "And here's the timer. The switch slowly cuts its own GTP back down to GDP. When it's cut, the switch is off again.",
   "who": null,
-  "start": 24.849,
-  "end": 35.461
+  "start": 59.951,
+  "end": 69.339
  },
  {
-  "text": "The collecting duct and the bladder are tight. They can hold a big difference between urine and blood. That's what lets your bladder store concentrated urine without it seeping back.",
+  "text": "I'd like you to notice how clever that is. The signal ends by itself, even if nobody tells it to stop.",
   "who": null,
-  "start": 36.061,
-  "end": 48.306
- },
- {
-  "text": "What happens if the junctions in a tight epithelium suddenly loosen? The gradients it was holding collapse, because things simply leak back between the cells.",
-  "who": null,
-  "start": 48.906,
-  "end": 59.11
+  "start": 69.939,
+  "end": 78.51
  }
 ]

@@ -308,7 +308,7 @@ function Kit(cfg) {
     if (o.sub) K.txt(560, 590, o.sub, { t: o.titleT + 1, size: 46, color: SOFT, align: 'center' });
     K.path('M1430 470 a170 170 0 1 0 -340 0 a170 170 0 1 0 340 0', { t: t0 + 0.8, dur: 0.7, width: 6, dash: '18 16' });
     K.txt(1260, 400, 'subscribe', { t: t0 + 1.0, size: 56, font: 'k', align: 'center' });
-    K.theo('wave', theoDir === 'scrubs' ? 1375 : 1450, 560, 520, { t: t0 + 0.4 });
+    K.theo('wave', theoDir === 'scrubs' ? 1395 : 1450, 560, 520, { t: t0 + 0.4 });
     if (o.bye) K.txt(960, 800, o.bye, { t: o.byeT, size: 64, font: 'k', align: 'center' });
     K.txt(960, 935, CREDIT, { t: t0 + 1.4, size: 40, color: SOFT, align: 'center', silent: true });
     if (o.sources) K.txt(960, 985, 'Sources: ' + o.sources, { t: t0 + 1.6, size: 34, color: SOFT, align: 'center', silent: true });

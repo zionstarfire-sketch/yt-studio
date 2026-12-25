@@ -8,6 +8,6 @@ Three vertical Shorts (1080×1920, under 60 s). #1 and #2 are voiced now in the 
 | 2 | Autocrine vs Paracrine vs Endocrine | explainer | AI voice B | now (`shorts/s2/script.md`) | "Full video on the channel." |
 | 3 | How Cholera Toxin Works (Gs Stuck On) | cut from the owner's recording | owner's real voice | after recording | "Full video on the channel." (add as a text card) |
 
-**Short 3 cut:** VO01 (hook: stream water, litres of stool, gut lining almost normal; first ~10 s) straight into VO23 (the case: Vibrio cholerae → Gsα timer broken → cAMP ↑ → PKA → CFTR → chloride, sodium and water out → ORS). About 50–55 s after pause trimming; if VO23 runs long, drop its last line (ORS). Why this one: it is the video's strongest story, it answers a curiosity search ("how does cholera toxin work") that the title doesn't cover, and the 3D B jammed-switch variant makes a striking vertical visual.
+**Short 3 cut:** VO08 (the toxin breaks the timer → "What happens next?" with a 3-second countdown → cAMP, chloride, sodium, water → healthy cells obeying an order that never ends). About 55 s once the pause is trimmed to 3 s. It stands alone after one text card: "Your gut cells have a switch with a timer." Visuals: 3D D and the stairwell light.
 
 **Posting order:** long video first, then Shorts 3, 1, 2, one a day.

@@ -1,26 +1,43 @@
 [
  {
-  "text": "Exam trap. The names are almost the same, and examiners know it.",
+  "text": "Now, that wasn't the only switch in the building. The one cholera breaks is called Gs, and the s is for stimulate, because it turns that enzyme on.",
   "who": null,
   "start": 0.0,
-  "end": 4.898
+  "end": 11.429
  },
  {
-  "text": "The question says a blistering disease is caused by antibodies against the anchors that fix the skin to its basement membrane. The tempting answer is pemphigus vulgaris.",
+  "text": "There's another one called Gi, and the i is for inhibit. It holds the same enzyme back. So Gs is the accelerator and Gi is the brake, and cyclic AMP goes up or down depending on who's winning.",
   "who": null,
-  "start": 5.498,
-  "end": 16.518
+  "start": 12.029,
+  "end": 27.539
  },
  {
-  "text": "Wrong. Those anchors are hemidesmosomes, half a desmosome, stuck to the layer underneath instead of to another cell. Attack those, and the whole epidermis lifts off in one piece. That's bullous pemphigoid. The blisters are tense, because the roof is thick.",
+  "text": "That's how your heart rate is set. Adrenaline presses a button wired to Gs, and the heart speeds up. The vagus nerve presses one wired to Gi, and it slows down.",
   "who": null,
-  "start": 17.118,
-  "end": 33.853
+  "start": 28.139,
+  "end": 40.792
  },
  {
-  "text": "Pemphigus: cell to cell, soft blisters that burst. Pemphigoid: cell to base, tense blisters.",
+  "text": "So here's one for you. The whooping cough bacterium has a toxin too. It attacks Gi, and it leaves it stuck in the off position. What happens to cyclic AMP?",
   "who": null,
-  "start": 34.453,
-  "end": 40.167
+  "start": 41.392,
+  "end": 53.637
+ },
+ {
+  "pause": true,
+  "start": 54.437,
+  "end": 58.437
+ },
+ {
+  "text": "It goes up as well. Cholera jams the accelerator, and whooping cough cuts the brake.",
+  "who": null,
+  "start": 58.437,
+  "end": 64.559
+ },
+ {
+  "text": "And there's a third one, called Gq, and it uses a different enzyme altogether. That enzyme cuts a fat in the membrane into two pieces, called IP3 and DAG. IP3 goes and opens the cell's calcium stores, so calcium floods in. When adrenaline narrowed the vessels in your skin, that was Gq. The calcium made the muscle in the wall squeeze.",
+  "who": null,
+  "start": 65.159,
+  "end": 90.057
  }
 ]

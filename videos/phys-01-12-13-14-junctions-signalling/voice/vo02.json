@@ -1,32 +1,49 @@
 [
  {
-  "text": "By the end, you'll be able to do three things.",
+  "text": "Let's start with the obvious guess. Maybe water is getting out between the cells.",
   "who": null,
   "start": 0.0,
-  "end": 4.082
+  "end": 5.714
  },
  {
-  "text": "Name the three junctions that hold cells together, and the disease that attacks each one.",
+  "text": "The lining of your gut is one single layer of cells. On one side there's food and bacteria, and on the other side there's your blood. So something has to seal the gaps.",
   "who": null,
-  "start": 4.682,
-  "end": 10.804
+  "start": 6.314,
+  "end": 19.784
  },
  {
-  "text": "Explain the four ways cells send messages, and why the receiving cell decides what a message means.",
+  "text": "Think of the zip on a plastic food bag. Near the top of every cell, proteins from two neighbours meet and zip together, all the way around. That's called a tight junction, and the main proteins are the claudins.",
   "who": null,
-  "start": 11.404,
-  "end": 18.343
+  "start": 20.384,
+  "end": 36.302
  },
  {
-  "text": "And trace a hormone from its receptor to its second messenger. Gs, Gi and Gq, without mixing them up.",
+  "text": "So anything crossing your gut has two choices. It can go between the cells, if the zip lets it past. Or it can go through a cell, in one side and out the other, and then the cell is in charge, because it owns the channels and the pumps.",
   "who": null,
-  "start": 18.943,
-  "end": 26.698
+  "start": 36.902,
+  "end": 56.902
  },
  {
-  "text": "Part one is junctions. Part two is signalling. Part three is receptors.",
+  "text": "And not every zip is closed equally tightly. In the first part of the kidney tubule they're loose, because the job there is to take back a huge amount of salt and water. In your bladder they're very tight. Why would the bladder need that?",
   "who": null,
-  "start": 27.298,
-  "end": 32.196
+  "start": 57.502,
+  "end": 75.869
+ },
+ {
+  "pause": true,
+  "start": 76.669,
+  "end": 79.669
+ },
+ {
+  "text": "Because it stores urine for hours. If the zips were loose, what your kidneys had just thrown away would seep straight back into your blood.",
+  "who": null,
+  "start": 79.669,
+  "end": 89.873
+ },
+ {
+  "text": "So could cholera be opening the zips? It's a fair guess, but that isn't the main problem here. The zips are mostly holding.",
+  "who": null,
+  "start": 90.473,
+  "end": 99.861
  }
 ]

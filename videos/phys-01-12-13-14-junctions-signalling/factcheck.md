@@ -1,5 +1,7 @@
 # Fact-check: Junctions and signalling (PubMed pass, 24 Dec 2026)
 
+> **25 Dec 2026:** the script was rewritten as one lecture. The facts below still hold, but the VO numbers are from the old version; new claims are marked NEW in `script.md`.
+
 Pass done before recording. Every checkable claim in `script.md` is below. Evidence is a PubMed record (PMID, checked through the PubMed connector) or a named textbook where no paper states the basic physiology directly. **No script lines were changed:** nothing was clearly wrong (no ❌). The verified PMIDs were added to `## Sources` in script.md. The WHO cholera fact sheet is not in PubMed. Harris 2012 (Lancet) now covers the same clinical facts with a PMID.
 
 **Result: 38 claims · ✅ 34 · ⚠️ 4 · ❌ 0**

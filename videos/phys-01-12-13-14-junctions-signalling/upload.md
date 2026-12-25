@@ -12,7 +12,7 @@ Title, description (search-phrase chapters, mnemonics, free sheet + practice lin
 
 **Shorts:** Shorts 1 and 2 (AI voice B): Altered content **Yes** + the line "Narrated with an AI text-to-speech voice. Written & reviewed by an MBBS medical student." in each description. Short 3 (cut from the owner's recording): Altered content **No**. All three: Related video = this long video.
 
-**End screen:** next video (Membrane potentials: Nernst, resting potential & Gibbs–Donnan) + subscribe + best-for-viewer. **Cards:** at VO19–VO20 (Gs/Gi/Gq) → the synapse / neurotransmitters video when it's live (receptor types again); at VO21 (GLUT4 callback) → Transport I (diffusion, GLUT); at VO23 (CFTR / ORS callback) → Transport II (pumps, SGLT1).
+**End screen:** next video (Membrane potentials: Nernst, resting potential & Gibbs–Donnan) + subscribe + best-for-viewer. **Cards:** at VO09 (oral rehydration, the sodium–glucose carrier) → Transport II (pumps, SGLT1); at VO14 → Membrane potentials once it is live.
 
 **Schedule:** physiology day (Mon/Tue/Thu) in course order, after Osmosis & Tonicity; Shorts 3, 1, 2 on the following days, one a day. This video's questions also feed the General & Cell Physiology sub-course mock exam (`questions/physiology/phys-01-12-13-14-junctions-signalling.json`).
 

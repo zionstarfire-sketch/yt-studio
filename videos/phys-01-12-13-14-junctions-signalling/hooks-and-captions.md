@@ -3,7 +3,7 @@
 Written by Claude in the house style, with the search doors from `plans/search-strategy.md`. **Picks are in bold.** Owner: type "Gs Gi Gq", "cell signalling", "tight junction vs desmosome" and "second messengers" into the YouTube search bar and screenshot the autocomplete; if one phrase is clearly bigger, it becomes title 1.
 
 ## Opening hook (first 10 seconds)
-1. **"Someone drinks water from a contaminated stream. By the next day they're losing litres of watery stool. The strange part? Their gut lining looks almost normal."** ← used in the script (VO01). Say "cell signalling and second messengers" by 0:30 (VO02 already names Gs, Gi and Gq).
+1. **"A man fills a cup from a stream and drinks it. By the next day he's passing watery stool, litres of it. But look at his gut under a microscope, and it looks almost normal."** ← used in the script (VO01)
 2. "Same hormone, same second, opposite effects. Adrenaline squeezes the vessels in your skin and opens the ones in your muscles. The hormone doesn't decide. The receptor does."
 3. "Gs, Gi, Gq. Three letters that turn up in every pharmacology exam. Here's the one-line rule that sorts every adrenaline and acetylcholine receptor."
 
@@ -19,41 +19,28 @@ Written by Claude in the house style, with the search doors from `plans/search-s
 
 ## Description
 > Gs vs Gi vs Gq and second messengers, explained clearly with cell junctions and cell signalling for physiology exams. Cell signalling pathways (cAMP, IP3, DAG, calcium), G-protein coupled receptors, receptor types and tight junction vs desmosome vs gap junction, in one lecture.
-> Covers: autocrine vs paracrine vs endocrine signalling, the four receptor families (ion channel, GPCR, receptor tyrosine kinase, nuclear receptor), which adrenergic and muscarinic receptors use Gs, Gi and Gq, the insulin receptor, steroid hormone receptors, hormone amplification, pemphigus vulgaris vs bullous pemphigoid, and how cholera toxin and pertussis toxin raise cAMP. For USMLE Step 1, MBBS, PLAB, NCLEX, MCAT, nursing, pharmacy and A-level biology.
+> Covers: autocrine vs paracrine vs endocrine signalling, the four receptor families (ion channel, GPCR, receptor tyrosine kinase, nuclear receptor), the insulin receptor, steroid hormone receptors, hormone amplification, pemphigus vulgaris vs bullous pemphigoid, and how cholera toxin and pertussis toxin raise cAMP. For USMLE Step 1, MBBS, PLAB, NCLEX, MCAT, nursing, pharmacy and A-level biology.
 >
-> 📌 Mnemonics in this video
-> Junctions: Claudins Close · Cadherins Cling · Connexins Connect (seal, stick, share)
-> Signalling: Note to self · the Room · the Phone line · the Radio (autocrine, paracrine, neural, endocrine)
-> Receptor speed: I Get Kinda Nervous (ion channel, G protein, kinase, nuclear)
-> Second messengers: Gs says YES (cAMP ↑) · Gi says NO · Gq calls CALCIUM
-> Receptor → G protein: the twos say no (α2, M2 = Gi) · betas boost (Gs) · the rest go through q (α1, M1, M3)
+> 📌 Remember it with
+> Junctions: the zip (tight), the rivet (desmosome), the tunnel (gap)
+> Signalling: a note to myself · this room · one phone line · the radio (autocrine, paracrine, nerve, hormone)
+> G proteins: a stairwell light with a button outside and a timer in the wall
+> Gs = accelerator · Gi = brake · Gq = calcium
 >
-> 0:00 How cholera toxin causes diarrhoea (hook)
-> 0:00 Learning objectives
-> 0:00 Quick recall: osmolarity vs osmolality
-> 0:00 Types of cell junctions
-> 0:00 Tight junctions: claudins, occludin, gate and fence
-> 0:00 Transcellular vs paracellular transport (leaky vs tight epithelium)
-> 0:00 Desmosomes and pemphigus vulgaris
-> 0:00 Gap junctions and connexins (electrical syncytium)
-> 0:00 Cell junctions mnemonic
-> 0:00 Pemphigus vs pemphigoid (exam trap)
-> 0:00 Checkpoint 1
-> 0:00 Autocrine vs paracrine vs endocrine signalling
-> 0:00 Surface vs intracellular receptors (water-soluble vs lipid-soluble hormones)
-> 0:00 Signal amplification
-> 0:00 Alpha 1 vs beta 2 receptors: why adrenaline constricts and dilates
-> 0:00 Checkpoint 2
-> 0:00 Types of receptors: ion channel, GPCR, kinase-linked, nuclear
+> 0:00 How can a healthy gut lose litres of water? (cholera)
+> 0:00 Tight junctions: transcellular vs paracellular transport
+> 0:00 Desmosomes: pemphigus vs pemphigoid
+> 0:00 Gap junctions, autocrine vs paracrine vs endocrine signalling
+> 0:00 Receptors: why adrenaline constricts and dilates (alpha 1 vs beta 2)
 > 0:00 How G-protein coupled receptors work (GDP vs GTP)
+> 0:00 Cyclic AMP, second messengers and signal amplification
+> 0:00 How cholera toxin works
+> 0:00 How oral rehydration solution works (SGLT1)
 > 0:00 Gs vs Gi vs Gq: cAMP, IP3, DAG and calcium
-> 0:00 Adrenergic and muscarinic receptors: which G protein?
-> 0:00 Insulin receptor: receptor tyrosine kinase
-> 0:00 Nuclear receptors: steroid and thyroid hormones
-> 0:00 How cholera toxin works (Gs stuck on)
-> 0:00 Cholera toxin vs pertussis toxin
-> 0:00 Checkpoint 3
-> 0:00 Recap and final question
+> 0:00 Types of receptors: ion channel, GPCR, insulin receptor, steroid receptor
+> 0:00 Explain it yourself: the whole case
+> 0:00 Cell junctions and G proteins in exam words (milrinone question)
+> 0:00 The whole idea in one line
 >
 > Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 >
@@ -93,11 +80,11 @@ Each Short's title is a different topic's exact search phrase. Add **Related vid
 - **Related video:** link the long video.
 - **Description line:** Narrated with an AI text-to-speech voice. Written & reviewed by an MBBS medical student.
 
-### Short 3 · How Cholera Toxin Works (owner's recorded voice, cut from VO01 + VO23)
+### Short 3 · How Cholera Toxin Works (owner's recorded voice, cut from VO01 + VO08)
 - **Title:** How Cholera Toxin Works (Gs Stuck On) #shorts
-- **Hook line:** "Someone drinks water from a contaminated stream. By the next day they're losing litres of watery stool."
-- **Hook card:** ONE JAMMED SWITCH
-- **Caption:** Cholera doesn't destroy the gut. It jams one switch: Gs → cAMP → CFTR 💧 Full lesson: related video.
+- **Hook line:** "The bacteria he swallowed make a poison, and it's called cholera toxin."
+- **Hook card:** THE BROKEN TIMER
+- **Caption:** Cholera doesn't destroy the gut. It breaks the timer on one switch: Gs → cAMP → CFTR 💧 Full lesson: related video.
 - **Hashtags:** #microbiology #USMLE #pharmacology #medstudent #shorts
 - **Related video:** link the long video.
 - **Description line:** Written & reviewed by an MBBS medical student. Educational content, not medical advice. (Real voice: no AI disclosure.)

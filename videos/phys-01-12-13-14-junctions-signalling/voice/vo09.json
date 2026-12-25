@@ -1,20 +1,43 @@
 [
  {
-  "text": "Here's the whole part on one line.",
+  "text": "So what do we do for him? We can't easily fix the switches. His gut will have to grow new cells, and that takes a few days. We need to keep him alive until then.",
   "who": null,
   "start": 0.0,
-  "end": 2.857
+  "end": 14.286
  },
  {
-  "text": "Claudins close. Cadherins cling. Connexins connect.",
+  "text": "The water has to go back in, and plain water isn't absorbed well enough on its own. We need something that pulls it across.",
   "who": null,
-  "start": 3.457,
-  "end": 5.906
+  "start": 14.886,
+  "end": 24.682
  },
  {
-  "text": "Tight junctions seal, desmosomes stick, gap junctions share.",
+  "text": "Your gut has a carrier that only works when it's holding sodium and sugar at the same time. It takes them both in together. And cyclic AMP doesn't switch that carrier off.",
   "who": null,
-  "start": 6.506,
-  "end": 9.771
+  "start": 25.282,
+  "end": 38.343
+ },
+ {
+  "text": "So what would you put in his drink?",
+  "who": null,
+  "start": 38.943,
+  "end": 42.208
+ },
+ {
+  "pause": true,
+  "start": 43.008,
+  "end": 47.008
+ },
+ {
+  "text": "Sugar and salt, in clean water, in the right amounts. The carrier takes the sugar and the sodium in, and water follows them. It's called oral rehydration solution, and it has saved millions of lives. If he's too sick to drink, the fluid goes into a vein first.",
+  "who": null,
+  "start": 47.008,
+  "end": 66.6
+ },
+ {
+  "text": "And it only works because the cells aren't damaged. The thing that made this disease so strange is also what makes it so treatable.",
+  "who": null,
+  "start": 67.2,
+  "end": 76.996
  }
 ]

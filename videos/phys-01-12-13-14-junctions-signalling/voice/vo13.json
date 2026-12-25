@@ -1,32 +1,55 @@
 [
  {
-  "text": "Now think about the radio again. Every tissue receives the broadcast, so why doesn't every tissue respond?",
+  "text": "Now the names, the way an examiner wants them.",
   "who": null,
   "start": 0.0,
-  "end": 6.939
+  "end": 3.673
  },
  {
-  "text": "Because a cell only responds if it has a receptor for that chemical. No receptor, no effect. The receptor is the radio that's tuned in.",
+  "text": "Tight junctions seal the space between epithelial cells. They act as a gate for the paracellular route, which means between the cells, and as a fence that keeps the top and the bottom of the cell different. Going through the cell is called transcellular.",
   "who": null,
-  "start": 7.739,
-  "end": 17.943
+  "start": 4.273,
+  "end": 22.233
  },
  {
-  "text": "And where the receptor sits depends on the chemical. Water-soluble messengers, like peptide hormones and adrenaline, can't cross the lipid bilayer. Their receptors sit on the cell surface.",
+  "text": "Desmosomes anchor cells to each other through cadherins, linked to intermediate filaments. Antibodies against desmoglein, which is one of those cadherins, cause pemphigus vulgaris. Antibodies against hemidesmosomes cause bullous pemphigoid.",
   "who": null,
-  "start": 18.543,
-  "end": 29.971
+  "start": 22.833,
+  "end": 35.078
  },
  {
-  "text": "Steroids slip straight through the membrane, and thyroid hormone is carried in. Either way, their receptors are inside the cell.",
+  "text": "Gap junctions are channels made of connexins, and they connect the cytoplasm of two cells.",
   "who": null,
-  "start": 30.571,
-  "end": 38.735
+  "start": 35.678,
+  "end": 41.8
  },
  {
-  "text": "In your exam, write: a ligand binds a specific receptor; water-soluble ligands use membrane receptors, lipid-soluble ligands use intracellular receptors.",
+  "text": "A G protein is activated when its alpha subunit swaps GDP for GTP, and it switches itself off through its own GTPase activity. Gs raises cyclic AMP, Gi lowers it, and Gq works through phospholipase C, IP3 and calcium.",
   "who": null,
-  "start": 39.335,
-  "end": 47.498
+  "start": 42.4,
+  "end": 58.318
+ },
+ {
+  "text": "And the one that ties it together. Cholera toxin blocks the GTPase activity of Gs alpha, so cyclic AMP stays high and the CFTR chloride channel stays open.",
+  "who": null,
+  "start": 59.218,
+  "end": 70.647
+ },
+ {
+  "text": "One last question, the kind they like. A drug blocks the enzyme that breaks down cyclic AMP. In the heart, does it act more like adrenaline, or more like the vagus?",
+  "who": null,
+  "start": 71.247,
+  "end": 83.9
+ },
+ {
+  "pause": true,
+  "start": 84.7,
+  "end": 89.7
+ },
+ {
+  "text": "Like adrenaline. If cyclic AMP isn't broken down, it stays high, and that's what the accelerator does. The heart squeezes harder, and that's how a drug called milrinone works.",
+  "who": null,
+  "start": 89.7,
+  "end": 101.537
  }
 ]

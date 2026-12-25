@@ -1,6 +1,5 @@
 # Scripts still in the old style: hidden from the /record page until Claude has rewritten them as lectures
 # (guides/script-style.md, "Teach like a lecturer"). One folder per line; delete the line when its rewrite is done.
-phys-01-12-13-14-junctions-signalling
 ana-01-01-04-terminology
 phys-01-15-16-17-membrane-potentials
 phys-02-02-03-04-action-potential
