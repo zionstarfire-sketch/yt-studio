@@ -97,7 +97,7 @@ Each Short is titled with a phrase the long title doesn't carry, and links to th
 
 ### Short 3 · cut from the owner's recorded main video (VO16)
 - **Title:** Why Can't You Drink Seawater? (Osmosis Explained)
-- **Spoken hook (from VO16):** "Seawater is roughly three to four times as concentrated as your plasma."
+- **Spoken hook (from VO16):** "Seawater is roughly three to four times as concentrated as your plasma." (built 25 Dec, 26 s: `shorts/s3`)
 - **Hook card:** WHY SEAWATER DEHYDRATES YOU
 - **Caption:** Your kidneys lose the trade 🌊 Water chases particles, and here the particles win.
 - **Hashtags:** #osmosis #physiology #biology #medstudent #alevelbiology
