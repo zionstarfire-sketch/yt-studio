@@ -10,7 +10,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors follow
 *Search door 3 (say the phrase):* VO04 says "osmosis", VO08 says "osmolarity… osmolality", VO13 says "isotonic… hypotonic… hypertonic" within its first lines; VO01 doesn't say the main title phrase in the first 30 s, so if the owner wants it, add one line to VO02: "Hypotonic, hypertonic and isotonic solutions, osmolarity and osmolality, all in one go."
 
 ## Title options
-1. **Hypotonic vs Hypertonic vs Isotonic Solutions | Osmosis, Osmolarity vs Osmolality & Tonicity Explained** (biggest search phrase, natural "X vs Y")
+1. **Hypotonic vs Hypertonic vs Isotonic Solutions | Osmosis, Osmolarity vs Osmolality & Tonicity** (biggest search phrase, natural "X vs Y")
 2. Osmolarity vs Osmolality, Tonicity and Cell Volume Regulation | Physiology Lecture for Med Students
 3. Why Plain Water Can Swell Your Brain: Osmosis, Tonicity & Low Sodium Explained
 
