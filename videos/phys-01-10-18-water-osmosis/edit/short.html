@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html><head><meta charset="utf-8">
-<!-- Vertical Shorts for Water · osmosis: short.html?s=N (1-2). Voice: shorts/sN/voice/vo01.json.
+<!-- Vertical Shorts for Water · osmosis: short.html?s=N (1-3). Voice: shorts/sN/voice/vo01.json.
      Clips: 'new:NN' (16:9 Flow frames) or '3d:NN' (edit/3d.html frame sets), with start second and crop centre. -->
 <style>
 @font-face{font-family:Kalam;font-weight:700;src:url(/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
@@ -48,6 +48,8 @@ const CFG={
  2:{hook:'The <span class="hlw">urea</span> trap',clips:[[0,'3d:02|0.3|50%'],[2,'3d:02|22.5|70%'],[4,'3d:02|26.5|67%'],[5,'3d:02|9|67%'],[6,'3d:02|0.5|50%']],
     quiz:{opts:['A  nothing','B  it shrivels','C  swells and bursts'],cues:['A:','B:','C:'],answer:2,until:2},
     sticky:{3:'urea walks in · water follows',5:'isosmotic ≠ isotonic',6:'only particles that stay out count'}},
+ 3:{hook:'Why can\'t you drink <span class="hlw">seawater</span>?',clips:[[0,'new:03|0|50%'],[1,'3d:01|2|50%'],[2,'new:04|1|50%'],[3,'new:03|3|50%'],[4,'3d:01|8|60%']],
+    sticky:{0:'sea ≈ 1,000+ · plasma ≈ 290',1:'salt in → kidneys must clear it',2:'costs more water than you drank',3:'= net water loss'}},
 };
 const cfg=CFG[S_ID];let T,END,chunks=[],clips=[],sfx=[],counts={};
 function lt(i){return LEAD+T[i].start} function le(i){return LEAD+T[i].end}
