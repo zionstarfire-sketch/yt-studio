@@ -79,11 +79,16 @@ if (fs.existsSync(orderFile)) for (const l of fs.readFileSync(orderFile, 'utf8')
   if (m) ORDER.set(m[2], Number(m[1]));
 }
 
+// Scripts waiting for a rewrite (web/content/record-hold.txt, one folder per line) are left off the page.
+const holdFile = path.join(WEB, 'content', 'record-hold.txt');
+const HOLD = new Set(fs.existsSync(holdFile) ? fs.readFileSync(holdFile, 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')) : []);
+
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 const index = [];
 const folders = fs.existsSync(videosDir) ? fs.readdirSync(videosDir).filter((d) => !d.startsWith('_')).sort() : [];
 for (const folder of folders) {
+  if (HOLD.has(folder)) continue;
   const dir = path.join(videosDir, folder);
   if (!fs.existsSync(path.join(dir, 'voice', 'RECORD.md')) || !fs.existsSync(path.join(dir, 'script.md'))) continue;
   const script = fs.readFileSync(path.join(dir, 'script.md'), 'utf8');

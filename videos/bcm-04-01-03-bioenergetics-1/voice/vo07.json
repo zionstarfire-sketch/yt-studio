@@ -1,26 +1,49 @@
 [
  {
-  "text": "So how does a cell make an uphill reaction go? It couples it to a bigger downhill one.",
+  "text": "But now we've got a debt. Every time ATP falls to ADP, somebody has to push it back up. That's thirty uphill, so by our own rule, it has to be tied to something that falls further than thirty.",
   "who": null,
   "start": 0.0,
-  "end": 7.347
+  "end": 15.918
  },
  {
-  "text": "Back to the analogy. A waterfall turns a wheel, and the wheel lifts a bucket uphill. It works as long as the fall is bigger than the lift.",
+  "text": "A few molecules can do it directly. One of them is in your muscles, and it's called creatine phosphate. When its phosphate comes off, it drops about forty-three.",
   "who": null,
-  "start": 7.947,
-  "end": 19.376
+  "start": 16.518,
+  "end": 27.947
  },
  {
-  "text": "In a cell, the waterfall is usually ATP being split. The bucket is the reaction that wouldn't go alone.",
+  "text": "So can creatine phosphate rebuild ATP?",
   "who": null,
-  "start": 19.976,
-  "end": 27.731
+  "start": 28.547,
+  "end": 30.996
  },
  {
-  "text": "In your exam, write: an endergonic reaction is driven by coupling it to an exergonic one, usually ATP hydrolysis, so that the overall delta G is negative.",
+  "pause": true,
+  "start": 31.796,
+  "end": 34.796
+ },
+ {
+  "text": "Yes. Forty-three down is enough to pay for thirty up. That's what covers the first few seconds of a sprint, before the slower machinery gets going.",
   "who": null,
-  "start": 28.331,
-  "end": 39.351
+  "start": 34.796,
+  "end": 45.408
+ },
+ {
+  "text": "Two others turn up when you break down sugar. They have long names, phosphoenolpyruvate and one, three-bisphosphoglycerate, but all you need is that they sit above ATP. So they can hand it a phosphate, and it still runs downhill.",
+  "who": null,
+  "start": 46.008,
+  "end": 61.927
+ },
+ {
+  "text": "And it explains why ATP is so useful. It sits in the middle. Molecules above it can fill it up, and it can pay for the ones below it, like our sugar with a phosphate on.",
+  "who": null,
+  "start": 62.527,
+  "end": 77.22
+ },
+ {
+  "text": "But this is a small income. It only makes a little ATP for each sugar. Most of that huge drop, the two thousand eight hundred, hasn't been touched yet. To get at that, we need to look at what burning really is.",
+  "who": null,
+  "start": 77.82,
+  "end": 94.963
  }
 ]

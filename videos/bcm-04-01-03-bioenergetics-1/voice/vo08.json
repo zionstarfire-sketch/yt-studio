@@ -1,38 +1,43 @@
 [
  {
-  "text": "The classic example. The first step of glycolysis.",
+  "text": "Think about an iron bolt going rusty. We say it's reacting with oxygen, but underneath, something simpler is happening. Oxygen is pulling electrons away from the iron.",
   "who": null,
   "start": 0.0,
-  "end": 3.265
+  "end": 11.02
  },
  {
-  "text": "Glucose plus phosphate makes glucose six-phosphate. Delta G nought prime is plus thirteen point eight kilojoules per mole. Uphill. On its own, it barely happens.",
+  "text": "That's what burning is too. Sugar holds its electrons loosely, and oxygen wants them badly. So when the electrons go from the sugar to the oxygen, they fall. That fall is the whole two thousand eight hundred.",
   "who": null,
-  "start": 3.865,
-  "end": 14.069
+  "start": 11.62,
+  "end": 26.722
  },
  {
-  "text": "ATP to ADP plus phosphate. Minus thirty point five. Downhill.",
+  "text": "Losing electrons is called oxidation. Gaining them is called reduction. They always happen together, because an electron that leaves one molecule has to land on another.",
   "who": null,
-  "start": 14.669,
-  "end": 18.751
+  "start": 27.322,
+  "end": 37.935
  },
  {
-  "text": "Add them. Plus thirteen point eight, minus thirty point five. Minus sixteen point seven.",
+  "text": "The words are easy to mix up, so use this one. OIL RIG. Oxidation is loss, reduction is gain.",
   "who": null,
-  "start": 19.351,
-  "end": 25.065
+  "start": 38.535,
+  "end": 46.29
  },
  {
-  "text": "So glucose plus ATP gives glucose six-phosphate plus ADP, at minus sixteen point seven. It runs.",
+  "text": "In a fire, the electrons jump from sugar to oxygen in one go, and everything comes out as heat. So if you were designing a cell, and you wanted to catch that energy, what would you change?",
   "who": null,
-  "start": 25.665,
-  "end": 32.196
+  "start": 46.89,
+  "end": 61.992
  },
  {
-  "text": "One catch. The numbers only add if one enzyme really links the two. Here, hexokinase hands the phosphate straight from ATP to glucose.",
+  "pause": true,
+  "start": 62.792,
+  "end": 67.792
+ },
+ {
+  "text": "You'd never let them fall in one jump. You'd bring them down a staircase, and put a wheel on the steps.",
   "who": null,
-  "start": 32.796,
-  "end": 42.184
+  "start": 67.792,
+  "end": 76.363
  }
 ]

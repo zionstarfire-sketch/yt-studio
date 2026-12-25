@@ -1,7 +1,7 @@
-# Script style: clear lecture (house style)
+# Script style: teach like a lecturer (house style)
 
 ## Teach like a lecturer (24 Dec 2026): this comes first
-The owner, twice: *"those scripts are too flat"* and *"it sounds like reading a textbook and just spitting random facts, we need it to teach like a real lecturer."* Reference: `videos/phys-01-10-18-water-osmosis/tests/lecture/script.md` (waiting for the owner's OK before other scripts are rewritten). Where this conflicts with v2 or Test A below, this wins. Accuracy, sources and the banned phrases don't change.
+The owner, twice: *"those scripts are too flat"* and *"it sounds like reading a textbook and just spitting random facts, we need it to teach like a real lecturer."* **Approved by the owner on 25 Dec 2026 as the house style from video 6.** References: `guides/lecture-sample.md` (the approved sample) and `videos/bcm-04-01-03-bioenergetics-1/script.md`. Where this conflicts with v2 or Test A below, this wins. Accuracy, sources and the banned phrases don't change.
 
 **Plan before writing:** finish the sentence "This video teaches one thing: ___". Then list the 5–8 steps a student needs to get there, in the order they need them. A fact that isn't one of those steps goes to the PDF, a Short or another video, even if examiners like it.
 

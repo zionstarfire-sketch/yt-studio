@@ -1,26 +1,25 @@
 [
  {
-  "text": "Part two. ATP.",
+  "text": "So let's go back to that sugar cube, and I'd like you to finish this one. The cube on the table and the sugar in your cells fall by exactly the same amount. Tell me out loud why yours doesn't need a flame, and why you get work out of it.",
   "who": null,
   "start": 0.0,
-  "end": 1.224
+  "end": 20.816
  },
  {
-  "text": "Your muscles don't run on glucose or fat directly. They're paid in ATP.",
-  "who": null,
-  "start": 1.824,
-  "end": 7.131
+  "pause": true,
+  "start": 21.416,
+  "end": 26.416
  },
  {
-  "text": "Here's the analogy for this part. Think of money. Fat and glycogen are your savings account. Big, but slow to get at. ATP is the cash in your hand. Small, spent in seconds, and constantly topped up.",
+  "text": "Here's roughly what I'd want to hear. It doesn't need a flame, because enzymes lower the bump. And you get work, because the electrons come down in steps instead of one jump. Some of each step is used to rebuild ATP, and then ATP is tied to the uphill jobs.",
   "who": null,
-  "start": 7.731,
-  "end": 22.833
+  "start": 26.416,
+  "end": 46.824
  },
  {
-  "text": "The cell earns cash by breaking down food, and spends it on contraction, pumps and building molecules.",
+  "text": "If you had the enzymes, the steps and the ATP in there somewhere, you've got it. If one was missing, that's the part to listen to again.",
   "who": null,
-  "start": 23.433,
-  "end": 30.371
+  "start": 47.424,
+  "end": 58.445
  }
 ]

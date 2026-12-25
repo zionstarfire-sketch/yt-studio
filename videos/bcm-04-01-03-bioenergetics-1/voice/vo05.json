@@ -1,38 +1,54 @@
 [
  {
-  "text": "Free energy is the part of a reaction's energy that can do work. Delta G is the change in it.",
+  "text": "You might have an objection here. The sugar itself is a waterfall of two thousand eight hundred. Why bother with ATP at all? Why not tie the jobs straight to the sugar?",
   "who": null,
   "start": 0.0,
-  "end": 8.163
+  "end": 13.061
  },
  {
-  "text": "If delta G is negative, the products are lower. Energy is released. The reaction can happen on its own. That's exergonic.",
-  "who": null,
-  "start": 8.763,
-  "end": 17.335
+  "pause": true,
+  "start": 13.861,
+  "end": 16.861
  },
  {
-  "text": "If delta G is positive, the products are higher. Energy must be put in. That's endergonic.",
+  "text": "Because it's far too big. It would be like paying for a cup of coffee with a gold bar and never getting any change. The job needed fourteen. You'd waste nearly all of the rest as heat.",
   "who": null,
-  "start": 17.935,
-  "end": 24.465
+  "start": 16.861,
+  "end": 31.963
  },
  {
-  "text": "And if delta G is zero, nothing is changing overall. The reaction is at equilibrium.",
+  "text": "ATP is the small change. Thirty at a time is enough to pay for most jobs, with only a little left over.",
   "who": null,
-  "start": 25.065,
-  "end": 31.188
+  "start": 32.563,
+  "end": 41.543
  },
  {
-  "text": "Memory trick. EXergonic, energy EXits. ENdergonic, energy ENters.",
+  "text": "And because it's change, you don't keep much of it. You're carrying maybe a hundred grams of ATP right now. But over a day, even a lazy one, you'll go through something close to your own body weight of it.",
   "who": null,
-  "start": 31.788,
-  "end": 35.053
+  "start": 42.143,
+  "end": 58.469
  },
  {
-  "text": "In your exam, write: a reaction with a negative delta G is exergonic and spontaneous. A reaction with a positive delta G is endergonic and needs an input of energy.",
+  "text": "So how can both of those be true?",
   "who": null,
-  "start": 35.653,
-  "end": 47.898
+  "start": 59.069,
+  "end": 62.335
+ },
+ {
+  "pause": true,
+  "start": 63.135,
+  "end": 66.135
+ },
+ {
+  "text": "The same molecules get used again and again. ATP loses a phosphate and becomes ADP. The energy from food puts the phosphate back on. Each one goes round hundreds of times a day.",
+  "who": null,
+  "start": 66.135,
+  "end": 79.604
+ },
+ {
+  "text": "So don't think of ATP as a store of energy. Your stores are fat and glycogen. ATP is what's in your pocket.",
+  "who": null,
+  "start": 80.204,
+  "end": 89.184
  }
 ]

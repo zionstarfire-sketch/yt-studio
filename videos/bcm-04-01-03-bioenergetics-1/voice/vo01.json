@@ -1,20 +1,32 @@
 [
  {
-  "text": "Strike a match. A sliver of wood meets oxygen, and its energy comes out all at once, as heat and light.",
+  "text": "Put a sugar cube on a table and leave it there. Come back in a year, and it's still a sugar cube.",
   "who": null,
   "start": 0.0,
-  "end": 8.571
+  "end": 8.98
  },
  {
-  "text": "Your cells burn glucose with oxygen too. Same total energy.",
+  "text": "Now eat one. Within a few hours, your cells will have turned a lot of that sugar into carbon dioxide and water. That's exactly what you'd get if you burned it in a fire.",
   "who": null,
-  "start": 9.171,
-  "end": 13.253
+  "start": 9.58,
+  "end": 23.457
  },
  {
-  "text": "But if they let it out like a match, you'd cook. So they release it in small steps, and catch a lot of it in one molecule. Today is about how.",
+  "text": "And that should bother you. A fire needs hundreds of degrees. You did it at thirty-seven, soaking wet, and you didn't even get warm enough to notice.",
   "who": null,
-  "start": 13.853,
-  "end": 26.506
+  "start": 24.057,
+  "end": 35.078
+ },
+ {
+  "text": "There's a second strange thing. When a fire burns sugar, all you get is heat and light. When you burn it, you get to walk, and think, and build new cells.",
+  "who": null,
+  "start": 35.678,
+  "end": 48.331
+ },
+ {
+  "text": "So how does your body burn sugar without a fire, and how does it get work out of it instead of just heat? That's really what bioenergetics is about, and we can answer it with one idea.",
+  "who": null,
+  "start": 48.931,
+  "end": 64.033
  }
 ]

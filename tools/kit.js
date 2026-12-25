@@ -111,7 +111,9 @@ function Kit(cfg) {
   K.box = (x, y, w, h, t, o = {}) => K.path(`M${x} ${y} L${x + w} ${y - 3} L${x + w + 3} ${y + h} L${x - 2} ${y + h + 3} Z`, { t, dur: 0.5, width: 5, ...o });
   K.img = (src, x, y, h, o = {}) => { const d = document.createElement('img'); d.src = src; d.className = 'theo'; d.style.left = x + 'px'; d.style.top = y + 'px'; d.style.height = h + 'px';
     host().appendChild(d); const it = own({ el: d, tin: o.t, tout: o.out, kind: 'theo', dur: 0.5, bob: o.bob !== false }); if (o.sfx !== false) K.sfx.push({ t: o.t, s: 'ui/pop-in', v: 0.4 }); return it; };
-  K.theo = (pose, x, y, h, o = {}) => K.img(`/characters/theo/poses/theo_${pose}_cut.png`, x, y, h, o);
+  // Theo's look: scrubs (20 poses, characters/theo/README.md) from video 6 on; videos 1-5 keep the first look (owner, 25 Dec 2026).
+  const theoDir = /\/phys-01-(01|04|06|08|10)-/.test(cfg.vid) ? 'poses' : 'scrubs';
+  K.theo = (pose, x, y, h, o = {}) => K.img(`/characters/theo/${theoDir}/theo_${pose}_cut.png`, x, y, h, o);
 
   // ---------- clips on the card ----------
   // ref 'v1:06' = shot06 of set v1. If that set has no frames yet the card shows a placeholder with o.label.
@@ -306,7 +308,7 @@ function Kit(cfg) {
     if (o.sub) K.txt(560, 590, o.sub, { t: o.titleT + 1, size: 46, color: SOFT, align: 'center' });
     K.path('M1430 470 a170 170 0 1 0 -340 0 a170 170 0 1 0 340 0', { t: t0 + 0.8, dur: 0.7, width: 6, dash: '18 16' });
     K.txt(1260, 400, 'subscribe', { t: t0 + 1.0, size: 56, font: 'k', align: 'center' });
-    K.theo('wave', 1450, 560, 520, { t: t0 + 0.4 });
+    K.theo('wave', theoDir === 'scrubs' ? 1375 : 1450, 560, 520, { t: t0 + 0.4 });
     if (o.bye) K.txt(960, 800, o.bye, { t: o.byeT, size: 64, font: 'k', align: 'center' });
     K.txt(960, 935, CREDIT, { t: t0 + 1.4, size: 40, color: SOFT, align: 'center', silent: true });
     if (o.sources) K.txt(960, 985, 'Sources: ' + o.sources, { t: t0 + 1.6, size: 34, color: SOFT, align: 'center', silent: true });

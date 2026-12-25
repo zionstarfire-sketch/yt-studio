@@ -1,26 +1,49 @@
 [
  {
-  "text": "Exam trap. A big negative delta G means a fast reaction. It's tempting. It's wrong.",
+  "text": "For that, you have to keep the electrons away from oxygen until you're ready. So the cell doesn't give them to oxygen at all. It gives them to a carrier.",
   "who": null,
   "start": 0.0,
-  "end": 6.122
+  "end": 12.245
  },
  {
-  "text": "Delta G tells you whether a reaction can go, and how much energy it releases. Not how fast.",
+  "text": "The main carrier is called NAD. Picture an empty taxi. An enzyme takes two electrons off a piece of sugar, along with hydrogen, and puts them into the taxi. A loaded one is called NADH.",
   "who": null,
-  "start": 6.722,
-  "end": 14.069
+  "start": 12.845,
+  "end": 27.131
  },
  {
-  "text": "Glucose in air has a huge negative delta G for burning, and it still doesn't catch fire. It needs a push over the activation energy first. In the cell, enzymes give that push.",
+  "text": "There's a second carrier, FAD, which does the same job, but it stays attached to its enzyme. When it's loaded it's FADH two.",
   "who": null,
-  "start": 14.669,
-  "end": 28.139
+  "start": 27.731,
+  "end": 37.118
  },
  {
-  "text": "And enzymes change the speed, never delta G.",
+  "text": "The enzymes that load them are called dehydrogenases, because what you see leaving the sugar is hydrogen. But the electrons are what we care about.",
   "who": null,
-  "start": 28.739,
-  "end": 32.004
+  "start": 37.718,
+  "end": 47.922
+ },
+ {
+  "text": "And look at what hasn't happened. We've oxidised the sugar, and oxygen hasn't been anywhere near it. So if you ever learned that oxidation means adding oxygen, let that go. It means losing electrons, and here a taxi took them.",
+  "who": null,
+  "start": 48.522,
+  "end": 64.849
+ },
+ {
+  "text": "Your body builds NAD from a vitamin, niacin, which is vitamin B three. So what would you expect if somebody's diet had almost none of it?",
+  "who": null,
+  "start": 65.449,
+  "end": 76.061
+ },
+ {
+  "pause": true,
+  "start": 76.861,
+  "end": 80.861
+ },
+ {
+  "text": "They'd run short of taxis. The tissues that suffer first are the ones that need the most energy or replace themselves the fastest, so it's the skin, the gut and the brain. You get dermatitis, diarrhoea and dementia, and the disease is called pellagra.",
+  "who": null,
+  "start": 80.861,
+  "end": 98.82
  }
 ]

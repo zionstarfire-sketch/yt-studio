@@ -1,25 +1,49 @@
 [
  {
-  "text": "Checkpoint one. Pause and answer.",
+  "text": "So now we've got loaded taxis, and we've got oxygen waiting at the bottom. How far is the fall between them?",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 8.571
  },
  {
-  "text": "A reaction in the cell has a delta G nought prime of plus five kilojoules per mole, yet it runs forward. What's the best explanation? A: the enzyme makes delta G nought prime negative. B: its products are removed quickly, so the actual delta G is negative. C: positive delta G reactions always run slowly forward. D: the reaction is at equilibrium.",
+  "text": "For electrons, we measure height in volts. It's a bit like a battery. The number is called the redox potential, and the only catch is that the scale is upside down. More negative means higher up, and more willing to give electrons away.",
   "who": null,
-  "start": 2.641,
-  "end": 27.947
+  "start": 9.371,
+  "end": 26.922
+ },
+ {
+  "text": "NADH is near the top, at about minus nought point three. Oxygen is at the bottom, at about plus nought point eight. So the drop is a little over one volt.",
+  "who": null,
+  "start": 27.522,
+  "end": 40.176
+ },
+ {
+  "text": "One volt sounds tiny. But for two electrons, that comes to about two hundred and twenty kilojoules per mole. And one ATP costs about thirty to rebuild.",
+  "who": null,
+  "start": 40.776,
+  "end": 51.796
+ },
+ {
+  "text": "So roughly how many ATP could one NADH pay for, if nothing was wasted?",
+  "who": null,
+  "start": 52.396,
+  "end": 58.11
  },
  {
   "pause": true,
-  "start": 28.547,
-  "end": 31.547
+  "start": 58.91,
+  "end": 62.91
  },
  {
-  "text": "It's B. Delta G nought prime is only for standard conditions. Keep the products low, and the real delta G drops below zero. A is wrong, because enzymes never change delta G.",
+  "text": "About seven. A real cell gets two and a half or so, because some is always lost as heat, and because ATP costs more than thirty to rebuild under the conditions inside a cell. But you can see why the cell goes to all this trouble.",
   "who": null,
-  "start": 31.547,
-  "end": 44.608
+  "start": 62.91,
+  "end": 81.686
+ },
+ {
+  "text": "The staircase itself is in your mitochondria. It's called the electron transport chain, and how it turns the wheel deserves its own lesson.",
+  "who": null,
+  "start": 82.286,
+  "end": 91.673
  }
 ]

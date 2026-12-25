@@ -1,38 +1,37 @@
 [
  {
-  "text": "This is the channel's first biochemistry video. From now on, biochemistry videos join the physiology ones, in the same format.",
+  "text": "Think about water on a hill. It runs down by itself. It never climbs back up by itself.",
   "who": null,
   "start": 0.0,
-  "end": 8.163
+  "end": 7.347
  },
  {
-  "text": "By the end of this one you'll be able to do three things.",
+  "text": "Chemical reactions are the same. Every set of molecules sits at some height, and by height I mean how much energy it has available to do work. That's called free energy. If the products sit lower than what you started with, the reaction can run by itself. If they sit higher, it can't.",
   "who": null,
-  "start": 8.763,
-  "end": 14.069
+  "start": 7.947,
+  "end": 29.58
  },
  {
-  "text": "Use delta G to say whether a reaction will go, and add two reactions to show how ATP pays for one that won't.",
+  "text": "So the only thing we need to know is how far it drops from start to finish. We call that delta G. If delta G is negative, we ended up lower, so it can go.",
   "who": null,
-  "start": 14.669,
-  "end": 24.057
+  "start": 30.18,
+  "end": 44.465
  },
  {
-  "text": "Explain why ATP carries so much energy, and rank the high-energy compounds above and below it.",
+  "text": "Now, sugar and oxygen sit at the top of an enormous hill. Carbon dioxide and water are at the bottom. The drop is about two thousand eight hundred kilojoules for every mole of sugar.",
   "who": null,
-  "start": 24.657,
-  "end": 31.188
+  "start": 45.065,
+  "end": 58.943
  },
  {
-  "text": "And follow electrons onto NAD and FAD, then read a redox potential.",
+  "text": "So here's the problem. If it's that far downhill, why is the sugar cube still sitting on the table?",
   "who": null,
-  "start": 31.788,
-  "end": 36.686
+  "start": 59.543,
+  "end": 67.298
  },
  {
-  "text": "Three parts, a checkpoint after each.",
-  "who": null,
-  "start": 37.286,
-  "end": 39.735
+  "pause": true,
+  "start": 68.098,
+  "end": 72.098
  }
 ]

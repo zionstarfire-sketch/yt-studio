@@ -12,8 +12,8 @@ Title, description (chapters as search phrases, mnemonics, free sheet, practice 
 **Altered content:** **No** for the main video (the owner's own recorded voice). **Yes** for Shorts 1 and 2 (AI text-to-speech voice B; disclosure line in their descriptions). No for Short 3 (cut from the owner's recording).
 **Playlist (new, named for search):** **Biochemistry** (the channel's subject playlist; this is its first video) — also add to "Bioenergetics and Oxidative Phosphorylation (Biochemistry)" for the sub-course. Consider a channel "Biochemistry" section on the home page once 3 videos are up.
 
-**End screen (last 20 s, VO28):** next video (Pyruvate dehydrogenase & the Krebs cycle) + subscribe. Credit line "Written & reviewed by an MBBS medical student" and sources on screen (`CREDIT` in `tools/kit.js`).
-**Cards:** at VO03 (quick recall) → Membrane Transport II (Na⁺/K⁺ pump, SGLT1); at VO16 (creatinine) → none yet (renal physiology later); at VO24 ("the electron transport chain video") → Bioenergetics III (ETC & ATP synthase) once published; at VO28 → Pyruvate dehydrogenase & the Krebs cycle once published.
+**End screen (last 20 s, VO13):** next video (Pyruvate dehydrogenase & the Krebs cycle) + subscribe. Credit line "Written & reviewed by an MBBS medical student" and sources on screen (`CREDIT` in `tools/kit.js`).
+**Cards:** at VO10 (electron transport chain) → Bioenergetics III (ETC & ATP synthase) once published; at VO13 → Pyruvate dehydrogenase & the Krebs cycle once published.
 
 **Schedule:** one of the week's 5 main videos (the first biochemistry slot; post it on a different day from the physiology videos so it is the top upload for a day). Shorts one a day after it (order 2, 1, 3; Short 3 only after the owner's recording is cut). The sub-course mock exam (Bioenergetics and Oxidative Phosphorylation, ~50 questions) draws from `questions/biochemistry/bcm-04-01-03-bioenergetics-1.json`.
 

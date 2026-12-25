@@ -1,26 +1,49 @@
 [
  {
-  "text": "Let's see the note itself.",
+  "text": "Now the names, so you get the marks.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 3.265
  },
  {
-  "text": "ATP is adenosine triphosphate. A base, adenine. A sugar, ribose. And a chain of three phosphate groups, called alpha, beta and gamma, starting from the sugar.",
+  "text": "A reaction with a negative delta G is called exergonic, and it's spontaneous. One with a positive delta G is endergonic, and it needs an input of energy.",
   "who": null,
-  "start": 2.641,
-  "end": 13.253
+  "start": 3.865,
+  "end": 15.294
  },
  {
-  "text": "The first phosphate is joined to the sugar by an ester bond. The other two are joined phosphate to phosphate. Those are phosphoanhydride bonds. ATP has two of them.",
+  "text": "An endergonic reaction is driven by coupling it to an exergonic one, usually the hydrolysis of ATP, so that the overall delta G is negative.",
   "who": null,
-  "start": 13.853,
-  "end": 25.69
+  "start": 15.894,
+  "end": 26.098
  },
  {
-  "text": "At pH seven, that phosphate tail carries about four negative charges, packed close together. In the cell, ATP usually sits with a magnesium ion bound to it.",
+  "text": "A high-energy compound is one that releases about as much as ATP does, or more, when it's hydrolysed. And when one of them hands its phosphate straight to ADP, that's substrate-level phosphorylation.",
   "who": null,
-  "start": 26.29,
-  "end": 37.31
+  "start": 26.698,
+  "end": 39.759
+ },
+ {
+  "text": "One more name. Books give delta G with a little circle and a dash, delta G nought prime. That's the drop under agreed standard conditions, so everybody can compare. In a real cell the drop changes, depending on how much of everything is around.",
+  "who": null,
+  "start": 40.359,
+  "end": 58.318
+ },
+ {
+  "text": "So let's use that. A reaction has a delta G nought prime of plus five. No ATP is involved, and yet it runs forward in the cell. How?",
+  "who": null,
+  "start": 58.918,
+  "end": 70.347
+ },
+ {
+  "pause": true,
+  "start": 71.147,
+  "end": 76.147
+ },
+ {
+  "text": "Something keeps taking the product away. It's like a queue. If people keep leaving at the front, everyone behind can move up. With the product kept low, the real delta G drops below zero, even though the standard one is positive.",
+  "who": null,
+  "start": 76.147,
+  "end": 92.882
  }
 ]

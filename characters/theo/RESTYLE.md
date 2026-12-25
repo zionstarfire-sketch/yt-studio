@@ -1,5 +1,7 @@
 # Theo's new look: scrubs only (owner's decision, 23 Dec 2026)
 
+**Done 25 Dec 2026:** the owner's images are cut out in `scrubs/`. Keep these prompts for extra poses.
+
 No white coat, no stethoscope: Theo is a medical student, never presented as a doctor (trust policy in CLAUDE.md).
 
 ## How to make them (ChatGPT)

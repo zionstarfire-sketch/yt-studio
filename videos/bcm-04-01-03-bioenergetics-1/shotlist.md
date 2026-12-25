@@ -1,5 +1,7 @@
 # Shot list: Bioenergetics I · free energy and coupled reactions, ATP and high-energy compounds, biological oxidation and redox (Biochemistry 4, topics 1–3)
 
+> **25 Dec 2026:** the script is now one 13-section lecture, so the VO numbers and the cash/van doodles below are from the old version. The clips and 3D are unchanged; what appears where is in `edit/scenes.js`.
+
 All clips **16:9** (Cinema template). Paste each prompt in full. Name them `shot01.mp4`…`shot05.mp4` in one Drive folder (`P03-BCM1`) or upload to `clips/`.
 Quality for shot 01, Fast for the rest. Read `guides/flow.md` first: every shot is self-contained, nothing has to match between shots. If a shot fails its check twice, skip it and tell Claude, who will cover it with a diagram or 3D.
 

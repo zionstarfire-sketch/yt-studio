@@ -1,32 +1,55 @@
 [
  {
-  "text": "Part one. Free energy.",
+  "text": "Let's take a real job the cell needs to do. As soon as sugar comes into a cell, the cell wants to stick a phosphate onto it, partly so that it can't leave again.",
   "who": null,
   "start": 0.0,
-  "end": 1.633
+  "end": 13.878
  },
  {
-  "text": "Some reactions run by themselves. Others need something to pay for them. One number tells them apart.",
+  "text": "The trouble is that this one is uphill. Sugar with a phosphate on sits higher than the two of them apart, by about fourteen kilojoules per mole. So left alone, it won't happen.",
   "who": null,
-  "start": 2.233,
-  "end": 9.171
+  "start": 14.478,
+  "end": 27.947
  },
  {
-  "text": "Picture a hill. This is an analogy. Water at the top runs down on its own. Water at the bottom never climbs up on its own.",
+  "text": "People solved this problem long ago with water. If you want to lift a heavy sack, you put a wheel under a waterfall, and tie the sack to the wheel. The water falls, the wheel turns, and the sack goes up.",
   "who": null,
-  "start": 9.771,
-  "end": 20.384
+  "start": 28.547,
+  "end": 45.282
  },
  {
-  "text": "Reactions are the same. If the products sit lower in energy than the reactants, the reaction runs downhill. If they sit higher, it's uphill and needs a push.",
+  "text": "The sack isn't breaking any rules. If you add the fall and the lift together, the total still goes down.",
   "who": null,
-  "start": 20.984,
-  "end": 32.412
+  "start": 45.882,
+  "end": 54.045
  },
  {
-  "text": "The height difference between the start and the end has a name. Delta G.",
+  "text": "In the cell, the waterfall is a molecule called ATP, losing one of its phosphates. That's a drop of about thirty kilojoules.",
   "who": null,
-  "start": 33.012,
-  "end": 38.727
+  "start": 54.645,
+  "end": 63.624
+ },
+ {
+  "text": "So you've got a fall of thirty, and a lift of fourteen. Does the whole thing go, and what's left over?",
+  "who": null,
+  "start": 64.224,
+  "end": 72.796
+ },
+ {
+  "pause": true,
+  "start": 73.596,
+  "end": 77.596
+ },
+ {
+  "text": "It goes. Minus thirty plus fourteen is minus sixteen, so overall we're still heading downhill.",
+  "who": null,
+  "start": 77.596,
+  "end": 83.718
+ },
+ {
+  "text": "But the rope matters. If ATP falls apart in one corner of the cell, and the sugar is in another corner, you just get heat. One enzyme has to hold both of them, and pass the phosphate straight from the ATP to the sugar. Here that enzyme is called hexokinase, and this trick is called coupling.",
+  "who": null,
+  "start": 84.318,
+  "end": 107.176
  }
 ]
