@@ -9,6 +9,8 @@ from pathlib import Path
 
 vdir, tl = Path(sys.argv[1]), json.load(open(sys.argv[2]))
 starts = [tl['S'][k] for k in sorted(tl['S'], key=int)]
+heads = re.findall(r'^## VO\d+ · (.+)$', (vdir / 'script.md').read_text(), re.M)
+tail_free = bool(heads) and heads[-1].lower().startswith('next video')  # a short 'Next video' ending may go without a line
 rx = re.compile(r'^(> )?(\d+:)?\d+:\d\d (?=\S)')
 def fmt(t):
     t = int(t); h, m, s = t // 3600, t // 60 % 60, t % 60
@@ -24,6 +26,7 @@ for name in ('hooks-and-captions.md', 'promo-links.md'):
             line = (m.group(1) or '') + (fmt(0) if i == 0 else fmt(starts[i])) + ' ' + line[m.end():]
             i += 1
         elif i:  # a chapter list ended: the next list (e.g. the paste-ready copy) starts again at VO01
+            if i != len(starts) and not (tail_free and i == len(starts) - 1): sys.exit(f'{name}: {i} chapter lines for {len(starts)} sections, so every time would be wrong. Nothing written.')
             blocks += 1; i = 0
         out.append(line)
     f.write_text('\n'.join(out))

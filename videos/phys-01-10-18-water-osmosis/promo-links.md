@@ -26,29 +26,31 @@ Hypo, hippo: swells · Hyper: shrivels
 Cell volume: Decrease = Dump · Increase = Import
 
 0:00 Why a wilting plant stands back up (osmosis hook)
-0:25 Quick recall: Na/K pump, SGLT, Fick's law
-0:59 What is osmosis? Water chases particles
-1:44 Aquaporins and ADH
-2:40 Osmotic pressure and van 't Hoff's law
-3:04 How to calculate osmolarity (osmoles, NaCl vs glucose)
-3:52 Osmolarity vs osmolality
-4:24 Normal saline osmolarity calculation (0.9% NaCl)
-5:05 Calculated plasma osmolality and the osmolar gap
-5:56 Does albumin affect osmolality? (exam trap)
-6:47 Checkpoint 1
-7:24 Hypotonic vs hypertonic vs isotonic: red blood cells
-8:03 Tonicity and the reflection coefficient
-8:50 Normal saline vs 5% dextrose: IV fluid tonicity
-9:41 Why can't you drink seawater?
-10:21 Isosmotic vs isotonic: the urea trap
-10:47 Checkpoint 2
-11:31 Cell volume regulation: the pump–leak mechanism
-12:23 Cytotoxic oedema: when the Na/K pump stops
-13:17 Regulatory volume decrease vs increase (RVD vs RVI)
-13:46 Do cells pump water? (exam trap)
-14:39 Exercise-associated hyponatremia and osmotic demyelination syndrome
-14:56 Checkpoint 3
-16:10 Recap and final question
+0:25 What you'll learn: osmosis, osmolarity, tonicity
+0:59 Quick recall: Na/K pump, SGLT, Fick's law
+1:44 What is osmosis? Water chases particles
+2:40 Aquaporins and ADH
+3:04 Osmotic pressure and van 't Hoff's law
+3:52 How to calculate osmolarity (osmoles, NaCl vs glucose)
+4:24 Osmolarity vs osmolality
+5:05 Normal saline osmolarity calculation (0.9% NaCl)
+5:56 Calculated plasma osmolality and the osmolar gap
+6:47 Does albumin affect osmolality? (exam trap)
+7:24 Checkpoint 1
+8:03 Hypotonic vs hypertonic vs isotonic: red blood cells
+8:50 Tonicity and the reflection coefficient
+9:41 Normal saline vs 5% dextrose: IV fluid tonicity
+10:21 Why can't you drink seawater?
+10:47 Isosmotic vs isotonic: the urea trap
+11:31 Checkpoint 2
+12:23 Cell volume regulation: the pump–leak mechanism
+13:17 Cytotoxic oedema: when the Na/K pump stops
+13:46 Regulatory volume decrease vs increase (RVD vs RVI)
+14:39 Do cells pump water? (exam trap)
+14:56 Exercise-associated hyponatremia and osmotic demyelination syndrome
+16:10 Checkpoint 3
+16:55 Recap: osmosis and tonicity in one minute
+17:49 Final question and next video
 
 Free practice questions + mnemonic sheet for this video: https://YOUR-DOMAIN/lesson/phys-01-10-18-water-osmosis/?utm_source=youtube&utm_medium=description&utm_campaign=phys-01-10-18-water-osmosis
 Previous: Transport II, pumps, cotransport and vesicles [link] · Next: Junctions and cell signalling.
