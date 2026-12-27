@@ -1,32 +1,49 @@
 [
  {
-  "text": "So the impulse is regenerated only at the nodes. Current flows quickly under the myelin. At the next node it reaches threshold, and fires a fresh action potential.",
+  "text": "Now the names, so you get the marks.",
   "who": null,
   "start": 0.0,
-  "end": 11.429
+  "end": 3.265
  },
  {
-  "text": "It looks like it jumps, node to node. Saltare is Latin for to jump. Saltatory conduction.",
+  "text": "How far the push spreads is called the length constant, and how slowly the membrane charges is the time constant. Myelin raises the resistance of the membrane and lowers its capacitance.",
   "who": null,
-  "start": 12.029,
-  "end": 18.559
+  "start": 3.865,
+  "end": 16.518
  },
  {
-  "text": "That makes it up to fifty times faster than a bare axon of the same size.",
+  "text": "The fibre types go in order of speed. A alpha is for motor and position sense, A beta is for touch and pressure, A gamma goes to the muscle spindle, and A delta is for sharp pain and cold. B fibres are preganglionic autonomic, and C fibres are for slow pain and warmth. The C fibres are the only ones without myelin.",
   "who": null,
-  "start": 19.159,
-  "end": 25.69
+  "start": 17.118,
+  "end": 42.424
  },
  {
-  "text": "And cheaper. Ions only cross at the nodes, so the pump has far less to put back.",
+  "text": "Pressure blocks the A fibres first. Local anaesthetics block the small fibres first.",
   "who": null,
-  "start": 26.29,
-  "end": 33.229
+  "start": 43.024,
+  "end": 48.331
  },
  {
-  "text": "In your exam, write: myelin increases membrane resistance and decreases membrane capacitance, so current spreads further and faster, and the action potential is regenerated only at the nodes of Ranvier.",
+  "text": "The breakdown beyond a cut is Wallerian degeneration. If only conduction is blocked, it's neurapraxia. If the axon is cut but the tube around it is intact, it's axonotmesis. If the whole nerve is cut, it's neurotmesis.",
   "who": null,
-  "start": 33.829,
-  "end": 46.073
+  "start": 48.931,
+  "end": 64.033
+ },
+ {
+  "text": "One last question. A woman has had tingling in both feet for a few days, and now her legs are weak. Her nerve conduction is very slow. Where is the problem, and which cells have been attacked?",
+  "who": null,
+  "start": 64.633,
+  "end": 79.735
+ },
+ {
+  "pause": true,
+  "start": 80.535,
+  "end": 85.535
+ },
+ {
+  "text": "It's the wrapping in the peripheral nerves, so it's the Schwann cells' myelin. It fits Guillain-Barré syndrome.",
+  "who": null,
+  "start": 85.535,
+  "end": 92.473
  }
 ]

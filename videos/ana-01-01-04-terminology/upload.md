@@ -6,7 +6,7 @@ Title, description (chapters as search phrases, mnemonics, free sheet + practice
 
 **Title:** Anatomical Position, Body Planes & Terms of Movement | Anatomical Terminology Explained
 
-**Tags:** anatomical terminology, anatomical position, body planes, anatomical planes, sagittal vs coronal vs transverse, sagittal plane, coronal plane, frontal plane, transverse plane, axial plane, median plane, parasagittal plane, supine vs prone, anatomical directional terms, terms of relationship, medial vs lateral, proximal vs distal, superior vs inferior, anterior vs posterior, superficial vs deep, ipsilateral vs contralateral, terms of movement, flexion vs extension, abduction vs adduction, pronation vs supination, inversion vs eversion, dorsiflexion vs plantarflexion, circumduction, thumb movements, foot drop, common fibular nerve, anatomy basics, anatomy for beginners, gross anatomy, regional vs systemic anatomy, MBBS, USMLE step 1, PLAB, NCLEX, nursing, physiotherapy, MCAT, A level biology, medical student
+**Tags:** anatomical terminology, anatomical position, body planes, anatomical planes, sagittal vs coronal vs transverse, sagittal plane, coronal plane, frontal plane, transverse plane, axial plane, median plane, parasagittal plane, supine vs prone, anatomical directional terms, terms of relationship, medial vs lateral, proximal vs distal, superior vs inferior, anterior vs posterior, superficial vs deep, USMLE step 1, MBBS, NCLEX, medical student
 
 **Settings:** Not made for kids · Category: Education · Language: English · Altered content: **No** for the main video (the owner's own recorded voice) · **Yes** for Shorts 1 and 2 (AI text-to-speech voice B; disclosure line in their descriptions) · Short 3: No (cut from the owner's recording).
 

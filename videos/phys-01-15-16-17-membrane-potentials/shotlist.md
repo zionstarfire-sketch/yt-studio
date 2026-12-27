@@ -1,5 +1,7 @@
 # Shot list: Membrane potentials · Nernst, resting membrane potential, Gibbs-Donnan (topics 15–17)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 All clips **16:9** (Cinema template). Paste each prompt in full. Name them `shot01.mp4`…`shot05.mp4` in one Drive folder for this video.
 Quality for shot 01, Fast for the rest. Read `guides/flow.md` first: every shot is self-contained, nothing needs to match between shots. Labels, ions, numbers and arrows are drawn by Claude on top.
 Look line (already inside every prompt): *Cool graphite and soft pearl grey with a thin warm gold rim light, calm and clinical.*

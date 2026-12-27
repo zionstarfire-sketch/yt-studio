@@ -1,32 +1,37 @@
 [
  {
-  "text": "By the end of this video you'll be able to do three things.",
+  "text": "Start with those two numbers. There's a hundred and forty inside the cell and four outside. You know from diffusion what happens when something is crowded on one side and not on the other. It spreads out, if there's a way through.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 17.143
  },
  {
-  "text": "Work out any ion's equilibrium potential with the Nernst equation.",
+  "text": "And there is a way through. The membrane of a resting cell is full of channels that only let potassium pass, and they stay open all the time. They're called leak channels.",
   "who": null,
-  "start": 5.906,
-  "end": 9.988
+  "start": 17.743,
+  "end": 30.804
  },
  {
-  "text": "Explain where the resting membrane potential comes from, and why potassium controls it.",
+  "text": "So potassium is crowded inside and the door is open. What do you expect it to do?",
   "who": null,
-  "start": 10.588,
-  "end": 15.894
+  "start": 31.404,
+  "end": 38.343
  },
  {
-  "text": "And explain why a cell full of trapped proteins would swell and burst without its pump.",
-  "who": null,
-  "start": 16.494,
-  "end": 23.024
+  "pause": true,
+  "start": 39.143,
+  "end": 42.143
  },
  {
-  "text": "Three parts. Diffusion potentials and Nernst. The resting membrane potential. And Gibbs-Donnan.",
+  "text": "It leaves. And if that were the whole story, it would keep leaving until the two sides were equal. But they aren't equal. You can measure any cell in your body, at any moment, and it's still a hundred and forty to four.",
   "who": null,
-  "start": 23.624,
-  "end": 28.522
+  "start": 42.143,
+  "end": 59.694
+ },
+ {
+  "text": "So something is stopping it. You might say it's the pump, the one that brings potassium in and pushes sodium out. It does help, and we'll come back to it. But if you poison the pump, the potassium doesn't come pouring out. Something faster is holding it back.",
+  "who": null,
+  "start": 60.294,
+  "end": 79.886
  }
 ]

@@ -1,20 +1,32 @@
 [
  {
-  "text": "Lift a cup of tea and your biceps shortens by a few centimetres.",
+  "text": "If you've ever talked to a butcher, you'll know that they don't sell the meat on the first day. Just after the animal dies, the muscle is soft. A few hours later it's as stiff as a board. Then they hang it, and after a day or two it slowly gets soft again.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 21.633
  },
  {
-  "text": "But nothing inside it gets shorter. Not one protein filament.",
+  "text": "The same thing happens in us after death. You've probably heard its name, rigor mortis.",
   "who": null,
-  "start": 5.906,
-  "end": 9.988
+  "start": 22.233,
+  "end": 28.355
  },
  {
-  "text": "Instead, millions of tiny heads grab, pull and let go, a few nanometres at a time. And the letting go is the bit that costs energy.",
+  "text": "But it doesn't make sense. Lifting something heavy costs you energy. When you're exhausted, your muscles give up and go loose. So you'd think that a muscle with no energy at all would be as loose as it could possibly be.",
   "who": null,
-  "start": 10.588,
-  "end": 21.2
+  "start": 28.955,
+  "end": 45.69
+ },
+ {
+  "text": "Instead it locks. There's no oxygen and no food, the ATP is gone, and that's exactly when it goes stiff.",
+  "who": null,
+  "start": 46.29,
+  "end": 54.453
+ },
+ {
+  "text": "So what does a muscle really need energy for?",
+  "who": null,
+  "start": 55.053,
+  "end": 58.727
  }
 ]

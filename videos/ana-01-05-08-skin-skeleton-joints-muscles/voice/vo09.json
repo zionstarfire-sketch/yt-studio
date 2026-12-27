@@ -1,44 +1,43 @@
 [
  {
-  "text": "Part two. The skeleton.",
+  "text": "And now we've reached the joint. A joint is just a place where two bones meet, and the question for every one of them is how much it should move.",
   "who": null,
   "start": 0.0,
-  "end": 1.633
+  "end": 12.245
  },
  {
-  "text": "An adult has two hundred and six bones. Today you learn to sort them.",
+  "text": "The bones on the top of your skull meet too, but you don't want them to move at all, because there's a brain underneath. So they're stitched together with short, tough fibres.",
   "who": null,
-  "start": 2.233,
-  "end": 7.947
+  "start": 12.845,
+  "end": 25.906
  },
  {
-  "text": "First sort: the axis. The axial skeleton is the central pillar: skull, vertebral column, ribs and sternum, plus the hyoid and ear bones. Eighty bones.",
+  "text": "The bones in your spine need to give a little, so between them there's a pad of cartilage. It bends slightly and it soaks up shock.",
   "who": null,
-  "start": 8.547,
-  "end": 18.751
+  "start": 26.506,
+  "end": 37.118
  },
  {
-  "text": "The appendicular skeleton hangs off it. The limbs, plus the girdles that attach them. One hundred and twenty-six.",
+  "text": "But your shoulder has to swing. If you tie two bones together with fibre or glue them with cartilage, they'll never do that. So what would you put between them?",
   "who": null,
-  "start": 19.351,
-  "end": 26.698
+  "start": 37.718,
+  "end": 49.963
  },
  {
-  "text": "Second sort: shape. Long, short, flat, irregular and sesamoid. Mnemonic: Little Sheep Find Interesting Seeds.",
-  "who": null,
-  "start": 27.298,
-  "end": 33.42
+  "pause": true,
+  "start": 50.763,
+  "end": 54.763
  },
  {
-  "text": "Long means longer than wide, not big: finger bones are long bones. Short bones are cubes, like the carpals. Flat bones protect, like the skull roof. Irregular fits nothing else, like a vertebra.",
+  "text": "You'd put in a space. The two ends are covered in smooth cartilage, and there's a thin film of slippery fluid between them. A sleeve goes round the outside to keep it all in. That's a synovial joint, and it moves beautifully.",
   "who": null,
-  "start": 34.02,
-  "end": 47.49
+  "start": 54.763,
+  "end": 71.906
  },
  {
-  "text": "Sesamoid comes from sesame seed: a bone inside a tendon. The patella is the biggest.",
+  "text": "But look at what you've given up. In the skull, the bones hold each other. Here, nothing fixes one bone to the other except that sleeve and whatever's around it.",
   "who": null,
-  "start": 48.09,
-  "end": 54.212
+  "start": 72.506,
+  "end": 84.751
  }
 ]

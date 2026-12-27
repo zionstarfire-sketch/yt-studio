@@ -1,38 +1,43 @@
 [
  {
-  "text": "The matrix is the busy middle.",
+  "text": "From here, everybody takes the same way down. Ubiquinone carries the electrons to the third group. They fall again, and four more protons go out.",
   "who": null,
   "start": 0.0,
-  "end": 2.449
+  "end": 10.204
  },
  {
-  "text": "It holds pyruvate dehydrogenase, the Krebs cycle enzymes, the enzymes of beta-oxidation of fats, and the first steps of the urea cycle. And it holds the mitochondrion's own DNA.",
+  "text": "Then there's another little carrier, called cytochrome c. It isn't greasy, so it can't live inside the wall. It travels along the outer face, and it takes the electrons to the fourth and last group.",
   "who": null,
-  "start": 3.049,
-  "end": 14.886
+  "start": 10.804,
+  "end": 25.09
  },
  {
-  "text": "Memory trick for the matrix. Please Keep Bringing Up DNA. PDH, Krebs, Beta-oxidation, Urea cycle, DNA.",
+  "text": "They fall there, two more protons go out, and we're at the bottom of the stairs. Somebody has to be waiting to take the electrons away, or the whole staircase would back up.",
   "who": null,
-  "start": 15.486,
-  "end": 22.016
+  "start": 25.69,
+  "end": 39.159
  },
  {
-  "text": "That DNA is a small circle. It codes thirteen proteins of the chain and the turbine. The rest come from the nucleus.",
+  "text": "That's oxygen. It takes the electrons, it picks up some protons, and it turns into water. That's really what you're breathing for. Oxygen isn't a fuel. It stands at the bottom and clears the stairs.",
   "who": null,
-  "start": 22.616,
-  "end": 31.596
+  "start": 39.759,
+  "end": 54.045
  },
  {
-  "text": "And you inherit it from your mother, because the egg supplies the mitochondria.",
+  "text": "So let's add up. An NAD taxi pumped four, then four, then two, and that's ten. How many for FAD?",
   "who": null,
-  "start": 32.196,
-  "end": 37.502
+  "start": 54.645,
+  "end": 62.808
  },
  {
-  "text": "In your exam, write: the inner mitochondrial membrane is impermeable to protons and contains the electron transport chain and ATP synthase. The matrix contains the enzymes of the TCA cycle and beta-oxidation, and mitochondrial DNA.",
+  "pause": true,
+  "start": 63.608,
+  "end": 66.608
+ },
+ {
+  "text": "Six, because it missed the first four.",
   "who": null,
-  "start": 38.102,
-  "end": 52.388
+  "start": 66.608,
+  "end": 69.465
  }
 ]

@@ -1,44 +1,37 @@
 [
  {
-  "text": "Proximal means nearer the root of a limb, where it joins the trunk. Distal means farther away. Proximal, like proximity. Distal, like distance. The elbow is proximal to the wrist.",
+  "text": "So let's go back to the clinic, and this time you're on the phone.",
   "who": null,
   "start": 0.0,
-  "end": 12.245
+  "end": 5.714
  },
  {
-  "text": "Superficial means nearer the surface. Deep means farther in. Skin is superficial to muscle. Bone is deep to it.",
+  "text": "The cut is on the soft side of his left forearm, a little above the wrist, slightly towards the thumb. It's gone down to the tendons. And with his palm up, he can't lift his thumb towards the ceiling. Say it to the surgeon in proper words.",
   "who": null,
-  "start": 12.845,
-  "end": 20.6
+  "start": 6.314,
+  "end": 25.498
  },
  {
-  "text": "Ipsilateral means on the same side. Contralateral, on the opposite side. Ipsi, same. Contra, against.",
-  "who": null,
-  "start": 21.2,
-  "end": 27.322
+  "pause": true,
+  "start": 26.098,
+  "end": 34.098
  },
  {
-  "text": "If you damage this. A stroke in the left side of the brain weakens the right arm and leg. That's contralateral, because the main motor pathway crosses over in the lower brainstem.",
+  "text": "Here's what I'd want to hear. There's a deep cut on the anterior surface of the left forearm, just proximal to the wrist, slightly lateral to the middle. He's lost abduction of the thumb.",
   "who": null,
-  "start": 27.922,
-  "end": 40.984
+  "start": 34.098,
+  "end": 47.976
  },
  {
-  "text": "Three surface words to finish. Palmar is the palm of the hand. Plantar is the sole of the foot, from planta, the sole. And the dorsum is the back of the hand, and the top of the foot.",
+  "text": "And the surgeon answers straight away, that sounds like the median nerve. It runs just there, near the middle of the front of the wrist, and it supplies the main muscle that lifts the thumb away from the palm.",
   "who": null,
-  "start": 41.584,
-  "end": 57.094
+  "start": 48.576,
+  "end": 64.494
  },
  {
-  "text": "Why the top? Picture a dog standing on four legs. The top of its paw faces the same way as its back.",
+  "text": "She hasn't seen him yet. She worked it out from the words. If you missed one, find out which one, because that's the one to practise on your own arm.",
   "who": null,
-  "start": 57.694,
-  "end": 66.673
- },
- {
-  "text": "In your exam, write: proximal and distal describe positions relative to the attachment of a limb, or the origin of a structure.",
-  "who": null,
-  "start": 67.273,
-  "end": 76.253
+  "start": 65.094,
+  "end": 77.339
  }
 ]

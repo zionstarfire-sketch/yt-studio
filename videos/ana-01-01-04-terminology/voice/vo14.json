@@ -1,25 +1,26 @@
 [
  {
-  "text": "Checkpoint two. Pause and answer.",
+  "text": "So none of these words are there to make anatomy sound difficult. They're there because an arm can turn over, and a patient can lie down, and the words have to stay true anyway.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 13.878
  },
  {
-  "text": "In the anatomical position, how is the radius related to the ulna, and the wrist to the elbow? A: lateral, and distal. B: medial, and distal. C: lateral, and proximal. D: medial, and proximal.",
+  "text": "If you want them to stick, don't read a list. Pick any spot on your body tonight, and describe it to someone who can't see you.",
   "who": null,
-  "start": 2.641,
-  "end": 16.518
+  "start": 14.478,
+  "end": 25.09
  },
  {
-  "pause": true,
-  "start": 17.118,
-  "end": 20.118
- },
- {
-  "text": "It's A. Palms forward puts the thumb lateral, and the radius sits on the thumb side. The wrist is farther from the root of the limb, so it's distal.",
+  "text": "Next time in anatomy, we'll follow a surgeon through the skin, the muscle and the bone, down to a joint that keeps coming apart. The summary sheet for this lesson is free, and the link is in the description.",
   "who": null,
-  "start": 20.118,
-  "end": 31.955
+  "start": 25.69,
+  "end": 41.608
+ },
+ {
+  "text": "See you there.",
+  "who": null,
+  "start": 42.208,
+  "end": 43.433
  }
 ]

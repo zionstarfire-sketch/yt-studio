@@ -1,50 +1,43 @@
 [
  {
-  "text": "Part one. What anatomy is, and where every description starts.",
+  "text": "Let's take the worst one first, inside. We need something on the frozen body that never moves, and the easiest is a line straight down the middle.",
   "who": null,
   "start": 0.0,
-  "end": 4.082
+  "end": 11.02
  },
  {
-  "text": "The word is Greek. Ana-tome. Cutting up.",
+  "text": "Anything nearer that line is medial, and anything further from it is lateral. So in the frozen body, which side of the forearm is the thumb on?",
   "who": null,
-  "start": 4.682,
-  "end": 7.539
+  "start": 11.62,
+  "end": 22.641
  },
  {
-  "text": "You can study it at two sizes. Gross anatomy is what you can see with your eyes. Microscopic anatomy needs a microscope. That's histology.",
-  "who": null,
-  "start": 8.139,
-  "end": 17.935
+  "pause": true,
+  "start": 23.441,
+  "end": 26.441
  },
  {
-  "text": "And you can study it in two orders. Regional anatomy goes region by region. The upper limb, then the thorax. Systemic anatomy follows one system through the whole body, like the nerves.",
+  "text": "Lateral. The palms are forward, so the thumbs point away from the body, and the little finger is medial. It'll stay that way however the patient is lying.",
   "who": null,
-  "start": 18.535,
-  "end": 31.596
+  "start": 26.441,
+  "end": 37.869
  },
  {
-  "text": "This is an analogy. Regional is touring a city district by district. Systemic is riding one bus line from end to end.",
+  "text": "The soft side of the forearm needs its own word, because it isn't nearer the middle at all. It's at the front. The front of the body is anterior and the back is posterior.",
   "who": null,
-  "start": 32.196,
-  "end": 41.176
+  "start": 38.469,
+  "end": 52.347
  },
  {
-  "text": "Two more. Surface anatomy is what you can see and feel through the skin, like the pulse at your wrist. Clinical anatomy is anatomy applied to patients. For us, that's all of it.",
+  "text": "So look at what's happened to the nurse's sentence. The inside of the arm could have meant medial, or it could have meant anterior. She meant anterior, the side where you feel a pulse, and the surgeon heard medial. That's why she pictured the wrong place.",
   "who": null,
-  "start": 41.776,
-  "end": 55.245
+  "start": 52.947,
+  "end": 71.722
  },
  {
-  "text": "Memory trick, in that order. Grab My Ruler, Scalpel, Stethoscope and Coat. Gross, Microscopic. Regional, Systemic. Surface, Clinical.",
+  "text": "And for everything we do from here, that's the whole method. We take a word that depends on the pose, and we measure it from something that doesn't.",
   "who": null,
-  "start": 55.845,
-  "end": 63.192
- },
- {
-  "text": "In your exam, write: regional anatomy studies all the structures of one part of the body together. Systemic anatomy studies one organ system throughout the body.",
-  "who": null,
-  "start": 63.792,
-  "end": 74.404
+  "start": 72.322,
+  "end": 83.751
  }
 ]

@@ -1,25 +1,31 @@
 [
  {
-  "text": "Checkpoint two. Pause and answer.",
+  "text": "And wires do go missing. If an axon is cut, the part beyond the cut dies over the following days, because it's been separated from the cell body that fed it.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 12.653
  },
  {
-  "text": "Which change would make a bare axon conduct faster? A: more leak channels in the membrane. B: a smaller diameter. C: lower internal resistance. D: higher membrane capacitance.",
+  "text": "But in your arms and legs, the Schwann cells stay behind. They clear up, and they line up to form an empty tunnel, and the stump starts growing down it. It goes at about a millimetre a day. So if a nerve is cut twenty-five centimetres from the muscle, how long will it take?",
   "who": null,
-  "start": 2.641,
-  "end": 14.069
+  "start": 13.253,
+  "end": 35.294
  },
  {
   "pause": true,
-  "start": 14.669,
-  "end": 17.669
+  "start": 36.094,
+  "end": 40.094
  },
  {
-  "text": "It's C. Lower internal resistance means a longer length constant. More leaks and a smaller diameter shorten it. Higher capacitance slows charging.",
+  "text": "About two hundred and fifty days, so most of a year. And that's if the tunnel is still lined up. If the nerve was only squeezed for a night, nothing was cut, and it comes back by itself.",
   "who": null,
-  "start": 17.669,
-  "end": 26.649
+  "start": 40.094,
+  "end": 55.604
+ },
+ {
+  "text": "In the brain and spinal cord it hardly happens at all. The cells there don't build that tunnel, and they even give off signals that stop growth. That's a big part of why a spinal cord injury is so hard to recover from.",
+  "who": null,
+  "start": 56.204,
+  "end": 73.755
  }
 ]

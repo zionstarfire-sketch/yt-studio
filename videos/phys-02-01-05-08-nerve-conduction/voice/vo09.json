@@ -1,44 +1,43 @@
 [
  {
-  "text": "Two numbers decide how fast this goes. Picture it like this. This is an analogy.",
+  "text": "So let's go back to the bedroom. When you hit your toe, you set off two kinds of pain fibre at the same moment.",
   "who": null,
   "start": 0.0,
-  "end": 6.122
+  "end": 9.796
  },
  {
-  "text": "An axon is a long leaky garden hose. Water flows along, but some leaks out through holes. And the wall is stretchy, so it has to bulge and fill before the pressure moves on.",
+  "text": "The one with the thin wrapping gets to your spine in about a twentieth of a second. It tells you what happened and where, and it's quick enough to pull your foot back.",
   "who": null,
-  "start": 6.722,
-  "end": 20.6
+  "start": 10.396,
+  "end": 23.865
  },
  {
-  "text": "The holes are the membrane resistance. The stretchy wall is the membrane capacitance. It has to charge up before the voltage changes.",
+  "text": "The bare one is still walking up your leg. It gets there about a second later, and it doesn't care about pulling the foot away. It tells you that something is damaged, and it goes on telling you, so that you'll leave it alone and let it heal.",
   "who": null,
-  "start": 21.2,
-  "end": 30.18
+  "start": 24.465,
+  "end": 44.057
  },
  {
-  "text": "The first number is the length constant. It's the distance a passive voltage travels before it falls to thirty-seven percent. Fewer leaks, or a wider hose, and it travels further.",
+  "text": "So it's one injury, with two messengers, and they travel in two different hoses. The gap between the two pains is just the difference in their speed, over one metre of leg.",
   "who": null,
-  "start": 30.78,
-  "end": 43.024
+  "start": 44.657,
+  "end": 57.718
  },
  {
-  "text": "The second is the time constant. It's how long the membrane takes to reach sixty-three percent of a voltage change. A less stretchy wall means a shorter time constant, so each patch charges up faster.",
+  "text": "And if you'd hit your nose, would you notice that gap?",
   "who": null,
-  "start": 43.624,
-  "end": 57.91
+  "start": 58.318,
+  "end": 62.808
  },
  {
-  "text": "Conduction is fastest with a long length constant and a short time constant. Hold on to that. Myelin does both.",
-  "who": null,
-  "start": 58.51,
-  "end": 66.673
+  "pause": true,
+  "start": 63.608,
+  "end": 67.608
  },
  {
-  "text": "In your exam, write: conduction velocity increases with a longer length constant and a shorter time constant.",
+  "text": "You'd hardly notice it. The distance is so short that both of them arrive almost together. The further from your brain, the easier it is to feel them apart.",
   "who": null,
-  "start": 67.273,
-  "end": 74.212
+  "start": 67.608,
+  "end": 79.445
  }
 ]

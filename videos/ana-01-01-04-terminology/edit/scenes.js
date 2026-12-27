@@ -1,3 +1,4 @@
+// OUT OF DATE (27 Dec 2026): cued to the old script. Rebuild from the new script.md before rendering.
 // Anatomical terminology: what anatomy is, position + planes, terms of relationship, terms of movement (VO01-VO28). Data only: builders live in tools/kit.js.
 // The channel's first ANATOMY video = memorisation: a running "terms N / 50" counter (top right), every new term labelled the moment it is said,
 // three rapid-fire recall rounds (big picture + 2-s countdown ring each, then a 5-card answer grid), mnemonics as big as possible.

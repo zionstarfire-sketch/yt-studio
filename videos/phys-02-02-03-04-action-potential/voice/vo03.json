@@ -1,55 +1,37 @@
 [
  {
-  "text": "Quick recall first. Three questions. Pause if you need to.",
+  "text": "In a nerve, that point is at about minus fifty-five, and it's called threshold. What's special about minus fifty-five?",
   "who": null,
   "start": 0.0,
-  "end": 4.082
+  "end": 7.755
  },
  {
-  "text": "One. What is the equilibrium potential for potassium in a typical nerve cell?",
+  "text": "The membrane has a second kind of sodium channel, which stays shut at rest and opens when the voltage rises. So let's think about what that means. The voltage rises, and a few of these channels open. Sodium comes in, and it's positive, so the voltage rises more. What does that do?",
   "who": null,
-  "start": 4.682,
-  "end": 9.988
- },
- {
-  "text": "Two. Why is the resting membrane potential so close to the potassium value?",
-  "who": null,
-  "start": 10.788,
-  "end": 16.094
- },
- {
-  "text": "Three. From the transport video: how many sodium and potassium ions does one turn of the sodium–potassium pump move?",
-  "who": null,
-  "start": 16.894,
-  "end": 24.649
+  "start": 8.555,
+  "end": 29.78
  },
  {
   "pause": true,
-  "start": 25.449,
-  "end": 28.449
+  "start": 30.58,
+  "end": 33.58
  },
  {
-  "text": "One. About minus ninety millivolts. Sodium's is about plus sixty.",
+  "text": "It opens more channels. So more sodium comes in, and the voltage rises further, which opens even more. It's feeding itself.",
   "who": null,
-  "start": 28.449,
-  "end": 32.531
+  "start": 33.58,
+  "end": 42.151
  },
  {
-  "text": "Two. At rest, the membrane is far more permeable to potassium, through leak channels. So potassium sets the voltage.",
+  "text": "Below threshold, a few of them open too, but potassium is still leaking out faster than sodium comes in, so the push gets cancelled. At threshold, sodium coming in finally beats potassium going out. After that, nobody has to push anymore.",
   "who": null,
-  "start": 33.131,
-  "end": 40.886
+  "start": 42.751,
+  "end": 59.486
  },
  {
-  "text": "Three. Three sodium out, two potassium in, for one ATP.",
+  "text": "That's the domino going past the edge. You can tip it with a finger or hit it with a hammer, and once it's past that point, it falls in exactly the same way.",
   "who": null,
-  "start": 41.486,
-  "end": 45.567
- },
- {
-  "text": "Hold on to that first answer. Today the voltage swings between those two numbers.",
-  "who": null,
-  "start": 46.167,
-  "end": 51.882
+  "start": 60.086,
+  "end": 73.555
  }
 ]

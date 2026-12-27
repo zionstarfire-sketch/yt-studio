@@ -1,5 +1,7 @@
 # Hooks, titles and captions: Mitochondria, the Electron Transport Chain and ATP Synthase (~15 min)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 Written by Claude in the house style. **Picks are in bold.** Search doors per `plans/search-strategy.md`.
 
 ## Opening hook (first 10 seconds)
@@ -8,7 +10,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors per `p
 3. "Inside every cell there's a motor that spins, and every turn makes three ATP. This is the electron transport chain and ATP synthase."
 
 ## Title options
-1. **Electron Transport Chain & ATP Synthase Explained | Oxidative Phosphorylation, Chemiosmosis, P/O Ratio** (biggest search phrase first)
+1. **Electron Transport Chain & ATP Synthase Explained | Oxidative Phosphorylation & Chemiosmosis** (biggest search phrase first)
 2. NADH vs FADH2: Why 2.5 vs 1.5 ATP? | Electron Transport Chain Made Easy (the "X vs Y" door)
 3. Oxidative Phosphorylation in 15 Minutes: Mitochondria, ETC, ATP Synthase & the ATP Count | Biochemistry
 

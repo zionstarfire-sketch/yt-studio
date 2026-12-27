@@ -1,38 +1,42 @@
 [
  {
-  "text": "Now the key step. Two proteins, facing each other across a tiny gap.",
+  "text": "Now here's a living patient with nearly the same problem. A healthy young man is given an anaesthetic for a small operation. Minutes later his jaw goes tight and his heart is racing. He's producing far too much carbon dioxide, and then his temperature climbs and keeps climbing.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 19.592
  },
  {
-  "text": "In the T tubule membrane is the dihydropyridine receptor, the DHP receptor. It's a voltage sensor.",
+  "text": "He was born with a fault in one protein, the calcium channel in the wall of the bag. He's never noticed it. But certain anaesthetic gases make that faulty channel stick open. So follow it through. What happens to the calcium, and why does he get hot?",
   "who": null,
-  "start": 5.906,
-  "end": 12.437
+  "start": 20.192,
+  "end": 39.376
  },
  {
-  "text": "In the sarcoplasmic reticulum membrane is the ryanodine receptor. It's a calcium release channel.",
-  "who": null,
-  "start": 13.037,
-  "end": 18.751
+  "pause": true,
+  "start": 40.176,
+  "end": 46.176
  },
  {
-  "text": "When the action potential reaches the T tubule, the DHP receptor changes shape. In skeletal muscle it's physically linked to the ryanodine receptor, so it pulls it open. Like a plug yanked out of a bath. That's an analogy.",
+  "text": "Calcium pours out and it doesn't stop. So the heads keep pulling, and the pumps are working flat out to put the calcium back, and both of them are burning ATP. To make that much ATP, he has to burn an enormous amount of fuel. Out come carbon dioxide and heat.",
   "who": null,
-  "start": 19.351,
-  "end": 35.269
+  "start": 46.176,
+  "end": 66.992
  },
  {
-  "text": "Calcium floods out of the sarcoplasmic reticulum into the cytosol. Its concentration rises roughly a hundred times.",
+  "text": "There's a drug that closes that channel. It's called dantrolene, and it works because it stops the calcium at the bag. So would the same drug loosen that stiff meat?",
   "who": null,
-  "start": 35.869,
-  "end": 42.808
+  "start": 67.592,
+  "end": 79.837
  },
  {
-  "text": "Memory trick for the order: Tiny Dancers Release Calcium. T tubule, DHP receptor, Ryanodine receptor, Calcium.",
+  "pause": true,
+  "start": 80.637,
+  "end": 84.637
+ },
+ {
+  "text": "It wouldn't. In the meat, calcium isn't what's keeping the hands closed any more. They're closed because there's no ATP to open them.",
   "who": null,
-  "start": 43.408,
-  "end": 49.939
+  "start": 84.637,
+  "end": 94.024
  }
 ]

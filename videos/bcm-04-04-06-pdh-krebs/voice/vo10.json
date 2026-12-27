@@ -1,38 +1,25 @@
 [
  {
-  "text": "One gate, so it needs a lock. Here's the analogy. A phosphate on pyruvate dehydrogenase is a padlock.",
+  "text": "And that tells you how the speed is controlled, almost without learning anything new. When you're resting, you're not using much ATP, so it builds up, and the taxis are mostly full. Should the roundabout speed up or slow down?",
   "who": null,
   "start": 0.0,
-  "end": 7.347
+  "end": 16.327
  },
  {
-  "text": "PDH kinase adds the phosphate. Padlock on, gate closed.",
-  "who": null,
-  "start": 7.947,
-  "end": 11.62
+  "pause": true,
+  "start": 17.127,
+  "end": 20.127
  },
  {
-  "text": "PDH phosphatase takes it off. Gate open.",
+  "text": "It should slow down. So ATP and full taxis both put the brakes on. When you start running, ATP gets used, ADP rises and the taxis come back empty, and that takes the brakes off. Calcium pushes it as well, because calcium is also what makes a muscle contract. The same signal asks for work and for fuel.",
   "who": null,
-  "start": 12.22,
-  "end": 15.078
+  "start": 20.127,
+  "end": 43.8
  },
  {
-  "text": "When does it get locked? When energy is plentiful. ATP, NADH and acetyl coenzyme A switch the kinase on. NADH and acetyl CoA are the gate's own products, so they also slow it directly.",
+  "text": "The gate at the entrance follows the same rules, and it has one more. When you've just eaten, insulin helps to open it. When you're burning fat, it closes, because fat arrives as acetyl-CoA already, and it makes sense to save the sugar for the brain.",
   "who": null,
-  "start": 15.678,
-  "end": 29.555
- },
- {
-  "text": "When does it open? When fuel is needed. Pyruvate and ADP block the kinase. In exercising muscle, calcium switches on the phosphatase. In fat tissue, insulin does.",
-  "who": null,
-  "start": 30.155,
-  "end": 41.176
- },
- {
-  "text": "In your exam, write: PDH is inactivated by phosphorylation by PDH kinase, and activated by dephosphorylation by PDH phosphatase.",
-  "who": null,
-  "start": 41.776,
-  "end": 49.531
+  "start": 44.4,
+  "end": 63.176
  }
 ]

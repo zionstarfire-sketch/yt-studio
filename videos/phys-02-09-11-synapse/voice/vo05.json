@@ -1,32 +1,37 @@
 [
  {
-  "text": "Step one. The action potential spreads into the terminal and depolarises it.",
+  "text": "On the far side there are proteins that the chemical fits into, called receptors. Some of them are doors themselves. The chemical lands, the door opens, and ions move straight away. That's quick, about a thousandth of a second.",
   "who": null,
   "start": 0.0,
-  "end": 4.898
+  "end": 15.918
  },
  {
-  "text": "That opens voltage-gated calcium channels, clustered right next to the vesicles, at sites called active zones.",
+  "text": "Others work more like a doorbell. The chemical presses the bell, and inside the cell other proteins pass the news along until some door further away opens. It's slower, but it lasts longer, and it can change a lot more.",
   "who": null,
-  "start": 5.498,
-  "end": 12.029
+  "start": 16.518,
+  "end": 32.845
  },
  {
-  "text": "Calcium outside is about ten thousand times higher than inside. So it floods in.",
+  "text": "And either way, the message has to be cleared off afterwards, or the next one would be lost in the old one. Some of it drifts away, some is pumped back into the nerve to be used again, and some is cut up by an enzyme in the gap.",
   "who": null,
-  "start": 12.629,
-  "end": 18.343
+  "start": 33.445,
+  "end": 53.445
  },
  {
-  "text": "No calcium, no release. That's the rule to remember.",
+  "text": "But this is what really matters. The note doesn't have to say go. It depends which door it opens. If a door lets sodium in, what does that do to the cell?",
   "who": null,
-  "start": 18.943,
-  "end": 22.616
+  "start": 54.045,
+  "end": 67.106
  },
  {
-  "text": "What happens if you lower calcium in the fluid around the synapse? Less calcium enters, fewer vesicles fuse, and the signal weakens. Raise magnesium, which competes with calcium at those channels, and you get the same thing.",
+  "pause": true,
+  "start": 67.906,
+  "end": 70.906
+ },
+ {
+  "text": "It makes it less negative, so it's closer to firing. And if a door lets in chloride, which is negative, then the cell is pushed away from firing, or it's held down. So a message across a synapse can say yes, and it can also say no.",
   "who": null,
-  "start": 23.216,
-  "end": 38.318
+  "start": 70.906,
+  "end": 90.09
  }
 ]

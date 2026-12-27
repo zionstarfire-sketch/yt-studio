@@ -1,32 +1,25 @@
 [
  {
-  "text": "Part two. EPSPs, IPSPs and integration.",
+  "text": "So now it's your turn. Tetanus toxin stops nerves releasing their message. Why do the muscles tighten, instead of going weak? Say it out loud.",
   "who": null,
   "start": 0.0,
-  "end": 2.449
+  "end": 10.204
  },
  {
-  "text": "Which channels the transmitter opens decides whether the next neuron gets closer to firing, or further away.",
-  "who": null,
-  "start": 3.049,
-  "end": 9.988
+  "pause": true,
+  "start": 10.804,
+  "end": 16.804
  },
  {
-  "text": "Let's draw it. Voltage up the side, time along the bottom. The neuron rests at about minus seventy. Threshold is at about minus fifty-five.",
+  "text": "Here's what I'd want to hear. A motor neuron adds up messages that say yes and messages that say no. The toxin travels to the spinal cord and gets into the small neurons that say no. It cuts the proteins their bubbles need to open, so they go silent. Now nothing holds the motor neurons back, so ordinary signals make them fire, and the muscles contract.",
   "who": null,
-  "start": 10.588,
-  "end": 20.384
+  "start": 16.804,
+  "end": 43.743
  },
  {
-  "text": "An excitatory transmitter, like glutamate, opens channels that let in sodium. The membrane depolarises a little and comes back. That's an excitatory postsynaptic potential. An EPSP.",
+  "text": "If you explained the scissors but not whose message was cut, you've only explained half of it.",
   "who": null,
-  "start": 20.984,
-  "end": 31.596
- },
- {
-  "text": "An inhibitory transmitter, like GABA or glycine, opens chloride channels, or potassium channels. Chloride in, or potassium out. The membrane moves down, away from threshold. That's an IPSP.",
-  "who": null,
-  "start": 32.196,
-  "end": 43.624
+  "start": 44.343,
+  "end": 51.282
  }
 ]

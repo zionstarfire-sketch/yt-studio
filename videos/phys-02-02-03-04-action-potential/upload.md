@@ -4,9 +4,9 @@ Title, description (chapters as search phrases, mnemonics, free sheet + practice
 
 **App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
 
-**Title:** Graded Potential vs Action Potential | Action Potential Phases, Refractory Period & Strength–Duration Curve
+**Title:** Graded Potential vs Action Potential | Action Potential Phases & Refractory Period Explained
 
-**Tags:** action potential, graded potential vs action potential, action potential phases, action potential graph, depolarization and repolarization, hyperpolarization, afterhyperpolarization, all or none law, voltage gated sodium channel, activation and inactivation gates, absolute refractory period, relative refractory period, strength duration curve, rheobase and chronaxie, accommodation nerve, temporal and spatial summation, how lidocaine works, local anesthetic mechanism, tetrodotoxin, hyperkalemia muscle weakness, nerve physiology, neurophysiology, USMLE step 1, MBBS, PLAB, NCLEX, nursing, MCAT, physiotherapy, A level biology, medical student
+**Tags:** action potential, graded potential vs action potential, action potential phases, action potential graph, depolarization and repolarization, hyperpolarization, afterhyperpolarization, all or none law, voltage gated sodium channel, activation and inactivation gates, absolute refractory period, relative refractory period, strength duration curve, rheobase and chronaxie, accommodation nerve, temporal and spatial summation, USMLE step 1, MBBS, NCLEX, medical student
 
 **Settings:** Not made for kids · Category: Education · Language: English · Altered content: **No** for the main video (the owner's own recorded voice) · **Yes** for Shorts 1 and 2 (AI text-to-speech voice B; disclosure line in their descriptions) · Short 3: No (cut from the owner's recording).
 

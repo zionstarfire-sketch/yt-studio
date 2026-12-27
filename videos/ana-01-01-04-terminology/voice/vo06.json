@@ -1,56 +1,37 @@
 [
  {
-  "text": "Now we slice. Every CT and MRI is a stack of slices. Name the slice, or you'll find nothing in it.",
+  "text": "She also said it was deep, and this one she got right. Superficial means nearer the skin, and deep means further in. A cut that stops in the skin is a different problem from one that reaches the tendons.",
   "who": null,
   "start": 0.0,
-  "end": 8.571
+  "end": 15.918
  },
  {
-  "text": "This is an analogy. A loaf of bread. Cut it down the middle, lengthways. Cut the front away from the back. Or cut across, like toast.",
+  "text": "Then there's the side. Say the surgeon wants to know if the other hand is normal, so she can compare. The other hand is contralateral, which means on the opposite side. Something on the same side is ipsilateral.",
   "who": null,
-  "start": 9.171,
-  "end": 19.784
+  "start": 16.518,
+  "end": 32.029
  },
  {
-  "text": "The body has the same cuts. The median plane is vertical and runs straight down the middle. It splits you into equal left and right halves.",
+  "text": "You'll need that pair all the time once you get to the brain. The main pathway for movement crosses over on its way down. So if somebody has a stroke on the left side of the brain, which arm goes weak?",
   "who": null,
-  "start": 20.384,
-  "end": 30.996
+  "start": 32.629,
+  "end": 49.363
  },
  {
-  "text": "Any vertical plane parallel to it is a sagittal plane. Off the midline, it's also called parasagittal. Sagitta is Latin for arrow. Picture an arrow hitting you in the chest and flying straight out of your back. Its path is sagittal.",
-  "who": null,
-  "start": 31.596,
-  "end": 48.331
+  "pause": true,
+  "start": 50.163,
+  "end": 53.163
  },
  {
-  "text": "The coronal plane is vertical too, but turned at right angles. It splits front from back. Corona means crown. Picture a headband running ear to ear. It's also called the frontal plane.",
+  "text": "The right one. The weakness is contralateral to the stroke.",
   "who": null,
-  "start": 48.931,
-  "end": 61.992
+  "start": 53.163,
+  "end": 57.245
  },
  {
-  "text": "The transverse plane is horizontal. It splits top from bottom. Picture a belt. On a CT, it's called the axial plane.",
+  "text": "And the hand and the foot get their own words for their surfaces. The palm is palmar and the sole of the foot is plantar. The other side of each one is called the dorsum, so the back of your hand and the top of your foot have the same name.",
   "who": null,
-  "start": 62.592,
-  "end": 71.163
- },
- {
-  "text": "Memory trick. Arrow, Crown, Belt. Arrow is sagittal, left from right. Crown is coronal, front from back. Belt is transverse, top from bottom.",
-  "who": null,
-  "start": 71.763,
-  "end": 81.151
- },
- {
-  "text": "Use it. The scanner from the hook takes axial slices, then rebuilds them into sagittal and coronal views. A median sagittal view shows the spine top to bottom in one picture.",
-  "who": null,
-  "start": 81.751,
-  "end": 94.404
- },
- {
-  "text": "In your exam, write: a sagittal plane divides the body into right and left parts, a coronal plane into anterior and posterior parts, and a transverse plane into superior and inferior parts.",
-  "who": null,
-  "start": 95.004,
-  "end": 108.065
+  "start": 57.845,
+  "end": 78.661
  }
 ]

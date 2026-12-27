@@ -1,32 +1,43 @@
 [
  {
-  "text": "Part two. The action potential, step by step.",
+  "text": "So far I've only talked about how hard you push. But if you push a domino slowly and gently with one finger, it matters how long you keep pushing as well.",
   "who": null,
   "start": 0.0,
-  "end": 3.265
+  "end": 12.653
  },
  {
-  "text": "You touch a hot pan, and your hand is away before you think about it. That message travelled as action potentials, each lasting about a millisecond.",
+  "text": "A nerve is the same. If you give it a strong shock, it only has to last a moment. If the shock is weaker, it has to last longer, because the charge needs time to build up to threshold.",
   "who": null,
-  "start": 3.865,
-  "end": 14.478
+  "start": 13.253,
+  "end": 29.171
  },
  {
-  "text": "To read the spike, keep one idea in your head. It's from the last video.",
+  "text": "So let's test one. We take a nerve and find that two volts is the weakest shock that will ever work, even if we leave it on. Anything less, and we can wait all day. That's the floor, and it's called the rheobase.",
   "who": null,
-  "start": 15.078,
-  "end": 21.2
+  "start": 29.771,
+  "end": 47.322
  },
  {
-  "text": "Sodium would pull the membrane to plus sixty. Potassium would pull it to minus ninety. The voltage moves toward whichever ion has more channels open.",
+  "text": "Now we want one number for how quickly the nerve responds. So everybody agreed to double the floor, here that's four volts, and to ask how long that shock has to last. Say it's nought point three milliseconds. That time is called the chronaxie.",
   "who": null,
-  "start": 21.8,
-  "end": 32.004
+  "start": 47.922,
+  "end": 65.882
  },
  {
-  "text": "At rest, potassium wins, so we sit near its value, at about minus seventy. Flip which channels are open, and the voltage flips too.",
+  "text": "So if one tissue has a short chronaxie and another has a long one, which is easier to excite?",
   "who": null,
-  "start": 32.604,
-  "end": 42.4
+  "start": 66.482,
+  "end": 74.237
+ },
+ {
+  "pause": true,
+  "start": 75.037,
+  "end": 79.037
+ },
+ {
+  "text": "The short one, because it needs less time to get going. Nerve is shorter than muscle. And if a muscle loses its nerve, its chronaxie gets much longer, and that used to be one way to test for it.",
+  "who": null,
+  "start": 79.037,
+  "end": 94.955
  }
 ]

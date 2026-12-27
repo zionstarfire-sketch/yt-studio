@@ -1,32 +1,25 @@
 [
  {
-  "text": "Now calcium does its job on the thin filament.",
+  "text": "So here's your turn. Why does a muscle go stiff when it runs out of energy, instead of going loose? Say it out loud.",
   "who": null,
   "start": 0.0,
-  "end": 3.673
+  "end": 9.796
  },
  {
-  "text": "Calcium binds troponin C. Troponin changes shape, and drags tropomyosin deeper into the groove of the actin.",
-  "who": null,
-  "start": 4.273,
-  "end": 11.212
+  "pause": true,
+  "start": 10.396,
+  "end": 16.396
  },
  {
-  "text": "That uncovers the binding sites. The myosin heads can finally grab on. Contraction starts.",
+  "text": "Here's what I'd want to hear. A muscle contracts when the heads on the thick threads grab the thin threads and pull. To let go, each head has to bind a new ATP. Without ATP, the calcium pumps stop as well, so calcium leaks out and uncovers the thin threads, and the heads grab on. Then they can't let go, and the muscle is locked.",
   "who": null,
-  "start": 11.812,
-  "end": 17.527
+  "start": 16.396,
+  "end": 42.927
  },
  {
-  "text": "Here's the chain to rebuild in an exam. Action potential, down the T tubule. DHP receptor pulls open the ryanodine receptor. Calcium out of the sarcoplasmic reticulum. Calcium binds troponin C. Tropomyosin moves. Myosin binds actin.",
+  "text": "If you left the calcium out, you've explained why the heads stay on, but not why they got there.",
   "who": null,
-  "start": 18.127,
-  "end": 32.82
- },
- {
-  "text": "In your exam, write: in skeletal muscle, the DHP receptor is mechanically coupled to the ryanodine receptor, so calcium is released from the sarcoplasmic reticulum, binds troponin C, and moves tropomyosin off the myosin-binding sites on actin.",
-  "who": null,
-  "start": 33.42,
-  "end": 48.522
+  "start": 43.527,
+  "end": 51.282
  }
 ]

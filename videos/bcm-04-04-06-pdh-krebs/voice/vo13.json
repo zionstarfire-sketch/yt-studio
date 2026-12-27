@@ -1,32 +1,25 @@
 [
  {
-  "text": "Part two. The Krebs cycle, also called the citric acid or TCA cycle. It runs in the mitochondrial matrix.",
+  "text": "So now you explain it. Why can giving sugar make a man without thiamine worse? Take it from the pyruvate, and say it out loud.",
   "who": null,
   "start": 0.0,
-  "end": 7.755
+  "end": 10.204
  },
  {
-  "text": "Back to the roundabout. The four-carbon car is oxaloacetate. The two-carbon passenger is acetyl coenzyme A.",
-  "who": null,
-  "start": 8.355,
-  "end": 14.886
+  "pause": true,
+  "start": 10.804,
+  "end": 16.804
  },
  {
-  "text": "Step one. They join. Four plus two makes six. The six-carbon molecule is citrate, and the enzyme is citrate synthase.",
+  "text": "I'd want to hear something like this. Sugar becomes pyruvate, and pyruvate has to pass through pyruvate dehydrogenase, which needs thiamine. Without it, pyruvate turns into lactate, and it never reaches the Krebs cycle. So the taxis aren't filled and very little ATP is made. The brain suffers most, because it can't switch to burning fat.",
   "who": null,
-  "start": 15.486,
-  "end": 23.649
+  "start": 16.804,
+  "end": 39.661
  },
  {
-  "text": "Here's the order of all eight stops. Citrate Is Krebs' Starting Substrate For Making Oxaloacetate.",
+  "text": "If you also remembered that the same vitamin is needed halfway round the cycle, that's a really good answer.",
   "who": null,
-  "start": 24.249,
-  "end": 30.371
- },
- {
-  "text": "Citrate. Isocitrate. Alpha-ketoglutarate. Succinyl coenzyme A. Succinate. Fumarate. Malate. Oxaloacetate.",
-  "who": null,
-  "start": 30.971,
-  "end": 35.053
+  "start": 40.261,
+  "end": 48.016
  }
 ]

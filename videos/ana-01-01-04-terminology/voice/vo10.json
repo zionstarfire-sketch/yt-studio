@@ -1,26 +1,43 @@
 [
  {
-  "text": "Part two. Where things are. The terms of relationship.",
+  "text": "And now we can name the movement that confused everybody at the start, when you turned your palm over.",
   "who": null,
   "start": 0.0,
-  "end": 3.673
+  "end": 7.755
  },
  {
-  "text": "\"Behind the artery\" means nothing if the patient is lying face down. Behind for whom?",
+  "text": "Put one hand on your forearm, and turn the other palm up and down. You can feel the bones moving. The one on the thumb side, the radius, is rolling over the other one, the ulna.",
   "who": null,
-  "start": 4.273,
-  "end": 10.396
+  "start": 8.355,
+  "end": 23.049
  },
  {
-  "text": "So anatomy swaps everyday directions for words that only refer to the anatomical position. Six pairs.",
+  "text": "Turning the palm back is pronation, and turning it forwards is supination. If you're holding a bowl of soup in your palm, you're supinated.",
   "who": null,
-  "start": 11.196,
-  "end": 17.727
+  "start": 23.649,
+  "end": 33.445
  },
  {
-  "text": "Mnemonic first, so they have somewhere to hang. Silly Ants March Past Sleeping Insects. Superior, Anterior, Medial, Proximal, Superficial, Ipsilateral. Each one with its opposite.",
+  "text": "So where does that movement happen? Most people say the wrist. Why is that tempting, and why can't it be right?",
   "who": null,
-  "start": 18.327,
-  "end": 28.531
+  "start": 34.045,
+  "end": 42.616
+ },
+ {
+  "pause": true,
+  "start": 43.416,
+  "end": 47.416
+ },
+ {
+  "text": "It's tempting because the hand is what you see moving. But the hand is only a passenger. The turning happens between the two forearm bones, at the joints at the top and the bottom of the forearm.",
+  "who": null,
+  "start": 47.416,
+  "end": 62.518
+ },
+ {
+  "text": "So if somebody breaks a forearm bone and it heals crooked, they can lose this movement, even though the wrist is perfectly fine.",
+  "who": null,
+  "start": 63.118,
+  "end": 72.506
  }
 ]

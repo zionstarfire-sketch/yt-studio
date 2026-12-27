@@ -1,44 +1,49 @@
 [
  {
-  "text": "Why one fixed pose? Because patients lie down, sit up and curl up. If \"above\" changed with the bed, every report would change too.",
+  "text": "Next, she said a little above the wrist. For the head and the trunk, we'd say superior, which means nearer the head, and inferior, nearer the feet. Your heart is superior to your stomach.",
   "who": null,
   "start": 0.0,
-  "end": 9.796
+  "end": 13.878
  },
  {
-  "text": "So every description pretends the body is standing in one pose. The anatomical position.",
+  "text": "You could use those on a limb, but there's something better. An arm grows out of the trunk, so you can measure along it, the way you'd measure along a road from the town.",
   "who": null,
-  "start": 10.396,
-  "end": 16.11
+  "start": 14.478,
+  "end": 28.355
  },
  {
-  "text": "Standing upright. Head, eyes and toes facing forward. Arms by the sides. Palms facing forward. Feet close together.",
+  "text": "Nearer to where the limb joins the body is proximal. Further away is distal. So the elbow is proximal to the wrist, and the fingers are distal to it.",
   "who": null,
-  "start": 16.71,
-  "end": 24.057
+  "start": 28.955,
+  "end": 40.792
  },
  {
-  "text": "Memory trick: everything faces you. Face, palms, toes.",
+  "text": "It works for anything with a beginning. An artery starts at the heart and runs away from it, so the part nearer the start is the proximal part.",
   "who": null,
-  "start": 24.657,
-  "end": 27.922
+  "start": 41.392,
+  "end": 52.82
  },
  {
-  "text": "Whatever position the patient is really in, you describe them standing like this. And left and right mean the patient's left and right. Never yours.",
+  "text": "So could you say that the head is proximal to the chest?",
   "who": null,
-  "start": 28.522,
-  "end": 38.727
+  "start": 53.42,
+  "end": 58.318
  },
  {
-  "text": "Two more words. Lying face up is supine. Face down is prone. Supine has \"up\" in it.",
-  "who": null,
-  "start": 39.327,
-  "end": 46.265
+  "pause": true,
+  "start": 59.118,
+  "end": 62.118
  },
  {
-  "text": "In your exam, write: the anatomical position is standing erect, with the head, eyes and toes directed forward, the upper limbs by the sides with the palms facing anteriorly, and the lower limbs together.",
+  "text": "No, and it's tempting, because it sounds like it means near the top. But your head isn't a limb hanging off something. On the head and trunk, it's superior and inferior.",
   "who": null,
-  "start": 46.865,
-  "end": 60.743
+  "start": 62.118,
+  "end": 74.771
+ },
+ {
+  "text": "So our cut is on the anterior surface of the forearm, just proximal to the wrist.",
+  "who": null,
+  "start": 75.371,
+  "end": 81.902
  }
 ]

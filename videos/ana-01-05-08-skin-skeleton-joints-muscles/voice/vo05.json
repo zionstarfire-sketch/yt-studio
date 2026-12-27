@@ -1,44 +1,43 @@
 [
  {
-  "text": "Below the fat, a tough, shiny sheet wraps the muscles: the deep fascia. It barely stretches.",
+  "text": "Behind them, right across the front of the joint, there's one more muscle in our way. You may never have heard of it. But let me tell you where it goes, and you'll be able to work out what it does.",
   "who": null,
   "start": 0.0,
-  "end": 6.531
+  "end": 16.735
  },
  {
-  "text": "In a limb, it sends walls in to the bone. Those walls are intermuscular septa, and they split the limb into compartments.",
+  "text": "It starts on the inner face of the shoulder blade, the side that lies against your ribs. It runs forwards, across the front of the shoulder joint, and it's fixed to the front of the upper arm bone.",
   "who": null,
-  "start": 7.131,
-  "end": 16.11
+  "start": 17.335,
+  "end": 32.845
  },
  {
-  "text": "Picture a sleeve with zipped pockets. This is an analogy. Each pocket holds muscles with a similar job and, usually, one nerve. The leg has four. The arm has two: flexors in front, extensors behind.",
+  "text": "A muscle can only do one thing. It pulls its two ends together. So put your right hand on the front of your left shoulder, and imagine a rope pulling from there back towards your chest. Which way does your arm turn?",
   "who": null,
-  "start": 16.71,
-  "end": 30.996
+  "start": 33.445,
+  "end": 50.588
  },
  {
-  "text": "In your exam, write: deep fascia and septa divide limbs into compartments with shared function and nerve supply.",
-  "who": null,
-  "start": 31.596,
-  "end": 38.943
+  "pause": true,
+  "start": 51.388,
+  "end": 56.388
  },
  {
-  "text": "At the wrist and ankle, it thickens into bands that hold tendons down. Retinacula. Latin for a rope that holds back.",
+  "text": "It turns inwards, so your hand comes towards your stomach. That's medial rotation. You worked that out without learning it, just from the two ends.",
   "who": null,
-  "start": 39.543,
-  "end": 48.114
+  "start": 56.388,
+  "end": 66.592
  },
  {
-  "text": "If you damage this. A broken tibia bleeds into a closed compartment. The fascia won't stretch, so pressure climbs until nerves and muscle starve. Compartment syndrome. Classic clue: severe pain on passive stretch. The fix is a fasciotomy, cutting the fascia open.",
+  "text": "That's how to learn muscles. Don't start with a list of actions. Find out where it starts, where it ends and which side of the joint it crosses, and the action falls out.",
   "who": null,
-  "start": 48.714,
-  "end": 65.857
+  "start": 67.192,
+  "end": 80.661
  },
  {
-  "text": "The flexor retinaculum roofs the carpal tunnel. Squeeze that tunnel, and the median nerve suffers.",
+  "text": "And there's a second thing this one does, just by being there. It lies across the front of the ball, so it helps to stop it sliding forwards. Remember that.",
   "who": null,
-  "start": 66.457,
-  "end": 72.58
+  "start": 81.261,
+  "end": 93.506
  }
 ]

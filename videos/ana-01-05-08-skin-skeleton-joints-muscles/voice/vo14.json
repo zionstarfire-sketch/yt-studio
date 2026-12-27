@@ -1,69 +1,26 @@
 [
  {
-  "text": "Speed round two. Name it.",
+  "text": "So it was the same trade all the way in. Skin, fascia, muscle and bone each give up something so that you can move, and still hold together. The shoulder gave up the most, and in return you can reach nearly everything.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 17.143
  },
  {
-  "text": "One. The shaft of this bone.",
+  "text": "So next time you meet a joint, don't start with its name. Ask how far it moves, and then ask what's stopping it from coming apart.",
   "who": null,
-  "start": 2.641,
-  "end": 5.09
+  "start": 17.743,
+  "end": 28.355
  },
  {
-  "pause": true,
-  "start": 5.69,
-  "end": 7.69
- },
- {
-  "text": "Two. This thin cartilage line in a child's femur.",
+  "text": "Next time in anatomy, we'll follow the things that run through all these layers, the vessels and the nerves. The summary sheet for this lesson is free, and the link is in the description.",
   "who": null,
-  "start": 7.69,
-  "end": 11.363
+  "start": 28.955,
+  "end": 42.833
  },
  {
-  "pause": true,
-  "start": 11.963,
-  "end": 13.963
- },
- {
-  "text": "Three. This hole, with an artery going in.",
+  "text": "See you there.",
   "who": null,
-  "start": 13.963,
-  "end": 17.229
- },
- {
-  "pause": true,
-  "start": 17.829,
-  "end": 19.829
- },
- {
-  "text": "Four. The kneecap's type of bone.",
-  "who": null,
-  "start": 19.829,
-  "end": 22.278
- },
- {
-  "pause": true,
-  "start": 22.878,
-  "end": 24.878
- },
- {
-  "text": "Five. From part one. This tough sheet over the muscles.",
-  "who": null,
-  "start": 24.878,
-  "end": 28.959
- },
- {
-  "pause": true,
-  "start": 29.559,
-  "end": 31.559
- },
- {
-  "text": "Answers. Diaphysis. Epiphyseal plate. Nutrient foramen. Sesamoid. Deep fascia.",
-  "who": null,
-  "start": 31.559,
-  "end": 35.233
+  "start": 43.433,
+  "end": 44.657
  }
 ]

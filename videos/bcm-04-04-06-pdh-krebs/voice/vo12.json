@@ -1,25 +1,26 @@
 [
  {
-  "text": "Checkpoint one. Pause and answer.",
+  "text": "Now we can go back to the hospital. When he came in, he had very little thiamine, but he was hardly eating, so there wasn't much waiting at the gate. The two were almost in balance.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 14.694
  },
  {
-  "text": "A man has been poisoned with arsenic. Which cofactor of pyruvate dehydrogenase is directly targeted? A: thiamine pyrophosphate. B: lipoic acid. C: FAD. D: biotin.",
+  "text": "Then the sugar went in, and every cell started trying to push it through. That was far more than the little thiamine he had left could cope with. So the gate jammed, the roundabout slowed, lactate went up, and the most active parts of his brain ran out of ATP, with sugar all around them.",
   "who": null,
-  "start": 2.641,
-  "end": 12.845
+  "start": 15.294,
+  "end": 37.743
  },
  {
-  "pause": true,
-  "start": 13.445,
-  "end": 16.445
- },
- {
-  "text": "It's B. Arsenite binds the two sulphur groups of lipoic acid, so the swinging arm on E two stops. Biotin isn't in this complex at all. It belongs to carboxylases, and you'll meet one in part three.",
+  "text": "Those are the areas that control eye movement, balance and memory. And that's the picture he had, with the confusion, the eyes and the unsteadiness.",
   "who": null,
-  "start": 16.445,
-  "end": 31.547
+  "start": 38.343,
+  "end": 48.547
+ },
+ {
+  "text": "So the sugar wasn't a poison. It was a delivery to a building with no working door. That's why, when somebody might be short of thiamine, doctors are taught to give it before the sugar, or together with it. But if the blood sugar is dangerously low, they don't hold the sugar back, because that can damage the brain even faster. They give both.",
+  "who": null,
+  "start": 49.147,
+  "end": 75.269
  }
 ]

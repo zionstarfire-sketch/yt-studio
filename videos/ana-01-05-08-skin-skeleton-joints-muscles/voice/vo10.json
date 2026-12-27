@@ -1,38 +1,43 @@
 [
  {
-  "text": "Now the bumps and holes. Examiners love handing you a bone and asking, \"what's this?\" One rule does most of the work. Rough for ropes, smooth for joints, holes for cables.",
+  "text": "So once there's a space, what decides which way a joint can move? It's mostly the shape of the ends.",
   "who": null,
   "start": 0.0,
-  "end": 12.653
+  "end": 8.163
  },
  {
-  "text": "Rough markings are where tendons and ligaments pull. A small one is a tubercle. A bigger one, a tuberosity. Tuber is Latin for a lump. A projection is a process. A ridge is a crest.",
+  "text": "Your elbow is like a door hinge. A rounded bar sits in a groove, so it bends one way and nothing else. Your knuckles are oval, so they bend, and they also go a bit from side to side.",
   "who": null,
-  "start": 13.253,
-  "end": 27.539
+  "start": 8.763,
+  "end": 24.682
  },
  {
-  "text": "Smooth, rounded markings make joints. A condyle, from the Greek for knuckle. The bump just above it is an epicondyle, for attachments, not the joint.",
+  "text": "And if you want to go in every direction, you need a ball in a cup. That's your hip, and that's your shoulder. So why aren't they the same?",
   "who": null,
-  "start": 28.139,
-  "end": 38.343
+  "start": 25.282,
+  "end": 37.118
  },
  {
-  "text": "A foramen is a hole for nerves and vessels. A fossa is a shallow hollow. Latin for a ditch.",
+  "text": "Hold your fist inside your other hand, and wrap your fingers right round it. That's your hip. The socket is deep, and it covers about half of the ball. Then there are thick ligaments around it, among the strongest in the body. You can move your fist, but you can't pull it out.",
   "who": null,
-  "start": 38.943,
-  "end": 46.698
+  "start": 37.918,
+  "end": 59.551
  },
  {
-  "text": "Use it. The rough bump where biceps pulls on the radius? Rough means rope. The radial tuberosity.",
+  "text": "Now put your fist on your flat palm. That's your shoulder. The socket is shallow, and it only touches about a third of the ball at any moment. People say it's like a golf ball sitting on a tee. Now swing your fist around. What did you gain, and what did you lose?",
   "who": null,
-  "start": 47.298,
-  "end": 54.237
+  "start": 60.151,
+  "end": 81.784
  },
  {
-  "text": "Hit your medial epicondyle, the funny bone, and the tingle is the ulnar nerve running behind it.",
+  "pause": true,
+  "start": 82.584,
+  "end": 86.584
+ },
+ {
+  "text": "You gained almost complete freedom, and you lost the grip.",
   "who": null,
-  "start": 54.837,
-  "end": 61.776
+  "start": 86.584,
+  "end": 90.665
  }
 ]

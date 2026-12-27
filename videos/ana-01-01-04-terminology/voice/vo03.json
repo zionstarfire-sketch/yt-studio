@@ -1,55 +1,43 @@
 [
  {
-  "text": "Quick recall first, from the physiology videos. Three questions.",
+  "text": "You'd freeze the body. If everybody agrees on one pose, and describes every patient as if they were standing in it, then a direction can only mean one thing.",
   "who": null,
   "start": 0.0,
-  "end": 3.673
+  "end": 11.837
  },
  {
-  "text": "One. Three junctions hold cells together. Which one seals, which one sticks, and which one shares?",
+  "text": "So that's what anatomists did. The person is standing up, facing you. The head, the eyes and the toes point forwards, the arms are by the sides, and the palms face forwards. It's called the anatomical position.",
   "who": null,
-  "start": 4.273,
-  "end": 10.804
+  "start": 12.437,
+  "end": 27.539
  },
  {
-  "text": "Two. A hormone's receptor uses Gq. Which messenger ends up rising inside the cell?",
+  "text": "The palms are the part students get wrong. If you stand to attention, your palms face your thighs, and that feels more natural. So why did they choose palms forward?",
   "who": null,
-  "start": 11.604,
-  "end": 17.318
- },
- {
-  "text": "Three. From the very first video. The levels of organisation, smallest to biggest.",
-  "who": null,
-  "start": 18.118,
-  "end": 23.424
+  "start": 28.139,
+  "end": 40.384
  },
  {
   "pause": true,
-  "start": 24.024,
-  "end": 27.024
+  "start": 41.184,
+  "end": 44.184
  },
  {
-  "text": "One. Tight junctions seal. Desmosomes stick. Gap junctions share. Claudins close, cadherins cling, connexins connect.",
+  "text": "Because your forearm has two bones, and with the palm forward they lie side by side. When you turn the palm back, one of them crosses over the other. So palms forward gives you the forearm untwisted, with nothing crossed.",
   "who": null,
-  "start": 27.024,
-  "end": 33.147
+  "start": 44.184,
+  "end": 60.51
  },
  {
-  "text": "Two. Calcium. Gq switches on phospholipase C, which makes IP3, which releases calcium from internal stores.",
+  "text": "And there's one more thing to agree on. When you face a patient, their left is on your right. We always use the patient's own left and right, never ours.",
   "who": null,
-  "start": 33.747,
-  "end": 40.278
+  "start": 61.11,
+  "end": 73.355
  },
  {
-  "text": "Three. Chemical, cell, tissue, organ, organ system, organism. Cool Cats Take Over Our Office.",
+  "text": "So our man can be lying down, or curled up in pain with his arm in a towel. In our heads, he's standing up straight with his palms showing. Now we can start replacing the nurse's words.",
   "who": null,
-  "start": 41.178,
-  "end": 46.892
- },
- {
-  "text": "Anatomy uses that ladder too. Microscope at the bottom. Eyes at the top.",
-  "who": null,
-  "start": 47.492,
-  "end": 52.798
+  "start": 73.955,
+  "end": 89.057
  }
 ]

@@ -1,32 +1,43 @@
 [
  {
-  "text": "By the end of this video you'll be able to do three things.",
+  "text": "The first thing in the way is skin. Pinch the skin on the back of your hand and let go, and it springs back.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 9.796
  },
  {
-  "text": "Name the layers from skin to bone, and say why some cuts heal better.",
+  "text": "The top layer is thin and tough, and it has no blood vessels at all. That's why a paper cut can sting without bleeding. The layer underneath is where the strength is. It's full of tough fibres, and it has the vessels and the nerves.",
   "who": null,
-  "start": 5.906,
-  "end": 11.62
+  "start": 10.396,
+  "end": 28.763
  },
  {
-  "text": "Sort any bone and any joint, and read the bumps and holes on a bone.",
+  "text": "But those fibres don't run in every direction. Like the grain in wood, they mostly line up one way. About a hundred and sixty years ago, an anatomist called Langer punched small round holes in the skin of dead bodies. The holes didn't stay round. They pulled into slits, all pointing the same way.",
   "who": null,
-  "start": 12.22,
-  "end": 18.343
+  "start": 29.363,
+  "end": 51.404
  },
  {
-  "text": "And describe a muscle by its shape, its job and its name.",
+  "text": "So if you're the surgeon and you want a scar that people hardly notice, do you cut across those lines, or along them?",
   "who": null,
-  "start": 18.943,
-  "end": 23.841
+  "start": 52.004,
+  "end": 61.392
  },
  {
-  "text": "Four parts, a checkpoint after each, and speed rounds along the way.",
+  "pause": true,
+  "start": 62.192,
+  "end": 66.192
+ },
+ {
+  "text": "You cut along them. If you cut across, the fibres pull the edges apart, and the wound gapes. If you cut along, they lie quietly beside it.",
   "who": null,
-  "start": 24.441,
-  "end": 29.339
+  "start": 66.192,
+  "end": 77.212
+ },
+ {
+  "text": "So even the skin is a trade. It has to stretch, and it has to hold.",
+  "who": null,
+  "start": 77.812,
+  "end": 84.343
  }
 ]

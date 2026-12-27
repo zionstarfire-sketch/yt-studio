@@ -1,32 +1,49 @@
 [
  {
-  "text": "At the bottom of the staircase is oxygen. It's the final electron acceptor.",
+  "text": "Now the names, so you get the marks.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 3.265
  },
  {
-  "text": "Complex four puts four electrons and four protons onto one oxygen molecule, and makes two water molecules. That's the water of metabolism.",
+  "text": "The outer membrane has porins. The inner membrane is impermeable to protons, and it's rich in cardiolipin. The space inside is the matrix, and it holds the Krebs cycle, beta-oxidation and the mitochondrial DNA, which you inherit from your mother.",
   "who": null,
-  "start": 5.906,
-  "end": 14.886
+  "start": 3.865,
+  "end": 20.192
  },
  {
-  "text": "How much energy fell? From minus zero point three two to plus zero point eight two is a drop of about one point one four volts. For a pair of electrons, that's a delta G of about minus two hundred and twenty kilojoules per mole.",
+  "text": "Complex one is NADH dehydrogenase. Complex two is succinate dehydrogenase. Complex three is cytochrome b c one, and complex four is cytochrome c oxidase, which contains copper. The protons go four, none, four, two.",
   "who": null,
-  "start": 15.486,
-  "end": 33.853
+  "start": 20.792,
+  "end": 34.669
  },
  {
-  "text": "Making one ATP takes about thirty kilojoules per mole. So there's room for a few ATP per NADH, and the rest leaves as heat.",
+  "text": "The whole idea is the chemiosmotic theory. ATP synthase has two parts. F O is in the membrane and lets the protons through, and F one is in the matrix and makes the ATP. The order is loose, tight, open. Let Them Out.",
   "who": null,
-  "start": 34.453,
-  "end": 44.249
+  "start": 35.269,
+  "end": 52.82
  },
  {
-  "text": "In your exam, write: oxygen is the terminal electron acceptor and is reduced to water by cytochrome c oxidase, complex IV.",
+  "text": "The P to O ratio is two point five for NADH, and one point five for FADH2.",
   "who": null,
-  "start": 44.849,
-  "end": 53.42
+  "start": 53.42,
+  "end": 60.359
+ },
+ {
+  "text": "One last question. A drug makes the inner membrane leaky, so protons can slip back without going through the turbine. What happens to ATP, and what happens to oxygen use?",
+  "who": null,
+  "start": 61.259,
+  "end": 73.504
+ },
+ {
+  "pause": true,
+  "start": 74.304,
+  "end": 80.304
+ },
+ {
+  "text": "ATP falls, because the turbine is bypassed. But oxygen use goes up, because the lake is never full, so the pumps never have to slow down. All that energy comes out as heat. It's called uncoupling.",
+  "who": null,
+  "start": 80.304,
+  "end": 94.998
  }
 ]

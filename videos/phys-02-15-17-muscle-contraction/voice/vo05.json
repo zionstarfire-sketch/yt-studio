@@ -1,44 +1,49 @@
 [
  {
-  "text": "Under a microscope, skeletal muscle is striped. That's why it's called striated. The stripes are just filaments lining up.",
+  "text": "So now we can ask where in that cycle the energy goes. When you pull up a bucket, it's obvious. The work is in the pull. So you'd guess that the head uses its ATP to pull.",
   "who": null,
   "start": 0.0,
-  "end": 7.755
+  "end": 15.102
  },
  {
-  "text": "A sarcomere runs from one Z line to the next. At rest it's about two to two and a half micrometres long.",
+  "text": "When people worked it out, they found that it's a bit different. Let's follow one hand.",
   "who": null,
-  "start": 8.355,
-  "end": 17.335
+  "start": 15.702,
+  "end": 22.233
  },
  {
-  "text": "Thin filaments are anchored to the Z lines. Thick filaments sit in the middle, held together at the M line.",
+  "text": "It's holding the rope, at the end of its pull, and it's stuck. It can't open by itself. Then an ATP comes along and sits on the head, and because of that, the head changes shape and lets go.",
   "who": null,
-  "start": 17.935,
-  "end": 26.098
+  "start": 22.833,
+  "end": 38.751
  },
  {
-  "text": "The dark band is the A band. It's exactly the length of the thick filaments. A for dArk.",
+  "text": "So the first thing that ATP does is open the hand.",
   "who": null,
-  "start": 26.698,
-  "end": 34.045
+  "start": 39.351,
+  "end": 43.841
  },
  {
-  "text": "The light band either side is the I band. Thin filaments only, cut in half by the Z line. I for lIght.",
+  "text": "Now the head splits the ATP, and it uses that energy to swing itself back, like cocking a spring. It reaches further along the rope, and it grabs again. When the leftover phosphate drops off, the spring is released, and that's the pull. Then the leftover ADP goes too, and the hand is closed on the rope again, waiting for the next ATP.",
   "who": null,
-  "start": 34.645,
-  "end": 43.624
+  "start": 44.441,
+  "end": 70.155
  },
  {
-  "text": "In the middle of the A band is a paler area with thick filaments only. That's the H zone.",
+  "text": "So the energy was paid before the pull. And the hand opening needed ATP to arrive. What do you think happens if it doesn't arrive?",
   "who": null,
-  "start": 44.224,
-  "end": 51.98
+  "start": 70.755,
+  "end": 80.959
  },
  {
-  "text": "Name origins help here. A is anisotropic, I is isotropic, from how they bend polarised light. Z is from the German for \"between\". H is from the German for \"brighter\". M is the middle.",
+  "pause": true,
+  "start": 81.759,
+  "end": 86.759
+ },
+ {
+  "text": "It never lets go.",
   "who": null,
-  "start": 52.58,
-  "end": 66.457
+  "start": 86.759,
+  "end": 88.392
  }
 ]

@@ -1,20 +1,26 @@
 [
  {
-  "text": "A young woman is fine in the morning. By evening her eyelids droop and she sees double.",
+  "text": "A young woman comes to see you. In the mornings she's fine. By the evening her eyelids are drooping, and she sees two of everything.",
   "who": null,
   "start": 0.0,
-  "end": 6.939
+  "end": 10.204
  },
  {
-  "text": "Ask her to squeeze your hand again and again. Each grip is weaker than the last.",
+  "text": "You ask her to squeeze your hand, and it's a good strong grip. You ask her to do it again, and again. By the tenth time, she can hardly hold on. Then she rests for a few minutes, and it's strong again.",
   "who": null,
-  "start": 7.539,
-  "end": 14.069
+  "start": 10.804,
+  "end": 27.947
  },
  {
-  "text": "Her nerves conduct normally. Her muscle fibres are healthy. The fault is at the neuromuscular junction, a gap about three thousand times thinner than a hair.",
+  "text": "So you test her nerves, and they carry their signals perfectly. You test the muscle itself, and if you shock it directly, it contracts normally.",
   "who": null,
-  "start": 14.669,
-  "end": 25.282
+  "start": 28.547,
+  "end": 38.751
+ },
+ {
+  "text": "The nerve is fine and the muscle is fine. So what is it that works the first time, fails the tenth time, and comes back after a rest?",
+  "who": null,
+  "start": 39.351,
+  "end": 50.78
  }
 ]

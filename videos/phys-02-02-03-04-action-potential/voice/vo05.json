@@ -1,38 +1,32 @@
 [
  {
-  "text": "A graded potential starts where a stimulus opens some channels, usually on the dendrites or the cell body.",
+  "text": "Now potassium has a wide open door, and it's crowded inside, so it goes out. It takes positive charge with it, and the voltage falls back, past zero, down towards minus seventy.",
   "who": null,
   "start": 0.0,
-  "end": 7.347
+  "end": 13.061
  },
  {
-  "text": "Its size depends on the stimulus. A bit more transmitter, a bit more voltage change.",
+  "text": "And it goes a little too far, to about minus eighty, because those slow potassium channels are also slow to close. For a moment there's more potassium leaving than at rest. Then they shut, and the cell is back where it started. The whole thing took a millisecond or two.",
   "who": null,
-  "start": 7.947,
-  "end": 14.069
+  "start": 13.661,
+  "end": 34.069
  },
  {
-  "text": "It can go either way. Depolarising, toward firing. Or hyperpolarising, away from it.",
+  "text": "You might be thinking, hold on, sodium came in and potassium went out. So surely it's the pump that puts everything right and brings the voltage down?",
   "who": null,
-  "start": 14.669,
-  "end": 19.976
+  "start": 34.669,
+  "end": 45.69
  },
  {
-  "text": "It spreads passively, by current leaking along the membrane. That's called electrotonic spread. Charge leaks out as it goes, so it shrinks with distance. It's decremental.",
+  "text": "It's a reasonable thought, but it's far too slow, and it isn't needed. Remember how few ions it takes to change a voltage. One spike hardly changes the concentrations at all. If you poison the pump in a big nerve fibre, it can still fire thousands of times before it runs down.",
   "who": null,
-  "start": 20.576,
-  "end": 31.188
+  "start": 46.49,
+  "end": 67.714
  },
  {
-  "text": "And graded potentials add up. Two arriving close together in time is temporal summation. Two from different places at once is spatial summation.",
+  "text": "So the pump keeps the batteries charged over hours. The voltage comes down because potassium leaves.",
   "who": null,
-  "start": 31.788,
-  "end": 41.176
- },
- {
-  "text": "They all meet at the axon hillock. If the sum reaches threshold there, about minus fifty-five millivolts, the neuron fires.",
-  "who": null,
-  "start": 41.776,
-  "end": 49.939
+  "start": 68.314,
+  "end": 74.845
  }
 ]

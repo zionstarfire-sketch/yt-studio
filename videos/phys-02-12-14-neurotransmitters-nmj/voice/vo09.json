@@ -1,25 +1,43 @@
 [
  {
-  "text": "Checkpoint one. Pause and answer.",
+  "text": "So slowing the enzyme helps her. But there are insecticides that work on the same enzyme, and people who are poisoned with them become paralysed. How can the same idea be a medicine and a poison?",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 14.694
  },
  {
-  "text": "Which of these is made in the neuron's cell body and carried down the axon to the terminal? A: glycine. B: acetylcholine. C: substance P. D: nitric oxide.",
+  "text": "It's about how far it goes. The medicine slows the enzyme gently, for a few hours. These poisons, the organophosphates, switch it off, and it doesn't come back by itself. If nobody treats it early, that enzyme is lost for good.",
   "who": null,
-  "start": 2.641,
-  "end": 14.069
+  "start": 15.494,
+  "end": 32.229
+ },
+ {
+  "text": "So the acetylcholine piles up, and the doors stay open. The muscle twitches at first. So why doesn't it go on contracting?",
+  "who": null,
+  "start": 32.829,
+  "end": 41.808
  },
  {
   "pause": true,
-  "start": 14.669,
-  "end": 17.669
+  "start": 42.608,
+  "end": 47.608
  },
  {
-  "text": "It's C. Substance P is a peptide, and peptides are made on ribosomes, which sit in the cell body. Acetylcholine and glycine are made in the terminal. Nitric oxide is made on demand, wherever it's needed. Posted, Prolonged, Peptidases.",
+  "text": "Because of the sodium channels next door. You know them. They open, their plug swings in, and it only comes out when the cell goes negative again. Here it never does, because sodium keeps leaking in under the nerve. So the channels stay plugged, and the muscle can't fire any more.",
   "who": null,
-  "start": 17.669,
-  "end": 33.588
+  "start": 47.608,
+  "end": 68.424
+ },
+ {
+  "text": "It's like the driver throwing coins at the gate so fast that it jams.",
+  "who": null,
+  "start": 69.024,
+  "end": 74.739
+ },
+ {
+  "text": "And acetylcholine isn't only used here. It also runs glands, the gut and the airways, so all of those are switched on too. The person is sweating and drooling, their pupils are tiny, and they're struggling to breathe.",
+  "who": null,
+  "start": 75.339,
+  "end": 90.849
  }
 ]

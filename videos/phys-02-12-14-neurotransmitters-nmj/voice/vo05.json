@@ -1,38 +1,43 @@
 [
  {
-  "text": "The first four families are small molecules. Peptides play by different rules.",
+  "text": "Now the gate is open, and there's a new problem. If the acetylcholine stays there, the muscle would never be ready for the next spike. So it has to be cleared away within a few thousandths of a second.",
   "who": null,
   "start": 0.0,
-  "end": 4.898
+  "end": 15.918
  },
  {
-  "text": "Picture it like this. This is an analogy. A small-molecule transmitter is bread from a bakery inside the nerve terminal. Made on site, sold fast, and the leftovers are reused. A peptide is a parcel from a factory far away. It's made in the cell body, shipped down the axon, and arrives in small amounts.",
+  "text": "Most nerves in the brain clear up by pumping the message back in and using it again. Here that's too slow. So there's an enzyme sitting in the gap, and it cuts acetylcholine into two pieces. Neither piece can open the door.",
   "who": null,
-  "start": 5.498,
-  "end": 27.947
+  "start": 16.518,
+  "end": 33.661
  },
  {
-  "text": "Now the real version. Small molecules are made in the terminal, stored in small clear vesicles, and act in milliseconds. Many are recycled.",
+  "text": "It's so fast that many of the molecules are cut before they even reach a receptor. The nerve can afford that, because it sent too much.",
   "who": null,
-  "start": 28.547,
-  "end": 37.935
+  "start": 34.261,
+  "end": 44.873
  },
  {
-  "text": "Peptides like substance P and the endorphins are made on ribosomes in the cell body. They travel by fast axonal transport in large dense-core vesicles. They act slowly and for longer, and peptidases clear them.",
+  "text": "It's worth getting this next bit right, because it's easy to mix up. What goes back into the nerve isn't acetylcholine. It's one of the pieces, choline, and the nerve uses it to make some more.",
   "who": null,
-  "start": 38.535,
-  "end": 52.82
+  "start": 45.473,
+  "end": 60.167
  },
  {
-  "text": "Peptides are Posted, Prolonged, and cleared by Peptidases.",
+  "text": "So let's keep that enzyme in mind. If you could slow it down, what would you be doing to the coins?",
   "who": null,
-  "start": 53.42,
-  "end": 56.686
+  "start": 60.767,
+  "end": 69.339
  },
  {
-  "text": "Nitric oxide is the odd one out. It's a gas. It isn't stored at all. It's made on demand and simply diffuses through membranes.",
+  "pause": true,
+  "start": 70.139,
+  "end": 73.139
+ },
+ {
+  "text": "You'd be letting each of them work for longer. That's going to be useful.",
   "who": null,
-  "start": 57.286,
-  "end": 67.082
+  "start": 73.139,
+  "end": 78.853
  }
 ]

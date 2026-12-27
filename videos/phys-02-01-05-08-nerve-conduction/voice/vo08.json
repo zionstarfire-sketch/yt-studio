@@ -1,32 +1,31 @@
 [
  {
-  "text": "Part two. Conduction of the nerve impulse.",
+  "text": "So now we know what makes a wire fast. It's thick and it's wrapped. But thick wrapped wires take space and they're expensive to build, so the body doesn't give them to everybody. If you were handing them out, which messages would get the best ones?",
   "who": null,
   "start": 0.0,
-  "end": 2.857
+  "end": 18.776
  },
  {
-  "text": "An action potential happens on one patch of membrane. So how does the next patch know to fire?",
-  "who": null,
-  "start": 3.457,
-  "end": 10.804
+  "pause": true,
+  "start": 19.576,
+  "end": 23.576
  },
  {
-  "text": "At the active patch, sodium has flooded in, so the inside is positive. Just ahead, it's still negative.",
+  "text": "You'd ask which ones can't wait. The fastest go to your muscles, and to the sensors that tell you where your limbs are. If that news arrived late, you'd fall over. Those run at up to a hundred and twenty metres a second.",
   "who": null,
-  "start": 11.604,
-  "end": 18.951
+  "start": 23.576,
+  "end": 41.127
  },
  {
-  "text": "Positive charge flows forward inside the axon. It leaves through the membrane ahead, then loops back outside to the active patch. These loops are local circuit currents.",
+  "text": "Touch and pressure get the next size down, thick and well wrapped. Then there's a thin fibre with a thin wrapping, and it carries sharp pain and cold.",
   "who": null,
-  "start": 19.551,
-  "end": 30.571
+  "start": 41.727,
+  "end": 53.155
  },
  {
-  "text": "That outward current depolarises the next patch to threshold. It fires, and passes the current on.",
+  "text": "And at the bottom there's one that's tiny, with no wrapping at all. It crawls along at about one metre a second, and it carries dull, burning pain, and warmth, and itch.",
   "who": null,
-  "start": 31.171,
-  "end": 37.702
+  "start": 53.755,
+  "end": 66.816
  }
 ]

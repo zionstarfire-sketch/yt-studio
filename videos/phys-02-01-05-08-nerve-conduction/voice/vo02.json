@@ -1,32 +1,37 @@
 [
  {
-  "text": "By the end of this video you'll be able to do three things.",
+  "text": "Let's treat it like a journey, because we know the distance. From your toe to the base of your spine is about a metre, and most of the trip to the brain is done by then.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 14.694
  },
  {
-  "text": "Explain why myelinated fibres are so much faster than unmyelinated ones, and what goes wrong in multiple sclerosis and Guillain-Barré.",
+  "text": "The second pain takes about a second. So how fast was that message travelling?",
   "who": null,
-  "start": 5.906,
-  "end": 14.069
+  "start": 15.294,
+  "end": 21.008
  },
  {
-  "text": "Rank the nerve fibre types by speed, and say which one pressure, hypoxia or a local anaesthetic knocks out first.",
-  "who": null,
-  "start": 14.669,
-  "end": 22.833
+  "pause": true,
+  "start": 21.808,
+  "end": 24.808
  },
  {
-  "text": "And calculate a conduction velocity, then grade a nerve injury.",
+  "text": "It was about one metre a second. That's a slow walk. The first pain takes well under a tenth of a second, so it must be doing something like twenty metres a second, which is faster than any sprinter.",
   "who": null,
-  "start": 23.433,
-  "end": 27.514
+  "start": 24.808,
+  "end": 40.727
  },
  {
-  "text": "Five short parts, a checkpoint after each.",
+  "text": "So there must be at least two different sets of wires between your toe and your spine, and one is about twenty times faster than the other.",
   "who": null,
-  "start": 28.114,
-  "end": 30.971
+  "start": 41.327,
+  "end": 52.347
+ },
+ {
+  "text": "The wires are axons, the long arms that nerve cells send out. The cell body for your toe sits next to your spine, and its axon runs all the way down your leg in one piece. They carry the same sort of spike and use the same sodium channels. So what could make one so much slower?",
+  "who": null,
+  "start": 52.947,
+  "end": 76.212
  }
 ]

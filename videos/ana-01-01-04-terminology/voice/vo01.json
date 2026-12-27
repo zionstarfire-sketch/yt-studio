@@ -1,20 +1,26 @@
 [
  {
-  "text": "A patient slides into a CT scanner. The report comes back. A small mass, posterior and lateral, in the upper pole of the left kidney. Best seen on the coronal slices.",
+  "text": "A young man puts his hand through a window. He's at a small clinic, and the surgeon is an hour away, so the nurse phones.",
   "who": null,
   "start": 0.0,
-  "end": 12.653
+  "end": 10.204
  },
  {
-  "text": "Not one of those words is about disease. Every one of them is a direction.",
+  "text": "She says there's a deep cut on the inside of his left arm, a little above the wrist, and his thumb isn't working properly.",
   "who": null,
-  "start": 13.253,
-  "end": 19.376
+  "start": 10.804,
+  "end": 20.6
  },
  {
-  "text": "If you can't read them, you can't read the scan. Today you learn the language.",
+  "text": "The surgeon writes it down and starts planning. When the patient arrives, the cut isn't where she expected it at all. And the nurse didn't make a mistake. She described exactly what she saw.",
   "who": null,
-  "start": 19.976,
-  "end": 26.098
+  "start": 21.2,
+  "end": 35.078
+ },
+ {
+  "text": "So how can two trained people use the same simple words, about the same arm, and picture two different places? By the end of this, you'll make that phone call yourself, in one sentence, and the surgeon will know which nerve is cut before the patient gets there.",
+  "who": null,
+  "start": 35.678,
+  "end": 55.269
  }
 ]

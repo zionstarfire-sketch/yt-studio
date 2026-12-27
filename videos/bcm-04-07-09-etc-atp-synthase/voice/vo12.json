@@ -1,32 +1,31 @@
 [
  {
-  "text": "Now a second way in. Complex two is our old friend succinate dehydrogenase, from the Krebs cycle.",
+  "text": "And there's one more thing the dam explains, something that you've felt. When you run, you breathe harder. We say that muscles need more oxygen. But how does the staircase know that you're running?",
   "who": null,
   "start": 0.0,
-  "end": 6.939
+  "end": 13.878
  },
  {
-  "text": "It turns succinate to fumarate and passes the electrons, through FAD, straight to ubiquinone.",
+  "text": "Think about a lake that's completely full. What happens to the pumps, if they try to push more water into it?",
   "who": null,
-  "start": 7.539,
-  "end": 13.253
+  "start": 14.678,
+  "end": 23.249
  },
  {
-  "text": "But it pumps no protons at all. Here's why. Succinate's electrons start much lower on the staircase, very close to Q. The drop is too small to drive a pump.",
-  "who": null,
-  "start": 13.853,
-  "end": 26.098
+  "pause": true,
+  "start": 24.049,
+  "end": 28.049
  },
  {
-  "text": "In the dam picture, this water joins the staircase below the first pump. It skips it.",
+  "text": "They slow down, because they're pushing against all that weight. So at rest, when you're not using much ATP, there's little ADP coming back. The turbine has nothing to work on, so it stops. The lake stays full, the pumps can't push, and the electrons hardly move. So you use very little oxygen.",
   "who": null,
-  "start": 26.698,
-  "end": 33.229
+  "start": 28.049,
+  "end": 49.682
  },
  {
-  "text": "So FADH2 electrons miss complex one's four protons. That's why FADH2 makes less ATP than NADH. Hold that for part three.",
+  "text": "Then you start to run. ADP comes back, the turbine spins and the level drops. Now the pumps can push again, the electrons fall faster, and oxygen is used up faster at the bottom. Nobody sent a message. The lake is the message.",
   "who": null,
-  "start": 33.829,
-  "end": 42.4
+  "start": 50.282,
+  "end": 67.833
  }
 ]

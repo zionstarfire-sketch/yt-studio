@@ -1,26 +1,43 @@
 [
  {
-  "text": "Part one. The chemical synapse.",
+  "text": "Now the calcium is in. But how do you get a bubble to empty itself outside? Its skin and the skin of the cell are both made of fat, and they don't just melt together. Something has to pull them very close.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 17.143
  },
  {
-  "text": "The action potential reaches the end of the axon, and there's a gap, about twenty to thirty nanometres wide. The current can't jump it.",
+  "text": "The nerve uses a kind of zip. Half of it is fixed to the bubble, and the other half is fixed to the cell's edge. When calcium arrives, the zip closes, and it drags the two skins together until they join. The bubble opens to the outside, and the message spills into the gap.",
   "who": null,
-  "start": 2.641,
-  "end": 12.437
+  "start": 17.743,
+  "end": 39.784
  },
  {
-  "text": "So the neuron changes the message into a chemical, and back again on the other side.",
+  "text": "The proteins that make up the zip are called SNAREs. And now we can say what the poison does. Tetanus toxin is a pair of scissors, and it cuts the half that's on the bubble.",
   "who": null,
-  "start": 13.037,
-  "end": 19.567
+  "start": 40.384,
+  "end": 54.669
  },
  {
-  "text": "Picture it like this. This is an analogy. You're shouting across a river that's too wide. So you write a note, put it in a bottle, and throw it. Someone on the far bank reads it and acts.",
+  "text": "So the spike comes in, and the calcium comes in. What happens next?",
   "who": null,
-  "start": 20.167,
-  "end": 35.678
+  "start": 55.269,
+  "end": 60.576
+ },
+ {
+  "pause": true,
+  "start": 61.376,
+  "end": 64.376
+ },
+ {
+  "text": "Nothing. The bubble sits at the edge, and it can't open. Botulinum cuts the zip as well. That's what we said at the start, two poisons with the same scissors.",
+  "who": null,
+  "start": 64.376,
+  "end": 76.62
+ },
+ {
+  "text": "So we still can't explain the gardener. A silent nerve ought to give you a weak muscle. We have to look at who's listening.",
+  "who": null,
+  "start": 77.22,
+  "end": 87.016
  }
 ]

@@ -1,233 +1,131 @@
-# Read-aloud sheet: Script: Neurotransmitters and the neuromuscular junction · classes, the end-plate potential, safety factor, myasthenia gravis vs Lambert-Eaton, botulinum, organophosphates and blockers (topics 12, 13, 14)
+# Read-aloud sheet: Script: Neurotransmitters and the neuromuscular junction, taught as one lecture · the grip that fades (topics 12–14)
 
 Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–20 cm from your mouth, slightly to the side. Say each line once; if you stumble, pause and say the **whole line** again, the edit keeps the last take. Leave a breath between lines. Save as `voice/raw/vo01.m4a`, `vo02.m4a`... (one file per section) or one long `take1.m4a`.
 
 ## VO01
 
-1. A young woman is fine in the morning. By evening her eyelids droop and she sees double.
-2. Ask her to squeeze your hand again and again. Each grip is weaker than the last.
-3. Her nerves conduct normally. Her muscle fibres are healthy. The fault is at the neuromuscular junction, a gap about three thousand times thinner than a hair.
+1. A young woman comes to see you. In the mornings she's fine. By the evening her eyelids are drooping, and she sees two of everything.
+2. You ask her to squeeze your hand, and it's a good strong grip. You ask her to do it again, and again. By the tenth time, she can hardly hold on. Then she rests for a few minutes, and it's strong again.
+3. So you test her nerves, and they carry their signals perfectly. You test the muscle itself, and if you shock it directly, it contracts normally.
+4. The nerve is fine and the muscle is fine. So what is it that works the first time, fails the tenth time, and comes back after a rest?
 
 ## VO02
 
-1. By the end of this video you'll be able to do three things.
-2. Sort any neurotransmitter into its class, and say how it's made and cleared.
-3. Walk through the neuromuscular junction step by step, and explain the safety factor.
-4. And pin every classic NMJ disease and drug to the exact step it breaks.
-5. Three parts. A checkpoint after each.
+1. There's only one place left, and that's the gap between them. We know about gaps from last time. A nerve cell in the spinal cord listens to thousands of messages, some yes and some no, and it adds them up before it decides.
+2. But would you want your muscle to do that?
+> [stop: no need to wait, the pause is added in the edit]
+3. You wouldn't. The decision has already been made. When the motor nerve fires, the muscle has to fire, every single time, or your legs would give way while you were walking.
+4. So this junction is built differently. Each muscle fibre gets one nerve ending, and there's no message for no. The nerve spreads out into a big contact patch, and under it the muscle's skin is folded, like a crumpled sheet, so there's room for millions of receptors.
+5. One spike in the nerve has to give one spike in the muscle. So how do you guarantee something like that?
 
 ## VO03
 
-1. Quick recall. Three questions. Pause if you need to.
-2. One. Which ion has to enter the nerve terminal before vesicles release their transmitter?
-3. Two. What's the difference between an ionotropic and a metabotropic receptor?
-4. Three. From the action potential video: in the absolute refractory period, what state are the sodium channels in?
+1. Imagine a toll gate that costs one coin. You're sending a driver through it all day long, and the gate must never stay shut. How many coins would you give the driver?
 > [stop: no need to wait, the pause is added in the edit]
-5. One. Calcium, through voltage-gated calcium channels.
-6. Two. Ionotropic receptors are ion channels themselves, so they act in milliseconds. Metabotropic receptors work through G proteins. Slower, longer.
-7. Three. Inactivated. Plugged by the ball and chain. Keep that one ready. It comes back in part three.
+2. You wouldn't give exactly one, because if they ever dropped it, you'd be stuck. You'd send two or three every time.
+3. That's what your nerve does. When a spike arrives, calcium comes in, and about a hundred and twenty-five bubbles open at once. Each of them holds around ten thousand molecules of a chemical called acetylcholine. So for a single twitch, the nerve throws more than a million molecules at the muscle.
+4. That's far more than it needs, and it does it for every spike.
 
 ## VO04
 
-1. Part one. Neurotransmitters.
-2. Why dozens of chemicals, when one would carry a signal? Because different jobs need different speeds and effects.
-3. There are five families. All Anxious Applicants Need Practice.
-4. Acetylcholine. Amines. Amino acids. Nitric oxide. And peptides.
-5. The amines are dopamine, noradrenaline, adrenaline, serotonin and histamine. Don't Nap, Eat Something Healthy.
-6. The amino acids are glutamate, GABA and glycine.
+1. On the muscle side, each receptor is a door, and it takes two molecules of acetylcholine to open it.
+2. When the doors open, both sodium and potassium could go through. But you know this cell. It's sitting at about minus ninety. So which one has the stronger reason to move?
+> [stop: no need to wait, the pause is added in the edit]
+3. It's sodium. It's pulled in by the crowding and by the negative inside, and potassium is almost at the voltage where it's happy. So mostly, sodium comes in, and the patch under the nerve gets less negative.
+4. That change isn't a spike yet. It's local, like the wobble of a domino. But it's an enormous wobble. To reach threshold, the muscle needs about twenty millivolts, and it gets something like three times that.
+5. So the muscle's threshold is the one-coin toll, and every nerve spike brings about three. That spare amount is called the safety factor, and it's the reason that you've never had to wonder whether your hand would close.
 
 ## VO05
 
-1. The first four families are small molecules. Peptides play by different rules.
-2. Picture it like this. This is an analogy. A small-molecule transmitter is bread from a bakery inside the nerve terminal. Made on site, sold fast, and the leftovers are reused. A peptide is a parcel from a factory far away. It's made in the cell body, shipped down the axon, and arrives in small amounts.
-3. Now the real version. Small molecules are made in the terminal, stored in small clear vesicles, and act in milliseconds. Many are recycled.
-4. Peptides like substance P and the endorphins are made on ribosomes in the cell body. They travel by fast axonal transport in large dense-core vesicles. They act slowly and for longer, and peptidases clear them.
-5. Peptides are Posted, Prolonged, and cleared by Peptidases.
-6. Nitric oxide is the odd one out. It's a gas. It isn't stored at all. It's made on demand and simply diffuses through membranes.
+1. Now the gate is open, and there's a new problem. If the acetylcholine stays there, the muscle would never be ready for the next spike. So it has to be cleared away within a few thousandths of a second.
+2. Most nerves in the brain clear up by pumping the message back in and using it again. Here that's too slow. So there's an enzyme sitting in the gap, and it cuts acetylcholine into two pieces. Neither piece can open the door.
+3. It's so fast that many of the molecules are cut before they even reach a receptor. The nerve can afford that, because it sent too much.
+4. It's worth getting this next bit right, because it's easy to mix up. What goes back into the nerve isn't acetylcholine. It's one of the pieces, choline, and the nerve uses it to make some more.
+5. So let's keep that enzyme in mind. If you could slow it down, what would you be doing to the coins?
+> [stop: no need to wait, the pause is added in the edit]
+6. You'd be letting each of them work for longer. That's going to be useful.
 
 ## VO06
 
-1. Acetylcholine is made from choline and acetyl coenzyme A, by choline acetyltransferase.
-2. The catecholamines come from tyrosine. Tyrosine to DOPA. DOPA to dopamine. Dopamine to noradrenaline. Noradrenaline to adrenaline, mostly in the adrenal medulla.
-3. Tiny Dogs Don't Nibble Erasers. The first step, tyrosine hydroxylase, is the rate-limiting one.
-4. Serotonin comes from tryptophan. GABA comes from glutamate, by glutamic acid decarboxylase.
-5. Then the transmitter has to go, or the signal never ends. Three ways. Chop, Catch or Drift.
-6. Chop: an enzyme destroys it. Acetylcholine and acetylcholinesterase. Catch: it's pumped back into the terminal. That's reuptake, for the amines and glutamate. Drift: it diffuses away. Peptides and nitric oxide.
+1. So there's a healthy junction, with three coins for a one-coin gate. Now make it work hard.
+2. The first few bubbles are ready at the edge. When spikes come quickly, the nerve can't bring up new ones fast enough, so each spike releases a bit less than the last. Let's say it falls by about a quarter. That happens in you and me as well. So why don't we notice?
+> [stop: no need to wait, the pause is added in the edit]
+3. Three coins become a bit more than two, and the toll is still one. So every fibre still fires. The drop is hidden inside the margin.
+4. But now suppose that somebody started with only just enough, one coin and nothing to spare. The first squeeze works. Then the release falls by the same quarter, and what have they got?
+> [stop: no need to wait, the pause is added in the edit]
+5. They've got three quarters of a coin. The gate stays shut, and that fibre drops out. Then another fibre does, and another. The grip gets weaker each time. And after a rest, the nerve has moved new bubbles up to the edge, so it works again.
+6. That's her. That's exactly what she showed you with your hand. So where has her margin gone?
 
 ## VO07
 
-1. Which transmitters excite and which inhibit?
-2. In the brain, glutamate is the main excitatory transmitter. GABA is the main inhibitory one. In the spinal cord, glycine does most of the inhibiting.
-3. GABA-A and glycine receptors are chloride channels. Chloride in, membrane pushed away from threshold.
-4. But here's the rule that matters. The receptor decides the effect, not the transmitter.
-5. Acetylcholine on a nicotinic receptor in skeletal muscle opens a cation channel. Excitation. The same acetylcholine on an M2 muscarinic receptor in the heart opens potassium channels. The heart slows.
-6. Now use it. Strychnine blocks glycine receptors in the spinal cord. What happens? The brakes on motor neurons come off. Muscles spasm and convulse.
-7. And if you block the reuptake transporter for serotonin? Serotonin stays in the cleft longer, so its effect is stronger and longer. That's how SSRIs work.
+1. It could be lost on either side of the gap. Either the nerve isn't sending enough, or the muscle isn't receiving it.
+2. In her case it's the receiving side. Her immune system has made antibodies that stick to the acetylcholine receptors. Some of them block the door. Others pull the receptors inside, where the cell breaks them down. And they flatten those folds.
+3. So the nerve is still throwing a million molecules across, but there are far fewer doors to open. The same three coins arrive, and only one of them can be used.
+4. That's myasthenia gravis. And the name for what you saw is fatigable weakness, because it gets worse the more she uses the muscle. The eyes often go first, since those little muscles are working almost all day.
+5. Now you know what's wrong, how would you help? You can't easily give her more receptors today. But think about that enzyme.
+> [stop: no need to wait, the pause is added in the edit]
+6. If you slow the enzyme down, the acetylcholine stays longer, so it has more chances to find the doors that are left. You've given back some of the margin. That's how the drug pyridostigmine works.
 
 ## VO08
 
-1. Exam trap. A question calls acetylcholine an excitatory transmitter. Full stop. It's tempting.
-2. But it's excitatory at skeletal muscle and inhibitory at the heart. Same molecule, different receptor.
-3. In your exam, write: the effect of a neurotransmitter is determined by the receptor it binds, not by the transmitter itself.
+1. Then you meet somebody else. He's sixty and he's smoked all his life. His thighs are weak, his mouth is dry, and his reflexes are almost gone. You ask him to squeeze your hand, again and again. And for a few seconds, he gets stronger.
+2. If the receptors were missing, that wouldn't happen. So where would the problem have to be, if using it makes it better?
+> [stop: no need to wait, the pause is added in the edit]
+3. It has to be on the nerve side. Think about what throws the bottles, which is calcium. His antibodies are blocking the calcium channels in the nerve ending. So the first spike lets in only a little, and it hardly releases anything.
+4. But if you send spikes quickly, the calcium from each one is still there when the next arrives. It builds up, and the release climbs back towards normal.
+5. So she runs out of margin, and he builds it up. It's called Lambert-Eaton syndrome. In about half of these patients there's a lung cancer behind it. The cancer cells carry the same kind of calcium channel, so when the body attacks the cancer, it hits the nerves as well.
 
 ## VO09
 
-1. Checkpoint one. Pause and answer.
-2. Which of these is made in the neuron's cell body and carried down the axon to the terminal? A: glycine. B: acetylcholine. C: substance P. D: nitric oxide.
+1. So slowing the enzyme helps her. But there are insecticides that work on the same enzyme, and people who are poisoned with them become paralysed. How can the same idea be a medicine and a poison?
+2. It's about how far it goes. The medicine slows the enzyme gently, for a few hours. These poisons, the organophosphates, switch it off, and it doesn't come back by itself. If nobody treats it early, that enzyme is lost for good.
+3. So the acetylcholine piles up, and the doors stay open. The muscle twitches at first. So why doesn't it go on contracting?
 > [stop: no need to wait, the pause is added in the edit]
-3. It's C. Substance P is a peptide, and peptides are made on ribosomes, which sit in the cell body. Acetylcholine and glycine are made in the terminal. Nitric oxide is made on demand, wherever it's needed. Posted, Prolonged, Peptidases.
+4. Because of the sodium channels next door. You know them. They open, their plug swings in, and it only comes out when the cell goes negative again. Here it never does, because sodium keeps leaking in under the nerve. So the channels stay plugged, and the muscle can't fire any more.
+5. It's like the driver throwing coins at the gate so fast that it jams.
+6. And acetylcholine isn't only used here. It also runs glands, the gut and the airways, so all of those are switched on too. The person is sweating and drooling, their pupils are tiny, and they're struggling to breathe.
 
 ## VO10
 
-1. Part two. The neuromuscular junction.
-2. In the brain, one neuron listens to thousands of inputs and adds them up. Your muscle can't work like that. When a motor neuron fires, the muscle fibre has to fire. Every time.
-3. So this synapse is built for reliability. One spike in the nerve gives one spike in the muscle fibre.
-4. Here's the layout. The motor axon loses its myelin and spreads into terminal branches over the muscle fibre. That patch of muscle membrane is the motor end plate.
-5. Between them is the synaptic cleft, about twenty to thirty nanometres wide.
-6. Under the terminal, the muscle membrane is folded into junctional folds. More membrane, more room for receptors. The nicotinic receptors pack the crests of the folds. Acetylcholinesterase sits in the cleft, anchored in the basal lamina.
+1. Anaesthetists use this junction on purpose. For some operations they need the muscles to be completely loose, so they block the door, and there are two very different ways to do it.
+2. One is to put something in the lock that fits, but doesn't turn. That's how curare works, the poison that hunters in South America put on their arrows. It sits in the receptor and does nothing. The other way is to use something that does turn the lock, and then won't leave. That's succinylcholine. It's two acetylcholine molecules joined together, and the enzyme in the gap can't cut it.
+3. The first patient just goes loose. What would you see in the second one, before they go loose?
+> [stop: no need to wait, the pause is added in the edit]
+4. You'd see twitches, because the door really does open. Then the sodium channels plug, and the muscle goes quiet. You've just seen that with the insecticide.
+5. So now the operation is over, and you want the muscles back. You have a drug that slows the enzyme. Which patient can you give it to?
+> [stop: no need to wait, the pause is added in the edit]
+6. The first one. More acetylcholine can push the curare out of the locks. In the second one, the doors are already stuck open, and more acetylcholine would only make that worse. That one simply has to wear off.
 
 ## VO11
 
-1. Acetylcholine is made in the terminal and loaded into vesicles. One terminal holds about three hundred thousand of them.
-2. Each vesicle holds roughly ten thousand acetylcholine molecules. That's a quantum, a fixed packet.
-3. Even at rest, single vesicles leak out now and then. Each gives a blip of about half a millivolt. A miniature end-plate potential.
-4. A nerve impulse releases about a hundred and twenty-five vesicles at once. That's over a million molecules, in under a millisecond.
+1. So this one chemical runs your muscles, your glands and your gut. Then you find out that it also slows your heart. How can the same molecule make a muscle contract and tell the heart to slow down?
+> [stop: no need to wait, the pause is added in the edit]
+2. Because the message is only a shape, and it's the receptor that decides what it means. In your hand, acetylcholine opens a door for sodium. In the heart, it fits a different receptor, and that one ends up opening a door for potassium. So the heart cell gets more negative, and it slows.
+3. So you can't really call any messenger exciting or calming until you know which receptor it's landing on.
+4. The body does have others, and most of them are used in the brain. A few are very small and quick, like glutamate, which usually says yes, and GABA, which usually says no. Dopamine, noradrenaline and serotonin turn whole areas up or down. And some are bigger, like the endorphins. Those are made far away in the cell body and shipped down the axon, so they're slow, and they last.
 
 ## VO12
 
-1. Here's the whole chain. Seven steps. All Cats Value Naps, Even After Coffee.
-2. Action potential arrives at the terminal.
-3. Calcium channels open, and calcium rushes in.
-4. Vesicles fuse with the membrane, using SNARE proteins, and release acetylcholine.
-5. Nicotinic receptors bind it and open.
-6. End-plate potential: sodium floods in, and the end plate depolarises.
-7. Action potential fires in the muscle membrane next door.
-8. Cholinesterase chops acetylcholine into choline and acetate. The choline is taken back up and reused.
+1. So let's go back to the young woman. She asks you, why am I fine in the morning, and why do I get weaker the more I do? Explain it to her.
+> [stop: no need to wait, the pause is added in the edit]
+2. I'd hope for something like this. Your nerve sends a chemical to your muscle, and normally it sends about three times more than it needs. Your immune system has damaged many of the receptors that pick it up, so you've got just enough and nothing spare. Every nerve sends a bit less when it's used again and again. Other people don't notice, because they have a margin. You don't have one, so some of your muscle fibres stop answering. When you rest, the nerve stocks up again.
+3. If you only said that antibodies block the receptors, that's true, but it doesn't explain the evening. The margin does.
 
 ## VO13
 
-1. Now the receptor. It's five protein subunits around a central pore. Two of them are alpha subunits, and each holds one acetylcholine binding site.
-2. It needs two acetylcholine molecules to open. One isn't enough.
-3. When it opens, it lets cations through. Sodium in, potassium out. But sodium has a much bigger push, so the net effect is sodium in.
-4. Why? Muscle rests near minus ninety. Sodium is pulled hard toward plus sixty. Potassium is already almost at its own equilibrium, so little leaves.
-5. The result is the end-plate potential. It's a graded potential, a local one. It's not an action potential. But it's huge. It can rise by fifty to seventy-five millivolts.
-6. In your exam, write: acetylcholine binds nicotinic receptors, a ligand-gated cation channel, producing a graded end-plate potential that triggers a muscle action potential.
+1. Now the names, so you get the marks.
+2. Acetylcholine is made by choline acetyltransferase, and it's broken down by acetylcholinesterase. In muscle it acts on nicotinic receptors, which are ligand-gated cation channels, and it produces an end-plate potential.
+3. One bubble released on its own gives a miniature end-plate potential, about half a millivolt.
+4. Myasthenia gravis is postsynaptic, it gets worse with use, and it's linked to the thymus. Lambert-Eaton is presynaptic, it improves for a short time with use, and it's linked to small-cell lung cancer.
+5. Curare is a non-depolarising blocker, and it's competitive. Succinylcholine is a depolarising blocker.
+6. For organophosphate poisoning, the exam pair is atropine, which blocks the muscarinic receptors, and pralidoxime, which can rescue the enzyme if it's early.
+7. Noradrenaline and the other catecholamines are made from tyrosine, and serotonin is made from tryptophan.
+8. One last question. A baby has eaten something with botulinum in it, and is floppy. Would a drug that slows the enzyme do much good?
+> [stop: no need to wait, the pause is added in the edit]
+9. It wouldn't do much. The enzyme only matters if there's acetylcholine in the gap, and in this baby the nerve isn't releasing it. There are hardly any coins to make last longer.
 
 ## VO14
 
-1. Here's the key idea of this part. The end-plate potential is far bigger than it needs to be.
-2. Normally it's about three times what's needed to reach threshold. That margin is the safety factor.
-3. Why? During repeated firing, each impulse releases a bit less acetylcholine. With a big margin, that doesn't matter.
-4. Now use it. What if you lower the calcium around the junction, or add a lot of magnesium? Less calcium gets in, fewer vesicles fuse. The end-plate potential shrinks, and the margin is eaten.
-5. What if you block acetylcholinesterase? Acetylcholine stays in the cleft. The end-plate potential gets bigger and lasts longer. Hold that thought for part three.
-
-## VO15
-
-1. Let's put numbers on it. These are round numbers to show the idea.
-2. Call the push a fibre needs to fire one unit. A healthy end plate delivers three units. Safety factor three.
-3. Fire the nerve repeatedly. Release drops by about a quarter over the first few impulses. Three becomes about two and a quarter. Still above one. Every fibre still fires.
-4. Now lose two-thirds of the receptors. Each vesicle now has a third of the effect. The first impulse gives about one unit. Just enough.
-5. Fire again. A quarter less release. Now it's about three quarters of a unit. Below threshold. That fibre drops out.
-6. More fibres drop out with every impulse. The grip gets weaker. That's the woman from the start.
-
-## VO16
-
-1. Exam trap. Acetylcholine is taken back up into the nerve terminal. It sounds like the amines. It's wrong.
-2. Acetylcholine is chopped in the cleft by acetylcholinesterase. What goes back into the terminal is choline.
-3. Chop for acetylcholine. Catch for the amines.
-
-## VO17
-
-1. Checkpoint two. Pause and answer.
-2. A nerve–muscle preparation is bathed in fluid with no calcium. The nerve is stimulated. What happens? A: the nicotinic receptors are blocked. B: less acetylcholine is released, so the end-plate potential is smaller. C: acetylcholinesterase stops working. D: the muscle action potential gets bigger.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's B. Calcium entry is the trigger for vesicle fusion. No calcium, little or no release, a small end-plate potential, and the muscle may not fire. The receptors and the enzyme are fine. It's step two of the chain that fails.
-
-## VO18
-
-1. Part three. Diseases and drugs of the junction.
-2. Every one of them breaks a step you already know. So we'll use the junction as a map.
-3. Before the cleft: the calcium channels and vesicle release. In the cleft: the enzyme. After the cleft: the receptor.
-4. Start with the patient from the beginning.
-
-## VO19
-
-1. Myasthenia gravis is an autoimmune disease. Antibodies attack the nicotinic receptors on the end plate. In most patients, about eighty-five percent, the antibodies target the receptor itself.
-2. They block it, they make the cell pull receptors in, and they trigger complement damage to the folds. Fewer working receptors.
-3. Fewer receptors, smaller end-plate potential. The safety factor is gone. And as you saw in the worked example, repeated use pushes more fibres below threshold.
-4. So the weakness is fatigable. Worse with use, worse in the evening. The eye muscles are often hit first, so you get drooping eyelids and double vision.
-5. It's linked to the thymus. Many patients have thymic hyperplasia, and about one in ten has a thymoma.
-
-## VO20
-
-1. Lambert-Eaton syndrome is the mirror image. The antibodies attack the presynaptic voltage-gated calcium channels.
-2. Less calcium gets in, so fewer vesicles are released. The end-plate potential is small from the first impulse.
-3. But keep firing, and calcium builds up inside the terminal. Release improves. So strength gets a bit better with use, at least briefly. Tendon reflexes are reduced, and may come back after a few seconds of effort.
-4. Weakness is mainly proximal, hips and thighs first. Autonomic nerves use these calcium channels too, so dry mouth is common.
-5. About half of patients have small-cell lung cancer.
-6. Lambert-Eaton: Lung, Legs, Lifts with use.
-7. Two exam facts for myasthenia. Edrophonium, a short-acting cholinesterase inhibitor, briefly improved strength. That was the classic bedside test. And an ice pack can improve a drooping eyelid.
-
-## VO21
-
-1. Viva question. Answer out loud before I do.
-2. Why does weakness in myasthenia gravis get worse with repeated use?
-> [stop: no need to wait, the pause is added in the edit]
-3. Three marking points.
-4. One. Antibodies reduce the number of functional nicotinic receptors, so each end-plate potential is smaller and the safety factor is lost.
-5. Two. With repeated nerve impulses, acetylcholine release per impulse normally falls.
-6. Three. In myasthenia that normal fall pushes the end-plate potential below threshold in more and more fibres, so fewer fibres contract. That's fatigable weakness.
-
-## VO22
-
-1. Next, release itself. Botulinum toxin, from the bacterium Clostridium botulinum, is the most potent toxin known.
-2. It enters the nerve terminal and cuts the SNARE proteins. Without them, vesicles can't fuse. No acetylcholine is released.
-3. So the muscles go floppy. A descending flaccid paralysis that starts in the cranial nerves, with blurred vision, drooping eyelids and trouble swallowing.
-4. Its cousin, tetanus toxin, cuts SNAREs too. But it acts in the spinal cord, on the neurons that release glycine and GABA. The brakes fail, so muscles go rigid.
-5. Botulinum blocks the go signal. Tetanus takes out the brakes.
-
-## VO23
-
-1. Now the cleft. Organophosphates, found in some insecticides and in nerve agents, inhibit acetylcholinesterase. Irreversibly.
-2. Acetylcholine piles up at every cholinergic synapse. At muscarinic receptors you get the cholinergic crisis. Learn it as DUMBELS.
-3. Diarrhoea. Urination. Miosis. Bronchospasm, bronchorrhoea and bradycardia. Emesis. Lacrimation. Salivation and sweating. Some books use SLUDGE instead.
-4. At the junction, acetylcholine keeps the end plate depolarised. First muscle twitching, then weakness and paralysis.
-5. For the exam, the antidote pair is atropine, a muscarinic blocker, and pralidoxime, which reactivates the enzyme if given early.
-6. Reversible anticholinesterases, like neostigmine and pyridostigmine, raise acetylcholine gently. That's why they're the classic drug class for myasthenia.
-
-## VO24
-
-1. Last, the receptor itself, with two very different blockers.
-2. Curare, the old arrow poison, is a non-depolarising blocker. It sits in the acetylcholine binding site and does nothing. It competes with acetylcholine. Smaller end-plate potential, flaccid paralysis.
-3. Because it competes, you can beat it with more acetylcholine. Give an anticholinesterase like neostigmine, and the block reverses.
-4. Succinylcholine is a depolarising blocker. It's two acetylcholine molecules joined together. It opens the receptor, and acetylcholinesterase can't break it down. It's cleared slowly, by an enzyme in plasma.
-5. So the end plate stays depolarised. You see a brief burst of twitching. Then the sodium channels around the end plate sit in their inactivated state, like the recall question. No new action potentials. Flaccid paralysis.
-6. Curare Competes. Sux Stays.
-
-## VO25
-
-1. Exam trap. Neostigmine reverses any neuromuscular block. It reverses curare. It does not reverse succinylcholine.
-2. Succinylcholine is already keeping the end plate depolarised. More acetylcholine adds more depolarisation. In the early phase it can make the block deeper.
-3. In your exam, write: anticholinesterases reverse non-depolarising block, but not phase one depolarising block.
-
-## VO26
-
-1. Checkpoint three. A case. Pause and answer.
-2. A sixty-year-old smoker has weak hips and thighs, a dry mouth and reduced knee jerks. His grip gets slightly stronger over the first few seconds of squeezing. The antibodies most likely target what? A: the nicotinic acetylcholine receptor. B: acetylcholinesterase. C: presynaptic voltage-gated calcium channels. D: the SNARE proteins.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's C. Lambert-Eaton. Improving with use means calcium is building up in the terminal and release is recovering. That points to the presynaptic side. A smoker with Lambert-Eaton needs a search for small-cell lung cancer. Lung, Legs, Lifts with use.
-
-## VO27
-
-1. Let's recap on one page.
-2. Five transmitter families. All Anxious Applicants Need Practice. Peptides are Posted, Prolonged, and cleared by Peptidases. Transmitters are cleared by Chop, Catch or Drift. And the receptor decides the effect.
-3. At the junction, All Cats Value Naps, Even After Coffee. Two acetylcholine open each nicotinic receptor. The end-plate potential is about three times what's needed. That's the safety factor.
-4. Myasthenia: post-synaptic, worse with use, thymus. Lambert-Eaton: presynaptic. Lung, Legs, Lifts with use.
-5. Botulinum blocks the go signal. Organophosphates give DUMBELS. Curare Competes. Sux Stays.
-6. The full mnemonic sheet for this video is free. Link in the description.
-7. Final question for the comments. Neostigmine reverses curare, but it can deepen a succinylcholine block. Using the receptor and the sodium channel, explain why.
-
-## VO28
-
-1. Next time, the muscle fibre has fired. So how does it actually contract? The sarcomere, the bands your exam loves to label, and the cross-bridge cycle.
-2. See you there.
+1. So your grip never fails because your nerve sends three coins to a gate that only costs one. If you want to understand any disease or drug at this junction, ask what it's done to the coins, and what it's done to the gate.
+2. And now the gate is open, and the muscle fibre has fired. But a spike is only electricity on the surface. Next time in physiology we'll find out how that turns into a pull, and why a muscle with no energy left goes stiff instead of soft. The summary sheet for this lesson is free, and the link is in the description.
+3. See you there.

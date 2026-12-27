@@ -1,20 +1,26 @@
 [
  {
-  "text": "Stub your toe. First you feel a sharp hit. Then, about a second later, the deep ache rolls in.",
+  "text": "You're walking barefoot in the dark, and you hit your toe on the leg of the bed. There's a sharp pain at once, so quick that your foot has already moved.",
   "who": null,
   "start": 0.0,
-  "end": 7.755
+  "end": 12.653
  },
  {
-  "text": "Same toe. Same nerve. Two messages, arriving at different times.",
+  "text": "And then there's a small gap, where you've just got time to think, this is going to hurt. And about a second later, the second pain arrives. It's slow and burning, and it's much worse.",
   "who": null,
-  "start": 8.355,
-  "end": 12.437
+  "start": 13.253,
+  "end": 27.539
  },
  {
-  "text": "Because inside that nerve are cables of very different speeds. Today you'll see why.",
+  "text": "You only hit your toe once. It's the same toe, the same brain and the same leg in between. So why does the news arrive twice?",
   "who": null,
-  "start": 13.037,
-  "end": 18.751
+  "start": 28.139,
+  "end": 38.751
+ },
+ {
+  "text": "And there's something we left over from last time. A dentist can take away your pain, and you can still feel the drill pressing. I think you'll see at the end that these are the same question.",
+  "who": null,
+  "start": 39.551,
+  "end": 54.653
  }
 ]

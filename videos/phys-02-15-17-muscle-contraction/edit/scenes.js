@@ -1,3 +1,4 @@
+// OUT OF DATE (27 Dec 2026): cued to the old script. Rebuild from the new script.md before rendering.
 // How muscle contracts: the sarcomere, EC coupling, the cross-bridge cycle (VO01-VO27). Data only: builders live in tools/kit.js.
 // Main look = Notebook; signature element = ONE hand-drawn sarcomere band diagram (band() below): built in VO05, worked in VO08,
 // strips in VO09, Ca²⁺-switch tag in VO13, back on the recap (VO26). Breaks: Cinema (K.full + K.cine) and Case file (VO17).

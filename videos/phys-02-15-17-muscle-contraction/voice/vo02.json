@@ -1,32 +1,37 @@
 [
  {
-  "text": "By the end of this video on muscle contraction, you'll be able to do three things.",
+  "text": "Let's look at an ordinary contraction first. Bend your elbow and feel your biceps. It got shorter and fatter. So something inside it must have got shorter.",
   "who": null,
   "start": 0.0,
-  "end": 6.531
+  "end": 11.02
  },
  {
-  "text": "Draw a sarcomere and say which bands shorten when it contracts.",
+  "text": "People looked, with better and better microscopes. If you go down far enough, a muscle fibre is full of threads, lying neatly side by side. There are thick ones and thin ones. And when they measured them, before and during a contraction, they found something strange. The thick ones stayed the same length, and so did the thin ones.",
   "who": null,
-  "start": 7.131,
-  "end": 11.62
+  "start": 11.62,
+  "end": 35.702
  },
  {
-  "text": "Explain how one action potential releases calcium inside the fibre.",
+  "text": "So the whole muscle gets shorter, and none of its parts do. How can that be?",
   "who": null,
-  "start": 12.22,
-  "end": 16.302
+  "start": 36.302,
+  "end": 42.833
  },
  {
-  "text": "And run the cross-bridge cycle in four steps, including why a muscle without ATP gets stuck.",
-  "who": null,
-  "start": 16.902,
-  "end": 23.433
+  "pause": true,
+  "start": 43.633,
+  "end": 47.633
  },
  {
-  "text": "Three parts. A checkpoint after each.",
+  "text": "Put your two hands in front of you, with the fingers pointing at each other, and slide the fingers of one hand in between the fingers of the other. The distance between your wrists got smaller. Did your fingers get shorter?",
   "who": null,
-  "start": 24.033,
-  "end": 26.482
+  "start": 47.633,
+  "end": 64.367
+ },
+ {
+  "text": "They only overlapped more. That's all that a muscle does. The thin threads slide in between the thick ones.",
+  "who": null,
+  "start": 65.167,
+  "end": 72.922
  }
 ]

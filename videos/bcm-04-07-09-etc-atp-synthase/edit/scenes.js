@@ -1,3 +1,4 @@
+// OUT OF DATE (27 Dec 2026): cued to the old script. Rebuild from the new script.md before rendering.
 // Mitochondria, the electron transport chain and ATP synthase (VO01-VO27). Data only: builders live in tools/kit.js.
 // Main look = Notebook with ONE running analogy, the hand-drawn DAM MAP (dam() below): drawn in VO04 as pure analogy, then each
 // label is crossed out and replaced by its real name as it is taught (wall → INNER MEMBRANE VO06 · staircase → ETC + pumps → I·III·IV VO10 ·

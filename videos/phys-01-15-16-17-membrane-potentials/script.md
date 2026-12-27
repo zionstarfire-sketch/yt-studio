@@ -1,242 +1,162 @@
-# Script: Membrane potentials · diffusion potential, the Nernst equation, the resting membrane potential and Gibbs-Donnan (topics 15–17)
+# Script: Membrane potentials, taught as one lecture · how three extra units of an ordinary salt can stop a heart (topics 15–17)
 
-**Course:** Physiology → General & Cell Physiology → topics 15–17 (Diffusion potential and the Nernst equation · The resting membrane potential · Gibbs-Donnan equilibrium) · last video of the sub-course · **Target:** ~15–17 min
-**Style:** Lecture v2 (WHY → PICTURE → HOW → NAME → USE, quick recall, one exam trap per part, checkpoint after each part, worked calculation), delivered **calm and conversational**.
-**Voice:** the owner records it (read from `voice/RECORD.md`).
-**Templates:** main = **Notebook** (equation- and graph-heavy), breaks = **Cinema** (Flow clips + 3D) and **Case file** (the hyperkalaemia patient). Never more than ~90 s on one look.
-**Nernst constant used throughout:** **61 mV** at body temperature (Guyton's value, for a single-charge ion). Some books use 61.5; the answers differ by less than one millivolt.
-*Italic lines in brackets* are directions, not spoken. **On screen** notes are for Claude's edit.
-**Flow clips (16:9, in `clips/`):** 01 dialysis tubing on a roller pump (hook) · 02 glowing particles leaking out through pores in a membrane · 03 a resting nerve cell with a faint shimmer along its surface · 04 a round cell slowly swelling with water · 05 heart muscle fibres pulsing, then flickering out of rhythm.
-**Claude's 3D (three.js):** A the potassium box (leak channels, potassium leaving, negative proteins left behind, voltmeter needle settling at minus ninety-four) · B the Donnan chamber (trapped proteins, potassium and chloride redistributing, water moving in, pump switching on) · C scene A re-run with outside potassium doubled (needle settles at minus seventy-six).
+**Course:** Physiology → General & Cell Physiology → topics 15–17 (Diffusion potential and the Nernst equation · The resting membrane potential · Gibbs-Donnan equilibrium) · **Target:** ~17 min
+**Style:** real lecture (`guides/script-style.md`, "Teach like a lecturer").
+**Voice:** the owner records it once, for YouTube and Spotify. Every picture is described in words.
+**Nernst constant:** 61 mV at body temperature (Guyton).
+**Clips we already have (in `clips/`):** 01 dialysis tubing on a roller pump (hook) · 02 glowing particles leaking out through pores in a membrane · 03 a resting nerve cell with a faint shimmer along its surface · 04 a round cell slowly swelling with water · 05 heart muscle fibres pulsing, then flickering out of rhythm.
+**The one thing it teaches:** a cell's voltage comes from potassium trying to leave, so it depends on the ratio of potassium inside to outside. The outside number is tiny, so a tiny change there is a big change in the ratio.
 
 ---
 
-## VO01 · Hook: too much of a normal salt  [Case file]
-> A man with kidney failure misses two dialysis sessions. He feels weak. His heart tracing shows tall, pointed T waves.
-> His blood potassium is seven and a half. Normal is about three and a half to five.
-> That's a few extra millimoles of an ordinary salt. And it can stop his heart. Why?
+## VO01 · Three units
+> A man whose kidneys have failed misses two dialysis sessions. He feels weak, and when they check his blood, his potassium is seven and a half. It should be around four.
+> So he has about three and a half millimoles too much in every litre. That's a pinch of an ordinary salt, the same potassium you get from a banana.
+> And each of his cells already holds about a hundred and forty in every litre. They're packed with it. So you'd think another three or four on the outside would make no difference at all.
+> But the doctors treat it as an emergency, because it could stop his heart in the next few minutes.
+> So why does so little potassium matter so much? To answer that, we have to find out what the potassium was doing there in the first place.
 
-**On screen:** Flow 01 (dialysis tubing) 4 s → case card "Case · kidney failure · missed dialysis · weak · ECG: tall peaked T waves" · stamp "K⁺ 7.5 mmol/L (normal ≈ 3.5–5.0)" · question in Kalam: "Why can a few extra mmol stop the heart?" · Theo (thinking pose) bottom right.
+**On screen:** Flow: dialysis tubing · two numbers: inside 140, outside 4 → 7.5 · the question stays up.
 
-## VO02 · What you'll be able to do  [Notebook]
-> By the end of this video you'll be able to do three things.
-> Work out any ion's equilibrium potential with the Nernst equation.
-> Explain where the resting membrane potential comes from, and why potassium controls it.
-> And explain why a cell full of trapped proteins would swell and burst without its pump.
-> Three parts. Diffusion potentials and Nernst. The resting membrane potential. And Gibbs-Donnan.
-
-**On screen:** three numbered lines draw on: "1 Calculate an equilibrium potential (Nernst)" · "2 Explain the RMP (why K⁺ rules)" · "3 Explain Gibbs-Donnan (why cells need the pump)" · roadmap tabs underneath · Theo points at the list.
-
-## VO03 · Quick recall  [Notebook]
-> Quick recall first. Three questions from earlier videos.
-> One. Which junction lets ions flow straight from one heart muscle cell to the next, so they beat together?
-> Two. The potassium channel lets potassium through but blocks sodium. Sodium is the smaller ion. So why can't it get through?
-> Three. How many sodium and potassium ions does the sodium–potassium pump move per ATP, and why is it called electrogenic?
+## VO02 · Potassium wants to leave
+> Start with those two numbers. There's a hundred and forty inside the cell and four outside. You know from diffusion what happens when something is crowded on one side and not on the other. It spreads out, if there's a way through.
+> And there is a way through. The membrane of a resting cell is full of channels that only let potassium pass, and they stay open all the time. They're called leak channels.
+> So potassium is crowded inside and the door is open. What do you expect it to do?
 > *(pause 3 seconds)*
-> One. Gap junctions.
-> Two. The pore is shaped to hold a potassium ion once its water is stripped off. Sodium doesn't fit that shape.
-> Three. Three sodium out, two potassium in. That's one extra positive charge out every cycle, so the pump itself makes a small voltage. Keep that one in mind. It comes back today.
+> It leaves. And if that were the whole story, it would keep leaving until the two sides were equal. But they aren't equal. You can measure any cell in your body, at any moment, and it's still a hundred and forty to four.
+> So something is stopping it. You might say it's the pump, the one that brings potassium in and pushes sodium out. It does help, and we'll come back to it. But if you poison the pump, the potassium doesn't come pouring out. Something faster is holding it back.
 
-**On screen:** K.recall card with three questions, 3-second countdown, answers fill in: "gap junctions (connexons)" · "K⁺ pore fits dehydrated K⁺, not Na⁺" · "3 Na⁺ out · 2 K⁺ in · net +1 out = electrogenic" · small tags "video 6" · "video 3" · "video 4".
+**On screen:** 3D A: potassium box, open leak channels · arrows out · pump greyed out, potassium still inside.
 
-## VO04 · Part 1: where does a voltage come from?  [Cinema]
-> Part one. Diffusion potentials.
-> Every cell in your body is slightly negative inside. You need two things to make that happen.
-> First, a concentration gradient. Potassium is about one hundred and forty millimoles per litre inside the cell, and only about four outside.
-> Second, a membrane that lets only one ion through. At rest, the membrane is full of potassium leak channels. They're open all the time.
-> Gradient plus a selective door. That's all a battery needs.
+## VO03 · The stretchy lead
+> The answer is in the little plus sign. Potassium isn't just a particle, it carries a positive charge. So every time one leaves, it takes a positive charge out with it.
+> And what does it leave behind? Inside the cell there are big negative molecules, mostly proteins, and they're far too large to follow. So the inside is now slightly negative, and the outside is slightly positive.
+> Negative attracts positive. So the inside starts pulling the potassium back.
+> Picture a dog on a stretchy lead, and the door is open. The dog runs out, because it wants to be outside. But the further it goes, the harder the lead pulls. At some point the pull of the lead is exactly as strong as the dog, and it stops.
+> The crowding is the dog, always pushing out. The voltage is the lead, and it gets tighter with every ion that leaves.
+> So when the two are equal, is the potassium standing still?
+> *(pause 4 seconds)*
+> No. Single ions keep crossing all the time, but for every one that goes out, another comes in. There's no net movement anymore. And notice that the crowding hasn't gone away. It's still a hundred and forty to four. It's just being held.
 
-**On screen:** Flow 02 (particles leaking through pores) 4 s → 3D A builds: membrane in the middle, K⁺ crowded inside "140 mmol/L", sparse outside "4 mmol/L", leak channels glow · ink labels "1 gradient" · "2 selective permeability" · "= battery".
+**On screen:** dog on an elastic lead through a door · 3D A: charge separating, needle dropping, arrows becoming equal.
 
-## VO05 · Tug of war  [Cinema → Notebook]
-> Watch what happens. Potassium starts leaking out, down its gradient.
-> Each potassium ion carries a positive charge with it. But the big negative proteins inside can't follow. So every ion that leaves makes the inside a little more negative.
-> Now the negative inside starts pulling potassium back.
-> Think of it as a tug of war. That's an analogy. On one side, the concentration gradient pushes potassium out. On the other, the voltage pulls it back in.
-> The voltage keeps growing until the two pulls are exactly equal. Then the net movement stops.
+## VO04 · It takes almost nothing
+> You could object that if potassium is leaving, the inside number should drop. It ought to go from a hundred and forty to a hundred and thirty, or something like that.
+> It doesn't, and it's worth seeing why. Electrical forces are enormously strong. You only need to separate a tiny number of charges to make a pull that can hold all of the others.
+> In an ordinary cell, fewer than one in ten thousand potassium ions have to leave. No lab test would ever notice it.
+> So the voltage is real, and you can measure it with a very fine electrode, but the concentrations have hardly moved. Keep that in mind, because it comes back when we talk about nerves firing.
+> So now we know that a cell is a small battery, and that potassium charges it. How strong is the battery?
 
-**On screen:** 3D A: K⁺ beads leave through channels, negative protein blobs stay inside, a "− − −" layer builds on the inner face, voltmeter needle swings negative · Notebook: two arrows drawn on a K⁺ ion: "chemical push → OUT" (thick) vs "electrical pull ← IN" (grows until equal) · "equal → net flow = 0".
+**On screen:** one ion of 10,000 stepping out · voltmeter needle moving a lot, "140" not changing.
 
-## VO06 · Name it  [Notebook]
-> The voltage made this way is a diffusion potential.
-> The voltage at which the two pulls balance is that ion's equilibrium potential, also called its Nernst potential.
-> And here's the part that surprises people. Very few ions have to move to make it. Far less than one in ten thousand of the potassium ions inside. The concentrations don't measurably change.
-> In your exam, write: the equilibrium potential is the membrane potential at which the electrical force exactly balances the concentration gradient, so there is no net movement of that ion.
+## VO05 · How tight is the lead?
+> Let's work it out instead of memorising it. The lead has to match the dog, so the voltage must depend on how strong the crowding is. And crowding isn't about the numbers themselves. It's about the ratio between the two sides.
+> At body temperature it turns out like this. If an ion is ten times more crowded on one side than the other, you need sixty-one millivolts to hold it. If it's a hundred times more crowded, you need twice that, a hundred and twenty-two.
+> So each time you multiply by ten, you add another sixty-one. If you've met logarithms, that's all a logarithm is. It counts how many tens you've multiplied.
+> Now potassium. A hundred and forty divided by four is thirty-five. That's more than ten and less than a hundred. So where should the voltage be?
+> *(pause 4 seconds)*
+> Somewhere between sixty-one and a hundred and twenty-two. If you do the sum, it's ninety-four. And because positive charge left, the inside is negative. So it's minus ninety-four millivolts.
+> You've just used the Nernst equation, and all it asked you was how crowded the two sides are, as a ratio.
 
-**On screen:** two terms written on: "diffusion potential" · "equilibrium (Nernst) potential = no NET flow" · sticky "ions moved: ≪ 1 in 10,000 · concentrations ~unchanged" · exam sentence on a yellow sticky.
+**On screen:** ladder: ×10 = 61, ×100 = 122 · 140 ÷ 4 = 35 lands between · −94 mV.
 
-## VO07 · The Nernst equation  [Notebook]
-> So how big is that voltage? The Nernst equation tells you.
-> At body temperature, for an ion with one charge, it's sixty-one, times the log of the concentration outside, divided by the concentration inside. The answer is in millivolts, and it's the voltage inside the cell.
-> For a positive ion with a double charge, like calcium, divide sixty-one by two. For a negative ion, like chloride, flip the sign.
-> Two inputs. The gradient and the charge. That's it.
+## VO06 · The cell doesn't quite agree
+> So let's check it. You put an electrode inside a large nerve fibre or a muscle fibre, and you read about minus ninety. It's very close, but it isn't minus ninety-four. And in a typical nerve cell it's further off, about minus seventy.
+> So something is dragging the voltage up a little. Who could that be?
+> There's another positive ion with a gradient, and it's arranged the other way round. Sodium is about a hundred and forty outside and fourteen inside. So it's ten times more crowded outside, and it wants to come in.
+> If sodium were the only one that could cross, what would the voltage be, and would the inside be positive or negative?
+> *(pause 5 seconds)*
+> It's ten times, so it's sixty-one. And positive charge would be coming in, so the inside would be plus sixty-one.
+> So potassium wants the cell at minus ninety-four, and sodium wants it at plus sixty-one. They can't both have it.
 
-**On screen:** formula builds term by term: **E = (61 / z) × log ( [out] / [in] ) mV** · labels "37 °C" · "z = charge" · "answer = inside voltage" · small notes "Ca²⁺: 61 ÷ 2" · "Cl⁻: flip the sign" · footnote "(some books: 61.5, same answer within 1 mV)".
+**On screen:** scale from −94 to +61 · measured −90 and −70 marked · sodium's arrow pointing in.
 
-## VO08 · Worked example: potassium  [Notebook]
-> Let's work out potassium.
-> Outside, four. Inside, one hundred and forty.
-> Four divided by one forty is about one thirty-fifth.
-> The log of one thirty-fifth is about minus one point five four.
-> Times sixty-one. That's about minus ninety-four millivolts.
-> So if potassium were the only ion that could move, the inside of the cell would sit at minus ninety-four.
+## VO07 · Who gets the vote?
+> So think of it as a vote. Each ion pulls towards its own number, but the votes don't count equally. What gives an ion a vote is how easily it can get through the membrane.
+> At rest, there are lots of open channels for potassium and hardly any for sodium. So potassium has roughly a hundred votes for every one of sodium's. The result lands close to potassium's number, and sodium only manages to pull it up a bit.
+> That's why it's minus ninety and not minus ninety-four. And the nerve cells that sit at minus seventy have a few more sodium leaks, so sodium has a few more votes.
+> That's a powerful idea, so let's stretch it. The concentrations stay as they are, but suddenly thousands of sodium channels open. What happens to the voltage?
+> *(pause 4 seconds)*
+> It swings up towards plus sixty-one, because now sodium has most of the votes. That's what a nerve does when it fires, and that's our next lesson.
+> For today, the part we need is this. In a resting cell, potassium is in charge. So if you change potassium's number, you change the whole cell.
 
-**On screen:** K.worked page, each line writes on with the voice: "E_K = 61 × log (4 / 140)" → "4 / 140 ≈ 1/35" → "log (1/35) ≈ −1.54" → "61 × −1.54 ≈ **−94 mV**" · box around −94 · voltmeter doodle.
+**On screen:** ballot box: 100 potassium votes, 1 sodium vote · needle near −90 · votes flip, needle swings up.
 
-## VO09 · The tenfold shortcut and sodium  [Notebook]
-> Here's a shortcut that saves you a calculator. A tenfold gradient gives sixty-one millivolts. A hundredfold gives a hundred and twenty-two.
-> Sodium is the mirror image of potassium. It's about one hundred and forty-two outside and fourteen inside. That's tenfold.
-> And sodium wants to come in, so the inside would go positive. Plus sixty-one millivolts.
-> Use it. If sodium were the only ion that could move, the inside of the cell would be positive. Remember that for the next video.
+## VO08 · Somebody has to pay
+> But there's a hole in this story. If sodium is leaking in and potassium is leaking out, even slowly, then the gradients should fade in the end, and the battery should go flat.
+> They would, and that's what the pump is for. It throws three sodium out and brings two potassium in, over and over, and it burns ATP to do it. It isn't really what makes the voltage. It's what keeps the crowding there, so that potassium can make the voltage.
+> Because it moves three charges out and only two in, it does add a little negative of its own, about four millivolts. So if you stopped the pump this second, how fast would the voltage disappear?
+> *(pause 4 seconds)*
+> You'd lose those few millivolts straight away, and the rest would fade slowly, as the gradients ran down. The battery doesn't die when you unplug the charger. It dies later.
 
-**On screen:** ladder: "×10 → 61 mV" · "×100 → 122 mV" · Na⁺ box: "out 142 · in 14 = ×10" → "E_Na ≈ **+61 mV**" · arrow "Na⁺ IN → inside +".
+**On screen:** pump 3 out, 2 in · charger unplugged from a phone, battery icon draining slowly.
 
-## VO10 · Chloride, calcium and the order  [Notebook]
-> Two more. Chloride is high outside and low inside, but it's negative, so its equilibrium potential is negative. Somewhere between about minus seventy and minus ninety, depending on the cell. In many cells it sits close to the resting potential.
-> Calcium has the biggest gradient of all. Inside a resting cell it's about ten thousand times lower than outside. Even after dividing by two for its double charge, its equilibrium potential is over plus one hundred and twenty.
-> Now line them up from the bottom. Potassium, about minus ninety-four. Chloride, just above. Sodium, plus sixty-one. Calcium at the top.
-> Memory trick, climbing up: Keep CLimbing, Never CAve. K, Cl, Na, Ca.
+## VO09 · The proteins that can't leave
+> And when the pump stops, something else goes wrong that has nothing to do with voltage. It comes from those big negative proteins.
+> They're stuck inside, and because they're negative, they hold on to extra positive ions like potassium. They also push away negative ions that can move, like chloride. So even with no pump at all, the ions would never spread out evenly. You'd always have more potassium on the side with the proteins and less chloride.
+> Two scientists worked out the rule, Gibbs and Donnan. When it settles, potassium times chloride on the inside is equal to potassium times chloride on the outside. The products match, but the amounts don't.
+> Now add everything up. The inside has its proteins, plus all the extra ions they're holding. So which side has more particles, and what follows particles?
+> *(pause 4 seconds)*
+> The inside has more, and water follows. So a cell is always on the edge of swelling. What saves it is the pump, because it keeps throwing sodium out, and that balances the proteins that are stuck in.
+> So when a cell runs out of ATP, in a stroke for example, the pump stops, sodium and water come in, and the cell swells.
 
-**On screen:** vertical voltage scale (0 line in the middle) with markers placed as they're named: E_K ≈ −94 · E_Cl ≈ −70 to −90 (cell-dependent) · E_Na ≈ +61 · E_Ca ≈ +120 or more · climbing arrow up the scale · mnemonic "**K**eep **Cl**imbing, **N**ever **Ca**ve" (K · Cl · Na · Ca) with letters on yellow marker.
+**On screen:** 3D B: Donnan chamber · proteins glued inside, chloride pushed out · water in, pump on, water held off.
 
-## VO11 · Exam trap 1  [Notebook]
-> Exam trap. "At the equilibrium potential, the potassium gradient has disappeared." Tempting. Wrong.
-> The gradient is still there. One forty inside, four outside. It's just balanced by the voltage.
-> And potassium hasn't stopped moving. Ions still cross both ways. The inflow equals the outflow, so the net flow is zero.
+## VO10 · Back to our man
+> Now we can go back to him, and you have everything you need. His potassium outside has gone from four to seven and a half.
+> Let's look at the ratio. Before, it was a hundred and forty to four, so thirty-five times. Now it's a hundred and forty to seven and a half. What's that, roughly?
+> *(pause 4 seconds)*
+> About nineteen. The crowding has nearly halved. And if you put that into the same sum, potassium's number moves from minus ninety-four up to about minus seventy-eight.
+> And there's your answer to the question we started with. Three and a half is nothing next to a hundred and forty. But it isn't being compared with a hundred and forty. It's being compared with four. The outside number is so small that a tiny change nearly doubles it.
+> In our picture, the dog isn't as keen to go out anymore, because it's getting crowded out there as well. So it doesn't pull as far, and the lead isn't as tight. The inside is less negative.
+> And because potassium is in charge of the resting cell, the cell follows it. Every heart cell he has is now sitting at the wrong voltage.
 
-**On screen:** K.trap: the wrong statement crossed out in ink · sticky "gradient still there · balanced by voltage · flow both ways, NET = 0" · two equal arrows across the membrane.
+**On screen:** 140 : 4 = 35 → 140 : 7.5 ≈ 19 · needle −94 → −78 · the opening question gets its tick.
 
-## VO12 · Checkpoint 1  [Notebook]
-> Checkpoint one. Pause and answer.
-> A membrane is permeable only to sodium. Sodium is ten times higher outside than inside. At equilibrium, what's the voltage inside? A: minus sixty-one. B: zero. C: plus sixty-one. D: plus one hundred and twenty-two.
-> *(pause 3 seconds)*
-> It's C. Tenfold gradient, sixty-one millivolts. Sodium moves in and carries positive charge with it, so the inside goes positive. D would need a hundredfold gradient.
+## VO11 · A tempting mistake
+> There's a wrong answer here that sounds very sensible, so let's take it apart. Somebody says, you've added positive charge to the outside, so the inside must be more negative by comparison.
+> What's wrong with that?
+> *(pause 5 seconds)*
+> The potassium didn't arrive alone. It came with a negative partner, so the outside fluid is still neutral. Pouring in a salt doesn't charge anything up.
+> The voltage only comes from potassium leaving the cell. With less of a gradient, less of it leaves, so the inside ends up less negative. If you find yourself guessing, go back to the dog and ask how badly it wants to get out.
 
-**On screen:** K.mcq card, countdown, C circled · why lines "×10 = 61 mV" · "Na⁺ in → inside +".
+**On screen:** K⁺ arriving hand in hand with Cl⁻ · fluid stays neutral · fewer ions leaving.
 
-## VO13 · Part 2: the resting membrane potential  [Cinema]
-> Part two. The resting membrane potential.
-> This is the voltage every nerve and muscle cell starts from. In a typical neuron, it's about minus seventy millivolts. In skeletal muscle and large nerve fibres, about minus ninety.
-> Look at those numbers next to the ladder. Minus ninety is very close to potassium's minus ninety-four. Nowhere near sodium's plus sixty-one.
-> So potassium is clearly in charge. The question is why it isn't exactly minus ninety-four.
+## VO12 · Why the heart stops
+> So his heart cells are sitting less negative than they should. Why is that dangerous?
+> At first it brings them closer to the point where they fire, so they're jumpy. But heart cells fire by opening sodium channels, and those channels have a safety catch. If the cell stays less negative for too long, the catch closes and the channels lock. The catch only opens again when the cell goes properly negative.
+> His cells can't get there. So more and more sodium channels stay locked, and the signal crawls through the heart instead of racing through it. On a heart tracing, the T waves get tall and pointed first, and then the main spike gets wider and wider. After that the rhythm can fall apart.
+> So the doctors give him calcium into a vein. It doesn't lower his potassium at all. It steadies the membrane, and it buys time, while other treatments push the potassium back into his cells and then out of his body.
 
-**On screen:** Flow 03 (resting nerve cell) 4 s with ink "RMP" · Notebook: the voltage ladder from VO10 returns · two markers added: "neuron ≈ −70" · "skeletal muscle / large fibres ≈ −90" · circle around −90 sitting next to E_K −94.
+**On screen:** Flow: heart fibres pulsing, faltering · sodium channel with a catch · ECG: tall T, then wide QRS.
 
-## VO14 · The Goldman idea: a weighted vote  [Notebook]
-> The answer is that sodium can leak a little too. At rest, the membrane is roughly a hundred times more permeable to potassium than to sodium. A hundred times, not infinitely.
-> Picture a vote. That's an analogy. Each ion pulls the membrane towards its own equilibrium potential. But each ion's vote is weighted by how easily it crosses the membrane.
-> Potassium has almost all the votes, so the result lands near minus ninety-four. Sodium's few votes drag it up a little.
-> The equation that does this sum is the Goldman equation, or Goldman-Hodgkin-Katz. You don't need to solve it. You need the idea.
-> In your exam, write: the resting membrane potential is set by the concentration gradients and the relative permeabilities of the ions, and lies closest to the equilibrium potential of potassium because the resting membrane is most permeable to potassium.
+## VO13 · Now you explain it
+> So now you explain it to me. He has a hundred and forty inside, and only three and a half extra outside. Why is his heart in danger? Start with the crowding, and go one step at a time.
+> *(pause 6 seconds)*
+> I'd hope for something like this. Potassium leaks out because it's crowded inside, and that leaves the inside negative. How negative depends on the ratio between inside and outside. The outside number is small, so a few extra millimoles nearly halve the ratio. The cells become less negative, their sodium channels lock, and the signal can't get through the heart properly.
+> If you said the ratio, you've got the most important word in the lesson.
 
-**On screen:** a voltage slider drawn along the ladder · K⁺ pulls towards −94 with a thick rope (label "high permeability"), Na⁺ pulls towards +61 with a thin thread ("~1/100") · slider stops just above −94 · ink "Goldman-Hodgkin-Katz = weighted vote" · exam sentence on a sticky.
+**On screen:** countdown · then the chain, one link at a time.
 
-## VO15 · Building minus ninety, and the pump's real job  [Notebook → Cinema]
-> Here's how Guyton builds it for a large nerve fibre.
-> Potassium leak alone gives minus ninety-four.
-> Add the small sodium leak, and it rises to about minus eighty-six.
-> Add the pump's own electrogenic effect, one extra positive charge out every cycle, and you get about another minus four. Total, about minus ninety.
-> In a typical neuron, sodium leaks a bit more, so the resting potential sits higher, nearer minus seventy.
-> Memory trick: K sets it, Na nudges it, the pump tops it up.
-> So the pump adds only about four millivolts directly. Its real job is slower and bigger.
-> Every second, a little potassium leaks out and a little sodium leaks in. The pump puts them back. It keeps the gradients there.
-> Use it. Block the pump with a drug like ouabain. The voltage doesn't collapse instantly. It drops by those few millivolts, then fades slowly as the gradients run down.
+## VO14 · Putting it in exam words
+> Now the names, so you get the marks.
+> The equilibrium potential of an ion is the membrane potential at which the electrical force exactly balances the concentration gradient, so there's no net movement of that ion. You calculate it with the Nernst equation, sixty-one times the log of outside over inside, divided by the charge of the ion.
+> Potassium's is about minus ninety-four and sodium's is about plus sixty-one. Chloride sits close to the resting potential in many cells, and calcium is over plus one hundred and twenty.
+> The resting membrane potential lies closest to potassium's, because the resting membrane is most permeable to potassium. The equation that adds up all the votes is the Goldman equation.
+> A cell that becomes less negative is depolarised, and one that becomes more negative is hyperpolarised. So a high blood potassium, hyperkalaemia, depolarises.
+> And the uneven spread caused by trapped proteins is the Gibbs-Donnan equilibrium.
+> One last question. Another patient has been vomiting for days, and their potassium has dropped to two and a half. Do their resting cells become more negative, or less?
+> *(pause 5 seconds)*
+> More negative. The gradient is steeper, so potassium pulls harder to get out, and the lead gets tighter. They're further from firing, and that's one reason low potassium makes muscles weak.
 
-**On screen:** K.chain as a stacking bar: "K⁺ leak → −94" · "+ Na⁺ leak → ≈ −86" · "+ pump (electrogenic) → ≈ −4 more" · "= ≈ −90 mV" · side note "neuron: more Na⁺ leak → ≈ −70" · mnemonic "K sets it · Na nudges it · the pump tops it up" → Cinema: 3D A: the pump (from video 4) cycling next to the leak channels, 3 Na⁺ out / 2 K⁺ in · ink "direct: ≈ −4 mV" · "real job: keeps the gradients" · mini graph: pump blocked → small step, then slow drift towards 0 (labelled "minutes to hours").
+**On screen:** the terms, one at a time · last question with a countdown.
 
-## VO16 · Use it: raise the outside potassium  [Notebook]
-> Now back to our patient. What happens when the potassium outside the cell goes up?
-> Run Nernst again. Double outside potassium, from four to eight.
-> Eight over one forty is about one over seventeen and a half. The log is about minus one point two four. Times sixty-one, about minus seventy-six.
-> Potassium's equilibrium potential has moved from minus ninety-four to minus seventy-six. And because the resting potential follows potassium, the cell depolarises by nearly twenty millivolts.
-> The reason is simple. With less of a gradient, less potassium wants to leave. So less positive charge leaves, and the inside stays less negative.
-
-**On screen:** 3D C (scene A re-run, outside K⁺ doubled: fewer beads leave, needle settles at −76) · K.worked second page: "E_K = 61 × log (8 / 140)" → "≈ 61 × −1.24" → "≈ **−76 mV**" · ladder arrow −94 → −76 labelled "depolarised ≈ 18 mV".
-
-## VO17 · Case: why the heart stops  [Case file]
-> Your kidneys get rid of most of the potassium you eat. When they fail, potassium builds up in the blood.
-> At first, depolarised heart cells sit closer to threshold. They're more excitable.
-> But if the membrane stays depolarised, the voltage-gated sodium channels get stuck in a shut state called inactivation. We'll meet it properly next video.
-> Fewer working sodium channels means the signal spreads slowly through the heart. The ECG changes in order: tall peaked T waves, then a widening QRS. Then dangerous rhythms, ventricular fibrillation or the heart stopping.
-> That's why a potassium of six and a half or more is treated as an emergency. Intravenous calcium is given first. It doesn't lower potassium. It steadies the heart cell membrane while other treatments push potassium back into cells.
-
-**On screen:** Flow 05 (heart muscle fibres flickering) 4 s → case card returns: chain draws on "kidney failure → K⁺ out ↑ → RMP less negative → Na⁺ channels inactivated → slow conduction → arrhythmia" · hand-drawn ECG strip in three stages: "peaked T" → "wide QRS" → "VF / asystole" · sticky "K⁺ ≥ 6.5 = emergency · IV calcium protects the membrane first" · small note "mechanism only, not treatment advice".
-
-## VO18 · Exam trap 2  [Notebook]
-> Exam trap. "More positive potassium outside makes the inside relatively more negative, so hyperkalaemia hyperpolarises." It sounds logical. It's wrong.
-> What sets the voltage is how much potassium leaves the cell. A smaller gradient means less potassium leaves. So the inside becomes less negative.
-> Hyperkalaemia depolarises. Hypokalaemia goes the other way, and hyperpolarises.
-
-**On screen:** K.trap: "hyperkalaemia → hyperpolarises" crossed out · sticky "K⁺ out ↑ → gradient ↓ → less K⁺ leaves → RMP less negative = DEPOLARISED" · small pair: "hyper-K → depolarise" · "hypo-K → hyperpolarise".
-
-## VO19 · Checkpoint 2  [Notebook]
-> Checkpoint two. Pause and answer.
-> Why is the resting membrane potential of a nerve cell much closer to potassium's equilibrium potential than to sodium's? A: the pump moves more potassium than sodium. B: there's more potassium than sodium in the body. C: at rest the membrane is far more permeable to potassium. D: sodium has no concentration gradient.
-> *(pause 3 seconds)*
-> It's C. The resting membrane has many open potassium leak channels and very few routes for sodium. In the Goldman vote, potassium has most of the votes. A is true, but the pump only adds about four millivolts directly.
-
-**On screen:** K.mcq card, countdown, C circled · mini weighted-vote rope doodle · note on A: "true, but only ≈ −4 mV".
-
-## VO20 · Part 3: Gibbs-Donnan, the trapped proteins  [Cinema]
-> Part three. Gibbs-Donnan.
-> Inside every cell are big negative molecules that can't leave. Mostly proteins, plus organic phosphates like ATP.
-> Picture a party where some guests are glued to their chairs. That's an analogy. They can't leave, and they change who else stays in the room.
-> Because the trapped proteins are negative, they hold extra positive ions inside, like potassium. And they push negative ions that can move, like chloride, out.
-> So even at equilibrium, the ions that can cross end up unevenly spread. More potassium inside. Less chloride inside.
-
-**On screen:** 3D B: chamber split by a membrane, large negative protein blobs fixed on the left, K⁺ and Cl⁻ beads move until settled: more K⁺ left, less Cl⁻ left · ink "impermeant anions (proteins, organic phosphates)" · "→ diffusible ions unevenly spread".
-
-## VO21 · The Donnan rule  [Notebook]
-> There's one rule that tells you where it settles.
-> Potassium inside times chloride inside equals potassium outside times chloride outside.
-> The products are equal. The concentrations are not.
-> And there's a catch. Add it all up, and the side with the proteins has more particles in total. The diffusible ions are uneven, and the proteins are on top of that.
-> More particles inside means water moves in by osmosis. You saw that in video five.
-
-**On screen:** formula on paper: **[K⁺]in × [Cl⁻]in = [K⁺]out × [Cl⁻]out** · underline "products equal, concentrations NOT" · worked illustration (on screen only, labelled "textbook example"): start KPr 100 | KCl 100 → end: K⁺ 133, Cl⁻ 33, Pr⁻ 100 | K⁺ 67, Cl⁻ 67 · particle totals circled "more inside" · water arrows inwards.
-
-## VO22 · Why cells need the pump  [Cinema]
-> Left alone, that would never stop. Water comes in, the cell swells, and eventually bursts.
-> So what saves it? The sodium–potassium pump.
-> Sodium leaks in slowly, but the pump throws it straight back out. So sodium behaves as if it can't get in. It's trapped outside, just like the proteins are trapped inside. The two balance, and the cell keeps its volume.
-> Use it. When a cell runs out of ATP, in a stroke or a heart attack for example, the pump stops. Sodium, chloride and water flow in, and the cell swells. Doctors call that cytotoxic oedema.
-> Memory trick: Proteins trapped, Particles pile up, Pump to the rescue.
-
-**On screen:** Flow 04 (cell swelling) 4 s → 3D B: water flows in, the cell outline swells · pump switches on: Na⁺ thrown out, a dashed "Na⁺ effectively outside" wall appears, swelling stops · ink "pump makes Na⁺ act impermeant" · mini case tag "no ATP (ischaemia) → pump stops → Na⁺, Cl⁻, water in → cell swells (cytotoxic oedema)" · mnemonic "Proteins trapped · Particles pile up · Pump to the rescue".
-
-## VO23 · Exam trap 3  [Notebook]
-> Exam trap. "At Donnan equilibrium, each diffusible ion has the same concentration on both sides." Tempting. Wrong.
-> It's the products that are equal, not the concentrations. Potassium is higher on the protein side. Chloride is lower.
-> And that small imbalance of charge adds a few millivolts of its own. The Donnan potential.
-
-**On screen:** K.trap: wrong statement crossed out · sticky "PRODUCTS equal: [K⁺]in·[Cl⁻]in = [K⁺]out·[Cl⁻]out" · "K⁺ in > out · Cl⁻ in < out" · small "→ small Donnan potential".
-
-## VO24 · Checkpoint 3  [Notebook]
-> Checkpoint three. Pause and answer.
-> A cell's sodium–potassium pump is blocked with ouabain. What happens to the cell's volume over the next hour? A: it shrinks. B: it swells. C: it stays the same. D: it bursts within seconds.
-> *(pause 3 seconds)*
-> It's B. Without the pump, sodium is no longer kept out. Sodium and chloride enter, the trapped proteins stay, so there are more particles inside, and water follows. It swells over minutes to hours, not seconds.
-
-**On screen:** K.mcq card with a mini cell outline, countdown, B circled · why chain "pump off → Na⁺ + Cl⁻ in → particles ↑ → water in → swells (slowly)".
-
-## VO25 · Recap and final question  [Notebook]
-> Let's recap.
-> A gradient plus a selective membrane makes a diffusion potential. Where the electrical pull balances the gradient, that's the equilibrium potential.
-> Nernst: sixty-one, times the log of outside over inside, divided by the charge. Potassium, minus ninety-four. Sodium, plus sixty-one. Keep CLimbing, Never CAve.
-> The resting potential is a weighted vote. It sits near potassium because the membrane leaks potassium most. K sets it, Na nudges it, the pump tops it up.
-> Hyperkalaemia depolarises, and that's what makes it dangerous for the heart.
-> Trapped proteins make Gibbs-Donnan. The pump stops the cell swelling.
-> Final question for the comments. A patient's blood potassium falls to two and a half. Does the resting potential get more negative or less negative, and why? Write your answer below.
-
-**On screen:** recap page: formula "E = (61/z) log(out/in)" · ladder K −94 · Cl ≈ −70 to −90 · Na +61 · Ca > +120 · RMP: neuron ≈ −70, muscle ≈ −90 · stickies "Keep Climbing, Never Cave" · "K sets it, Na nudges it, the pump tops it up" · "hyper-K → depolarise" · "Proteins trapped · Particles pile up · Pump to the rescue" · final question card.
-
-## VO26 · Next: the mock exam and the action potential  [Notebook]
-> That's the end of General and Cell Physiology.
-> The full mock exam for this sub-course is linked here. About fifty questions from all seven videos.
-> Then Nerve and Muscle starts with the action potential. Today sodium mostly waited outside. Next time it finally rushes in.
+## VO15 · Close
+> So a resting cell is a battery, and potassium charges it by trying to leave. It isn't the amount that matters, it's how the two sides compare. That's how a pinch of salt can reach the heart.
+> Today sodium was mostly locked outside with one vote in a hundred. Next time in physiology we'll open the door for it, and watch a nerve fire. The summary sheet for this lesson is free, and the link is in the description.
 > See you there.
 
-**On screen:** end screen: two cards "Mock exam · General & Cell Physiology (~50 Qs)" and "Next: Nerve & Muscle 1 · The action potential" · subscribe · Theo waves · credit line "Written & reviewed by an MBBS medical student" + sources.
+**On screen:** Theo waves, credit line, sources.
 
 ---
 
@@ -247,21 +167,13 @@
 - UK Kidney Association, Clinical Practice Guidelines: Treatment of Acute Hyperkalaemia in Adults (2020; severe ≥ 6.5 mmol/L, IV calcium for cardiac membrane protection).
 
 ## For the owner to check (MBBS)
-- **Constant:** 61 mV used throughout (Guyton). 2.303RT/F at 37 °C ≈ 61.5 mV; brief said state it — the script says "some books use 61.5" on screen (VO07 footnote). Your lecturer may use 61.5: answers change by < 1 mV.
-- **Sign convention:** script uses E = 61 log(out/in) for cations (inside voltage). Guyton writes it as −61 log(in/out); same result. Check your faculty's preferred form.
-- VO01: normal serum K⁺ ≈ 3.5–5.0 mmol/L (some labs 5.3); patient K⁺ 7.5; peaked T waves.
-- VO04/VO08: K⁺ inside 140, outside 4 mmol/L (Guyton fig. 5-1/5-2). E_K = 61 × log(4/140) = 61 × (−1.544) ≈ −94 mV (with 61.5: ≈ −95).
-- VO06: fraction of K⁺ that must leave to set the potential: "far less than one in ten thousand" (my estimate for a 10 µm cell ≈ 1 in 25,000; smaller for bigger cells). Conservative wording; flag if your source gives a figure.
-- VO09: Na⁺ out 142, in 14 → E_Na ≈ +61 mV (Guyton). Tenfold = 61 mV, hundredfold = 122 mV.
-- VO10: E_Cl "about −70 to −90 depending on the cell" (Guyton's nerve figures: Cl⁻ out 103, in 4 → ≈ −86; many neurons ≈ −70 to −80; in many cells Cl⁻ is passively distributed near RMP). **Flag: cell-dependent.** E_Ca "over +120" (free Ca²⁺ ≈ 10⁻⁴ mM inside vs ≈ 1.2 mM ionised outside → ≈ +125; "≈ 10,000-fold gradient" is the round figure; total ECF Ca²⁺ 2.4 mM).
-- VO13: RMP ≈ −70 mV typical neuron; ≈ −90 mV skeletal muscle and large myelinated nerve fibres (Guyton uses −90 for large fibres). Cardiac ventricular muscle is also ≈ −85 to −90 (not stated).
-- VO14: resting K⁺:Na⁺ permeability ≈ 100:1 (Guyton: "about 100 times as permeable to K⁺ as to Na⁺"). Other books quote 1:0.01–0.05.
-- VO15: Guyton's breakdown: K⁺ alone −94 → with Na⁺ leak (GHK) −86 → pump ≈ −4 → net ≈ −90 mV (large nerve fibre).
-- VO15: ouabain blocks the pump; immediate loss of only the electrogenic few mV, then slow run-down of gradients over minutes–hours (time course is cell-dependent; stated loosely).
-- VO16: E_K with K⁺ out 8: 61 × log(8/140) = 61 × (−1.243) ≈ −76 mV (≈ 18 mV depolarisation). Simplification: real RMP shifts somewhat less than E_K at near-normal K⁺ because of the Na⁺ term.
-- VO17: kidneys excrete most (~90%) of daily K⁺ intake; initial ↑ excitability then Na⁺-channel inactivation → slowed conduction; ECG order peaked T → (PR prolongation, P flattening, not mentioned) → wide QRS → sine wave / VF / asystole; severe hyperkalaemia ≥ 6.5 mmol/L (UKKA 2020); IV calcium (gluconate or chloride) stabilises the myocardial membrane and doesn't lower K⁺; insulin-glucose and salbutamol shift K⁺ into cells ("other treatments"). Kept as mechanism, not advice; no doses given.
-- VO20–VO21: Donnan product rule [K⁺]i[Cl⁻]i = [K⁺]o[Cl⁻]o; on-screen textbook example (100 mM KPr | 100 mM KCl → 133/33/100 | 67/67) assumes monovalent protein and fixed volumes — labelled "textbook example".
-- VO22: pump-leak / "double Donnan": Na⁺ effectively impermeant; ischaemia → pump failure → Na⁺, Cl⁻, water in → cytotoxic oedema (e.g. stroke, myocardial infarction).
-- VO23: Donnan potential is small (a few mV); wording "a few millivolts".
-- VO24: ouabain → cell swelling over minutes–hours (classic experiment; time course cell-dependent).
-- Quick recall answers assume video 6 covers gap junctions in cardiac muscle (connexons) and video 4 covers 3 Na⁺ out / 2 K⁺ in, electrogenic. Check against the final scripts of videos 4 and 6.
+Facts carried over from the checked draft unless marked NEW.
+- VO01/VO10 K⁺ 7.5 vs ~4 mmol/L. E_K = 61 × log(4/140) ≈ −94; NEW sum 61 × log(7.5/140) ≈ −77.5 ("about −78"). Real resting potential moves a little less than E_K.
+- VO01 "same potassium you get from a banana": everyday comparison, not a dose claim. "In the next few minutes" = risk of sudden arrhythmia.
+- VO04 "fewer than one in ten thousand": estimate for a ~10 µm cell.
+- VO06 −90 mV large nerve/skeletal muscle, −70 mV typical neuron. Na⁺ 142 out / 14 in → +61.
+- VO07 permeability ~100:1 (Guyton). VO08 pump adds ~4 mV.
+- VO09 Donnan product rule; pump-leak balance; swelling in ischaemia.
+- VO11 NEW explanation: extracellular fluid stays electroneutral (K⁺ arrives with an anion).
+- VO12 initial excitability then Na⁺-channel inactivation; ECG order peaked T → wide QRS; IV calcium stabilises the membrane. Taught as mechanism, not advice.
+- VO14 hypokalaemia (2.5) hyperpolarises; NEW simple link to muscle weakness ("one reason"). In the heart, hypokalaemia is also dangerous for other reasons (not covered).

@@ -1,26 +1,43 @@
 [
  {
-  "text": "Two more. Chloride is high outside and low inside, but it's negative, so its equilibrium potential is negative. Somewhere between about minus seventy and minus ninety, depending on the cell. In many cells it sits close to the resting potential.",
+  "text": "Now we can go back to him, and you have everything you need. His potassium outside has gone from four to seven and a half.",
   "who": null,
   "start": 0.0,
-  "end": 16.327
+  "end": 10.204
  },
  {
-  "text": "Calcium has the biggest gradient of all. Inside a resting cell it's about ten thousand times lower than outside. Even after dividing by two for its double charge, its equilibrium potential is over plus one hundred and twenty.",
+  "text": "Let's look at the ratio. Before, it was a hundred and forty to four, so thirty-five times. Now it's a hundred and forty to seven and a half. What's that, roughly?",
   "who": null,
-  "start": 16.927,
-  "end": 32.437
+  "start": 10.804,
+  "end": 23.457
  },
  {
-  "text": "Now line them up from the bottom. Potassium, about minus ninety-four. Chloride, just above. Sodium, plus sixty-one. Calcium at the top.",
-  "who": null,
-  "start": 33.037,
-  "end": 41.608
+  "pause": true,
+  "start": 24.257,
+  "end": 28.257
  },
  {
-  "text": "Memory trick, climbing up: Keep CLimbing, Never CAve. K, Cl, Na, Ca.",
+  "text": "About nineteen. The crowding has nearly halved. And if you put that into the same sum, potassium's number moves from minus ninety-four up to about minus seventy-eight.",
   "who": null,
-  "start": 42.208,
-  "end": 47.106
+  "start": 28.257,
+  "end": 39.278
+ },
+ {
+  "text": "And there's your answer to the question we started with. Three and a half is nothing next to a hundred and forty. But it isn't being compared with a hundred and forty. It's being compared with four. The outside number is so small that a tiny change nearly doubles it.",
+  "who": null,
+  "start": 39.878,
+  "end": 60.286
+ },
+ {
+  "text": "In our picture, the dog isn't as keen to go out anymore, because it's getting crowded out there as well. So it doesn't pull as far, and the lead isn't as tight. The inside is less negative.",
+  "who": null,
+  "start": 60.886,
+  "end": 75.988
+ },
+ {
+  "text": "And because potassium is in charge of the resting cell, the cell follows it. Every heart cell he has is now sitting at the wrong voltage.",
+  "who": null,
+  "start": 76.588,
+  "end": 87.2
  }
 ]

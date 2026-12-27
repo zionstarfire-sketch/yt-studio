@@ -1,25 +1,32 @@
 [
  {
-  "text": "Checkpoint one. Pause and answer.",
+  "text": "Something interesting happens when she looks at that slice. She sees tendons, two arteries, some nerves and two bones, all packed together. She's studying everything in one place, because she's going to cut there. That's regional anatomy.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 15.102
  },
  {
-  "text": "An MRI slice divides the body into front and back parts. Which plane is it? A: median. B: sagittal. C: coronal. D: transverse.",
+  "text": "But suppose she finds a damaged nerve. Then she has to think differently. She has to follow that one nerve up the arm to where it starts, and down to every muscle it reaches. That's systemic anatomy, one system followed through the whole body.",
   "who": null,
-  "start": 2.641,
-  "end": 12.029
+  "start": 15.702,
+  "end": 33.661
  },
  {
-  "pause": true,
-  "start": 12.629,
-  "end": 15.629
- },
- {
-  "text": "It's C. Coronal. The crown, ear to ear, splits front from back. Median and sagittal split left from right. Transverse splits top from bottom. Arrow, Crown, Belt.",
+  "text": "It's like knowing a city. You can know one neighbourhood really well, or you can know one bus line from end to end. You need both, and you'll move between them all day.",
   "who": null,
-  "start": 15.629,
-  "end": 26.649
+  "start": 34.261,
+  "end": 47.731
+ },
+ {
+  "text": "And before she cuts, she'll feel for the pulse and the tendons through the skin. That's surface anatomy, and it's the kind you can practise on yourself right now.",
+  "who": null,
+  "start": 48.331,
+  "end": 60.167
+ },
+ {
+  "text": "So now we know where he's hurt and what's under it. But there was one more thing in that phone call. The nurse said his thumb wasn't working properly. What does that mean?",
+  "who": null,
+  "start": 60.767,
+  "end": 74.237
  }
 ]

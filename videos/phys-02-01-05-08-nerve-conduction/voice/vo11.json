@@ -1,14 +1,37 @@
 [
  {
-  "text": "Exam trap. Axons can only conduct in one direction. Tempting. Wrong.",
+  "text": "If speed tells you the condition of the wrapping, then it's worth measuring it in a patient, and it's surprisingly easy.",
   "who": null,
   "start": 0.0,
-  "end": 4.49
+  "end": 8.571
  },
  {
-  "text": "The axon itself can conduct either way. One-way travel in the body comes from the refractory patch behind the impulse, and from where impulses start. And at a synapse, only one side releases transmitter.",
+  "text": "You give a small shock to a nerve at the wrist, and you time how long the muscle takes to twitch. Let's say it's three and a half milliseconds. But that isn't only the nerve. Some of that time was spent getting across to the muscle. How would you get rid of that part?",
   "who": null,
-  "start": 5.09,
-  "end": 18.967
+  "start": 9.171,
+  "end": 31.212
+ },
+ {
+  "pause": true,
+  "start": 32.012,
+  "end": 37.012
+ },
+ {
+  "text": "You do it again from further up. You shock the same nerve at the elbow, and now it takes seven and a half. The extra part at the end is the same both times, so if you subtract, it cancels out. The difference is four milliseconds.",
+  "who": null,
+  "start": 37.012,
+  "end": 55.788
+ },
+ {
+  "text": "If the two points are two hundred and forty millimetres apart, you divide two hundred and forty by four, and it's sixty metres a second. That's normal for the arm. If it came out at twenty-five, you'd suspect the wrapping.",
+  "who": null,
+  "start": 56.388,
+  "end": 72.714
+ },
+ {
+  "text": "And if the speed were fine, but the twitch was small, then the wires that are left are working well, and some of them are missing. That tells you that axons have been lost.",
+  "who": null,
+  "start": 73.314,
+  "end": 87.192
  }
 ]

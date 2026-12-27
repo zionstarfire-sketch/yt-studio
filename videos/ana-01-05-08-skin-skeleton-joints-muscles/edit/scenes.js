@@ -1,3 +1,4 @@
+// OUT OF DATE (27 Dec 2026): cued to the old script. Rebuild from the new script.md before rendering.
 // Anatomy toolkit: skin & fascia, skeleton, joints, skeletal muscle (VO01-VO28). Data only: builders live in tools/kit.js.
 // Main look = Notebook + the TERM BANK strip down the right edge (counter 0 → 60, each new term written the moment it is said,
 // ticked in every speed round). Breaks: Cinema (K.full + K.cine on Flow and 3D) and Case file (compartment syndrome, the viva).

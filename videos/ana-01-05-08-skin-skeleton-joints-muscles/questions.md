@@ -1,5 +1,7 @@
 # Exam questions: Skin, fascia, bones, joints and muscles (Anatomy intro, topics 5–8)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 All answerable from the video. Please check before publishing. The full bank (39 questions: 20 MCQ, 4 MTF, 3 SATA, 4 gap, 3 TF, 2 essays, 3 viva) is `questions/anatomy/ana-01-05-08-skin-skeleton-joints-muscles.json` (`reviewed: false` until you check it). Anatomy banks lean on recall: name-the-term MCQs, labelling gaps and term-matching MTFs. It feeds the Anatomy intro mock exam and the web app.
 
 ## In the video

@@ -1,44 +1,55 @@
 [
  {
-  "text": "Calcium has two jobs in this story, in two places.",
+  "text": "Now the names, so you get the marks.",
   "who": null,
   "start": 0.0,
-  "end": 4.082
+  "end": 3.265
  },
  {
-  "text": "Job one was in the last video. At the nerve terminal, calcium from outside the cell releases acetylcholine.",
+  "text": "The thick filament is myosin, and the thin one is actin. A sarcomere runs from one Z line to the next. The A band stays constant, and the I band and the H zone get shorter.",
   "who": null,
-  "start": 4.682,
-  "end": 12.029
+  "start": 3.865,
+  "end": 18.559
  },
  {
-  "text": "Job two is inside the muscle. Calcium from the sarcoplasmic reticulum binds troponin C and frees up actin.",
+  "text": "The cover is tropomyosin. Calcium binds to troponin C.",
   "who": null,
-  "start": 12.629,
-  "end": 19.976
+  "start": 19.159,
+  "end": 22.833
  },
  {
-  "text": "So, remember. The nerve needs outside calcium. Skeletal muscle uses its own store.",
+  "text": "In the T tubule, the voltage sensor is the dihydropyridine receptor. In the sarcoplasmic reticulum, the channel is the ryanodine receptor, and the pump that takes calcium back is SERCA. One tubule with a cisterna on each side is a triad.",
   "who": null,
-  "start": 20.576,
-  "end": 25.882
+  "start": 23.433,
+  "end": 40.167
  },
  {
-  "text": "Now relaxation. The nerve stops firing. A pump in the sarcoplasmic reticulum, called SERCA, pulls calcium back into the store. It uses ATP. Inside the store, a protein called calsequestrin holds on to the calcium.",
+  "text": "In the cross-bridge cycle, ATP binding causes detachment, ATP hydrolysis cocks the head, and the release of phosphate starts the power stroke.",
   "who": null,
-  "start": 26.482,
-  "end": 40.767
+  "start": 40.767,
+  "end": 49.747
  },
  {
-  "text": "Calcium falls. It leaves troponin. Tropomyosin slides back over the binding sites. The muscle relaxes.",
+  "text": "The man in the operating theatre had malignant hyperthermia, usually from a mutation in the ryanodine receptor.",
   "who": null,
-  "start": 41.367,
-  "end": 47.49
+  "start": 50.347,
+  "end": 57.286
  },
  {
-  "text": "So relaxing isn't passive. It costs ATP too.",
+  "text": "One last question. Two muscles are given a drug each. The first drug stops calcium leaving the bag. The second stops the pump that puts it back. What does each muscle do?",
   "who": null,
-  "start": 48.09,
-  "end": 51.355
+  "start": 57.886,
+  "end": 70.947
+ },
+ {
+  "pause": true,
+  "start": 71.747,
+  "end": 77.747
+ },
+ {
+  "text": "The first can't contract, because the rope stays covered. The second contracts, and then it's very slow to relax, because the calcium is still there.",
+  "who": null,
+  "start": 77.747,
+  "end": 87.951
  }
 ]

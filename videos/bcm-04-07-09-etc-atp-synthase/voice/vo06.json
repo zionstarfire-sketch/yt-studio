@@ -1,38 +1,31 @@
 [
  {
-  "text": "The outer membrane is leaky on purpose. It's full of channel proteins called porins, so small molecules and ions pass freely.",
+  "text": "The second group is a side entrance, and it's for the other taxi, FAD. That one was loaded on the roundabout, by an enzyme that's fixed in this same wall. So it doesn't drive anywhere, and it passes its electrons straight to ubiquinone.",
   "who": null,
   "start": 0.0,
-  "end": 8.571
+  "end": 17.551
  },
  {
-  "text": "The inner membrane is the opposite. It's impermeable to almost everything, protons included. It's rich in an unusual lipid, cardiolipin, which helps keep it tight.",
+  "text": "And this group doesn't pump anything at all. Can you see why? Think about where on the staircase those electrons are getting on.",
   "who": null,
-  "start": 9.171,
-  "end": 19.376
+  "start": 18.151,
+  "end": 27.539
  },
  {
-  "text": "Anything that crosses it needs its own transporter. ATP out, ADP in, on a carrier called the ATP–ADP translocase.",
-  "who": null,
-  "start": 19.976,
-  "end": 27.731
+  "pause": true,
+  "start": 28.139,
+  "end": 32.139
  },
  {
-  "text": "Memory trick. Outer is open. Inner is impermeable.",
+  "text": "They're getting on lower down. They've never been at the top, so they've hardly got any distance to fall before they reach ubiquinone. A small drop can't lift anything.",
   "who": null,
-  "start": 28.331,
-  "end": 31.596
+  "start": 32.139,
+  "end": 43.976
  },
  {
-  "text": "In the dam picture, the inner membrane is the wall. And that's where the whole chain and the turbine sit.",
+  "text": "So the FAD electrons missed the first pump. Remember that, because it's going to explain a number that people normally just learn by heart.",
   "who": null,
-  "start": 32.196,
-  "end": 40.359
- },
- {
-  "text": "It's folded into cristae. More folds, more wall, more machines. Heart muscle has dense cristae.",
-  "who": null,
-  "start": 40.959,
-  "end": 47.082
+  "start": 44.576,
+  "end": 54.371
  }
 ]

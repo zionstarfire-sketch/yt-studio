@@ -1,38 +1,61 @@
 [
  {
-  "text": "Now the receptor. It's five protein subunits around a central pore. Two of them are alpha subunits, and each holds one acetylcholine binding site.",
+  "text": "Now the names, so you get the marks.",
   "who": null,
   "start": 0.0,
-  "end": 9.796
+  "end": 3.265
  },
  {
-  "text": "It needs two acetylcholine molecules to open. One isn't enough.",
+  "text": "Acetylcholine is made by choline acetyltransferase, and it's broken down by acetylcholinesterase. In muscle it acts on nicotinic receptors, which are ligand-gated cation channels, and it produces an end-plate potential.",
   "who": null,
-  "start": 10.396,
-  "end": 14.478
+  "start": 3.865,
+  "end": 16.11
  },
  {
-  "text": "When it opens, it lets cations through. Sodium in, potassium out. But sodium has a much bigger push, so the net effect is sodium in.",
+  "text": "One bubble released on its own gives a miniature end-plate potential, about half a millivolt.",
   "who": null,
-  "start": 15.078,
-  "end": 25.282
+  "start": 16.71,
+  "end": 22.833
  },
  {
-  "text": "Why? Muscle rests near minus ninety. Sodium is pulled hard toward plus sixty. Potassium is already almost at its own equilibrium, so little leaves.",
+  "text": "Myasthenia gravis is postsynaptic, it gets worse with use, and it's linked to the thymus. Lambert-Eaton is presynaptic, it improves for a short time with use, and it's linked to small-cell lung cancer.",
   "who": null,
-  "start": 25.882,
-  "end": 35.678
+  "start": 23.433,
+  "end": 36.902
  },
  {
-  "text": "The result is the end-plate potential. It's a graded potential, a local one. It's not an action potential. But it's huge. It can rise by fifty to seventy-five millivolts.",
+  "text": "Curare is a non-depolarising blocker, and it's competitive. Succinylcholine is a depolarising blocker.",
   "who": null,
-  "start": 36.278,
-  "end": 48.114
+  "start": 37.502,
+  "end": 42.808
  },
  {
-  "text": "In your exam, write: acetylcholine binds nicotinic receptors, a ligand-gated cation channel, producing a graded end-plate potential that triggers a muscle action potential.",
+  "text": "For organophosphate poisoning, the exam pair is atropine, which blocks the muscarinic receptors, and pralidoxime, which can rescue the enzyme if it's early.",
   "who": null,
-  "start": 48.714,
-  "end": 58.102
+  "start": 43.408,
+  "end": 52.796
+ },
+ {
+  "text": "Noradrenaline and the other catecholamines are made from tyrosine, and serotonin is made from tryptophan.",
+  "who": null,
+  "start": 53.396,
+  "end": 59.518
+ },
+ {
+  "text": "One last question. A baby has eaten something with botulinum in it, and is floppy. Would a drug that slows the enzyme do much good?",
+  "who": null,
+  "start": 60.118,
+  "end": 70.322
+ },
+ {
+  "pause": true,
+  "start": 71.122,
+  "end": 76.122
+ },
+ {
+  "text": "It wouldn't do much. The enzyme only matters if there's acetylcholine in the gap, and in this baby the nerve isn't releasing it. There are hardly any coins to make last longer.",
+  "who": null,
+  "start": 76.122,
+  "end": 89.184
  }
 ]

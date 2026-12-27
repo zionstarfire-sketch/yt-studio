@@ -1,5 +1,7 @@
 # Hooks, titles and captions: Anatomical terminology · what anatomy is, anatomical position and planes, terms of relationship, terms of movement (~17 min)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 Written by Claude in the house style. **Picks are in bold.** Search doors per `plans/search-strategy.md`. The channel's **first anatomy video**: it opens the Anatomy playlist (names under Upload).
 
 ## Opening hook (first 10 seconds)

@@ -1,26 +1,43 @@
 [
  {
-  "text": "Here's a shortcut that saves you a calculator. A tenfold gradient gives sixty-one millivolts. A hundredfold gives a hundred and twenty-two.",
+  "text": "And when the pump stops, something else goes wrong that has nothing to do with voltage. It comes from those big negative proteins.",
   "who": null,
   "start": 0.0,
-  "end": 8.571
+  "end": 9.388
  },
  {
-  "text": "Sodium is the mirror image of potassium. It's about one hundred and forty-two outside and fourteen inside. That's tenfold.",
+  "text": "They're stuck inside, and because they're negative, they hold on to extra positive ions like potassium. They also push away negative ions that can move, like chloride. So even with no pump at all, the ions would never spread out evenly. You'd always have more potassium on the side with the proteins and less chloride.",
   "who": null,
-  "start": 9.171,
-  "end": 16.927
+  "start": 9.988,
+  "end": 32.437
  },
  {
-  "text": "And sodium wants to come in, so the inside would go positive. Plus sixty-one millivolts.",
+  "text": "Two scientists worked out the rule, Gibbs and Donnan. When it settles, potassium times chloride on the inside is equal to potassium times chloride on the outside. The products match, but the amounts don't.",
   "who": null,
-  "start": 17.527,
-  "end": 23.649
+  "start": 33.037,
+  "end": 46.914
  },
  {
-  "text": "Use it. If sodium were the only ion that could move, the inside of the cell would be positive. Remember that for the next video.",
+  "text": "Now add everything up. The inside has its proteins, plus all the extra ions they're holding. So which side has more particles, and what follows particles?",
   "who": null,
-  "start": 24.249,
-  "end": 34.453
+  "start": 47.514,
+  "end": 58.127
+ },
+ {
+  "pause": true,
+  "start": 58.927,
+  "end": 62.927
+ },
+ {
+  "text": "The inside has more, and water follows. So a cell is always on the edge of swelling. What saves it is the pump, because it keeps throwing sodium out, and that balances the proteins that are stuck in.",
+  "who": null,
+  "start": 62.927,
+  "end": 78.437
+ },
+ {
+  "text": "So when a cell runs out of ATP, in a stroke for example, the pump stops, sodium and water come in, and the cell swells.",
+  "who": null,
+  "start": 79.037,
+  "end": 89.241
  }
 ]

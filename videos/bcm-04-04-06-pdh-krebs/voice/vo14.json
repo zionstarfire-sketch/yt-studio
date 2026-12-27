@@ -1,32 +1,55 @@
 [
  {
-  "text": "Step two. Aconitase reshapes citrate into isocitrate. Same six carbons, rearranged so the next step can work.",
+  "text": "Now the names, so you get the marks.",
   "who": null,
   "start": 0.0,
-  "end": 6.939
+  "end": 3.265
  },
  {
-  "text": "Step three. Isocitrate dehydrogenase. One carbon leaves as carbon dioxide, and we get the first NADH. Six carbons become five. That's alpha-ketoglutarate.",
+  "text": "The man has Wernicke encephalopathy. Pyruvate dehydrogenase catalyses an irreversible oxidative decarboxylation, in the mitochondrial matrix.",
   "who": null,
-  "start": 7.539,
-  "end": 16.518
+  "start": 3.865,
+  "end": 10.396
  },
  {
-  "text": "Step four. Alpha-ketoglutarate dehydrogenase. Another carbon dioxide, another NADH. Five becomes four. That's succinyl coenzyme A.",
+  "text": "It needs five coenzymes, and this list you do have to learn. Thiamine, lipoic acid, coenzyme A, FAD and NAD. Tender Loving Care For Nancy. The alpha-ketoglutarate dehydrogenase complex uses the same five.",
   "who": null,
-  "start": 17.118,
-  "end": 23.649
+  "start": 10.996,
+  "end": 24.465
  },
  {
-  "text": "Remember the five cofactors? This enzyme is built like pyruvate dehydrogenase, with the same five. Tender Loving Care For Nancy, again. So thiamine deficiency and arsenic hit both.",
+  "text": "The order of the cycle is citrate, isocitrate, alpha-ketoglutarate, succinyl-CoA, succinate, fumarate, malate and oxaloacetate. Citrate Is Krebs' Starting Substrate For Making Oxaloacetate.",
   "who": null,
-  "start": 24.249,
-  "end": 35.678
+  "start": 25.065,
+  "end": 34.453
  },
  {
-  "text": "That's both carbon dioxides for this turn. Two carbons in, two carbons out. Strictly, they aren't the same two carbons that just got on. For your exam, the count is what matters.",
+  "text": "The rate-limiting enzyme is isocitrate dehydrogenase. ADP and calcium activate it, and ATP and NADH inhibit it. The reaction that tops up the cycle is called anaplerotic, and pyruvate carboxylase needs biotin.",
   "who": null,
-  "start": 36.278,
-  "end": 49.339
+  "start": 35.053,
+  "end": 48.114
+ },
+ {
+  "text": "PDH is switched off when it's phosphorylated, and insulin favours the active form without the phosphate.",
+  "who": null,
+  "start": 48.714,
+  "end": 55.245
+ },
+ {
+  "text": "One last question. A baby is born with a pyruvate dehydrogenase that hardly works. The lactate is high, and the brain isn't developing well. Doctors use a diet that's very high in fat and low in sugar. Why could that help, when it wouldn't have saved our man?",
+  "who": null,
+  "start": 55.845,
+  "end": 75.437
+ },
+ {
+  "pause": true,
+  "start": 76.237,
+  "end": 82.237
+ },
+ {
+  "text": "Fat makes acetyl-CoA, and ketones from the fat can feed the brain. They join after the broken gate. In the baby, the roundabout itself still works. In our man, the missing vitamin was blocking the roundabout as well.",
+  "who": null,
+  "start": 82.237,
+  "end": 97.747
  }
 ]

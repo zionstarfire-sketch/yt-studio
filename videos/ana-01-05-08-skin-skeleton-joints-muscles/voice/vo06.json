@@ -1,14 +1,37 @@
 [
  {
-  "text": "Exam trap. \"The superficial fascia divides the limb into compartments.\" It sounds tidy. It's wrong.",
+  "text": "But that raises a question. If a muscle turns the arm inwards, why doesn't the arm just fly inwards whenever it tightens?",
   "who": null,
   "start": 0.0,
-  "end": 6.122
+  "end": 8.98
  },
  {
-  "text": "Superficial fascia is the old name for the fatty layer. The compartment walls come from the deep fascia. Only the deep one builds the pockets.",
+  "text": "Because there's always another muscle on the opposite side. When one shortens, the other lets go gradually, and that's what makes a movement smooth. The one doing the job is the agonist, and the one that opposes it is the antagonist.",
   "who": null,
-  "start": 6.722,
-  "end": 16.927
+  "start": 9.78,
+  "end": 26.514
+ },
+ {
+  "text": "And there are helpers. Try something. Make a tight fist, and look at your wrist. It bent back slightly, without being asked. Now bend your wrist forwards as far as it goes, and try to make the same fist. Why is it so weak?",
+  "who": null,
+  "start": 27.114,
+  "end": 45.073
+ },
+ {
+  "pause": true,
+  "start": 45.873,
+  "end": 50.873
+ },
+ {
+  "text": "The muscles that close your fingers also cross your wrist. So when your wrist is bent forwards, they're already short, and they've hardly got any pull left for the fingers. Normally the muscles on the back of the forearm stop that happening. They hold the wrist steady, and then the fingers can use all of their pull. Muscles that help like that are called synergists.",
+  "who": null,
+  "start": 50.873,
+  "end": 77.404
+ },
+ {
+  "text": "Around the shoulder, that holding job is almost everything. Four small muscles sit round the ball like a hand round a cup. Every time you lift your arm, they squeeze the ball into the socket. They're called the rotator cuff, and the one we've just moved aside is one of them.",
+  "who": null,
+  "start": 78.004,
+  "end": 98.82
  }
 ]

@@ -1,20 +1,55 @@
 [
  {
-  "text": "Exam trap. Students draw the anatomical position like a soldier at attention, palms against the thighs. It looks natural. It's wrong.",
+  "text": "Now the surgeon has the place, and she'd like to see what's under it before she operates. So she asks for a scan.",
   "who": null,
   "start": 0.0,
-  "end": 8.571
+  "end": 9.388
  },
  {
-  "text": "Palms face forward. That puts the thumb on the outside of the hand. And it keeps the two forearm bones side by side, with the radius on the thumb side.",
+  "text": "A scan is a stack of slices, like bread. And if you've ever sliced a loaf, you know that the direction of the knife changes what you see.",
   "who": null,
-  "start": 9.171,
+  "start": 9.988,
   "end": 21.416
  },
  {
-  "text": "Turn the palms back, and the thumb points inward. Half the forearm words would flip.",
+  "text": "So picture our frozen man again. If you cut him from side to side, straight across like slices of toast, you separate the top from the bottom. That's a transverse plane, and on a CT they call it axial.",
   "who": null,
   "start": 22.016,
-  "end": 28.139
+  "end": 37.935
+ },
+ {
+  "text": "If you cut downwards from ear to ear, over the top of the head, where headphones sit, you separate the front from the back. That's the coronal plane, and corona means crown.",
+  "who": null,
+  "start": 38.535,
+  "end": 51.596
+ },
+ {
+  "text": "If you cut downwards from front to back, you separate left from right. That's sagittal. Sagitta is Latin for arrow, so picture an arrow flying into his chest and out of his back. If it goes exactly down the middle, it's the median plane.",
+  "who": null,
+  "start": 52.196,
+  "end": 70.155
+ },
+ {
+  "text": "So which slice would let you see the whole length of the spine in one picture, from the side?",
+  "who": null,
+  "start": 70.755,
+  "end": 78.51
+ },
+ {
+  "pause": true,
+  "start": 79.31,
+  "end": 83.31
+ },
+ {
+  "text": "A sagittal one, near the middle. An axial slice would only show you one small piece of it, like looking at one slice of toast.",
+  "who": null,
+  "start": 83.31,
+  "end": 93.514
+ },
+ {
+  "text": "And for our man's wrist, the surgeon wants axial slices, because she's asking what lies next to what under that cut.",
+  "who": null,
+  "start": 94.114,
+  "end": 102.686
  }
 ]

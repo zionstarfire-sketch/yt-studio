@@ -1,32 +1,37 @@
 [
  {
-  "text": "By the end of this video you'll be able to do three things.",
+  "text": "Sugar comes into the cell with six carbons. It's cut in half, and each half ends up as a small molecule with three carbons, called pyruvate. That happens in the fluid of the cell, and it gives you very little energy, only about two ATP for a whole sugar.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 20.0
  },
  {
-  "text": "Explain how pyruvate becomes acetyl coenzyme A, and what happens when a cofactor is missing.",
+  "text": "Nearly all of the energy is still sitting inside the pyruvate. To get it out, the cell has to bring the pyruvate into the mitochondrion.",
   "who": null,
-  "start": 5.906,
-  "end": 12.029
+  "start": 20.6,
+  "end": 30.804
  },
  {
-  "text": "Run the Krebs cycle in eight steps, and count the ATP it's worth.",
+  "text": "And here there's a gate. It's an enormous enzyme, big enough to see with an electron microscope, and it's called pyruvate dehydrogenase. Every bit of sugar that's going to be burned with oxygen has to go through it.",
   "who": null,
-  "start": 12.629,
-  "end": 17.935
+  "start": 31.404,
+  "end": 46.914
  },
  {
-  "text": "And explain how the cycle is controlled, and why it builds things as well as burning them.",
+  "text": "So if you wanted to stop somebody using sugar, where would you stand?",
   "who": null,
-  "start": 18.535,
-  "end": 25.473
+  "start": 47.514,
+  "end": 52.82
  },
  {
-  "text": "Three parts. A checkpoint after each.",
+  "pause": true,
+  "start": 53.62,
+  "end": 56.62
+ },
+ {
+  "text": "You'd stand at the gate. Let's see what it does, and then we'll see what it needs.",
   "who": null,
-  "start": 26.073,
-  "end": 28.522
+  "start": 56.62,
+  "end": 63.559
  }
 ]

@@ -1,20 +1,37 @@
 [
  {
-  "text": "Exam trap. A question says the outer mitochondrial membrane holds the proton gradient. It sounds reasonable. It's the outer layer, after all.",
+  "text": "So protons are piling up outside the inner wall, and there are two reasons they want to come back.",
   "who": null,
   "start": 0.0,
-  "end": 8.98
+  "end": 7.755
  },
  {
-  "text": "It's wrong. The outer membrane has porins. Protons would leak straight through it.",
+  "text": "One is that they're crowded out there. And the other is something you know from the resting cell. A proton is positive. So if you keep pushing them out, what have you done to the inside?",
   "who": null,
-  "start": 9.58,
-  "end": 14.886
+  "start": 8.355,
+  "end": 23.049
  },
  {
-  "text": "The gradient sits across the inner membrane. Outer is open. Inner is impermeable.",
+  "pause": true,
+  "start": 23.849,
+  "end": 26.849
+ },
+ {
+  "text": "You've made it negative. So they're pushed by the crowding, and they're pulled by the charge, and both of them point the same way. Put together, it comes to about two hundred millivolts, and most of that is the charge. That's a bigger voltage than any nerve ever makes, across a wall that's only a few millionths of a millimetre thick.",
   "who": null,
-  "start": 15.486,
-  "end": 20.792
+  "start": 26.849,
+  "end": 51.747
+ },
+ {
+  "text": "That push has a name, the proton-motive force. It's the lake, and there's no missing molecule. The energy is in the fact that one side is different from the other.",
+  "who": null,
+  "start": 52.347,
+  "end": 64.592
+ },
+ {
+  "text": "And they can't come back, because the wall is tight. Except that there's one place where they can.",
+  "who": null,
+  "start": 65.192,
+  "end": 72.539
  }
 ]

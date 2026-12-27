@@ -1,20 +1,32 @@
 [
  {
-  "text": "A dentist injects a little lidocaine. Ten minutes later the drill is going and you feel pressure, but no pain.",
+  "text": "A dentist injects a little lidocaine next to a nerve, and ten minutes later the drill is on your tooth and you feel no pain.",
   "who": null,
   "start": 0.0,
-  "end": 8.163
+  "end": 10.204
  },
  {
-  "text": "Your nerves are fine. The drug blocks one protein. And a toxin in pufferfish blocks the same protein, sometimes fatally.",
+  "text": "We know what the drug does. It sits inside one kind of channel in the nerve and blocks it. But a nerve fibre has an enormous number of those channels, and the drug doesn't catch every single one.",
   "who": null,
-  "start": 8.763,
-  "end": 16.927
+  "start": 10.804,
+  "end": 26.314
  },
  {
-  "text": "That protein is the voltage-gated sodium channel. Today, it runs the whole show.",
+  "text": "So here's what's strange. If you block a lot of the channels, you'd expect the pain to get weaker, like turning down the volume. You'd expect a small pain from a small message.",
   "who": null,
-  "start": 17.527,
-  "end": 22.833
+  "start": 26.914,
+  "end": 40.384
+ },
+ {
+  "text": "But that isn't what a nerve fibre does. It sends its full message, or it sends nothing at all.",
+  "who": null,
+  "start": 40.984,
+  "end": 48.739
+ },
+ {
+  "text": "So why can't a nerve fibre whisper? If we can answer that, we'll have explained almost everything about how nerves work.",
+  "who": null,
+  "start": 49.339,
+  "end": 57.91
  }
 ]

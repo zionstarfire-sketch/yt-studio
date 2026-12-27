@@ -1,26 +1,43 @@
 [
  {
-  "text": "So how big is that voltage? The Nernst equation tells you.",
+  "text": "So think of it as a vote. Each ion pulls towards its own number, but the votes don't count equally. What gives an ion a vote is how easily it can get through the membrane.",
   "who": null,
   "start": 0.0,
-  "end": 4.49
+  "end": 14.286
  },
  {
-  "text": "At body temperature, for an ion with one charge, it's sixty-one, times the log of the concentration outside, divided by the concentration inside. The answer is in millivolts, and it's the voltage inside the cell.",
+  "text": "At rest, there are lots of open channels for potassium and hardly any for sodium. So potassium has roughly a hundred votes for every one of sodium's. The result lands close to potassium's number, and sodium only manages to pull it up a bit.",
   "who": null,
-  "start": 5.09,
-  "end": 19.376
+  "start": 14.886,
+  "end": 32.845
  },
  {
-  "text": "For a positive ion with a double charge, like calcium, divide sixty-one by two. For a negative ion, like chloride, flip the sign.",
+  "text": "That's why it's minus ninety and not minus ninety-four. And the nerve cells that sit at minus seventy have a few more sodium leaks, so sodium has a few more votes.",
   "who": null,
-  "start": 19.976,
-  "end": 29.363
+  "start": 33.445,
+  "end": 46.098
  },
  {
-  "text": "Two inputs. The gradient and the charge. That's it.",
+  "text": "That's a powerful idea, so let's stretch it. The concentrations stay as they are, but suddenly thousands of sodium channels open. What happens to the voltage?",
   "who": null,
-  "start": 29.963,
-  "end": 33.637
+  "start": 46.698,
+  "end": 57.31
+ },
+ {
+  "pause": true,
+  "start": 58.11,
+  "end": 62.11
+ },
+ {
+  "text": "It swings up towards plus sixty-one, because now sodium has most of the votes. That's what a nerve does when it fires, and that's our next lesson.",
+  "who": null,
+  "start": 62.11,
+  "end": 73.131
+ },
+ {
+  "text": "For today, the part we need is this. In a resting cell, potassium is in charge. So if you change potassium's number, you change the whole cell.",
+  "who": null,
+  "start": 73.731,
+  "end": 84.751
  }
 ]

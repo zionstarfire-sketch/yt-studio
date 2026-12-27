@@ -1,5 +1,7 @@
 # Hooks, titles and captions: Pyruvate dehydrogenase and the Krebs cycle · PDH complex, the eight steps, ATP count, regulation, amphibolic role (~15 min)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 Written by Claude in the house style. **Picks are in bold.** Search doors per `plans/search-strategy.md`.
 
 ## Opening hook (first 10 seconds)

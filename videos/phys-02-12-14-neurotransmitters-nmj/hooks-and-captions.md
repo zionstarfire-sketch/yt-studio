@@ -1,5 +1,7 @@
 # Hooks, titles and captions: Neurotransmitters and the Neuromuscular Junction · classes, end-plate potential, safety factor, MG vs Lambert-Eaton, botulinum, organophosphates, blockers (~16 min)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 Written by Claude in the house style. **Picks are in bold.** Search doors per `plans/search-strategy.md`.
 
 ## Opening hook (first 10 seconds)
@@ -10,7 +12,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors per `p
 Say the main phrase early: VO02 says "neuromuscular junction" and VO04 "neurotransmitters" within the first ~40 s; myasthenia gravis and Lambert-Eaton are named in VO19–VO20 (and in chapter titles). Optional: add "the neuromuscular junction" to the last line of VO01 ("…a gap at the neuromuscular junction, three thousand times thinner than a hair") so the main phrase is spoken in the first 10 s.
 
 ## Title options
-1. **Neuromuscular Junction Physiology | Myasthenia Gravis vs Lambert-Eaton, End-Plate Potential & Neurotransmitters**
+1. **Neuromuscular Junction Physiology | Myasthenia Gravis vs Lambert-Eaton Syndrome Explained**
 2. Myasthenia Gravis vs Lambert-Eaton Syndrome: The Neuromuscular Junction Explained (Physiology)
 3. Neurotransmitters & the Neuromuscular Junction in 16 Minutes: Botulinum, Organophosphates, Curare vs Succinylcholine | USMLE, MBBS
 

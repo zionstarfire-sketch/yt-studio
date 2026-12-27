@@ -1,38 +1,31 @@
 [
  {
-  "text": "Let's put numbers on it. Rounded textbook values.",
+  "text": "Last time, we left a spike running along the surface of a muscle fibre. Now it has to turn into calcium, right next to every thread.",
   "who": null,
   "start": 0.0,
-  "end": 3.265
+  "end": 10.612
  },
  {
-  "text": "Thick filaments are about one point six micrometres. Each thin filament is about one micrometre.",
+  "text": "But a fibre is thick, up to a tenth of a millimetre. If calcium had to drift in from the outside, the threads near the edge would pull first, and the ones in the middle would be late. So how would you get the message to the middle, all at once?",
   "who": null,
-  "start": 3.865,
-  "end": 9.988
+  "start": 11.212,
+  "end": 32.029
  },
  {
-  "text": "At rest, the sarcomere is two point five. The A band is one point six. The I band is what's left: two point five minus one point six, so nought point nine.",
-  "who": null,
-  "start": 10.588,
-  "end": 23.649
+  "pause": true,
+  "start": 32.829,
+  "end": 36.829
  },
  {
-  "text": "The H zone is the gap between the thin filament ends: two point five minus two, so nought point five.",
+  "text": "You'd bring the surface to the middle. The fibre's skin has tunnels that dive straight down into it, thousands of them, and the spike runs down every one. They're called T tubules.",
   "who": null,
-  "start": 24.249,
-  "end": 32.412
+  "start": 36.829,
+  "end": 49.89
  },
  {
-  "text": "Now it shortens to two point nought. A band? Still one point six. I band? Nought point four. H zone? Zero. The thin filaments just meet in the middle.",
+  "text": "And you'd keep the calcium close by, too. Wrapped round every bundle of threads is a bag with calcium stored in it, and it touches the tunnels. So the spike comes down, and the calcium only has to travel a very short way.",
   "who": null,
-  "start": 33.012,
-  "end": 44.849
- },
- {
-  "text": "And here's how tiny steps make a big movement. A ten-centimetre fibre holds about forty thousand sarcomeres in a row. Each shortens by half a micrometre. That adds up to two centimetres.",
-  "who": null,
-  "start": 45.449,
-  "end": 58.51
+  "start": 50.49,
+  "end": 68.041
  }
 ]

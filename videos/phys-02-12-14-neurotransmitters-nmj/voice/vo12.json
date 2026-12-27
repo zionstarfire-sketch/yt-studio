@@ -1,50 +1,25 @@
 [
  {
-  "text": "Here's the whole chain. Seven steps. All Cats Value Naps, Even After Coffee.",
+  "text": "So let's go back to the young woman. She asks you, why am I fine in the morning, and why do I get weaker the more I do? Explain it to her.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 13.061
  },
  {
-  "text": "Action potential arrives at the terminal.",
-  "who": null,
-  "start": 5.906,
-  "end": 8.355
+  "pause": true,
+  "start": 13.661,
+  "end": 19.661
  },
  {
-  "text": "Calcium channels open, and calcium rushes in.",
+  "text": "I'd hope for something like this. Your nerve sends a chemical to your muscle, and normally it sends about three times more than it needs. Your immune system has damaged many of the receptors that pick it up, so you've got just enough and nothing spare. Every nerve sends a bit less when it's used again and again. Other people don't notice, because they have a margin. You don't have one, so some of your muscle fibres stop answering. When you rest, the nerve stocks up again.",
   "who": null,
-  "start": 8.955,
-  "end": 11.812
+  "start": 19.661,
+  "end": 55.171
  },
  {
-  "text": "Vesicles fuse with the membrane, using SNARE proteins, and release acetylcholine.",
+  "text": "If you only said that antibodies block the receptors, that's true, but it doesn't explain the evening. The margin does.",
   "who": null,
-  "start": 12.412,
-  "end": 16.902
- },
- {
-  "text": "Nicotinic receptors bind it and open.",
-  "who": null,
-  "start": 17.502,
-  "end": 19.951
- },
- {
-  "text": "End-plate potential: sodium floods in, and the end plate depolarises.",
-  "who": null,
-  "start": 20.551,
-  "end": 24.633
- },
- {
-  "text": "Action potential fires in the muscle membrane next door.",
-  "who": null,
-  "start": 25.233,
-  "end": 28.906
- },
- {
-  "text": "Cholinesterase chops acetylcholine into choline and acetate. The choline is taken back up and reused.",
-  "who": null,
-  "start": 29.506,
-  "end": 35.629
+  "start": 55.771,
+  "end": 63.935
  }
 ]

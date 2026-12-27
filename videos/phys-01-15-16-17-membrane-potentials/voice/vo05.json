@@ -1,32 +1,43 @@
 [
  {
-  "text": "Watch what happens. Potassium starts leaking out, down its gradient.",
+  "text": "Let's work it out instead of memorising it. The lead has to match the dog, so the voltage must depend on how strong the crowding is. And crowding isn't about the numbers themselves. It's about the ratio between the two sides.",
   "who": null,
   "start": 0.0,
-  "end": 4.082
+  "end": 16.735
  },
  {
-  "text": "Each potassium ion carries a positive charge with it. But the big negative proteins inside can't follow. So every ion that leaves makes the inside a little more negative.",
+  "text": "At body temperature it turns out like this. If an ion is ten times more crowded on one side than the other, you need sixty-one millivolts to hold it. If it's a hundred times more crowded, you need twice that, a hundred and twenty-two.",
   "who": null,
-  "start": 4.682,
-  "end": 16.518
+  "start": 17.335,
+  "end": 35.294
  },
  {
-  "text": "Now the negative inside starts pulling potassium back.",
+  "text": "So each time you multiply by ten, you add another sixty-one. If you've met logarithms, that's all a logarithm is. It counts how many tens you've multiplied.",
   "who": null,
-  "start": 17.118,
-  "end": 20.384
+  "start": 35.894,
+  "end": 46.914
  },
  {
-  "text": "Think of it as a tug of war. That's an analogy. On one side, the concentration gradient pushes potassium out. On the other, the voltage pulls it back in.",
+  "text": "Now potassium. A hundred and forty divided by four is thirty-five. That's more than ten and less than a hundred. So where should the voltage be?",
   "who": null,
-  "start": 20.984,
-  "end": 32.82
+  "start": 47.514,
+  "end": 58.127
  },
  {
-  "text": "The voltage keeps growing until the two pulls are exactly equal. Then the net movement stops.",
+  "pause": true,
+  "start": 58.927,
+  "end": 62.927
+ },
+ {
+  "text": "Somewhere between sixty-one and a hundred and twenty-two. If you do the sum, it's ninety-four. And because positive charge left, the inside is negative. So it's minus ninety-four millivolts.",
   "who": null,
-  "start": 33.42,
-  "end": 39.951
+  "start": 62.927,
+  "end": 74.763
+ },
+ {
+  "text": "You've just used the Nernst equation, and all it asked you was how crowded the two sides are, as a ratio.",
+  "who": null,
+  "start": 75.363,
+  "end": 83.935
  }
 ]

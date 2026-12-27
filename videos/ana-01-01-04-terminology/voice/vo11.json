@@ -1,32 +1,38 @@
 [
  {
-  "text": "Superior means toward the head. Inferior means toward the feet. The heart is superior to the diaphragm.",
+  "text": "A few places don't fit those simple words, so they get their own.",
   "who": null,
   "start": 0.0,
-  "end": 6.939
+  "end": 5.306
  },
  {
-  "text": "You'll also hear cranial, toward the skull, and caudal, from cauda, the tail.",
+  "text": "At the ankle, up and down would be confusing, so we name them by the surface. Lifting the foot towards its dorsum is dorsiflexion, and pointing it down towards the sole is plantarflexion. If somebody's toes drag when they walk, they've lost dorsiflexion.",
   "who": null,
-  "start": 7.539,
-  "end": 12.845
+  "start": 5.906,
+  "end": 23.457
  },
  {
-  "text": "Anterior means toward the front. Posterior, toward the back. The sternum is anterior to the heart. Their other names are ventral, from venter, the belly. And dorsal, from dorsum, the back.",
+  "text": "Turning the sole inwards is inversion, and outwards is eversion. When you roll your ankle on a kerb, it's usually inversion, and that's why it hurts on the outer side.",
   "who": null,
-  "start": 13.445,
-  "end": 26.098
+  "start": 24.057,
+  "end": 36.302
  },
  {
-  "text": "Medial means nearer the midline. That's the median plane from part one. Lateral means farther from it. Latus means side.",
+  "text": "Your shoulder blades and your jaw can slide. Forwards is protraction and backwards is retraction. Upwards is elevation, like a shrug, and downwards is depression.",
   "who": null,
-  "start": 26.698,
-  "end": 34.861
+  "start": 36.902,
+  "end": 47.106
  },
  {
-  "text": "The nose is medial to the eyes. And in the anatomical position, the little finger is medial. The thumb is lateral. That's why the palms matter.",
+  "text": "And then there's the thumb, which is the one we need. Look at your hand with the palm up. Your fingernails face the floor, but your thumbnail faces off to the side. The thumb is turned about ninety degrees compared with the fingers.",
   "who": null,
-  "start": 35.461,
-  "end": 46.073
+  "start": 47.706,
+  "end": 65.257
+ },
+ {
+  "text": "So its movements are turned as well. Sliding it out sideways, flat with the palm, is extension. Lifting it straight up towards the ceiling, away from the palm, is abduction. Try both, because you'll need them in a minute.",
+  "who": null,
+  "start": 65.857,
+  "end": 81.776
  }
 ]

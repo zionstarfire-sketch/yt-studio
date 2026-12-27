@@ -1,202 +1,123 @@
-# Read-aloud sheet: Script: The action potential · graded potentials, the spike step by step, refractory periods and the strength–duration curve (topics 2, 3, 4)
+# Read-aloud sheet: Script: The action potential, taught as one lecture · why a numbed nerve goes silent instead of just quieter (topics 2–4)
 
 Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–20 cm from your mouth, slightly to the side. Say each line once; if you stumble, pause and say the **whole line** again, the edit keeps the last take. Leave a breath between lines. Save as `voice/raw/vo01.m4a`, `vo02.m4a`... (one file per section) or one long `take1.m4a`.
 
 ## VO01
 
-1. A dentist injects a little lidocaine. Ten minutes later the drill is going and you feel pressure, but no pain.
-2. Your nerves are fine. The drug blocks one protein. And a toxin in pufferfish blocks the same protein, sometimes fatally.
-3. That protein is the voltage-gated sodium channel. Today, it runs the whole show.
+1. A dentist injects a little lidocaine next to a nerve, and ten minutes later the drill is on your tooth and you feel no pain.
+2. We know what the drug does. It sits inside one kind of channel in the nerve and blocks it. But a nerve fibre has an enormous number of those channels, and the drug doesn't catch every single one.
+3. So here's what's strange. If you block a lot of the channels, you'd expect the pain to get weaker, like turning down the volume. You'd expect a small pain from a small message.
+4. But that isn't what a nerve fibre does. It sends its full message, or it sends nothing at all.
+5. So why can't a nerve fibre whisper? If we can answer that, we'll have explained almost everything about how nerves work.
 
 ## VO02
 
-1. By the end of this video you'll be able to do three things.
-2. Tell a graded potential from an action potential, in one table.
-3. Draw the action potential and name the ion behind every phase.
-4. And explain refractory periods, then read a strength–duration curve like an examiner.
-5. Three parts. A checkpoint after each.
+1. Let's begin with a nerve cell at rest. From last time, it's sitting at about minus seventy millivolts, because potassium has most of the votes. Sodium is crowded outside, and it's locked out.
+2. Now something touches it. Maybe another nerve sends it a little chemical, or something presses on your skin. A few channels open, a bit of positive charge gets in, and the voltage goes from minus seventy to, let's say, minus sixty-five.
+3. What happens to that small change? It spreads along the membrane, but the membrane leaks. So a little further on it's smaller, and a bit further it's gone, and the cell settles back to minus seventy.
+4. Think of a long line of dominoes, and you touch the first one very gently. It wobbles, and it settles back. The second domino never hears about it.
+5. That wobble is called a graded potential, because it comes in every size. A harder touch gives a bigger wobble. And if you touch it twice, quickly, the second push catches it while it's still leaning. So what do you think happens?
+> [stop: no need to wait, the pause is added in the edit]
+6. The two add up, and it leans further. So small pushes can join together, and that's important, because at some point the domino isn't going to settle back.
 
 ## VO03
 
-1. Quick recall first. Three questions. Pause if you need to.
-2. One. What is the equilibrium potential for potassium in a typical nerve cell?
-3. Two. Why is the resting membrane potential so close to the potassium value?
-4. Three. From the transport video: how many sodium and potassium ions does one turn of the sodium–potassium pump move?
+1. In a nerve, that point is at about minus fifty-five, and it's called threshold. What's special about minus fifty-five?
+2. The membrane has a second kind of sodium channel, which stays shut at rest and opens when the voltage rises. So let's think about what that means. The voltage rises, and a few of these channels open. Sodium comes in, and it's positive, so the voltage rises more. What does that do?
 > [stop: no need to wait, the pause is added in the edit]
-5. One. About minus ninety millivolts. Sodium's is about plus sixty.
-6. Two. At rest, the membrane is far more permeable to potassium, through leak channels. So potassium sets the voltage.
-7. Three. Three sodium out, two potassium in, for one ATP.
-8. Hold on to that first answer. Today the voltage swings between those two numbers.
+3. It opens more channels. So more sodium comes in, and the voltage rises further, which opens even more. It's feeding itself.
+4. Below threshold, a few of them open too, but potassium is still leaking out faster than sodium comes in, so the push gets cancelled. At threshold, sodium coming in finally beats potassium going out. After that, nobody has to push anymore.
+5. That's the domino going past the edge. You can tip it with a finger or hit it with a hammer, and once it's past that point, it falls in exactly the same way.
 
 ## VO04
 
-1. Part one. Graded potentials and action potentials.
-2. Here's the problem. One neuron gets inputs from thousands of other cells. Some push it up, some push it down. It has to turn all of that into one decision. Fire, or don't.
-3. So it uses two kinds of signal. Small local ones that add up. And one big one that travels.
-4. Picture it like this. This is an analogy. A graded potential is a ripple in a pond. Drop a bigger stone, you get a bigger ripple, and it dies away as it spreads. An action potential is a line of dominoes. Once the first one tips, the last one falls just as hard.
+1. So sodium rushes in, and in less than half a millisecond the inside goes from negative to positive. From last time, where is it heading? If sodium had all the votes, where would the voltage end up?
+> [stop: no need to wait, the pause is added in the edit]
+2. About plus sixty. But if you measure it, it only gets to about plus thirty, and then it turns around. So something stops it halfway.
+3. There are two things. The first is in the sodium channel itself. It has a kind of plug on the inside, hanging like a ball on a chain. When the channel opens, the plug starts to swing in, and a fraction of a millisecond later the channel is blocked. So these channels open, and then they shut themselves.
+4. The second is potassium. It has channels that open with voltage as well, and they got the same signal at threshold. But they're slow, so they're only really open by the time we reach the top.
+5. So at the peak, sodium's door is closing and potassium's is opening. The vote is changing hands.
 
 ## VO05
 
-1. A graded potential starts where a stimulus opens some channels, usually on the dendrites or the cell body.
-2. Its size depends on the stimulus. A bit more transmitter, a bit more voltage change.
-3. It can go either way. Depolarising, toward firing. Or hyperpolarising, away from it.
-4. It spreads passively, by current leaking along the membrane. That's called electrotonic spread. Charge leaks out as it goes, so it shrinks with distance. It's decremental.
-5. And graded potentials add up. Two arriving close together in time is temporal summation. Two from different places at once is spatial summation.
-6. They all meet at the axon hillock. If the sum reaches threshold there, about minus fifty-five millivolts, the neuron fires.
+1. Now potassium has a wide open door, and it's crowded inside, so it goes out. It takes positive charge with it, and the voltage falls back, past zero, down towards minus seventy.
+2. And it goes a little too far, to about minus eighty, because those slow potassium channels are also slow to close. For a moment there's more potassium leaving than at rest. Then they shut, and the cell is back where it started. The whole thing took a millisecond or two.
+3. You might be thinking, hold on, sodium came in and potassium went out. So surely it's the pump that puts everything right and brings the voltage down?
+4. It's a reasonable thought, but it's far too slow, and it isn't needed. Remember how few ions it takes to change a voltage. One spike hardly changes the concentrations at all. If you poison the pump in a big nerve fibre, it can still fire thousands of times before it runs down.
+5. So the pump keeps the batteries charged over hours. The voltage comes down because potassium leaves.
 
 ## VO06
 
-1. The action potential plays by different rules.
-2. It needs threshold. Below it, nothing. At or above it, a full spike.
-3. That's all-or-none. Every spike in a given neuron is the same height.
-4. It travels the whole axon without shrinking, because each patch of membrane regenerates it.
-5. And it can't summate, because right after a spike the membrane is refractory. We'll get to that in part three.
-6. Here's the memory trick. Graded potentials are FADS. They Fade with distance. They Add up. They Depend on stimulus size. And they stay Short range, local.
-7. Action potentials are the opposite of a fad. They're ALL. All-or-none. Long distance. Locked out after each spike.
-8. In your exam, write: graded potentials are local, decremental and can summate. Action potentials are all-or-none, propagated without decrement, and have a refractory period.
+1. So every spike in a fibre is the same size, about a hundred millivolts, however hard you pushed. But then we've got a problem. You can tell a tap on the shoulder from a punch. If the spikes are all the same, how does your brain know?
+> [stop: no need to wait, the pause is added in the edit]
+2. It counts them. A gentle touch might give a few spikes a second, and a hard one gives many more. A strong stimulus also reaches more fibres. So the message is in how often and how many, never in how big.
+3. That's worth holding on to, because it's natural to think that a stronger stimulus makes a bigger spike. A harder push doesn't make a domino fall further.
+4. But if the message is in how often they come, that brings up something new. How often can a fibre fire?
 
 ## VO07
 
-1. Exam trap. A question says a stronger stimulus gives a bigger action potential. It's tempting. It's wrong.
-2. The spike is all-or-none, so its height is fixed. A stronger stimulus gives more spikes per second.
-3. The nervous system codes strength by frequency, not by height.
+1. Once a domino has fallen, you can push it as hard as you like, and nothing happens. It has to be standing before it can fall again.
+2. In the nerve, it's those sodium channels. They opened, and the plug swung in. A plugged channel isn't the same as a closed one. A closed channel is ready, and it'll open as soon as the voltage rises. A plugged one can't open at all until the cell has gone back to being negative, and the plug has swung out.
+3. So for about a millisecond, nearly all the channels are either already open or plugged. What would the strongest shock in the world do in that moment?
+> [stop: no need to wait, the pause is added in the edit]
+4. Nothing. That's the absolute refractory period.
+5. Just after that, some of the channels have reset, but not all of them, and extra potassium is still leaking out and holding the voltage down. So now you can fire it, but you need a harder push than usual, and you get a smaller spike. That's the relative refractory period.
+6. And it puts a speed limit on the nerve. If it needs about a millisecond each time, then the fastest it could possibly go is around a thousand spikes a second.
 
 ## VO08
 
-1. Checkpoint one. Pause and answer.
-2. Which property belongs to a graded potential, but not to an action potential? A: all-or-none. B: it can summate. C: it has a refractory period. D: it travels without decrement.
+1. The same thing solves a puzzle about direction. When a patch of membrane fires, some of the charge spreads forwards and tips the next patch, like the next domino. But charge doesn't know which way is forwards. It spreads backwards as well. So why doesn't the spike turn round and go back?
 > [stop: no need to wait, the pause is added in the edit]
-3. It's B. Graded potentials have no refractory period, so two of them can stack on top of each other. The other three are action potential rules. FADS versus ALL.
+2. Because the patch behind has only just fired. Its dominoes are lying on the floor. The only ones still standing are in front, so that's the only way it can go.
+3. Your heart uses this in a beautiful way. Each heart cell stays refractory for nearly as long as it's contracting. So however fast the signals come, the muscle has to relax before it can be fired again. If it could be held in one long squeeze, the way your arm can, it would stop pumping blood.
 
 ## VO09
 
-1. Part two. The action potential, step by step.
-2. You touch a hot pan, and your hand is away before you think about it. That message travelled as action potentials, each lasting about a millisecond.
-3. To read the spike, keep one idea in your head. It's from the last video.
-4. Sodium would pull the membrane to plus sixty. Potassium would pull it to minus ninety. The voltage moves toward whichever ion has more channels open.
-5. At rest, potassium wins, so we sit near its value, at about minus seventy. Flip which channels are open, and the voltage flips too.
+1. So far I've only talked about how hard you push. But if you push a domino slowly and gently with one finger, it matters how long you keep pushing as well.
+2. A nerve is the same. If you give it a strong shock, it only has to last a moment. If the shock is weaker, it has to last longer, because the charge needs time to build up to threshold.
+3. So let's test one. We take a nerve and find that two volts is the weakest shock that will ever work, even if we leave it on. Anything less, and we can wait all day. That's the floor, and it's called the rheobase.
+4. Now we want one number for how quickly the nerve responds. So everybody agreed to double the floor, here that's four volts, and to ask how long that shock has to last. Say it's nought point three milliseconds. That time is called the chronaxie.
+5. So if one tissue has a short chronaxie and another has a long one, which is easier to excite?
+> [stop: no need to wait, the pause is added in the edit]
+6. The short one, because it needs less time to get going. Nerve is shorter than muscle. And if a muscle loses its nerve, its chronaxie gets much longer, and that used to be one way to test for it.
 
 ## VO10
 
-1. Everything depends on this protein, so let's look at it properly.
-2. The voltage-gated sodium channel has two gates.
-3. On the outside, the activation gate. It's shut at rest and opens fast when the membrane depolarises.
-4. On the inside, the inactivation gate. It's a ball on a chain. It's open at rest. When the membrane depolarises it swings in and plugs the pore. But it's slow, so it shuts a fraction of a millisecond after the activation gate opens.
-5. So the channel has three states. Closed and ready. Open. And inactivated: plugged, and unable to open again until the membrane repolarises.
+1. There's one odd case left. What if the push is strong enough, but it creeps up very slowly?
+2. You'd think it has to work in the end, because it does get past minus fifty-five. But often the nerve never fires.
+3. Think about what the channels are doing while you creep up. A few of them open, and their plugs swing in. The next few open, and they get plugged too. By the time you arrive at threshold, a lot of your dominoes are already on the floor, one at a time, and there aren't enough left to start the chain. That's called accommodation.
+4. And you've already met a patient like that. The man with high potassium had cells that were stuck at a less negative voltage. So what were his sodium channels doing all that time?
+> [stop: no need to wait, the pause is added in the edit]
+5. They were getting plugged, and staying plugged. That's why a very high potassium ends in weak muscles and a slow heart, even though the cells are closer to threshold.
 
 ## VO11
 
-1. Now the spike. A graded potential nudges the membrane up to about minus fifty-five. Threshold.
-2. At threshold, enough sodium channels open that sodium coming in beats potassium going out.
-3. And now it feeds itself. Sodium comes in, so the membrane depolarises more. That opens more sodium channels. So more sodium comes in.
-4. That's a positive feedback loop. It's why the upstroke is so steep. Under half a millisecond.
+1. So let's go back to the chair. Lidocaine slips into the nerve and blocks sodium channels from the inside. And as we said at the start, it doesn't get all of them.
+2. If the spike were like a volume knob, fewer channels would give a smaller spike. But the spike only exists if the sodium coming in can feed itself. Take away enough channels, and the voltage rises a little, a few channels open, and it isn't enough to open the next ones. Potassium wins, and it settles back.
+3. So picture somebody taking dominoes out of the line. If they take one, the line still falls. But if they take out several in a row, the falling stops at the gap, and everything beyond it stays standing. The end of the line doesn't get a weaker message. It gets nothing.
+4. There's a poison in pufferfish that blocks the same channel from the outside. It's called tetrodotoxin, and it can silence the nerves that drive your breathing. It's the same mechanism as the dentist's drug, but in the wrong place.
 
 ## VO12
 
-1. The inside goes past zero and becomes positive. That positive part is called the overshoot.
-2. It peaks at about plus thirty to plus thirty-five millivolts.
-3. So why doesn't it reach sodium's plus sixty? Two reasons, happening together.
-4. First, the inactivation gates swing shut. Sodium stops coming in.
-5. Second, the potassium channels open. They're voltage-gated too, and they were triggered at threshold. They're just slow.
+1. So now it's your turn. The drug leaves some sodium channels working. Why don't you feel a small pain? Say it out loud, and use the word threshold.
+> [stop: no need to wait, the pause is added in the edit]
+2. Here's roughly what I'd want. A spike needs sodium to come in fast enough to open more channels, and that only happens past threshold. With too many channels blocked, the sodium can't feed itself, so threshold is never reached. And a spike is all or nothing, so there's no message to feel.
+3. If you left out the part where it feeds itself, go back to the tipping domino, because that's where the whole thing happens.
 
 ## VO13
 
-1. Now potassium leaves the cell, down its gradient. Positive charge goes out, so the voltage falls back. Plus thirty, zero, minus seventy.
-2. That's repolarisation. Potassium out.
-3. But potassium channels are slow to close as well. For a moment, more of them are open than at rest. So the voltage dips toward potassium's minus ninety, to about minus eighty.
-4. That's the afterhyperpolarisation, or undershoot. Then they close, and we're back at minus seventy.
-5. Meanwhile the inactivation gates swing open again. The channels are reset and ready.
-6. Here's a line to keep the whole spike in one breath. Sodium storms in. Potassium strolls out.
-7. In your exam, write: the upstroke is due to sodium influx through voltage-gated sodium channels. Repolarisation is due to sodium channel inactivation and potassium efflux.
+1. Now the names, so you get the marks.
+2. Graded potentials are local, they get smaller with distance, and they can add up. When they add up in time it's temporal summation, and when they come from different places it's spatial summation.
+3. Action potentials are all-or-none, they travel without getting smaller, and they have a refractory period.
+4. Depolarisation is due to sodium entering through voltage-gated sodium channels. Repolarisation is due to inactivation of those channels, and potassium leaving through voltage-gated potassium channels. The dip below resting is the afterhyperpolarisation.
+5. The absolute refractory period is due to sodium channel inactivation. The relative one is due to incomplete recovery, and raised potassium permeability.
+6. Rheobase is the weakest current that can excite, however long it lasts. Chronaxie is the time needed at twice the rheobase.
+7. One last question. A drug blocks the voltage-gated potassium channels in a nerve, and leaves sodium alone. What happens to the spike?
+> [stop: no need to wait, the pause is added in the edit]
+8. It still goes up, because that's sodium. But it comes down slowly, so the spike lasts longer. And the dip afterwards gets smaller, because that dip was made by those same channels.
 
 ## VO14
 
-1. Exam trap. Students write that the sodium–potassium pump repolarises the membrane. It doesn't.
-2. One spike moves only a tiny fraction of the ions in the cell. The concentrations barely change.
-3. In experiments, a nerve with its pump poisoned can still fire thousands of action potentials before it runs down.
-4. The pump plays the long game. It keeps the gradients in place over time. Potassium channels do the repolarising.
-
-## VO15
-
-1. Back to the dentist.
-2. Lidocaine gets into the nerve and blocks voltage-gated sodium channels from the inside. No upstroke. No action potential. The pain signal never leaves your gum.
-3. Small pain fibres are blocked first, and big touch and pressure fibres last. So the pain goes, and you can still feel the pressure.
-4. Tetrodotoxin, from pufferfish, plugs the same channel from the outside. Nerves stop firing, including the ones that drive breathing. Treatment is supportive, with breathing support until it wears off.
-5. One more, linking back to the last video. If extracellular potassium rises sharply and stays up, the resting potential becomes less negative. Sitting partly depolarised slowly closes the inactivation gates. Fewer sodium channels are ready, so the cells become less excitable. That's why severe hyperkalaemia can cause muscle weakness and dangerous heart rhythms.
-
-## VO16
-
-1. Checkpoint two. Pause and answer.
-2. A drug blocks voltage-gated potassium channels in a nerve. What happens to the action potential? A: there's no upstroke. B: the spike lasts longer, because repolarisation slows. C: the resting potential becomes plus sixty. D: the undershoot gets bigger.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's B. The upstroke is sodium, so it still happens. But with fewer potassium channels opening, repolarisation is slower and the spike gets wider. And with fewer potassium channels, the undershoot shrinks, it doesn't grow.
-
-## VO17
-
-1. Part three. Refractory periods.
-2. Why can't a nerve fire ten thousand times a second? And why does an action potential only travel one way down the axon? Same answer.
-3. Picture it like this. This is an analogy. A toilet flush. Once you've flushed, pressing the handle again does nothing until the tank refills. Halfway refilled, a hard push might get you a weaker flush.
-4. Now back on our graph.
-
-## VO18
-
-1. The absolute refractory period runs from threshold until repolarisation is about a third done. In a large nerve fibre it's roughly a millisecond.
-2. During it, no stimulus can fire another spike, however strong. The sodium channels are either already open, or inactivated.
-3. Then comes the relative refractory period, to the end of the undershoot. Some sodium channels have reset, but not all. And extra potassium channels are still open, pulling the voltage down.
-4. So a stronger-than-normal stimulus can fire a spike. And that spike is smaller.
-5. Memory trick. Absolute: absolutely not. Relative: really hard.
-6. Now use it. With about a millisecond locked out, a large fibre can fire at most around a thousand times a second. And the patch of axon behind a spike is refractory, so the spike can only move forward.
-7. In your exam, write: the absolute refractory period is due to sodium channel inactivation. The relative refractory period is due to partial recovery of sodium channels and raised potassium conductance.
-
-## VO19
-
-1. Exam trap. In the absolute refractory period, the sodium channels are closed, just like at rest. It sounds right. It's wrong.
-2. Closed and inactivated are different. A closed channel is ready. It opens the moment the membrane depolarises.
-3. An inactivated channel is plugged by its ball and chain. It can't open until the membrane repolarises and the gate resets.
-4. That's also a heart fact examiners love. Cardiac muscle has a refractory period nearly as long as its contraction, so it can't be tetanised.
-
-## VO20
-
-1. One more way to describe how excitable a tissue is. Two things decide whether a stimulus reaches threshold. How strong it is. And how long it lasts.
-2. A strong stimulus only needs a short pulse. A weaker one has to last longer.
-3. Plot the strength you need against the pulse duration, and you get this curve. It falls steeply, then flattens out.
-4. Where it flattens is the rheobase. The weakest current that can fire the tissue, even if you leave it on forever. Below that, nothing, ever.
-5. Now double the rheobase. The pulse duration you need at that strength is the chronaxie.
-6. Memory trick. Rheobase is the floor. Chronaxie is the clock at double the floor.
-7. The shorter the chronaxie, the more excitable the tissue. Nerve has a shorter chronaxie than muscle. And a muscle that loses its nerve supply gets a much longer chronaxie.
-
-## VO21
-
-1. Let's read one. Here's a nerve's curve.
-2. It flattens at two volts. So the rheobase is two volts.
-3. Double it. Four volts. Go across to the curve, and down. The curve crosses four volts at nought point three milliseconds. That's the chronaxie.
-4. Now a question. You give a three-volt pulse. How long must it last? Go across at three volts. It meets the curve at about nought point six milliseconds. Anything shorter fails.
-5. And a one-and-a-half-volt pulse? That's below rheobase. It never fires, however long you hold it.
-
-## VO22
-
-1. Last idea. The curve assumes a sharp, square pulse. What if the current creeps up slowly instead?
-2. Then the nerve may not fire at all, even when the voltage passes the old threshold.
-3. Because while the membrane creeps up, the inactivation gates have time to close, and more potassium channels open. So threshold drifts upward, away from the stimulus.
-4. That's accommodation. A slowly rising stimulus is less effective than a sudden one. And it's the same slow inactivation you just saw in hyperkalaemia.
-
-## VO23
-
-1. Checkpoint three. Pause and answer.
-2. A muscle has a rheobase of three volts. What is its chronaxie? A: the time needed to fire it with a three-volt pulse. B: the time needed to fire it with a six-volt pulse. C: the strength needed for a one-millisecond pulse. D: the weakest pulse that can ever fire it.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's B. Chronaxie is the duration needed at twice the rheobase. Twice three is six volts. D is the definition of rheobase itself. The floor, then the clock at double the floor.
-
-## VO24
-
-1. Let's recap on one page.
-2. Graded potentials are FADS. They fade, add up, depend on stimulus size, and stay short range. Action potentials are ALL. All-or-none, long distance, locked out after each spike.
-3. Threshold about minus fifty-five. Sodium storms in, up to about plus thirty. Inactivation gates shut, potassium strolls out, and it dips to about minus eighty before resting at minus seventy.
-4. Absolute refractory period: absolutely not, because sodium channels are inactivated. Relative: really hard.
-5. Rheobase is the floor. Chronaxie is the clock at double the floor. A slowly rising stimulus can fail. That's accommodation.
-6. Final question for the comments. A patient's serum potassium rises sharply. Their muscles become weaker, not twitchier. Using the sodium channel's inactivation gate, explain why.
-
-## VO25
-
-1. Next time, we follow the spike down the axon. Neurons and glia, how the action potential travels, why myelin makes it jump, and the nerve fibre types your exam will ask you to rank.
-2. See you there.
+1. So a nerve can't whisper, because each part of it either tips or it doesn't. That's why a drug that blocks only some of the channels can silence the whole message.
+2. But I left something out. In the dentist's chair the pain goes, and yet you can often still feel the pressure of the drill. It's the same nerve and the same drug, so why does one get through? That's where we'll go next, when we follow the spike down the fibre. The summary sheet for this lesson is free, and the link is in the description.
+3. See you there.

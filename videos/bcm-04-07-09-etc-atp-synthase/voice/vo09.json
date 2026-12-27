@@ -1,25 +1,43 @@
 [
  {
-  "text": "Checkpoint one. Pause and answer.",
+  "text": "The turbine is a protein called ATP synthase, and it's one of the most beautiful things in the body, because it really does turn.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 9.796
  },
  {
-  "text": "Which statement about the inner mitochondrial membrane is correct? A: it's freely permeable to small ions through porins. B: it's impermeable to protons, except through specific proteins such as ATP synthase. C: it contains all the Krebs cycle enzymes. D: it has fewer folds in heart muscle than in less active cells.",
+  "text": "There's a ring in the wall, like a water wheel lying on its side. Each proton gets on, rides nearly all the way round, and gets off on the inside. So the ring turns, and it turns a bent axle that sticks up into a round head. The head is held still.",
   "who": null,
-  "start": 2.641,
-  "end": 23.865
+  "start": 10.396,
+  "end": 31.62
+ },
+ {
+  "text": "Inside the head there are three places where ATP is made. As the axle turns, its bent side pushes on each of them in turn. So each place goes from loose, to tight, to open.",
+  "who": null,
+  "start": 32.22,
+  "end": 46.506
+ },
+ {
+  "text": "When it's loose, ADP and phosphate can settle in. When it's tight, they're squeezed so close together that they join. So which step do you think needs most of the energy?",
+  "who": null,
+  "start": 47.106,
+  "end": 59.759
  },
  {
   "pause": true,
-  "start": 24.465,
-  "end": 27.465
+  "start": 60.559,
+  "end": 64.559
  },
  {
-  "text": "It's B. A describes the outer membrane. C is nearly backwards: the Krebs enzymes are in the matrix, and only succinate dehydrogenase sits in the membrane. And D is the wrong way round. Busy cells have more cristae.",
+  "text": "Nearly everybody says the squeezing. But once they're in that tight space, joining is easy. The hard part is letting go. The ATP is held so firmly that it takes the push of the axle to open the place and get it out.",
   "who": null,
-  "start": 27.465,
-  "end": 42.976
+  "start": 64.559,
+  "end": 82.11
+ },
+ {
+  "text": "Each full turn gives three ATP. And in a busy mitochondrion, it can go round more than a hundred times a second.",
+  "who": null,
+  "start": 82.71,
+  "end": 91.69
  }
 ]

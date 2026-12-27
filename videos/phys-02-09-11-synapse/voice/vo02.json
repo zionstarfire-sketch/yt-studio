@@ -1,32 +1,37 @@
 [
  {
-  "text": "By the end of this video you'll be able to do three things.",
+  "text": "Last time we followed a spike down its fibre, and it came to the end of the wire. The next cell is right there, but it isn't touching. There's a gap, about a three-thousandth of the width of a hair.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 16.327
  },
  {
-  "text": "Walk a signal across a chemical synapse, from calcium to the receptor, and say how it's switched off.",
+  "text": "That's a tiny distance, but the charge that carried the spike can't get over it. It just leaks away into the fluid in between.",
   "who": null,
-  "start": 5.906,
-  "end": 13.253
+  "start": 16.927,
+  "end": 26.722
  },
  {
-  "text": "Add up EPSPs and IPSPs and predict whether a neuron fires.",
+  "text": "So imagine you're standing on one side of a river, and you need to tell somebody on the other side something. They can't hear you, and you can't cross. What would you do?",
   "who": null,
-  "start": 13.853,
-  "end": 18.343
+  "start": 27.322,
+  "end": 40.792
  },
  {
-  "text": "And explain the properties of synapses, from delay and fatigue to why acidosis can put you in a coma.",
-  "who": null,
-  "start": 18.943,
-  "end": 26.698
+  "pause": true,
+  "start": 41.592,
+  "end": 44.592
  },
  {
-  "text": "Three parts. A checkpoint after each.",
+  "text": "You could write a note, put it in a bottle and throw it. The nerve does the same. It turns its electrical message into a chemical, the chemical drifts across, and the cell on the other side turns it back into electricity.",
   "who": null,
-  "start": 27.298,
-  "end": 29.747
+  "start": 44.592,
+  "end": 61.735
+ },
+ {
+  "text": "The bottles are ready before they're needed. The end of the nerve is packed with little bubbles full of the chemical, and some of them are already sitting at the edge, waiting.",
+  "who": null,
+  "start": 62.335,
+  "end": 75.396
  }
 ]

@@ -1,26 +1,37 @@
 [
  {
-  "text": "Part two. The electron transport chain.",
+  "text": "So now we can go back to that bubble. One protein came from a cow's heart, and it was ATP synthase, the turbine.",
   "who": null,
   "start": 0.0,
-  "end": 2.449
+  "end": 9.388
  },
  {
-  "text": "Why does it exist? NADH holds a pair of high-energy electrons. Hand them to oxygen in one go, and most of that energy is lost as heat. A bit like a candle.",
+  "text": "The other came from a microbe that lives in salt lakes. And that protein does one simple thing. When light hits it, it moves a proton across the membrane. So why did the bubble make ATP?",
   "who": null,
-  "start": 3.049,
-  "end": 16.11
+  "start": 9.988,
+  "end": 24.682
  },
  {
-  "text": "So the cell lets them fall step by step, down carriers with rising redox potential. From NADH at minus zero point three two volts, to oxygen at plus zero point eight two.",
-  "who": null,
-  "start": 16.71,
-  "end": 29.771
+  "pause": true,
+  "start": 25.482,
+  "end": 31.482
  },
  {
-  "text": "That's our staircase. And at three of the big drops, there's enough energy to pump protons.",
+  "text": "The lamp ran the pump. The protons built up on one side of a tight wall, and they came back through the turbine. The turbine had no idea that its lake had been filled by a lamp instead of by food. All it needs is protons on one side.",
   "who": null,
-  "start": 30.371,
-  "end": 36.902
+  "start": 31.482,
+  "end": 51.482
+ },
+ {
+  "text": "And that's why it convinced so many people. There were no electrons, no staircase and no secret molecule. You had a pump, a wall and a turbine, and that was enough. A few years later, Mitchell got the Nobel Prize.",
+  "who": null,
+  "start": 52.082,
+  "end": 68.408
+ },
+ {
+  "text": "So food doesn't make ATP directly. Food fills the lake.",
+  "who": null,
+  "start": 69.008,
+  "end": 73.09
  }
 ]

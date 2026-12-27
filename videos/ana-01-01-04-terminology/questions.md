@@ -1,5 +1,7 @@
 # Exam questions: Anatomical terminology (Anatomy intro, topics 1–4)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 All answerable from the video. Please check before publishing. The full bank (36 questions: 17 MCQ, 4 MTF, 3 SATA, 4 gap, 3 TF, 2 essays, 3 viva) is `questions/anatomy/ana-01-01-04-terminology.json` (`reviewed: false` until you check it). It is recall-heavy on purpose (name-the-term MCQs, labelling gaps, term-matching MTFs) and feeds the first Anatomy mock exam and the web app.
 
 ## In the video

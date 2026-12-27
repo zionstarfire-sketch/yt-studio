@@ -1,38 +1,43 @@
 [
  {
-  "text": "Back to tetanus. The toxin is a pair of molecular scissors. It cuts synaptobrevin.",
+  "text": "Let's try it with easy numbers. The cell is resting at minus seventy, and the rim is at minus fifty-five, so we need fifteen. I'll pretend that each tap gives five.",
   "who": null,
   "start": 0.0,
-  "end": 5.714
+  "end": 12.653
  },
  {
-  "text": "No synaptobrevin, no zip. The vesicle sits at the membrane and can never fuse.",
+  "text": "Three taps open together, and that's five, ten, fifteen. It fires.",
   "who": null,
-  "start": 6.314,
-  "end": 12.029
+  "start": 13.253,
+  "end": 17.743
  },
  {
-  "text": "But not at the muscle. It travels up the motor nerve into the spinal cord, into the inhibitory neurons that calm the motor neurons down. Their glycine and GABA are never released.",
+  "text": "Now the same three taps open, but one drain is open as well, and it takes away four. Where do we end up?",
   "who": null,
-  "start": 12.629,
-  "end": 25.69
+  "start": 18.343,
+  "end": 27.731
  },
  {
-  "text": "So the motor neurons lose their brakes. They fire nonstop. Rigid muscles, lockjaw, spasms.",
-  "who": null,
-  "start": 26.29,
-  "end": 32.004
+  "pause": true,
+  "start": 28.531,
+  "end": 32.531
  },
  {
-  "text": "Botulinum toxin cuts SNAREs too, but it stays at the nerve endings that release acetylcholine, including the ones on muscle. So the muscle goes floppy. More on that next video.",
+  "text": "We get eleven, so we're at minus fifty-nine. It doesn't fire. One no has cancelled three yeses.",
   "who": null,
-  "start": 32.604,
-  "end": 44.849
+  "start": 32.531,
+  "end": 39.469
  },
  {
-  "text": "Picture it this way. This is an analogy. Tetanus cuts the brakes. Botulinum cuts the accelerator.",
+  "text": "And the drain can work even when it doesn't lower the water at all. If the chloride doors are open and the cell is already near rest, you might not see any change in voltage. But any sodium that comes in is balanced by chloride straight away, so the level can't rise. It's like filling a bath with the plug out.",
   "who": null,
-  "start": 45.449,
-  "end": 51.98
+  "start": 40.069,
+  "end": 64.967
+ },
+ {
+  "text": "So a neuron that isn't firing isn't always being left alone. Very often it's getting plenty of yes, and it's the no that's keeping it quiet.",
+  "who": null,
+  "start": 65.567,
+  "end": 76.18
  }
 ]

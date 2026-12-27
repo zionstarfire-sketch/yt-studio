@@ -1,219 +1,136 @@
-# Read-aloud sheet: Script: Mitochondria, the electron transport chain and ATP synthase · chemiosmosis, P/O ratios and the ATP count (topics 7, 8, 9)
+# Read-aloud sheet: Script: The electron transport chain and ATP synthase, taught as one lecture · the empty bubble that made ATP (topics 7–9)
 
 Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–20 cm from your mouth, slightly to the side. Say each line once; if you stumble, pause and say the **whole line** again, the edit keeps the last take. Leave a breath between lines. Save as `voice/raw/vo01.m4a`, `vo02.m4a`... (one file per section) or one long `take1.m4a`.
 
 ## VO01
 
-1. Right now, every one of your cells is running something like a hydroelectric dam.
-2. Together they make roughly your own body weight in ATP every day.
-3. And one small poison can shut every one of them down in minutes. Today we build the dam.
+1. In 1974, two scientists did an experiment that shouldn't have worked.
+2. They made tiny bubbles out of fat, with nothing inside. Into the skin of the bubbles they put two proteins that had never met. One came from a purple microbe that lives in very salty water. The other came from the heart of a cow.
+3. There was no food in there. There were no electrons being passed along, and none of the enzymes that we've talked about. They switched on a lamp, and the bubbles made ATP.
+4. Now, a leaf can make ATP from light, but it needs a lot of machinery to do it. Here there were only two proteins, and one of them had never seen light in its life. So what did a lamp have to do with a cow's heart? And what were those two proteins doing for each other?
+5. When you can answer that, you'll understand how you make nearly all of the energy you've ever used.
 
 ## VO02
 
-1. By the end of this video you'll be able to do three things.
-2. Draw a mitochondrion and say why its inner membrane matters most.
-3. Walk an electron from NADH to oxygen, and count the protons pumped on the way.
-4. And explain how ATP synthase turns that gradient into ATP, then count the ATP from one glucose.
-5. Three parts. A checkpoint after each.
+1. Let's start with what we've got. Last time we followed sugar round the roundabout, and we made hardly any ATP. What we had was a long line of full taxis, NADs and a few FADs, each carrying a pair of electrons. I promised you that those taxis were worth a lot.
+2. And from the first lesson, we know where they're going. Electrons fall down a staircase towards oxygen, because oxygen holds on to them more tightly than anything else in the cell. And when they fall, energy is released.
+3. If you let them fall all at once, you get heat, like a candle. A pair of electrons from one NAD gives off enough energy to make about seven ATP, if you could catch it all.
+4. But here's the problem that people were stuck on. Falling electrons are one thing, and joining a phosphate onto ADP is something completely different. So what connects them?
+5. For about twenty years, chemists looked for a special molecule in the middle, something that took the energy from the electrons and handed it to ATP. Very good people looked for it. Why do you think they never found it?
+> [stop: no need to wait, the pause is added in the edit]
+6. It wasn't there. They were looking for a molecule, and they should have been looking at a wall.
 
 ## VO03
 
-1. Quick recall first. Three questions. Pause if you need to.
-2. One. From the Krebs cycle video: what does one turn of the cycle hand over, per acetyl-CoA?
-3. Two. Which Krebs cycle enzyme is stuck in the inner mitochondrial membrane, not floating in the matrix?
-4. Three. From the redox video: which has the more negative redox potential, NADH or oxygen? And which way do electrons flow?
+1. So we need to look at the building. A mitochondrion has two membranes, one inside the other. The outer one is full of holes. Small things drift through it as if it wasn't there.
+2. The inner one is the opposite. Almost nothing gets through without its own special door. Even a proton can't get through, and a proton is the smallest ion there is, just a hydrogen atom without its electron.
+3. And the inner one is folded, over and over, so there's an enormous amount of it packed into a small space. In a heart cell, about a third of the whole cell is mitochondria.
+4. If you were an engineer, and somebody showed you a very tight wall, folded up so that there's as much of it as possible, what would you think it was for?
 > [stop: no need to wait, the pause is added in the edit]
-5. One. Three NADH, one FADH2, one GTP and two carbon dioxide.
-6. Two. Succinate dehydrogenase. Keep it in mind. Today it gets a second name.
-7. Three. NADH, at about minus zero point three two volts. Oxygen sits at about plus zero point eight two. Electrons flow from negative to positive. Downhill.
-8. Today we spend those NADH and that FADH2.
+5. You'd think it was for holding something back.
 
 ## VO04
 
-1. Before any names, here's the whole video in one picture. This is an analogy.
-2. Water falls down a staircase. At three of the big drops, the falling water drives a pump.
-3. Each pump lifts water up into a reservoir behind a dam wall.
-4. The wall holds the water back. The only way back down is through a turbine. And the turbine makes the power.
-5. Two flows, then. Electrons fall down the stairs. Protons are the water pumped up behind the wall.
-6. Keep this picture. We'll swap each piece for its real name as we go.
+1. Now think of a dam. There's a river on one side and a deep lake on the other. How did the water get up there? Somebody had to lift it, and that takes energy. And once it's up there, the energy isn't in any one drop. It's in the whole lake, pushing on the wall.
+2. Then you put a turbine at the bottom of the wall and open a gate. The water rushes through, it spins the turbine, and that makes electricity.
+3. So the thing that lifted the water and the thing that makes the electricity never touch each other. The lake is all that they share.
+4. A scientist called Peter Mitchell said that's what mitochondria do. The staircase lifts, and something else in the wall spins. Most people thought he was wrong, and it took years before he was taken seriously.
+5. So let's check it one part at a time. What's being lifted, who lifts it, and where's the turbine?
 
 ## VO05
 
-1. Part one. The mitochondrion.
-2. Why care about its shape? Because a heart muscle cell is about a third mitochondria by volume. Tissues that work hardest pack the most.
-3. From outside in, there are four parts. The outer membrane. The intermembrane space. The inner membrane. And the matrix in the middle.
-4. The two membranes behave very differently. And that difference is the whole trick.
+1. The staircase sits in the inner wall, and it's made of four big groups of proteins. An NAD taxi pulls up at the first one and drops off its two electrons.
+2. They fall a good distance there, from one carrier to the next. And as they fall, that protein changes its shape a little, and it pushes four protons out, from the middle of the mitochondrion to the other side of the wall.
+3. So what's being lifted is protons. And now you can see why the wall had to be so tight. What would happen if protons could just drift back through it?
+> [stop: no need to wait, the pause is added in the edit]
+4. You'd be pouring water into a lake with no dam. You'd do all that work, and it would run straight back.
+5. The electrons themselves don't go anywhere near ATP. They've done their job, and they step down onto a little carrier called ubiquinone. It's small and greasy, so it can slide along inside the wall to the next stop.
 
 ## VO06
 
-1. The outer membrane is leaky on purpose. It's full of channel proteins called porins, so small molecules and ions pass freely.
-2. The inner membrane is the opposite. It's impermeable to almost everything, protons included. It's rich in an unusual lipid, cardiolipin, which helps keep it tight.
-3. Anything that crosses it needs its own transporter. ATP out, ADP in, on a carrier called the ATP–ADP translocase.
-4. Memory trick. Outer is open. Inner is impermeable.
-5. In the dam picture, the inner membrane is the wall. And that's where the whole chain and the turbine sit.
-6. It's folded into cristae. More folds, more wall, more machines. Heart muscle has dense cristae.
+1. The second group is a side entrance, and it's for the other taxi, FAD. That one was loaded on the roundabout, by an enzyme that's fixed in this same wall. So it doesn't drive anywhere, and it passes its electrons straight to ubiquinone.
+2. And this group doesn't pump anything at all. Can you see why? Think about where on the staircase those electrons are getting on.
+> [stop: no need to wait, the pause is added in the edit]
+3. They're getting on lower down. They've never been at the top, so they've hardly got any distance to fall before they reach ubiquinone. A small drop can't lift anything.
+4. So the FAD electrons missed the first pump. Remember that, because it's going to explain a number that people normally just learn by heart.
 
 ## VO07
 
-1. The matrix is the busy middle.
-2. It holds pyruvate dehydrogenase, the Krebs cycle enzymes, the enzymes of beta-oxidation of fats, and the first steps of the urea cycle. And it holds the mitochondrion's own DNA.
-3. Memory trick for the matrix. Please Keep Bringing Up DNA. PDH, Krebs, Beta-oxidation, Urea cycle, DNA.
-4. That DNA is a small circle. It codes thirteen proteins of the chain and the turbine. The rest come from the nucleus.
-5. And you inherit it from your mother, because the egg supplies the mitochondria.
-6. In your exam, write: the inner mitochondrial membrane is impermeable to protons and contains the electron transport chain and ATP synthase. The matrix contains the enzymes of the TCA cycle and beta-oxidation, and mitochondrial DNA.
+1. From here, everybody takes the same way down. Ubiquinone carries the electrons to the third group. They fall again, and four more protons go out.
+2. Then there's another little carrier, called cytochrome c. It isn't greasy, so it can't live inside the wall. It travels along the outer face, and it takes the electrons to the fourth and last group.
+3. They fall there, two more protons go out, and we're at the bottom of the stairs. Somebody has to be waiting to take the electrons away, or the whole staircase would back up.
+4. That's oxygen. It takes the electrons, it picks up some protons, and it turns into water. That's really what you're breathing for. Oxygen isn't a fuel. It stands at the bottom and clears the stairs.
+5. So let's add up. An NAD taxi pumped four, then four, then two, and that's ten. How many for FAD?
+> [stop: no need to wait, the pause is added in the edit]
+6. Six, because it missed the first four.
 
 ## VO08
 
-1. Exam trap. A question says the outer mitochondrial membrane holds the proton gradient. It sounds reasonable. It's the outer layer, after all.
-2. It's wrong. The outer membrane has porins. Protons would leak straight through it.
-3. The gradient sits across the inner membrane. Outer is open. Inner is impermeable.
+1. So protons are piling up outside the inner wall, and there are two reasons they want to come back.
+2. One is that they're crowded out there. And the other is something you know from the resting cell. A proton is positive. So if you keep pushing them out, what have you done to the inside?
+> [stop: no need to wait, the pause is added in the edit]
+3. You've made it negative. So they're pushed by the crowding, and they're pulled by the charge, and both of them point the same way. Put together, it comes to about two hundred millivolts, and most of that is the charge. That's a bigger voltage than any nerve ever makes, across a wall that's only a few millionths of a millimetre thick.
+4. That push has a name, the proton-motive force. It's the lake, and there's no missing molecule. The energy is in the fact that one side is different from the other.
+5. And they can't come back, because the wall is tight. Except that there's one place where they can.
 
 ## VO09
 
-1. Checkpoint one. Pause and answer.
-2. Which statement about the inner mitochondrial membrane is correct? A: it's freely permeable to small ions through porins. B: it's impermeable to protons, except through specific proteins such as ATP synthase. C: it contains all the Krebs cycle enzymes. D: it has fewer folds in heart muscle than in less active cells.
+1. The turbine is a protein called ATP synthase, and it's one of the most beautiful things in the body, because it really does turn.
+2. There's a ring in the wall, like a water wheel lying on its side. Each proton gets on, rides nearly all the way round, and gets off on the inside. So the ring turns, and it turns a bent axle that sticks up into a round head. The head is held still.
+3. Inside the head there are three places where ATP is made. As the axle turns, its bent side pushes on each of them in turn. So each place goes from loose, to tight, to open.
+4. When it's loose, ADP and phosphate can settle in. When it's tight, they're squeezed so close together that they join. So which step do you think needs most of the energy?
 > [stop: no need to wait, the pause is added in the edit]
-3. It's B. A describes the outer membrane. C is nearly backwards: the Krebs enzymes are in the matrix, and only succinate dehydrogenase sits in the membrane. And D is the wrong way round. Busy cells have more cristae.
+5. Nearly everybody says the squeezing. But once they're in that tight space, joining is easy. The hard part is letting go. The ATP is held so firmly that it takes the push of the axle to open the place and get it out.
+6. Each full turn gives three ATP. And in a busy mitochondrion, it can go round more than a hundred times a second.
 
 ## VO10
 
-1. Part two. The electron transport chain.
-2. Why does it exist? NADH holds a pair of high-energy electrons. Hand them to oxygen in one go, and most of that energy is lost as heat. A bit like a candle.
-3. So the cell lets them fall step by step, down carriers with rising redox potential. From NADH at minus zero point three two volts, to oxygen at plus zero point eight two.
-4. That's our staircase. And at three of the big drops, there's enough energy to pump protons.
+1. So now we can go back to that bubble. One protein came from a cow's heart, and it was ATP synthase, the turbine.
+2. The other came from a microbe that lives in salt lakes. And that protein does one simple thing. When light hits it, it moves a proton across the membrane. So why did the bubble make ATP?
+> [stop: no need to wait, the pause is added in the edit]
+3. The lamp ran the pump. The protons built up on one side of a tight wall, and they came back through the turbine. The turbine had no idea that its lake had been filled by a lamp instead of by food. All it needs is protons on one side.
+4. And that's why it convinced so many people. There were no electrons, no staircase and no secret molecule. You had a pump, a wall and a turbine, and that was enough. A few years later, Mitchell got the Nobel Prize.
+5. So food doesn't make ATP directly. Food fills the lake.
 
 ## VO11
 
-1. Step one. NADH gives its two electrons to complex one, NADH dehydrogenase. It carries them on FMN and iron–sulphur clusters.
-2. That's a big drop. Complex one pumps four protons out of the matrix.
-3. Next, the electrons go to ubiquinone, also called coenzyme Q.
-4. Q isn't fixed in a complex. It's small and fat-soluble, so it moves freely inside the membrane. It's the first mobile carrier.
+1. So now I can keep my promise and pay for the taxis, and you can do the sum.
+2. The ring needs about three protons for each ATP. And there's one more to pay, because bringing in the phosphate costs a proton as well. So that's about four protons for each ATP.
+3. An NAD taxi pumps ten. So how many ATP is that? And FAD pumps six, so what's that one worth?
+> [stop: no need to wait, the pause is added in the edit]
+4. Ten divided by four is two and a half, and six divided by four is one and a half. That's where those odd numbers come from. You don't get half an ATP. It's an average, because the taxis are all filling the same lake.
+5. Now take a whole glucose. Altogether, from the start to the end of the roundabout, you load ten NADs and two FADs, and you make four directly. So that's twenty-five, plus three, plus four.
+> [stop: no need to wait, the pause is added in the edit]
+6. Thirty-two. Some of the taxis are loaded outside the mitochondrion, and getting their electrons in can cost a little, so books say thirty to thirty-two. If you see thirty-eight in an old book, they used three and two, before anybody had counted the protons properly.
 
 ## VO12
 
-1. Now a second way in. Complex two is our old friend succinate dehydrogenase, from the Krebs cycle.
-2. It turns succinate to fumarate and passes the electrons, through FAD, straight to ubiquinone.
-3. But it pumps no protons at all. Here's why. Succinate's electrons start much lower on the staircase, very close to Q. The drop is too small to drive a pump.
-4. In the dam picture, this water joins the staircase below the first pump. It skips it.
-5. So FADH2 electrons miss complex one's four protons. That's why FADH2 makes less ATP than NADH. Hold that for part three.
+1. And there's one more thing the dam explains, something that you've felt. When you run, you breathe harder. We say that muscles need more oxygen. But how does the staircase know that you're running?
+2. Think about a lake that's completely full. What happens to the pumps, if they try to push more water into it?
+> [stop: no need to wait, the pause is added in the edit]
+3. They slow down, because they're pushing against all that weight. So at rest, when you're not using much ATP, there's little ADP coming back. The turbine has nothing to work on, so it stops. The lake stays full, the pumps can't push, and the electrons hardly move. So you use very little oxygen.
+4. Then you start to run. ADP comes back, the turbine spins and the level drops. Now the pumps can push again, the electrons fall faster, and oxygen is used up faster at the bottom. Nobody sent a message. The lake is the message.
 
 ## VO13
 
-1. Both roads meet at Q. Q carries the electrons to complex three, cytochrome b c one.
-2. Complex three pumps four more protons.
-3. Then the second mobile carrier, cytochrome c. It's a small protein that's water-soluble, so it can't sit in the fat. It moves along the outer face of the inner membrane, in the intermembrane space.
-4. Memory trick for the two mobile carriers. Q in the lipid. C in the space.
-5. Cytochrome c hands the electrons to complex four, cytochrome c oxidase. It uses copper and haem iron, in cytochromes a and a three. And it pumps two protons.
+1. So now you explain it to me. How does an electron from your breakfast end up making ATP, if the two of them never meet? Take it from the taxi.
+> [stop: no need to wait, the pause is added in the edit]
+2. I'd want something like this. NADH gives its electrons to the chain in the inner membrane. As they fall towards oxygen, the energy is used to pump protons out. The membrane doesn't let them back in, so there's a gradient, with a voltage and a difference in concentration. The protons come back through ATP synthase, and that turns it, and the turning makes ATP.
+3. If you said that the electrons go to ATP synthase, that's the mistake most people make. Go back to the bubble, because there weren't any electrons in it.
 
 ## VO14
 
-1. At the bottom of the staircase is oxygen. It's the final electron acceptor.
-2. Complex four puts four electrons and four protons onto one oxygen molecule, and makes two water molecules. That's the water of metabolism.
-3. How much energy fell? From minus zero point three two to plus zero point eight two is a drop of about one point one four volts. For a pair of electrons, that's a delta G of about minus two hundred and twenty kilojoules per mole.
-4. Making one ATP takes about thirty kilojoules per mole. So there's room for a few ATP per NADH, and the rest leaves as heat.
-5. In your exam, write: oxygen is the terminal electron acceptor and is reduced to water by cytochrome c oxidase, complex IV.
+1. Now the names, so you get the marks.
+2. The outer membrane has porins. The inner membrane is impermeable to protons, and it's rich in cardiolipin. The space inside is the matrix, and it holds the Krebs cycle, beta-oxidation and the mitochondrial DNA, which you inherit from your mother.
+3. Complex one is NADH dehydrogenase. Complex two is succinate dehydrogenase. Complex three is cytochrome b c one, and complex four is cytochrome c oxidase, which contains copper. The protons go four, none, four, two.
+4. The whole idea is the chemiosmotic theory. ATP synthase has two parts. F O is in the membrane and lets the protons through, and F one is in the matrix and makes the ATP. The order is loose, tight, open. Let Them Out.
+5. The P to O ratio is two point five for NADH, and one point five for FADH2.
+6. One last question. A drug makes the inner membrane leaky, so protons can slip back without going through the turbine. What happens to ATP, and what happens to oxygen use?
+> [stop: no need to wait, the pause is added in the edit]
+7. ATP falls, because the turbine is bypassed. But oxygen use goes up, because the lake is never full, so the pumps never have to slow down. All that energy comes out as heat. It's called uncoupling.
 
 ## VO15
 
-1. Now count the pumped protons. Complex one, four. Complex two, none. Complex three, four. Complex four, two.
-2. Four, zero, four, two. Read it like a question and answer. For nothing? For two.
-3. So a pair of electrons from NADH pumps ten protons. From FADH2, they skip complex one, so six.
-4. And the direction matters. Out of the matrix, into the intermembrane space. The reservoir is the space between the membranes.
-
-## VO16
-
-1. Exam trap. Students write that the chain pumps protons into the matrix. It's the wrong way round.
-2. Protons go out of the matrix, into the intermembrane space. So the matrix ends up alkaline, with fewer protons, and negative inside.
-3. ATP synthase's head sits in the matrix. The protons have to flow back in to turn it.
-
-## VO17
-
-1. Checkpoint two. Pause and answer.
-2. Electrons from succinate enter the chain where, and how many protons do they pump per pair? A: at complex one, ten. B: at ubiquinone, through complex two, six. C: at cytochrome c, two. D: at complex four, four.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's B. Complex two hands them to Q, so they skip complex one and its four protons. What's left is complex three's four plus complex four's two. Six.
-
-## VO18
-
-1. Part three. The turbine.
-2. For years, biochemists looked for a high-energy molecule that linked the chain to ATP. They never found one. The link is the gradient itself.
-3. That's the chemiosmotic theory, from Peter Mitchell. The pumped protons build a store of energy across the inner membrane. It's called the proton-motive force.
-4. It has two parts. A pH gradient, because the matrix has fewer protons. And a voltage, because the matrix is negative. Together that's roughly two hundred millivolts, most of it as voltage.
-5. So protons want back in. Both pushes point the same way. And there's only one door in the wall.
-
-## VO19
-
-1. That door is ATP synthase. It's two pieces.
-2. F zero sits in the inner membrane. It's the proton channel, with a ring of small c subunits that turns as protons pass through.
-3. F one is the knob that sticks into the matrix. Three alpha and three beta subunits around a central stalk. The beta subunits are where ATP is made.
-4. Memory trick. Zero spins in the wall. One makes the ATP.
-5. Quick note. It's F O, with the letter O. It's named after oligomycin, a drug that blocks it. Most people say zero anyway.
-
-## VO20
-
-1. Here's the clever bit. As protons flow through, the c-ring and the central stalk spin. The head stays still.
-2. The bent stalk turns inside the head, squeezing each beta subunit into a different shape in turn.
-3. Each one goes through three states. Loose, it grabs ADP and phosphate. Tight, it makes ATP. Open, it lets the ATP go.
-4. Memory trick. Loose, Tight, Open. Let Them Out.
-5. And here's the surprise. Making the ATP bond in the tight site is easy. Most of the energy goes into opening the site to release the ATP.
-6. One full turn makes three ATP.
-7. In your exam, write: proton flow through F0 rotates the c-ring and gamma subunit, which drives conformational changes in the beta subunits of F1. This is the binding-change mechanism, or rotary catalysis.
-
-## VO21
-
-1. So how many ATP per NADH? We need one more number. Protons per ATP.
-2. About three protons turn the rotor enough to make one ATP. And one more proton is spent bringing the phosphate into the matrix. So about four protons per ATP.
-3. NADH pumps ten. Ten divided by four is two and a half.
-4. FADH2 pumps six. Six divided by four is one and a half.
-5. That's the P over O ratio. ATP made per oxygen atom reduced, or per pair of electrons. About two point five for NADH, and one point five for FADH2.
-6. And the dam picture tells you why. FADH2 water joins below the first pump.
-
-## VO22
-
-1. Let's use it. First, one acetyl-CoA through the Krebs cycle.
-2. Three NADH, times two and a half, is seven and a half. One FADH2, times one and a half, is one and a half. Plus one GTP. Ten.
-3. Now a whole glucose, all the way.
-4. Glycolysis gives two ATP and two NADH. Pyruvate dehydrogenase gives two NADH. Two turns of the Krebs cycle give six NADH, two FADH2 and two GTP.
-5. That's ten NADH. Ten times two and a half is twenty-five. Two FADH2 is three. Plus four ATP or GTP made directly. Thirty-two.
-6. One catch. The two NADH from glycolysis are made in the cytoplasm. Depending on how they get in, the total is thirty or thirty-two. That's the next video.
-
-## VO23
-
-1. Exam trap. Older books say three ATP per NADH, two per FADH2, and thirty-eight per glucose. You'll still see it in past papers.
-2. Current textbooks use two and a half, one and a half, and thirty to thirty-two. The old numbers ignored the proton spent importing phosphate, and assumed whole numbers.
-3. If a question gives you the ratios, use theirs. If not, use the modern ones.
-
-## VO24
-
-1. Viva question. Answer out loud before I do.
-2. Explain the chemiosmotic theory.
-> [stop: no need to wait, the pause is added in the edit]
-3. Three marking points.
-4. One. Electron flow down the chain releases energy, which complexes one, three and four use to pump protons out of the matrix, across the proton-impermeable inner membrane.
-5. Two. That creates a proton-motive force, made of a pH gradient and a membrane potential, with the matrix alkaline and negative.
-6. Three. Protons flow back through ATP synthase. That turns F zero, which drives F one to make ATP from ADP and phosphate. So oxidation and phosphorylation are coupled by the gradient.
-
-## VO25
-
-1. Checkpoint three. Pause and answer.
-2. A substrate is oxidised and sends two NADH and one FADH2 into the chain. Using modern P over O ratios, how many ATP are made? A: five and a half. B: six and a half. C: eight. D: nine.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's B. Two NADH times two and a half is five. One FADH2 is one and a half. Six and a half. C is what you'd get with the old three and two.
-
-## VO26
-
-1. Let's recap on one page.
-2. Four parts, outside in. Outer is open. Inner is impermeable. The matrix runs PDH, Krebs, beta-oxidation, the urea cycle start, and its own DNA. Please Keep Bringing Up DNA. Mitochondrial DNA comes from your mother.
-3. NADH enters at complex one. FADH2 enters at complex two and skips the first pump. Q in the lipid, c in the space. Oxygen at the bottom becomes water.
-4. Protons pumped: four, zero, four, two. For nothing? For two. Ten per NADH, six per FADH2.
-5. The gradient is the link. Protons flow back through ATP synthase. Zero spins in the wall, one makes the ATP. Loose, Tight, Open. Let Them Out.
-6. About four protons per ATP. So two and a half and one and a half. Ten ATP per acetyl-CoA. Thirty to thirty-two per glucose.
-7. The full mnemonic sheet for this video is free. Link in the description.
-8. Final question for the comments. Imagine the inner membrane springs a leak, and protons can flow back in without going through ATP synthase. What happens to oxygen use, and what happens to ATP? Use the dam.
-
-## VO27
-
-1. Next time, we break the dam on purpose.
-2. Cyanide blocks complex four. The blood is full of oxygen, and the cells can't use it.
-3. We'll also cover the shuttles that bring cytoplasmic NADH in, the other inhibitors, and the uncouplers that turn the dam into a heater.
-4. See you there.
+1. So electrons don't make ATP. They fill a lake, and the lake turns a wheel. It took twenty years to see it, because everybody was looking for a molecule.
+2. Next time in biochemistry, we'll break the dam on purpose. We'll meet a poison that leaves the blood full of oxygen, while the cells can't use any of it. The summary sheet for this lesson is free, and the link is in the description.
+3. See you there.

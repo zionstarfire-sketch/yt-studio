@@ -1,43 +1,43 @@
 [
  {
-  "text": "Quick recall from the last anatomy video. Three questions.",
+  "text": "Under the skin there's a layer of fat. It's soft and loose, so the skin can slide over whatever's underneath. That's the part you move when you pinch your arm.",
   "who": null,
   "start": 0.0,
-  "end": 3.673
+  "end": 12.245
  },
  {
-  "text": "One. In the anatomical position, which way do the palms face?",
+  "text": "Under the fat there's something completely different. It's a tough white sheet, wrapped round the muscles like a tight stocking. It's called the deep fascia, and it hardly stretches at all.",
   "who": null,
-  "start": 4.273,
-  "end": 8.763
+  "start": 12.845,
+  "end": 25.498
  },
  {
-  "text": "Two. Which plane splits the body into a front part and a back part?",
+  "text": "Why would you want something that tight? Because when muscles swell up as they work, the stocking squeezes them, and that helps to push the blood back to the heart. It also sends walls in between the muscles, so each group has its own packet, usually with its own nerve.",
   "who": null,
-  "start": 9.563,
-  "end": 15.278
+  "start": 26.098,
+  "end": 46.506
  },
  {
-  "text": "Three. Your palm faces backward, and you turn it to face forward. What's that movement?",
+  "text": "But if it can't stretch, that could be a problem. Suppose somebody breaks a leg, and it bleeds inside one of those packets. What happens to the pressure?",
   "who": null,
-  "start": 16.078,
-  "end": 22.2
+  "start": 47.106,
+  "end": 58.535
  },
  {
   "pause": true,
-  "start": 23.0,
-  "end": 26.0
+  "start": 59.335,
+  "end": 63.335
  },
  {
-  "text": "One. Forward. Anteriorly. Two. The coronal plane, also called frontal. Three. Supination.",
+  "text": "It climbs, because there's nowhere for the blood to go. Soon it's high enough to squeeze the small vessels shut, and the muscle and nerve start to die inside their own wrapping. That's compartment syndrome, and it's an emergency. The surgeon has to cut the stocking open.",
   "who": null,
-  "start": 26.0,
-  "end": 30.898
+  "start": 63.335,
+  "end": 82.518
  },
  {
-  "text": "Every term today is described from that position.",
+  "text": "For our patient, the surgeon opens the fascia carefully, and now we can see muscle.",
   "who": null,
-  "start": 31.498,
-  "end": 34.763
+  "start": 83.118,
+  "end": 89.241
  }
 ]

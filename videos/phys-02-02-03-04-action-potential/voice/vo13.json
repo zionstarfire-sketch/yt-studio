@@ -1,44 +1,55 @@
 [
  {
-  "text": "Now potassium leaves the cell, down its gradient. Positive charge goes out, so the voltage falls back. Plus thirty, zero, minus seventy.",
+  "text": "Now the names, so you get the marks.",
   "who": null,
   "start": 0.0,
-  "end": 8.98
+  "end": 3.265
  },
  {
-  "text": "That's repolarisation. Potassium out.",
+  "text": "Graded potentials are local, they get smaller with distance, and they can add up. When they add up in time it's temporal summation, and when they come from different places it's spatial summation.",
   "who": null,
-  "start": 9.58,
-  "end": 11.212
+  "start": 3.865,
+  "end": 17.335
  },
  {
-  "text": "But potassium channels are slow to close as well. For a moment, more of them are open than at rest. So the voltage dips toward potassium's minus ninety, to about minus eighty.",
+  "text": "Action potentials are all-or-none, they travel without getting smaller, and they have a refractory period.",
   "who": null,
-  "start": 11.812,
-  "end": 24.873
+  "start": 17.935,
+  "end": 24.057
  },
  {
-  "text": "That's the afterhyperpolarisation, or undershoot. Then they close, and we're back at minus seventy.",
+  "text": "Depolarisation is due to sodium entering through voltage-gated sodium channels. Repolarisation is due to inactivation of those channels, and potassium leaving through voltage-gated potassium channels. The dip below resting is the afterhyperpolarisation.",
   "who": null,
-  "start": 25.473,
-  "end": 31.188
+  "start": 24.657,
+  "end": 37.718
  },
  {
-  "text": "Meanwhile the inactivation gates swing open again. The channels are reset and ready.",
+  "text": "The absolute refractory period is due to sodium channel inactivation. The relative one is due to incomplete recovery, and raised potassium permeability.",
   "who": null,
-  "start": 31.788,
-  "end": 37.094
+  "start": 38.318,
+  "end": 47.298
  },
  {
-  "text": "Here's a line to keep the whole spike in one breath. Sodium storms in. Potassium strolls out.",
+  "text": "Rheobase is the weakest current that can excite, however long it lasts. Chronaxie is the time needed at twice the rheobase.",
   "who": null,
-  "start": 37.694,
-  "end": 44.633
+  "start": 47.898,
+  "end": 56.469
  },
  {
-  "text": "In your exam, write: the upstroke is due to sodium influx through voltage-gated sodium channels. Repolarisation is due to sodium channel inactivation and potassium efflux.",
+  "text": "One last question. A drug blocks the voltage-gated potassium channels in a nerve, and leaves sodium alone. What happens to the spike?",
   "who": null,
-  "start": 45.233,
-  "end": 55.437
+  "start": 57.069,
+  "end": 66.049
+ },
+ {
+  "pause": true,
+  "start": 66.849,
+  "end": 72.849
+ },
+ {
+  "text": "It still goes up, because that's sodium. But it comes down slowly, so the spike lasts longer. And the dip afterwards gets smaller, because that dip was made by those same channels.",
+  "who": null,
+  "start": 72.849,
+  "end": 85.91
  }
 ]

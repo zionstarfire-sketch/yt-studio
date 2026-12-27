@@ -1,32 +1,25 @@
 [
  {
-  "text": "The inside goes past zero and becomes positive. That positive part is called the overshoot.",
+  "text": "So now it's your turn. The drug leaves some sodium channels working. Why don't you feel a small pain? Say it out loud, and use the word threshold.",
   "who": null,
   "start": 0.0,
-  "end": 6.122
+  "end": 11.429
  },
  {
-  "text": "It peaks at about plus thirty to plus thirty-five millivolts.",
-  "who": null,
-  "start": 6.722,
-  "end": 10.804
+  "pause": true,
+  "start": 12.029,
+  "end": 18.029
  },
  {
-  "text": "So why doesn't it reach sodium's plus sixty? Two reasons, happening together.",
+  "text": "Here's roughly what I'd want. A spike needs sodium to come in fast enough to open more channels, and that only happens past threshold. With too many channels blocked, the sodium can't feed itself, so threshold is never reached. And a spike is all or nothing, so there's no message to feel.",
   "who": null,
-  "start": 11.404,
-  "end": 16.302
+  "start": 18.029,
+  "end": 39.253
  },
  {
-  "text": "First, the inactivation gates swing shut. Sodium stops coming in.",
+  "text": "If you left out the part where it feeds itself, go back to the tipping domino, because that's where the whole thing happens.",
   "who": null,
-  "start": 16.902,
-  "end": 20.984
- },
- {
-  "text": "Second, the potassium channels open. They're voltage-gated too, and they were triggered at threshold. They're just slow.",
-  "who": null,
-  "start": 21.584,
-  "end": 28.522
+  "start": 39.853,
+  "end": 49.241
  }
 ]

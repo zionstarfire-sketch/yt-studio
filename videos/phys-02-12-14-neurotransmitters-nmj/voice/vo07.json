@@ -1,44 +1,43 @@
 [
  {
-  "text": "Which transmitters excite and which inhibit?",
+  "text": "It could be lost on either side of the gap. Either the nerve isn't sending enough, or the muscle isn't receiving it.",
   "who": null,
   "start": 0.0,
-  "end": 2.449
+  "end": 8.98
  },
  {
-  "text": "In the brain, glutamate is the main excitatory transmitter. GABA is the main inhibitory one. In the spinal cord, glycine does most of the inhibiting.",
+  "text": "In her case it's the receiving side. Her immune system has made antibodies that stick to the acetylcholine receptors. Some of them block the door. Others pull the receptors inside, where the cell breaks them down. And they flatten those folds.",
   "who": null,
-  "start": 3.249,
-  "end": 13.453
+  "start": 9.58,
+  "end": 26.314
  },
  {
-  "text": "GABA-A and glycine receptors are chloride channels. Chloride in, membrane pushed away from threshold.",
+  "text": "So the nerve is still throwing a million molecules across, but there are far fewer doors to open. The same three coins arrive, and only one of them can be used.",
   "who": null,
-  "start": 14.053,
-  "end": 19.767
+  "start": 26.914,
+  "end": 39.567
  },
  {
-  "text": "But here's the rule that matters. The receptor decides the effect, not the transmitter.",
+  "text": "That's myasthenia gravis. And the name for what you saw is fatigable weakness, because it gets worse the more she uses the muscle. The eyes often go first, since those little muscles are working almost all day.",
   "who": null,
-  "start": 20.367,
-  "end": 26.082
+  "start": 40.167,
+  "end": 55.269
  },
  {
-  "text": "Acetylcholine on a nicotinic receptor in skeletal muscle opens a cation channel. Excitation. The same acetylcholine on an M2 muscarinic receptor in the heart opens potassium channels. The heart slows.",
+  "text": "Now you know what's wrong, how would you help? You can't easily give her more receptors today. But think about that enzyme.",
   "who": null,
-  "start": 26.682,
-  "end": 38.927
+  "start": 55.869,
+  "end": 64.849
  },
  {
-  "text": "Now use it. Strychnine blocks glycine receptors in the spinal cord. What happens? The brakes on motor neurons come off. Muscles spasm and convulse.",
-  "who": null,
-  "start": 39.827,
-  "end": 49.622
+  "pause": true,
+  "start": 65.449,
+  "end": 69.449
  },
  {
-  "text": "And if you block the reuptake transporter for serotonin? Serotonin stays in the cleft longer, so its effect is stronger and longer. That's how SSRIs work.",
+  "text": "If you slow the enzyme down, the acetylcholine stays longer, so it has more chances to find the doors that are left. You've given back some of the margin. That's how the drug pyridostigmine works.",
   "who": null,
-  "start": 50.222,
-  "end": 60.835
+  "start": 69.449,
+  "end": 83.735
  }
 ]

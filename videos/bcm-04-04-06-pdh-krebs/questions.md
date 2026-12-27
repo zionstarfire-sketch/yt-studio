@@ -1,5 +1,7 @@
 # Exam questions: Pyruvate dehydrogenase and the Krebs cycle (Bioenergetics topics 4–6)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 All answerable from the video. Please check before publishing. The full bank (36 questions: 19 MCQ, 3 MTF, 3 SATA, 3 gap, 3 TF, 2 essays, 3 viva) is `questions/biochemistry/bcm-04-04-06-pdh-krebs.json` (`reviewed: false` until you check it). It feeds the Bioenergetics mock exam and the web app.
 
 ## In the video

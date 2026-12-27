@@ -1,26 +1,26 @@
 [
  {
-  "text": "Now the spike. A graded potential nudges the membrane up to about minus fifty-five. Threshold.",
+  "text": "So let's go back to the chair. Lidocaine slips into the nerve and blocks sodium channels from the inside. And as we said at the start, it doesn't get all of them.",
   "who": null,
   "start": 0.0,
-  "end": 6.122
+  "end": 13.061
  },
  {
-  "text": "At threshold, enough sodium channels open that sodium coming in beats potassium going out.",
+  "text": "If the spike were like a volume knob, fewer channels would give a smaller spike. But the spike only exists if the sodium coming in can feed itself. Take away enough channels, and the voltage rises a little, a few channels open, and it isn't enough to open the next ones. Potassium wins, and it settles back.",
   "who": null,
-  "start": 6.722,
-  "end": 12.437
+  "start": 13.661,
+  "end": 36.927
  },
  {
-  "text": "And now it feeds itself. Sodium comes in, so the membrane depolarises more. That opens more sodium channels. So more sodium comes in.",
+  "text": "So picture somebody taking dominoes out of the line. If they take one, the line still falls. But if they take out several in a row, the falling stops at the gap, and everything beyond it stays standing. The end of the line doesn't get a weaker message. It gets nothing.",
   "who": null,
-  "start": 13.037,
-  "end": 22.424
+  "start": 37.527,
+  "end": 58.343
  },
  {
-  "text": "That's a positive feedback loop. It's why the upstroke is so steep. Under half a millisecond.",
+  "text": "There's a poison in pufferfish that blocks the same channel from the outside. It's called tetrodotoxin, and it can silence the nerves that drive your breathing. It's the same mechanism as the dentist's drug, but in the wrong place.",
   "who": null,
-  "start": 23.024,
-  "end": 29.555
+  "start": 58.943,
+  "end": 74.861
  }
 ]

@@ -1,32 +1,37 @@
 [
  {
-  "text": "Why does this gate matter? Once pyruvate goes through, there's no way back.",
+  "text": "So the pyruvate piles up. The cell has to put it somewhere, and there's a side road. It can turn pyruvate into lactate, which needs no thiamine at all.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 11.837
  },
  {
-  "text": "Picture the gate as a workshop with three robot arms in a row. Still the analogy. Each arm changes the part and hands it on.",
+  "text": "So lactate builds up in his blood, and acid builds up with it. And the energy is still locked inside. It's like a crowd with tickets outside a stadium where nobody can open the turnstile.",
   "who": null,
-  "start": 5.906,
-  "end": 16.11
+  "start": 12.437,
+  "end": 26.722
  },
  {
-  "text": "Arm one cuts a carbon off pyruvate. Three carbons become two. The spare carbon leaves as carbon dioxide.",
+  "text": "You might say, never mind, he can burn fat instead. Muscle can do that, and so can the heart. But why wouldn't that save the brain?",
   "who": null,
-  "start": 16.71,
-  "end": 24.057
+  "start": 27.322,
+  "end": 37.935
  },
  {
-  "text": "Arm two passes the two-carbon piece, an acetyl group, onto coenzyme A. That's acetyl coenzyme A, the passenger for the roundabout.",
-  "who": null,
-  "start": 24.657,
-  "end": 33.229
+  "pause": true,
+  "start": 38.735,
+  "end": 42.735
  },
  {
-  "text": "Arm three resets arm two. The electrons it collects go onto NAD plus, and that makes one NADH.",
+  "text": "Because the brain burns hardly any fat. It depends on sugar, so it depends on the gate. That's why the brain shows it first.",
   "who": null,
-  "start": 33.829,
-  "end": 41.176
+  "start": 42.735,
+  "end": 52.531
+ },
+ {
+  "text": "So we know where the sugar got stuck. But we haven't said what he's missing. What was supposed to happen on the other side?",
+  "who": null,
+  "start": 53.131,
+  "end": 62.927
  }
 ]

@@ -1,20 +1,32 @@
 [
  {
-  "text": "A motor neuron in your spinal cord gets thousands of inputs. Some say \"contract\". Some say \"relax\". It turns all of them into one decision.",
+  "text": "A gardener steps on a dirty nail. About a week later, he can't open his jaw properly. Then his neck goes stiff and his back arches, and when somebody slams a door, every muscle in his body tightens at once.",
   "who": null,
   "start": 0.0,
-  "end": 10.204
+  "end": 16.327
  },
  {
-  "text": "Now a wound gets infected with tetanus. Days later, the jaw locks and the back arches in spasm.",
+  "text": "It's tetanus. A germ in the wound has made a poison, and we know exactly what the poison does. It gets into nerve endings, and it stops them releasing their message.",
   "who": null,
-  "start": 10.804,
-  "end": 18.151
+  "start": 16.927,
+  "end": 29.58
  },
  {
-  "text": "The muscles are healthy. The toxin cut one protein, at one synapse. Today, we find out which one.",
+  "text": "So think about that for a second. If you stop nerves from sending messages, his muscles should go weak and floppy. But they've gone as hard as wood.",
   "who": null,
-  "start": 18.751,
-  "end": 26.098
+  "start": 30.18,
+  "end": 41.608
+ },
+ {
+  "text": "And there's another poison, from a related germ, that cuts the same machinery. It's called botulinum, and it does make people go floppy.",
+  "who": null,
+  "start": 42.208,
+  "end": 51.596
+ },
+ {
+  "text": "So how can the same damage give you two opposite patients?",
+  "who": null,
+  "start": 52.196,
+  "end": 56.686
  }
 ]

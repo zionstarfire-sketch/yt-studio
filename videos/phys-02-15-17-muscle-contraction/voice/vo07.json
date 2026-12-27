@@ -1,38 +1,43 @@
 [
  {
-  "text": "Now watch the sarcomere contract.",
+  "text": "In a relaxed muscle, the heads are already cocked and ready. They've got their energy, and they'd grab the rope at once if they could. But they can't reach it, because there's a long protein lying along the thin thread, right over the places where they'd hold on. It's like a cover on the rope.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 22.449
  },
  {
-  "text": "The thin filaments slide toward the middle. The Z lines get pulled closer together. The sarcomere shortens.",
+  "text": "So relaxed doesn't mean that the muscle is asleep. It means that it's loaded and it's being blocked.",
   "who": null,
-  "start": 2.641,
-  "end": 9.58
+  "start": 23.049,
+  "end": 30.396
  },
  {
-  "text": "But look at the filaments themselves. The thick ones stay the same length. So do the thin ones. They just overlap more.",
+  "text": "So something has to move that cover. On top of it sit small proteins, like clips. When calcium lands on one of the clips, it changes shape and drags the cover to the side. The places are open, and the heads grab at once.",
   "who": null,
-  "start": 10.18,
-  "end": 19.159
+  "start": 30.996,
+  "end": 48.955
  },
  {
-  "text": "So the A band, which is the thick filament length, stays the same. The I band shrinks. The H zone shrinks, and can disappear.",
+  "text": "So calcium doesn't pull anything, and it doesn't give any energy. What does it do?",
   "who": null,
-  "start": 19.759,
-  "end": 29.555
+  "start": 49.555,
+  "end": 55.678
  },
  {
-  "text": "Memory trick. H and I shrink, so the sarcomere says: \"HI, I'm shortening.\" And A stays. A for Always the same.",
-  "who": null,
-  "start": 30.155,
-  "end": 38.727
+  "pause": true,
+  "start": 56.478,
+  "end": 59.478
  },
  {
-  "text": "In your exam, write: during contraction the I band and H zone shorten, the A band stays constant, and the filaments do not change length.",
+  "text": "It uncovers the rope. If you've got calcium, the muscle contracts. If you haven't, it can't.",
   "who": null,
-  "start": 39.327,
-  "end": 49.531
+  "start": 59.478,
+  "end": 66.008
+ },
+ {
+  "text": "So the question of how you control a muscle turns into a much simpler one. How do you control its calcium?",
+  "who": null,
+  "start": 66.608,
+  "end": 75.18
  }
 ]

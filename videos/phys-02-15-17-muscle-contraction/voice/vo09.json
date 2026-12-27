@@ -1,20 +1,37 @@
 [
  {
-  "text": "Exam trap. A question says the A band shortens during contraction. Or that the actin filaments get shorter. Both are tempting. Both are wrong.",
+  "text": "So the spike is in the tunnel and the calcium is in the bag next door. How does one tell the other?",
   "who": null,
   "start": 0.0,
-  "end": 9.796
+  "end": 8.98
  },
  {
-  "text": "The A band is the thick filament, and the thick filament doesn't shrink. Nothing shrinks. The filaments slide.",
+  "text": "In the wall of the tunnel there's a protein that feels the voltage. And in the wall of the bag there's a calcium channel. In your skeletal muscle, the two are touching. When the voltage changes, the first one moves, and it pulls the other one open, a bit like pulling out a plug with a chain.",
   "who": null,
-  "start": 10.396,
-  "end": 17.743
+  "start": 9.78,
+  "end": 33.045
  },
  {
-  "text": "If an answer says a filament shortens, cross it out.",
+  "text": "The calcium pours out, the cover comes off the rope, and the muscle pulls.",
   "who": null,
-  "start": 18.343,
-  "end": 22.424
+  "start": 33.645,
+  "end": 39.359
+ },
+ {
+  "text": "Now the heart does this differently. There, a little calcium has to come in from outside, and that's what opens the bag. So what would happen if you took away all the calcium around the cells? What would the heart do, and what would a skeletal fibre do?",
+  "who": null,
+  "start": 39.959,
+  "end": 59.551
+ },
+ {
+  "pause": true,
+  "start": 60.351,
+  "end": 65.351
+ },
+ {
+  "text": "The heart cell would stop. The skeletal fibre would go on for a while, because its trigger is a pull, and all of its calcium is already inside.",
+  "who": null,
+  "start": 65.351,
+  "end": 76.78
  }
 ]

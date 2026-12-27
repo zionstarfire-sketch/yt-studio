@@ -1,25 +1,37 @@
 [
  {
-  "text": "Checkpoint one. Pause and answer.",
+  "text": "And bottles can do something else that a plain wire can't. They change with use.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 6.122
  },
  {
-  "text": "A toxin cleaves SNAP twenty-five in a nerve terminal. What is the direct effect? A: calcium can no longer enter the terminal. B: vesicles can't fuse, so transmitter isn't released. C: postsynaptic receptors are blocked. D: transmitter isn't broken down in the cleft.",
+  "text": "Remember that there's almost no calcium inside the ending. If two spikes come close together, some of the calcium from the first is still there when the second arrives. So what happens to the second message?",
   "who": null,
-  "start": 2.641,
-  "end": 20.192
+  "start": 6.722,
+  "end": 21.416
  },
  {
   "pause": true,
-  "start": 20.792,
-  "end": 23.792
+  "start": 22.216,
+  "end": 26.216
  },
  {
-  "text": "It's B. SNAP twenty-five is a surface SNARE. Without it the zip can't close, so calcium still comes in but the vesicle never fuses. C is a receptor blocker, and D is an enzyme problem.",
+  "text": "It's bigger. And if you send a long, fast burst, so much calcium builds up that every message after it is stronger, for up to a minute or so.",
   "who": null,
-  "start": 23.792,
-  "end": 38.078
+  "start": 26.216,
+  "end": 38.053
+ },
+ {
+  "text": "But you can't go on for ever. The bubbles have to be refilled, and if you use them faster than that, the messages get weaker. That's fatigue, and it's useful. It's one of the reasons that a seizure stops.",
+  "who": null,
+  "start": 38.653,
+  "end": 54.571
+ },
+ {
+  "text": "So a synapse can turn itself up or down depending on what's just happened. That's where learning begins.",
+  "who": null,
+  "start": 55.171,
+  "end": 62.518
  }
 ]

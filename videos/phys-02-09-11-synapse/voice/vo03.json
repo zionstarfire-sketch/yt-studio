@@ -1,49 +1,37 @@
 [
  {
-  "text": "Quick recall. Three questions. Pause if you need to.",
+  "text": "So what makes them go? A spike arrives, and that's sodium coming in. So you'd think that sodium is the signal.",
   "who": null,
   "start": 0.0,
-  "end": 3.673
+  "end": 8.571
  },
  {
-  "text": "One. From the last video. Why does a myelinated axon conduct faster than an unmyelinated one of the same size?",
+  "text": "But people tested that. If you let the spike arrive as usual, and you take the calcium out of the fluid around the nerve ending, nothing is released. The spike gets there, and the bottles stay on the shore. So what's the real signal?",
   "who": null,
-  "start": 4.273,
-  "end": 12.437
- },
- {
-  "text": "Two. What causes the absolute refractory period?",
-  "who": null,
-  "start": 13.237,
-  "end": 16.094
- },
- {
-  "text": "Three. From the junctions video. Gap junctions are built from which protein?",
-  "who": null,
-  "start": 16.894,
-  "end": 21.792
+  "start": 9.171,
+  "end": 27.131
  },
  {
   "pause": true,
-  "start": 22.592,
-  "end": 25.592
+  "start": 27.931,
+  "end": 30.931
  },
  {
-  "text": "One. The action potential jumps from node to node. That's saltatory conduction. Myelin raises membrane resistance and lowers capacitance, so less charge leaks away between nodes.",
+  "text": "It's calcium. The ending has calcium channels that open when the voltage rises. There's about ten thousand times more calcium outside than inside, so when they open, it pours in, right next to the waiting bubbles.",
   "who": null,
-  "start": 25.592,
-  "end": 36.204
+  "start": 30.931,
+  "end": 45.624
  },
  {
-  "text": "Two. Sodium channel inactivation. The ball is in the pore.",
+  "text": "So the spike's only job is to open those channels. After that, it's calcium that does the work.",
   "who": null,
-  "start": 36.804,
-  "end": 40.886
+  "start": 46.224,
+  "end": 53.571
  },
  {
-  "text": "Three. Connexins. Six of them make a connexon. Keep that one. It comes back in ten minutes.",
+  "text": "Because there was almost none inside to begin with, even a little bit is a very loud signal. Hold on to that, because it'll explain some strange behaviour later.",
   "who": null,
-  "start": 41.486,
-  "end": 48.424
+  "start": 54.171,
+  "end": 66.008
  }
 ]

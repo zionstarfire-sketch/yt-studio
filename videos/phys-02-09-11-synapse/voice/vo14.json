@@ -1,32 +1,55 @@
 [
  {
-  "text": "Two things about these little bumps.",
+  "text": "Now the names, so you get the marks.",
   "who": null,
   "start": 0.0,
-  "end": 2.449
+  "end": 3.265
  },
  {
-  "text": "First, they're graded potentials. From the last but one video, FADS. They fade with distance, add up, depend on the stimulus, and stay short range.",
+  "text": "Calcium enters through voltage-gated calcium channels and binds synaptotagmin. The vesicles fuse through SNARE proteins, which are synaptobrevin on the vesicle, and syntaxin and SNAP-25 on the membrane. Tetanus toxin cleaves synaptobrevin.",
   "who": null,
-  "start": 3.049,
-  "end": 13.253
+  "start": 3.865,
+  "end": 16.927
  },
  {
-  "text": "Second, one EPSP is tiny, often under a millivolt. And it lasts about fifteen milliseconds. That's far longer than a one-millisecond spike.",
+  "text": "A receptor that is an ion channel is ionotropic. A receptor that works through a G protein is metabotropic.",
   "who": null,
-  "start": 13.853,
-  "end": 22.833
+  "start": 17.827,
+  "end": 25.582
  },
  {
-  "text": "Because they're slow to fade, a new one can land before the last one has gone. That's the key to everything next.",
+  "text": "The yes is an excitatory postsynaptic potential, an EPSP, and the no is an inhibitory one, an IPSP. The messengers for no are GABA and glycine. Adding up from one input is temporal summation, and from several at once it's spatial summation, and it all comes together at the axon hillock.",
   "who": null,
-  "start": 23.433,
-  "end": 32.412
+  "start": 26.182,
+  "end": 46.998
  },
  {
-  "text": "In your exam, write: an EPSP is a local depolarisation, usually from sodium entry. An IPSP is a local hyperpolarisation, usually from chloride entry or potassium exit.",
+  "text": "Then synaptic delay is about half a millisecond, and the strengthening after a long burst is post-tetanic potentiation.",
   "who": null,
-  "start": 33.012,
-  "end": 44.033
+  "start": 47.598,
+  "end": 54.945
+ },
+ {
+  "text": "Acidosis makes neurons less excitable, and alkalosis makes them more excitable.",
+  "who": null,
+  "start": 55.545,
+  "end": 60.035
+ },
+ {
+  "text": "One last question. Strychnine is a poison that blocks the receptors for glycine. The nerves release everything normally. What would you expect to see?",
+  "who": null,
+  "start": 60.635,
+  "end": 70.431
+ },
+ {
+  "pause": true,
+  "start": 71.231,
+  "end": 76.231
+ },
+ {
+  "text": "You'd expect spasms, very like tetanus. The no is sent, but nobody can read it. The drain is blocked from the other side.",
+  "who": null,
+  "start": 76.231,
+  "end": 85.618
  }
 ]

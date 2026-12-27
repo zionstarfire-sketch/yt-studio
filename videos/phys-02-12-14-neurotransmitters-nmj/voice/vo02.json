@@ -1,32 +1,37 @@
 [
  {
-  "text": "By the end of this video you'll be able to do three things.",
+  "text": "There's only one place left, and that's the gap between them. We know about gaps from last time. A nerve cell in the spinal cord listens to thousands of messages, some yes and some no, and it adds them up before it decides.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 17.551
  },
  {
-  "text": "Sort any neurotransmitter into its class, and say how it's made and cleared.",
+  "text": "But would you want your muscle to do that?",
   "who": null,
-  "start": 5.906,
-  "end": 11.212
+  "start": 18.151,
+  "end": 21.824
  },
  {
-  "text": "Walk through the neuromuscular junction step by step, and explain the safety factor.",
-  "who": null,
-  "start": 11.812,
-  "end": 17.118
+  "pause": true,
+  "start": 22.624,
+  "end": 25.624
  },
  {
-  "text": "And pin every classic NMJ disease and drug to the exact step it breaks.",
+  "text": "You wouldn't. The decision has already been made. When the motor nerve fires, the muscle has to fire, every single time, or your legs would give way while you were walking.",
   "who": null,
-  "start": 17.718,
-  "end": 23.433
+  "start": 25.624,
+  "end": 38.278
  },
  {
-  "text": "Three parts. A checkpoint after each.",
+  "text": "So this junction is built differently. Each muscle fibre gets one nerve ending, and there's no message for no. The nerve spreads out into a big contact patch, and under it the muscle's skin is folded, like a crumpled sheet, so there's room for millions of receptors.",
   "who": null,
-  "start": 24.033,
-  "end": 26.482
+  "start": 38.878,
+  "end": 58.061
+ },
+ {
+  "text": "One spike in the nerve has to give one spike in the muscle. So how do you guarantee something like that?",
+  "who": null,
+  "start": 58.661,
+  "end": 67.233
  }
 ]

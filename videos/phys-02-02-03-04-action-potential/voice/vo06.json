@@ -1,50 +1,31 @@
 [
  {
-  "text": "The action potential plays by different rules.",
+  "text": "So every spike in a fibre is the same size, about a hundred millivolts, however hard you pushed. But then we've got a problem. You can tell a tap on the shoulder from a punch. If the spikes are all the same, how does your brain know?",
   "who": null,
   "start": 0.0,
-  "end": 2.857
+  "end": 19.184
  },
  {
-  "text": "It needs threshold. Below it, nothing. At or above it, a full spike.",
-  "who": null,
-  "start": 3.457,
-  "end": 8.763
+  "pause": true,
+  "start": 19.984,
+  "end": 23.984
  },
  {
-  "text": "That's all-or-none. Every spike in a given neuron is the same height.",
+  "text": "It counts them. A gentle touch might give a few spikes a second, and a hard one gives many more. A strong stimulus also reaches more fibres. So the message is in how often and how many, never in how big.",
   "who": null,
-  "start": 9.363,
-  "end": 14.261
+  "start": 23.984,
+  "end": 40.718
  },
  {
-  "text": "It travels the whole axon without shrinking, because each patch of membrane regenerates it.",
+  "text": "That's worth holding on to, because it's natural to think that a stronger stimulus makes a bigger spike. A harder push doesn't make a domino fall further.",
   "who": null,
-  "start": 14.861,
-  "end": 20.576
+  "start": 41.318,
+  "end": 52.339
  },
  {
-  "text": "And it can't summate, because right after a spike the membrane is refractory. We'll get to that in part three.",
+  "text": "But if the message is in how often they come, that brings up something new. How often can a fibre fire?",
   "who": null,
-  "start": 21.176,
-  "end": 29.339
- },
- {
-  "text": "Here's the memory trick. Graded potentials are FADS. They Fade with distance. They Add up. They Depend on stimulus size. And they stay Short range, local.",
-  "who": null,
-  "start": 29.939,
-  "end": 40.551
- },
- {
-  "text": "Action potentials are the opposite of a fad. They're ALL. All-or-none. Long distance. Locked out after each spike.",
-  "who": null,
-  "start": 41.151,
-  "end": 48.498
- },
- {
-  "text": "In your exam, write: graded potentials are local, decremental and can summate. Action potentials are all-or-none, propagated without decrement, and have a refractory period.",
-  "who": null,
-  "start": 49.098,
-  "end": 58.894
+  "start": 52.939,
+  "end": 61.51
  }
 ]

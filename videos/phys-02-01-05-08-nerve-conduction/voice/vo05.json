@@ -1,50 +1,37 @@
 [
  {
-  "text": "Now the support cells, the glia. Five types matter.",
+  "text": "We'll take the wide one first. In a thin pipe, most of the water is rubbing against the wall. In a wide one, there's a big easy channel down the middle, so the push travels further before it leaks away.",
   "who": null,
   "start": 0.0,
-  "end": 3.673
+  "end": 16.327
  },
  {
-  "text": "Astrocytes mop up extra potassium and transmitter, and support the blood-brain barrier.",
+  "text": "The squid does this. It has a nerve that makes it shoot backwards when something attacks, and it's about half a millimetre wide. You can see it without a microscope. It's so big that we learned most of what we know about spikes by pushing wires inside it.",
   "who": null,
-  "start": 4.273,
-  "end": 9.171
+  "start": 16.927,
+  "end": 36.518
  },
  {
-  "text": "Oligodendrocytes make myelin in the brain and spinal cord.",
+  "text": "So why don't we just have big ones like that?",
   "who": null,
-  "start": 9.771,
-  "end": 13.445
+  "start": 37.118,
+  "end": 41.2
  },
  {
-  "text": "Schwann cells make myelin in the peripheral nerves.",
-  "who": null,
-  "start": 14.045,
-  "end": 17.31
+  "pause": true,
+  "start": 42.0,
+  "end": 45.0
  },
  {
-  "text": "Microglia are the brain's immune cells.",
+  "text": "It's the space. In a bare axon, if you want to double the speed, you have to make it about four times wider. Your optic nerve has around a million axons in it. If they were all as thick as the squid's, the nerve would be half a metre across.",
   "who": null,
-  "start": 17.91,
-  "end": 20.359
+  "start": 45.0,
+  "end": 65.408
  },
  {
-  "text": "And ependymal cells line the ventricles, and help make cerebrospinal fluid.",
+  "text": "So that way works, but it takes up far too much room. We need the tape.",
   "who": null,
-  "start": 20.959,
-  "end": 25.449
- },
- {
-  "text": "Memory trick for the five. Some Old Men Eat Apples. Schwann, oligodendrocyte, microglia, ependymal, astrocyte.",
-  "who": null,
-  "start": 26.049,
-  "end": 32.171
- },
- {
-  "text": "And to keep the myelin makers apart. The oligodendrocyte is an octopus. One cell, many arms, many central axons. The Schwann cell is single. One cell, one segment of one peripheral axon.",
-  "who": null,
-  "start": 32.771,
-  "end": 45.833
+  "start": 66.008,
+  "end": 72.539
  }
 ]

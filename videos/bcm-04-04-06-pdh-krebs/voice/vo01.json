@@ -1,20 +1,26 @@
 [
  {
-  "text": "A man with years of heavy drinking is brought in confused and unsteady on his feet. His eyes won't move properly.",
+  "text": "A man is brought to hospital after weeks of drinking heavily and hardly eating. He's tired and shaky, and his blood sugar is low. So somebody puts up a drip with sugar in it, which seems like exactly the right thing to do.",
   "who": null,
   "start": 0.0,
-  "end": 8.571
+  "end": 17.551
  },
  {
-  "text": "He's given a glucose drip before anything else. And he gets worse.",
+  "text": "Over the next hours he gets worse. He's confused, his eyes stop moving together, and when he tries to stand, he can't keep his balance.",
   "who": null,
-  "start": 9.171,
-  "end": 14.069
+  "start": 18.151,
+  "end": 28.355
  },
  {
-  "text": "The missing piece is one vitamin. The reason is one enzyme, sitting at the entrance to the busiest roundabout in your body.",
+  "text": "His brain runs on sugar, he was short of sugar, and they gave him sugar. So how can that make his brain worse?",
   "who": null,
-  "start": 14.669,
-  "end": 23.649
+  "start": 28.955,
+  "end": 38.343
+ },
+ {
+  "text": "To find out, we're going to follow that sugar into one of his cells and see where it gets stuck.",
+  "who": null,
+  "start": 39.143,
+  "end": 47.306
  }
 ]

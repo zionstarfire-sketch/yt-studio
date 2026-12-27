@@ -1,25 +1,31 @@
 [
  {
-  "text": "Checkpoint one. Pause and answer.",
+  "text": "Then the nerve stops, and you want the muscle to relax. The channel closes, but there's still calcium everywhere. So what has to happen next?",
   "who": null,
   "start": 0.0,
-  "end": 2.041
- },
- {
-  "text": "A muscle fibre contracts. Which of these stays the same length? A: the sarcomere. B: the I band. C: the H zone. D: the A band.",
-  "who": null,
-  "start": 2.641,
-  "end": 13.253
+  "end": 10.204
  },
  {
   "pause": true,
-  "start": 13.853,
-  "end": 16.853
+  "start": 11.004,
+  "end": 14.004
  },
  {
-  "text": "It's D. The A band is the length of the thick filaments, and they don't change length. The sarcomere, the I band and the H zone all shorten. HI, I'm shortening.",
+  "text": "Somebody has to put it all back. There are pumps in the wall of the bag, and they push the calcium in again, uphill, all day long. That takes ATP as well. When the calcium's gone from around the threads, the cover slides back over the rope, and the heads have nothing to hold.",
   "who": null,
-  "start": 16.853,
-  "end": 29.506
+  "start": 14.004,
+  "end": 36.045
+ },
+ {
+  "text": "So let's count what ATP does in a muscle. It opens the hand, it cocks the spring, and it puts the calcium away.",
+  "who": null,
+  "start": 36.645,
+  "end": 46.033
+ },
+ {
+  "text": "So two of the three are about letting go. We think of relaxing as doing nothing, but a muscle has to pay for it.",
+  "who": null,
+  "start": 46.633,
+  "end": 56.429
  }
 ]

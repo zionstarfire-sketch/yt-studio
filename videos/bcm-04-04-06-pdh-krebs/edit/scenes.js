@@ -1,3 +1,4 @@
+// OUT OF DATE (27 Dec 2026): cued to the old script. Rebuild from the new script.md before rendering.
 // PDH and the Krebs cycle: the gate, the eight stops, the ATP count, lights, exits and slip roads (VO01-VO28). Data only: builders live in tools/kit.js.
 // Main look = Notebook. Signature: ONE hand-drawn roundabout wheel (wheel()) built stop by stop in Part 2 (VO13-VO16),
 // back with traffic lights (VO21) and exit roads (VO22), and small on the recap (VO27). The running analogy stays on screen:

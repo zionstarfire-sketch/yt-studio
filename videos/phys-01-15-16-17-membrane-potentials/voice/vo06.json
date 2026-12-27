@@ -1,26 +1,43 @@
 [
  {
-  "text": "The voltage made this way is a diffusion potential.",
+  "text": "So let's check it. You put an electrode inside a large nerve fibre or a muscle fibre, and you read about minus ninety. It's very close, but it isn't minus ninety-four. And in a typical nerve cell it's further off, about minus seventy.",
   "who": null,
   "start": 0.0,
-  "end": 3.673
+  "end": 17.551
  },
  {
-  "text": "The voltage at which the two pulls balance is that ion's equilibrium potential, also called its Nernst potential.",
+  "text": "So something is dragging the voltage up a little. Who could that be?",
   "who": null,
-  "start": 4.273,
-  "end": 11.62
+  "start": 18.151,
+  "end": 23.457
  },
  {
-  "text": "And here's the part that surprises people. Very few ions have to move to make it. Far less than one in ten thousand of the potassium ions inside. The concentrations don't measurably change.",
+  "text": "There's another positive ion with a gradient, and it's arranged the other way round. Sodium is about a hundred and forty outside and fourteen inside. So it's ten times more crowded outside, and it wants to come in.",
   "who": null,
-  "start": 12.22,
-  "end": 25.69
+  "start": 24.257,
+  "end": 39.767
  },
  {
-  "text": "In your exam, write: the equilibrium potential is the membrane potential at which the electrical force exactly balances the concentration gradient, so there is no net movement of that ion.",
+  "text": "If sodium were the only one that could cross, what would the voltage be, and would the inside be positive or negative?",
   "who": null,
-  "start": 26.29,
-  "end": 38.535
+  "start": 40.367,
+  "end": 49.347
+ },
+ {
+  "pause": true,
+  "start": 50.147,
+  "end": 55.147
+ },
+ {
+  "text": "It's ten times, so it's sixty-one. And positive charge would be coming in, so the inside would be plus sixty-one.",
+  "who": null,
+  "start": 55.147,
+  "end": 63.31
+ },
+ {
+  "text": "So potassium wants the cell at minus ninety-four, and sodium wants it at plus sixty-one. They can't both have it.",
+  "who": null,
+  "start": 63.91,
+  "end": 72.073
  }
 ]

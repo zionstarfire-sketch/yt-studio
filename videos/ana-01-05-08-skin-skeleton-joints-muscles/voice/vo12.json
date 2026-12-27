@@ -1,14 +1,25 @@
 [
  {
-  "text": "Exam trap. \"The clavicle, scapula and hip bone belong to the axial skeleton.\" They feel central. They're not.",
+  "text": "So now you explain it to her. She asks you, why does my shoulder come out, when my hip never does? Say it the way you'd say it to a patient.",
   "who": null,
   "start": 0.0,
-  "end": 7.347
+  "end": 12.653
  },
  {
-  "text": "They're girdles, and girdles are appendicular: they hang the limbs on the axis. The sacrum is axial. The hip bone beside it isn't.",
+  "pause": true,
+  "start": 13.253,
+  "end": 19.253
+ },
+ {
+  "text": "Here's roughly what I'd hope for. Both are a ball in a socket. Your hip has a deep socket and very strong ligaments, so it's stable, but it can't move as far. Your shoulder has a shallow socket, so it can move almost anywhere, and it needs a rim, a sleeve and muscles to keep the ball in place. The first injury tore the rim and stretched the sleeve, so now there's less to stop it.",
   "who": null,
-  "start": 7.947,
-  "end": 17.335
+  "start": 19.253,
+  "end": 50.273
+ },
+ {
+  "text": "If you said that the shoulder is badly designed, I'd disagree with you. Try throwing a ball with a hip.",
+  "who": null,
+  "start": 50.873,
+  "end": 59.037
  }
 ]

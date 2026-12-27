@@ -1,69 +1,44 @@
 [
  {
-  "text": "Recall round one. I show a picture. You name it out loud. Five pictures, two seconds each.",
+  "text": "A surgeon can't do much with not working properly. She needs to know which movement is missing, because each movement belongs to certain muscles, and each muscle belongs to a nerve.",
   "who": null,
   "start": 0.0,
-  "end": 6.939
+  "end": 12.653
  },
  {
-  "text": "One.",
+  "text": "So we need names for movements, and we'll build them from the same frozen body.",
   "who": null,
-  "start": 7.539,
-  "end": 8.339
+  "start": 13.253,
+  "end": 19.376
  },
  {
-  "pause": true,
-  "start": 8.939,
-  "end": 10.939
- },
- {
-  "text": "Two.",
+  "text": "Bend your elbow. The angle gets smaller, and that's flexion. Straighten it, and that's extension. Your hand moved forwards and back, along the path of that arrow, so these happen in the sagittal plane.",
   "who": null,
-  "start": 10.939,
-  "end": 11.739
+  "start": 19.976,
+  "end": 33.853
  },
  {
-  "pause": true,
-  "start": 12.339,
-  "end": 14.339
- },
- {
-  "text": "Three.",
+  "text": "Now lift your whole arm out to the side, like a wing. You've taken it away from the middle, and that's abduction. Bring it back and it's adduction. If you mix them up, remember that to abduct somebody is to take them away. This one happens in the coronal plane.",
   "who": null,
-  "start": 14.339,
-  "end": 15.139
+  "start": 34.453,
+  "end": 54.861
  },
  {
-  "pause": true,
-  "start": 15.739,
-  "end": 17.739
- },
- {
-  "text": "Four.",
+  "text": "Then keep your elbow bent and swing your hand across your stomach. Your upper arm is turning on its own axis, and that's rotation.",
   "who": null,
-  "start": 17.739,
-  "end": 18.539
+  "start": 55.461,
+  "end": 65.257
  },
  {
-  "pause": true,
-  "start": 19.139,
-  "end": 21.139
- },
- {
-  "text": "Five.",
+  "text": "If you put flexion, abduction and the others together, one after another, your hand draws a circle. That's circumduction, and your shoulder does it better than almost any joint you have.",
   "who": null,
-  "start": 21.139,
-  "end": 21.939
+  "start": 65.857,
+  "end": 78.51
  },
  {
-  "pause": true,
-  "start": 22.539,
-  "end": 24.539
- },
- {
-  "text": "Answers. One, the anatomical position. Two, the transverse plane, or axial. Three, supine. Four, the median plane. Five, microscopic anatomy. Histology.",
+  "text": "So most of it is only three questions. Did it bend, did it move away from the middle, or did it turn?",
   "who": null,
-  "start": 24.539,
-  "end": 33.11
+  "start": 79.11,
+  "end": 88.09
  }
 ]

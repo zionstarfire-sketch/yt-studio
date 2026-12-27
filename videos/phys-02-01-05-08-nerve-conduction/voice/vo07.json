@@ -1,25 +1,26 @@
 [
  {
-  "text": "Checkpoint one. Pause and answer.",
+  "text": "That's a lovely design, as long as the tape stays on. In some diseases the immune system strips it off. So what happens to a message when it reaches a bare stretch?",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 13.061
  },
  {
-  "text": "An autoimmune disease destroys myelin in the optic nerve and spinal cord. Which cell is the target? A: Schwann cell. B: oligodendrocyte. C: astrocyte. D: microglia.",
+  "text": "You might think it just goes back to being a slow, ordinary axon. But the part under the tape was never meant to be bare. It hardly has any sodium channels. So the push arrives, it starts leaking out through all those holes, and there's nothing there to make it fresh. It gets slow, and if the bare stretch is long enough, it doesn't reach the next gap at all.",
   "who": null,
-  "start": 2.641,
-  "end": 13.253
+  "start": 13.861,
+  "end": 42.433
  },
  {
-  "pause": true,
-  "start": 13.853,
-  "end": 16.853
- },
- {
-  "text": "It's B. The optic nerve and spinal cord are central nervous system. Central myelin is made by oligodendrocytes, the octopus. That disease is multiple sclerosis, and we'll explain its symptoms in Part 3.",
+  "text": "And which nerves suffer depends on who did the wrapping. In your brain and spinal cord, the wrapping is done by cells called oligodendrocytes. In the rest of your body, it's Schwann cells. So if somebody has an attack on the wrapping in the brain and spinal cord only, that's multiple sclerosis. If it's the nerves in the limbs, coming on over days, that's Guillain-Barré syndrome.",
   "who": null,
-  "start": 16.853,
-  "end": 30.322
+  "start": 43.033,
+  "end": 69.971
+ },
+ {
+  "text": "And warmth can make it worse for a while. Channels close faster when they're warm, so less charge gets in, and a message that was only just making it now fails. Some people with multiple sclerosis notice that their vision blurs after a hot bath.",
+  "who": null,
+  "start": 70.571,
+  "end": 88.939
  }
 ]

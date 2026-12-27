@@ -1,5 +1,7 @@
 # Shot list: Pyruvate dehydrogenase and the Krebs (TCA) cycle (Biochemistry 4, topics 4–6)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 **Look line for this video (pasted into every prompt):**
 > Rich saffron gold and deep olive with soft late-afternoon sun, warm and earthy.
 

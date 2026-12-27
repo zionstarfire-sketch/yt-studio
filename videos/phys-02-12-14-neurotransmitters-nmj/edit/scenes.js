@@ -1,3 +1,4 @@
+// OUT OF DATE (27 Dec 2026): cued to the old script. Rebuild from the new script.md before rendering.
 // Neurotransmitters and the neuromuscular junction: classes, EPP, safety factor, MG vs LEMS, botulinum, organophosphates, blockers (VO01-VO28). Data only: builders live in tools/kit.js.
 // Main look = Notebook. Signature: ONE hand-drawn NMJ cross-section (nmj) that builds up in VO10 and returns in Part 3 as the PRE · CLEFT · POST map with pins (VO18-VO24, VO26, VO27).
 // Breaks: Cinema (K.full + K.cine, white ink on Flow/3D) and Case file (VO18, VO23, VO26).

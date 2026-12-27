@@ -1,5 +1,7 @@
 # Exam questions: Membrane potentials (Nernst, RMP, Gibbs-Donnan)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 All answerable from the video. Please check before publishing. The full bank is `questions/physiology/phys-01-15-16-17-membrane-potentials.json` (35 questions: 14 MCQ, 4 MTF, 4 SATA, 4 gap, 4 TF, 2 essay, 3 viva; `reviewed: false` until you check it). Note: this script was written before the "viva moment" rule, so there is no spoken viva section; the bank's viva `phys-0115-033` (why hyperkalaemia depolarises and is dangerous) is the designated viva for the app.
 
 ## In the video

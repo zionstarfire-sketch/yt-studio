@@ -1,5 +1,7 @@
 # Exam questions: Mitochondria, the Electron Transport Chain and ATP Synthase
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 All answerable from the video. Please check before publishing. The full bank (34 questions, incl. 3 viva cards for the app's oral drill) is `questions/biochemistry/bcm-04-07-09-etc-atp-synthase.json` (`reviewed: false` until you check it). It feeds the Bioenergetics sub-course mock exam and the web app.
 
 ## In the video

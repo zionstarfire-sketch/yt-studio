@@ -1,5 +1,7 @@
 # Hooks, titles and captions: Action Potential · graded vs action, the spike step by step, refractory periods, strength–duration (~16 min)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 Written by Claude in the house style. **Picks are in bold.** Search doors per `plans/search-strategy.md`.
 
 ## Opening hook (first 10 seconds)
@@ -10,7 +12,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors per `p
 Say the main phrase early: VO02 must say "action potential" and "graded potential" within the first 30 s (it does).
 
 ## Title options
-1. **Graded Potential vs Action Potential | Action Potential Phases, Refractory Period & Strength–Duration Curve**
+1. **Graded Potential vs Action Potential | Action Potential Phases & Refractory Period Explained**
 2. Action Potential Explained: Phases, Graph & Refractory Period (Nerve Physiology)
 3. Action Potential in 16 Minutes: Na⁺ Channel Gates, Rheobase & Chronaxie | USMLE, MBBS, A-Level
 

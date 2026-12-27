@@ -1,62 +1,37 @@
 [
  {
-  "text": "Part one. Skin and fascia.",
+  "text": "The big muscle that makes the round shape of your shoulder is lying right in front of us, and next to it is the big chest muscle. The joint is behind them. So do you cut through one?",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 15.51
  },
  {
-  "text": "Injections, incisions and burns are all described by depth. So learn the layers in order.",
+  "text": "You'd rather not. A muscle is a bundle of long fibres that only pull along their length, and if you cut across them, they heal with a scar that can't pull. So the surgeon looks for a gap. Between those two muscles there's a natural groove with a vein running in it. If you follow the groove, you can push the muscles apart and get in without cutting either of them.",
   "who": null,
-  "start": 2.641,
-  "end": 8.763
+  "start": 16.31,
+  "end": 45.29
  },
  {
-  "text": "Pinch your forearm. What you lift is skin plus the fat under it.",
+  "text": "And this is a good moment to feel why they're shaped differently. In your upper arm, the biceps has long fibres that run from one end to the other. A long fibre can shorten a long way, so it moves your forearm a long distance.",
   "who": null,
-  "start": 9.363,
-  "end": 14.669
+  "start": 45.89,
+  "end": 64.257
  },
  {
-  "text": "From the outside in. The epidermis. Stacked cells, toughened with keratin, and no blood vessels. Epi means upon. It sits upon the dermis.",
+  "text": "The shoulder muscle has short fibres that come in at an angle, like the barbs on a feather. Lots of short ones fit in the same space. So which one is built for distance, and which one is built for force?",
   "who": null,
-  "start": 15.269,
-  "end": 24.657
+  "start": 64.857,
+  "end": 81.592
  },
  {
-  "text": "Then the dermis. Mostly collagen and elastic fibres, with the vessels, nerves, hair follicles and sweat glands. In most places, the whole skin is only one to two millimetres thick.",
-  "who": null,
-  "start": 25.257,
-  "end": 37.502
+  "pause": true,
+  "start": 82.392,
+  "end": 86.392
  },
  {
-  "text": "Then the subcutaneous tissue. Fat, with the superficial veins and skin nerves. Older books call it superficial fascia.",
+  "text": "Long and straight is for distance, and short and packed is for force. There's the trade again. You can't have the most of both from the same amount of muscle.",
   "who": null,
-  "start": 38.102,
-  "end": 45.449
- },
- {
-  "text": "If a cut stays in the epidermis, it doesn't bleed. No vessels.",
-  "who": null,
-  "start": 46.049,
-  "end": 50.947
- },
- {
-  "text": "The dermis has a grain. In 1861, Karl Langer punched round holes in skin from donated bodies. The holes pulled into lined-up slits, because the collagen runs one way.",
-  "who": null,
-  "start": 51.547,
-  "end": 63.384
- },
- {
-  "text": "Those are tension lines, also called Langer's or cleavage lines. On the trunk and neck they run across. On the limbs they spiral along the length.",
-  "who": null,
-  "start": 64.284,
-  "end": 74.896
- },
- {
-  "text": "In your exam, write: incisions parallel to tension lines gape less and leave narrower scars.",
-  "who": null,
-  "start": 75.496,
-  "end": 81.618
+  "start": 86.392,
+  "end": 98.637
  }
 ]

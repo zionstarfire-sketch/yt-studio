@@ -1,32 +1,55 @@
 [
  {
-  "text": "The answer is that sodium can leak a little too. At rest, the membrane is roughly a hundred times more permeable to potassium than to sodium. A hundred times, not infinitely.",
+  "text": "Now the names, so you get the marks.",
   "who": null,
   "start": 0.0,
-  "end": 12.653
+  "end": 3.265
  },
  {
-  "text": "Picture a vote. That's an analogy. Each ion pulls the membrane towards its own equilibrium potential. But each ion's vote is weighted by how easily it crosses the membrane.",
+  "text": "The equilibrium potential of an ion is the membrane potential at which the electrical force exactly balances the concentration gradient, so there's no net movement of that ion. You calculate it with the Nernst equation, sixty-one times the log of outside over inside, divided by the charge of the ion.",
   "who": null,
-  "start": 13.253,
-  "end": 25.09
+  "start": 3.865,
+  "end": 24.273
  },
  {
-  "text": "Potassium has almost all the votes, so the result lands near minus ninety-four. Sodium's few votes drag it up a little.",
+  "text": "Potassium's is about minus ninety-four and sodium's is about plus sixty-one. Chloride sits close to the resting potential in many cells, and calcium is over plus one hundred and twenty.",
   "who": null,
-  "start": 25.69,
-  "end": 34.261
+  "start": 24.873,
+  "end": 37.118
  },
  {
-  "text": "The equation that does this sum is the Goldman equation, or Goldman-Hodgkin-Katz. You don't need to solve it. You need the idea.",
+  "text": "The resting membrane potential lies closest to potassium's, because the resting membrane is most permeable to potassium. The equation that adds up all the votes is the Goldman equation.",
   "who": null,
-  "start": 34.861,
-  "end": 43.841
+  "start": 37.718,
+  "end": 49.555
  },
  {
-  "text": "In your exam, write: the resting membrane potential is set by the concentration gradients and the relative permeabilities of the ions, and lies closest to the equilibrium potential of potassium because the resting membrane is most permeable to potassium.",
+  "text": "A cell that becomes less negative is depolarised, and one that becomes more negative is hyperpolarised. So a high blood potassium, hyperkalaemia, depolarises.",
   "who": null,
-  "start": 44.441,
-  "end": 60.359
+  "start": 50.155,
+  "end": 59.543
+ },
+ {
+  "text": "And the uneven spread caused by trapped proteins is the Gibbs-Donnan equilibrium.",
+  "who": null,
+  "start": 60.143,
+  "end": 65.041
+ },
+ {
+  "text": "One last question. Another patient has been vomiting for days, and their potassium has dropped to two and a half. Do their resting cells become more negative, or less?",
+  "who": null,
+  "start": 65.641,
+  "end": 77.478
+ },
+ {
+  "pause": true,
+  "start": 78.278,
+  "end": 83.278
+ },
+ {
+  "text": "More negative. The gradient is steeper, so potassium pulls harder to get out, and the lead gets tighter. They're further from firing, and that's one reason low potassium makes muscles weak.",
+  "who": null,
+  "start": 83.278,
+  "end": 95.931
  }
 ]

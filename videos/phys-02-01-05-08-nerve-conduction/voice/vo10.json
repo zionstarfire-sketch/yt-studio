@@ -1,38 +1,31 @@
 [
  {
-  "text": "Now use it. What happens if you double an axon's diameter?",
+  "text": "Now the drill. The nerve in your jaw is a bundle, with all of those sizes inside it. Lidocaine reaches the small ones first. A message has to be stopped at a few gaps in a row, and in a small fibre the gaps are close together, so a small puddle of the drug covers enough of them. In a thick fibre the gaps are far apart, so it takes more.",
   "who": null,
   "start": 0.0,
-  "end": 4.49
+  "end": 28.98
  },
  {
-  "text": "A wider tube has less internal resistance, so current goes further before leaking away. The length constant gets longer, and conduction gets faster.",
+  "text": "So the small fibres go quiet, and those are the ones that carry pain. The thicker ones that carry pressure can still be working. That's why you feel the pushing, and it doesn't hurt.",
   "who": null,
-  "start": 5.29,
-  "end": 14.678
+  "start": 29.58,
+  "end": 43.457
  },
  {
-  "text": "In a bare axon, speed rises with the square root of diameter. Double the width, about one point four times the speed.",
+  "text": "But you've met the opposite of this, too. When you sleep on your arm and wake up with it numb, which fibres do you think went first?",
   "who": null,
-  "start": 15.278,
-  "end": 24.257
+  "start": 44.057,
+  "end": 55.078
  },
  {
-  "text": "That's why the squid has a giant axon, about half a millimetre wide. Your spinal cord has no room for that. So we use myelin.",
-  "who": null,
-  "start": 24.857,
-  "end": 35.061
+  "pause": true,
+  "start": 55.878,
+  "end": 59.878
  },
  {
-  "text": "Why only forward? The patch behind is refractory. Current flows back into it, but it can't fire.",
+  "text": "The big ones. Squeezing a nerve hurts the large wrapped fibres first. So touch and the sense of where your arm is disappear, and you can't move it properly, but you might still feel a pinch.",
   "who": null,
-  "start": 35.661,
-  "end": 42.6
- },
- {
-  "text": "Stimulate an axon in the middle and impulses run both ways. In the body, they start at one end, so they travel one way.",
-  "who": null,
-  "start": 43.2,
-  "end": 52.996
+  "start": 59.878,
+  "end": 74.571
  }
 ]

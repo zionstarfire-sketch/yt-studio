@@ -1,50 +1,43 @@
 [
  {
-  "text": "Let's open a long bone.",
+  "text": "So a shoulder can't rely on its shape. It depends on soft things instead. There's a rim of tough cartilage around the edge of the socket, which makes it a bit deeper. There's the sleeve, which is thicker at the front. And there's the cuff of muscles, squeezing the ball in.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 20.816
  },
  {
-  "text": "The shaft is the diaphysis. The ends are the epiphyses. The flared zone between them is the metaphysis.",
+  "text": "Now remember what she was doing. Her arm was up, and out, and turned back. In that position the ball pushes forwards. The muscle at the front has slid up out of the way, and the weakest part of the sleeve is left on its own, low down at the front.",
   "who": null,
-  "start": 2.641,
-  "end": 9.988
+  "start": 21.416,
+  "end": 42.233
  },
  {
-  "text": "The shaft wall is compact bone, thick and solid. The ends are spongy bone, a honeycomb of struts. Inside the shaft is the medullary cavity. In adults it holds yellow, fatty marrow; red, blood-forming marrow sits in spongy bone.",
+  "text": "So the first time, when she fell, the ball burst out forwards. What did it tear on the way?",
   "who": null,
-  "start": 10.588,
-  "end": 26.506
+  "start": 42.833,
+  "end": 50.588
  },
  {
-  "text": "In a child, a thin plate of hyaline cartilage sits between epiphysis and metaphysis: the epiphyseal plate, where growth in length happens. By the late teens or early twenties it becomes an epiphyseal line.",
-  "who": null,
-  "start": 27.106,
-  "end": 40.984
+  "pause": true,
+  "start": 51.388,
+  "end": 55.388
  },
  {
-  "text": "If you break through this plate in a child, that bone may grow short or crooked.",
+  "text": "It tore the rim off the front of the socket, and the sleeve with it. And cartilage has hardly any blood supply, so it didn't grow back in the right place.",
   "who": null,
-  "start": 41.584,
-  "end": 48.114
+  "start": 55.388,
+  "end": 68.041
  },
  {
-  "text": "Around the outside is the periosteum. Peri, around. Osteon, bone. A tough fibrous outer layer, and an inner layer that makes bone. It covers everything except the joint surfaces. And it's full of nerves, so a kick to the shin really hurts.",
+  "text": "After that, the front of the cup was missing its edge. The second time took less force, and the third time only took a bag.",
   "who": null,
-  "start": 48.714,
-  "end": 65.857
+  "start": 68.641,
+  "end": 78.845
  },
  {
-  "text": "Blood supply. A nutrient artery enters through the nutrient foramen to feed the marrow and inner wall. Periosteal arteries feed the outer wall.",
+  "text": "So the surgeon isn't going to carve her a new socket. They're going to fix that torn rim back on to the bone, so the cup gets its edge back, and tighten the sleeve. And then the muscles need months of training, because they're the part that she can make stronger.",
   "who": null,
-  "start": 66.457,
-  "end": 75.845
- },
- {
-  "text": "Which way does the nutrient canal point? To the elbow I go, from the knee I flee.",
-  "who": null,
-  "start": 76.445,
-  "end": 83.384
+  "start": 79.445,
+  "end": 100.261
  }
 ]

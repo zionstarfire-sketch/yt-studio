@@ -1,49 +1,49 @@
 [
  {
-  "text": "Quick recall first. Three questions from earlier videos.",
+  "text": "The answer is in the little plus sign. Potassium isn't just a particle, it carries a positive charge. So every time one leaves, it takes a positive charge out with it.",
   "who": null,
   "start": 0.0,
-  "end": 3.265
+  "end": 12.653
  },
  {
-  "text": "One. Which junction lets ions flow straight from one heart muscle cell to the next, so they beat together?",
+  "text": "And what does it leave behind? Inside the cell there are big negative molecules, mostly proteins, and they're far too large to follow. So the inside is now slightly negative, and the outside is slightly positive.",
   "who": null,
-  "start": 3.865,
-  "end": 11.62
+  "start": 13.253,
+  "end": 27.947
  },
  {
-  "text": "Two. The potassium channel lets potassium through but blocks sodium. Sodium is the smaller ion. So why can't it get through?",
+  "text": "Negative attracts positive. So the inside starts pulling the potassium back.",
   "who": null,
-  "start": 12.42,
-  "end": 20.992
+  "start": 28.547,
+  "end": 33.037
  },
  {
-  "text": "Three. How many sodium and potassium ions does the sodium–potassium pump move per ATP, and why is it called electrogenic?",
+  "text": "Picture a dog on a stretchy lead, and the door is open. The dog runs out, because it wants to be outside. But the further it goes, the harder the lead pulls. At some point the pull of the lead is exactly as strong as the dog, and it stops.",
   "who": null,
-  "start": 21.792,
-  "end": 29.955
+  "start": 33.637,
+  "end": 54.045
+ },
+ {
+  "text": "The crowding is the dog, always pushing out. The voltage is the lead, and it gets tighter with every ion that leaves.",
+  "who": null,
+  "start": 54.645,
+  "end": 63.624
+ },
+ {
+  "text": "So when the two are equal, is the potassium standing still?",
+  "who": null,
+  "start": 64.224,
+  "end": 68.714
  },
  {
   "pause": true,
-  "start": 30.755,
-  "end": 33.755
+  "start": 69.514,
+  "end": 73.514
  },
  {
-  "text": "One. Gap junctions.",
+  "text": "No. Single ions keep crossing all the time, but for every one that goes out, another comes in. There's no net movement anymore. And notice that the crowding hasn't gone away. It's still a hundred and forty to four. It's just being held.",
   "who": null,
-  "start": 33.755,
-  "end": 34.98
- },
- {
-  "text": "Two. The pore is shaped to hold a potassium ion once its water is stripped off. Sodium doesn't fit that shape.",
-  "who": null,
-  "start": 35.58,
-  "end": 44.151
- },
- {
-  "text": "Three. Three sodium out, two potassium in. That's one extra positive charge out every cycle, so the pump itself makes a small voltage. Keep that one in mind. It comes back today.",
-  "who": null,
-  "start": 44.751,
-  "end": 57.812
+  "start": 73.514,
+  "end": 91.065
  }
 ]

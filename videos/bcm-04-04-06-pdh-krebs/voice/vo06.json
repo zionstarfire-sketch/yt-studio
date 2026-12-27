@@ -1,38 +1,37 @@
 [
  {
-  "text": "Now the real names.",
+  "text": "On the other side we've got two carbons on a handle. The job is to get every last electron out of them, and let the carbons go as carbon dioxide.",
   "who": null,
   "start": 0.0,
-  "end": 1.633
+  "end": 12.245
  },
  {
-  "text": "Arm one is E one, pyruvate dehydrogenase. Arm two is E two, dihydrolipoyl transacetylase. Arm three is E three, dihydrolipoyl dehydrogenase.",
+  "text": "The simple way would be to cut the two carbons apart. But that bond is hard to break directly. So the cell does something clever. It joins the two carbons onto something bigger first, where the cutting is much easier.",
   "who": null,
-  "start": 2.233,
-  "end": 10.804
+  "start": 12.845,
+  "end": 29.171
  },
  {
-  "text": "E two carries a flexible arm of lipoic acid. It swings the acetyl group between active sites, so nothing drifts away.",
+  "text": "It takes a molecule with four carbons and adds the two. Now it has six. Then it cuts off one carbon, and then another, and it's back to four. And what can it do with those four?",
   "who": null,
-  "start": 11.404,
-  "end": 19.976
+  "start": 29.771,
+  "end": 44.873
  },
  {
-  "text": "The whole reaction: pyruvate, plus coenzyme A, plus NAD plus, gives acetyl coenzyme A, carbon dioxide and NADH.",
-  "who": null,
-  "start": 20.576,
-  "end": 27.922
+  "pause": true,
+  "start": 45.673,
+  "end": 48.673
  },
  {
-  "text": "Chemists call it an oxidative decarboxylation. And it's irreversible.",
+  "text": "It can use them again, to pick up the next two. So it's not a road, it's a roundabout. Two carbons drive on, two carbons leave as carbon dioxide, and the four that do the carrying are still there at the end.",
   "who": null,
-  "start": 28.522,
-  "end": 32.196
+  "start": 48.673,
+  "end": 65.816
  },
  {
-  "text": "In your exam, write: the pyruvate dehydrogenase complex, in the mitochondrial matrix, irreversibly converts pyruvate to acetyl CoA, releasing carbon dioxide and NADH.",
+  "text": "That's the Krebs cycle. If you've ever tried to learn it as eight names in a circle, forget the names for a minute. Four, plus two is six, then five, then four, and round again.",
   "who": null,
-  "start": 32.796,
-  "end": 42.184
+  "start": 66.416,
+  "end": 80.702
  }
 ]

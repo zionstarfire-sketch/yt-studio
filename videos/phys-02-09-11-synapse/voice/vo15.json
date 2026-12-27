@@ -1,38 +1,20 @@
 [
  {
-  "text": "So how does the neuron decide? It adds everything up, at one place. The axon hillock, where the axon leaves the cell body.",
+  "text": "So a neuron is a bath with taps and drains. You can make it overflow by opening a tap, and you can do it just as well by blocking a drain.",
   "who": null,
   "start": 0.0,
-  "end": 9.388
+  "end": 12.653
  },
  {
-  "text": "Why there? It has the most voltage-gated sodium channels of anywhere in the neuron, so its threshold is the easiest to reach. It's the trigger zone.",
+  "text": "Next time in physiology we'll go to the one synapse that isn't allowed to add anything up, the one between your nerve and your muscle. It has to work every single time, and we'll meet a woman whose grip fades each time she squeezes. The summary sheet for this lesson is free, and the link is in the description.",
   "who": null,
-  "start": 9.988,
-  "end": 20.6
+  "start": 13.253,
+  "end": 37.335
  },
  {
-  "text": "Two ways to add up. Temporal summation is one input firing again and again, fast, so each EPSP lands on the tail of the last.",
+  "text": "See you there.",
   "who": null,
-  "start": 21.2,
-  "end": 31.404
- },
- {
-  "text": "Spatial summation is many inputs firing at the same moment, from different places on the neuron.",
-  "who": null,
-  "start": 32.004,
-  "end": 38.535
- },
- {
-  "text": "Picture it as a bathtub. This is an analogy. EPSPs are taps pouring in. IPSPs are the drain. The tub only overflows, and the neuron only fires, if the water reaches the rim at the hillock.",
-  "who": null,
-  "start": 39.135,
-  "end": 53.829
- },
- {
-  "text": "And location matters. An EPSP on a far dendrite fades before it arrives.",
-  "who": null,
-  "start": 54.429,
-  "end": 59.735
+  "start": 37.935,
+  "end": 39.159
  }
 ]

@@ -1,5 +1,7 @@
 # Hooks, titles and captions: Membrane potentials · Nernst equation, resting membrane potential, Gibbs-Donnan (~16 min)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 Written by Claude in the house style. **Picks are in bold.** The main video is the owner's own recorded voice: no AI-voice disclosure on it. Shorts 1 and 2 use the standard AI voice B and carry the disclosure.
 
 ## Opening hook (first 10 seconds)

@@ -1,26 +1,48 @@
 [
  {
-  "text": "Step one. NADH gives its two electrons to complex one, NADH dehydrogenase. It carries them on FMN and iron–sulphur clusters.",
+  "text": "So now I can keep my promise and pay for the taxis, and you can do the sum.",
   "who": null,
   "start": 0.0,
-  "end": 8.163
+  "end": 7.347
  },
  {
-  "text": "That's a big drop. Complex one pumps four protons out of the matrix.",
+  "text": "The ring needs about three protons for each ATP. And there's one more to pay, because bringing in the phosphate costs a proton as well. So that's about four protons for each ATP.",
   "who": null,
-  "start": 8.763,
-  "end": 14.069
+  "start": 7.947,
+  "end": 21.416
  },
  {
-  "text": "Next, the electrons go to ubiquinone, also called coenzyme Q.",
+  "text": "An NAD taxi pumps ten. So how many ATP is that? And FAD pumps six, so what's that one worth?",
   "who": null,
-  "start": 14.669,
-  "end": 18.751
+  "start": 22.016,
+  "end": 30.18
  },
  {
-  "text": "Q isn't fixed in a complex. It's small and fat-soluble, so it moves freely inside the membrane. It's the first mobile carrier.",
+  "pause": true,
+  "start": 30.98,
+  "end": 35.98
+ },
+ {
+  "text": "Ten divided by four is two and a half, and six divided by four is one and a half. That's where those odd numbers come from. You don't get half an ATP. It's an average, because the taxis are all filling the same lake.",
   "who": null,
-  "start": 19.351,
-  "end": 28.331
+  "start": 35.98,
+  "end": 53.939
+ },
+ {
+  "text": "Now take a whole glucose. Altogether, from the start to the end of the roundabout, you load ten NADs and two FADs, and you make four directly. So that's twenty-five, plus three, plus four.",
+  "who": null,
+  "start": 54.539,
+  "end": 68.416
+ },
+ {
+  "pause": true,
+  "start": 69.016,
+  "end": 72.016
+ },
+ {
+  "text": "Thirty-two. Some of the taxis are loaded outside the mitochondrion, and getting their electrons in can cost a little, so books say thirty to thirty-two. If you see thirty-eight in an old book, they used three and two, before anybody had counted the protons properly.",
+  "who": null,
+  "start": 72.016,
+  "end": 90.384
  }
 ]

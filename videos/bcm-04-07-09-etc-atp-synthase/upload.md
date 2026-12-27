@@ -4,9 +4,9 @@ Title, description (chapters as search phrases, mnemonics, free sheet and practi
 
 **App link (tracked):** the description and pinned comment in `hooks-and-captions.md` carry `{{APP_LINK:…}}` placeholders. Copy both ready-filled from `promo-links.md` (`python3 tools/promo/links.py`, after putting the domain in `plans/promo.json`).
 
-**Title:** Electron Transport Chain & ATP Synthase Explained | Oxidative Phosphorylation, Chemiosmosis, P/O Ratio
+**Title:** Electron Transport Chain & ATP Synthase Explained | Oxidative Phosphorylation & Chemiosmosis
 
-**Tags:** electron transport chain, ATP synthase, oxidative phosphorylation, chemiosmotic theory, chemiosmosis, proton motive force, P/O ratio, NADH vs FADH2, mitochondria structure and function, inner mitochondrial membrane, mitochondrial DNA, complex I II III IV, ubiquinone, coenzyme Q, cytochrome c, cytochrome c oxidase, F0 F1 ATP synthase, binding change mechanism, rotary catalysis, ATP yield per glucose, how many ATP per glucose, biochemistry, USMLE step 1, MBBS, PLAB, MCAT, nursing, pharmacy, A level biology, medical student
+**Tags:** electron transport chain, ATP synthase, oxidative phosphorylation, chemiosmotic theory, chemiosmosis, proton motive force, P/O ratio, NADH vs FADH2, mitochondria structure and function, inner mitochondrial membrane, mitochondrial DNA, complex I II III IV, ubiquinone, coenzyme Q, cytochrome c, cytochrome c oxidase, F0 F1 ATP synthase, binding change mechanism, rotary catalysis, ATP yield per glucose, how many ATP per glucose, USMLE step 1, MBBS, medical student
 
 **Settings:** Not made for kids · Category: Education · Language: English
 **Altered content:** **No** for the main video (the owner's own recorded voice). **Yes** for Shorts 1 and 2 (AI text-to-speech voice B, with the disclosure line in their descriptions). **No** for Short 3 (cut from the owner's recording).

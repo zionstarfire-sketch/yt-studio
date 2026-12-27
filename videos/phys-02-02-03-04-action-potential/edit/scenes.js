@@ -1,3 +1,4 @@
+// OUT OF DATE (27 Dec 2026): cued to the old script. Rebuild from the new script.md before rendering.
 // The action potential: graded vs action, the spike step by step, refractory periods, strength–duration (VO01-VO25). Data only: builders live in tools/kit.js.
 // Main look = Notebook. Signature: ONE hand-drawn voltage–time graph (spikeGraph) built phase by phase in Part 2 (VO09, VO11-VO13), back in Part 3 (VO17-VO18) and on the recap.
 // Breaks: Cinema (K.full + K.cine, white ink on Flow/3D) and Case file (VO15).

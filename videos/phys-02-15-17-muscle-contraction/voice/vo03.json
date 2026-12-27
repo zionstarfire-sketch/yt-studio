@@ -1,55 +1,43 @@
 [
  {
-  "text": "Quick recall first. Three questions. Pause if you need to.",
+  "text": "And that explains something you can see under a simple microscope. Muscle has stripes, dark, light, dark, light, all the way along.",
   "who": null,
   "start": 0.0,
-  "end": 4.082
+  "end": 8.98
  },
  {
-  "text": "One. At the nerve terminal, what makes the vesicles release acetylcholine?",
+  "text": "The dark stripe is where the thick threads are. The light stripe is where there are only thin ones. And in the middle of each light stripe there's a line that the thin threads are fixed to. From one of those lines to the next is one unit, and it's called a sarcomere.",
   "who": null,
-  "start": 4.682,
-  "end": 9.171
+  "start": 9.58,
+  "end": 31.212
  },
  {
-  "text": "Two. In myasthenia gravis, what do the antibodies attack?",
+  "text": "So now make it contract in your mind. The thin threads slide in towards the middle. What happens to the dark stripe, and what happens to the light one?",
   "who": null,
-  "start": 9.971,
-  "end": 13.645
- },
- {
-  "text": "Three. From the action potential video: which ion causes the upstroke?",
-  "who": null,
-  "start": 14.445,
-  "end": 18.935
+  "start": 31.812,
+  "end": 43.649
  },
  {
   "pause": true,
-  "start": 19.735,
-  "end": 22.735
+  "start": 44.449,
+  "end": 49.449
  },
  {
-  "text": "One. Calcium, entering through voltage-gated calcium channels.",
+  "text": "The dark one stays the same, because it's just as long as the thick threads, and they don't change. The light one gets narrower, because more of the thin thread is now hidden between the thick ones.",
   "who": null,
-  "start": 22.735,
-  "end": 25.592
+  "start": 49.449,
+  "end": 64.551
  },
  {
-  "text": "Two. The nicotinic acetylcholine receptors on the muscle side.",
+  "text": "So if somebody tells you that the dark band shortens, you don't need to remember the answer. You can check it on your fingers.",
   "who": null,
-  "start": 26.192,
-  "end": 29.865
+  "start": 65.151,
+  "end": 74.947
  },
  {
-  "text": "Three. Sodium, rushing in through voltage-gated sodium channels.",
+  "text": "And each sarcomere only shortens by about half a thousandth of a millimetre. But in a fibre ten centimetres long, there are around forty thousand of them in a row. Together that's two centimetres, and that's enough to lift a cup.",
   "who": null,
-  "start": 30.465,
-  "end": 33.731
- },
- {
-  "text": "So the end plate fires, and an action potential runs along the muscle fibre. Today we follow it inside.",
-  "who": null,
-  "start": 34.331,
-  "end": 42.086
+  "start": 75.547,
+  "end": 92.282
  }
 ]

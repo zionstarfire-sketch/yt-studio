@@ -1,32 +1,32 @@
 [
  {
-  "text": "Part one. Diffusion potentials.",
+  "text": "You could object that if potassium is leaving, the inside number should drop. It ought to go from a hundred and forty to a hundred and thirty, or something like that.",
   "who": null,
   "start": 0.0,
-  "end": 1.633
+  "end": 12.653
  },
  {
-  "text": "Every cell in your body is slightly negative inside. You need two things to make that happen.",
+  "text": "It doesn't, and it's worth seeing why. Electrical forces are enormously strong. You only need to separate a tiny number of charges to make a pull that can hold all of the others.",
   "who": null,
-  "start": 2.233,
-  "end": 9.171
+  "start": 13.253,
+  "end": 26.722
  },
  {
-  "text": "First, a concentration gradient. Potassium is about one hundred and forty millimoles per litre inside the cell, and only about four outside.",
+  "text": "In an ordinary cell, fewer than one in ten thousand potassium ions have to leave. No lab test would ever notice it.",
   "who": null,
-  "start": 9.771,
-  "end": 18.751
+  "start": 27.322,
+  "end": 36.302
  },
  {
-  "text": "Second, a membrane that lets only one ion through. At rest, the membrane is full of potassium leak channels. They're open all the time.",
+  "text": "So the voltage is real, and you can measure it with a very fine electrode, but the concentrations have hardly moved. Keep that in mind, because it comes back when we talk about nerves firing.",
   "who": null,
-  "start": 19.351,
-  "end": 29.147
+  "start": 36.902,
+  "end": 51.188
  },
  {
-  "text": "Gradient plus a selective door. That's all a battery needs.",
+  "text": "So now we know that a cell is a small battery, and that potassium charges it. How strong is the battery?",
   "who": null,
-  "start": 29.747,
-  "end": 33.829
+  "start": 51.788,
+  "end": 60.359
  }
 ]

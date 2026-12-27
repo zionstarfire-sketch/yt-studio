@@ -1,26 +1,37 @@
 [
  {
-  "text": "Part one. Graded potentials and action potentials.",
+  "text": "So sodium rushes in, and in less than half a millisecond the inside goes from negative to positive. From last time, where is it heading? If sodium had all the votes, where would the voltage end up?",
   "who": null,
   "start": 0.0,
-  "end": 2.857
+  "end": 15.102
  },
  {
-  "text": "Here's the problem. One neuron gets inputs from thousands of other cells. Some push it up, some push it down. It has to turn all of that into one decision. Fire, or don't.",
-  "who": null,
-  "start": 3.457,
-  "end": 16.927
+  "pause": true,
+  "start": 15.902,
+  "end": 18.902
  },
  {
-  "text": "So it uses two kinds of signal. Small local ones that add up. And one big one that travels.",
+  "text": "About plus sixty. But if you measure it, it only gets to about plus thirty, and then it turns around. So something stops it halfway.",
   "who": null,
-  "start": 17.527,
-  "end": 25.282
+  "start": 18.902,
+  "end": 29.106
  },
  {
-  "text": "Picture it like this. This is an analogy. A graded potential is a ripple in a pond. Drop a bigger stone, you get a bigger ripple, and it dies away as it spreads. An action potential is a line of dominoes. Once the first one tips, the last one falls just as hard.",
+  "text": "There are two things. The first is in the sodium channel itself. It has a kind of plug on the inside, hanging like a ball on a chain. When the channel opens, the plug starts to swing in, and a fraction of a millisecond later the channel is blocked. So these channels open, and then they shut themselves.",
   "who": null,
-  "start": 25.882,
-  "end": 47.514
+  "start": 29.706,
+  "end": 53.38
+ },
+ {
+  "text": "The second is potassium. It has channels that open with voltage as well, and they got the same signal at threshold. But they're slow, so they're only really open by the time we reach the top.",
+  "who": null,
+  "start": 53.98,
+  "end": 68.673
+ },
+ {
+  "text": "So at the peak, sodium's door is closing and potassium's is opening. The vote is changing hands.",
+  "who": null,
+  "start": 69.273,
+  "end": 76.212
  }
 ]

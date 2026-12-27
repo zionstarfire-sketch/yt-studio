@@ -1,26 +1,31 @@
 [
  {
-  "text": "Acetylcholine is made in the terminal and loaded into vesicles. One terminal holds about three hundred thousand of them.",
+  "text": "So this one chemical runs your muscles, your glands and your gut. Then you find out that it also slows your heart. How can the same molecule make a muscle contract and tell the heart to slow down?",
   "who": null,
   "start": 0.0,
-  "end": 7.755
+  "end": 15.51
  },
  {
-  "text": "Each vesicle holds roughly ten thousand acetylcholine molecules. That's a quantum, a fixed packet.",
-  "who": null,
-  "start": 8.355,
-  "end": 14.069
+  "pause": true,
+  "start": 16.31,
+  "end": 20.31
  },
  {
-  "text": "Even at rest, single vesicles leak out now and then. Each gives a blip of about half a millivolt. A miniature end-plate potential.",
+  "text": "Because the message is only a shape, and it's the receptor that decides what it means. In your hand, acetylcholine opens a door for sodium. In the heart, it fits a different receptor, and that one ends up opening a door for potassium. So the heart cell gets more negative, and it slows.",
   "who": null,
-  "start": 14.669,
-  "end": 24.057
+  "start": 20.31,
+  "end": 41.943
  },
  {
-  "text": "A nerve impulse releases about a hundred and twenty-five vesicles at once. That's over a million molecules, in under a millisecond.",
+  "text": "So you can't really call any messenger exciting or calming until you know which receptor it's landing on.",
   "who": null,
-  "start": 24.657,
-  "end": 33.229
+  "start": 42.543,
+  "end": 49.89
+ },
+ {
+  "text": "The body does have others, and most of them are used in the brain. A few are very small and quick, like glutamate, which usually says yes, and GABA, which usually says no. Dopamine, noradrenaline and serotonin turn whole areas up or down. And some are bigger, like the endorphins. Those are made far away in the cell body and shipped down the axon, so they're slow, and they last.",
+  "who": null,
+  "start": 50.49,
+  "end": 79.061
  }
 ]

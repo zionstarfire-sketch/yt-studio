@@ -1,32 +1,20 @@
 [
  {
-  "text": "So what happens if you strip the myelin?",
+  "text": "So a nerve is only a leaky hose, and the body has two ways to make it carry further. It makes it wider, or it wraps it up. And it only spends that on the messages that can't wait.",
   "who": null,
   "start": 0.0,
-  "end": 3.265
+  "end": 15.918
  },
  {
-  "text": "Current now leaks out through the bare stretch. The next node gets less, and reaches threshold late. Conduction slows. If too much leaks, the node never fires. That's conduction block.",
+  "text": "But the message has reached the end of the wire now, and there's a problem. The wire stops, and the next cell doesn't touch it. There's a gap, and electricity can't cross it. So next time in physiology we'll find out how a nerve gets across, and what happens when a poison cuts one single protein there. The summary sheet for this lesson is free, and the link is in the description.",
   "who": null,
-  "start": 4.065,
-  "end": 16.31
+  "start": 16.518,
+  "end": 45.906
  },
  {
-  "text": "In multiple sclerosis, the immune system attacks central myelin. Patches in the optic nerve blur vision. Patches in the cord cause weakness or numbness. Heat can make symptoms worse for a while, because it makes conduction block more likely.",
+  "text": "See you there.",
   "who": null,
-  "start": 16.91,
-  "end": 32.829
- },
- {
-  "text": "In Guillain-Barré syndrome, the attack hits peripheral myelin, the Schwann cell's. Often a few weeks after an infection. Weakness climbs from the legs upward, and reflexes vanish. If it reaches the breathing muscles, it's an emergency.",
-  "who": null,
-  "start": 33.429,
-  "end": 48.122
- },
- {
-  "text": "Same mechanism, two addresses.",
-  "who": null,
-  "start": 48.722,
-  "end": 50.355
+  "start": 46.506,
+  "end": 47.731
  }
 ]

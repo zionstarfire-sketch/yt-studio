@@ -1,270 +1,133 @@
-# Read-aloud sheet: Script: Skin, fascia, bones, joints and muscles · the toolkit for every region of anatomy (topics 5, 6, 7, 8)
+# Read-aloud sheet: Script: Skin, fascia, bones, joints and muscles, taught as one lecture · the shoulder that keeps coming out (topics 5–8)
 
 Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–20 cm from your mouth, slightly to the side. Say each line once; if you stumble, pause and say the **whole line** again, the edit keeps the last take. Leave a breath between lines. Save as `voice/raw/vo01.m4a`, `vo02.m4a`... (one file per section) or one long `take1.m4a`.
 
 ## VO01
 
-1. Watch a long jumper land. In under a second, hips, knees and ankles fold, and dozens of muscles brake the fall.
-2. Every joint in that landing is doing a different job.
-3. Today you get the toolkit that every region of anatomy uses. Skin, fascia, bone, joints and muscle.
+1. A young woman reaches up and back to pull a bag off a high shelf, and her shoulder slides out of its socket. It's the third time this year. The first time was a hard fall, but this time it was just a bag.
+2. Now think about her hip. It's the same kind of joint, a ball sitting in a socket. It carries her whole weight, and it takes the shock every time she runs. It has never come out, and it almost certainly never will.
+3. So why does the joint that does the heavy work stay in, while the one that only had to lift a bag comes apart?
+4. She's having an operation to fix it. So we'll go in with the surgeon, one layer at a time, and see what's supposed to be holding that shoulder together.
 
 ## VO02
 
-1. By the end of this video you'll be able to do three things.
-2. Name the layers from skin to bone, and say why some cuts heal better.
-3. Sort any bone and any joint, and read the bumps and holes on a bone.
-4. And describe a muscle by its shape, its job and its name.
-5. Four parts, a checkpoint after each, and speed rounds along the way.
+1. The first thing in the way is skin. Pinch the skin on the back of your hand and let go, and it springs back.
+2. The top layer is thin and tough, and it has no blood vessels at all. That's why a paper cut can sting without bleeding. The layer underneath is where the strength is. It's full of tough fibres, and it has the vessels and the nerves.
+3. But those fibres don't run in every direction. Like the grain in wood, they mostly line up one way. About a hundred and sixty years ago, an anatomist called Langer punched small round holes in the skin of dead bodies. The holes didn't stay round. They pulled into slits, all pointing the same way.
+4. So if you're the surgeon and you want a scar that people hardly notice, do you cut across those lines, or along them?
+> [stop: no need to wait, the pause is added in the edit]
+5. You cut along them. If you cut across, the fibres pull the edges apart, and the wound gapes. If you cut along, they lie quietly beside it.
+6. So even the skin is a trade. It has to stretch, and it has to hold.
 
 ## VO03
 
-1. Quick recall from the last anatomy video. Three questions.
-2. One. In the anatomical position, which way do the palms face?
-3. Two. Which plane splits the body into a front part and a back part?
-4. Three. Your palm faces backward, and you turn it to face forward. What's that movement?
+1. Under the skin there's a layer of fat. It's soft and loose, so the skin can slide over whatever's underneath. That's the part you move when you pinch your arm.
+2. Under the fat there's something completely different. It's a tough white sheet, wrapped round the muscles like a tight stocking. It's called the deep fascia, and it hardly stretches at all.
+3. Why would you want something that tight? Because when muscles swell up as they work, the stocking squeezes them, and that helps to push the blood back to the heart. It also sends walls in between the muscles, so each group has its own packet, usually with its own nerve.
+4. But if it can't stretch, that could be a problem. Suppose somebody breaks a leg, and it bleeds inside one of those packets. What happens to the pressure?
 > [stop: no need to wait, the pause is added in the edit]
-5. One. Forward. Anteriorly. Two. The coronal plane, also called frontal. Three. Supination.
-6. Every term today is described from that position.
+5. It climbs, because there's nowhere for the blood to go. Soon it's high enough to squeeze the small vessels shut, and the muscle and nerve start to die inside their own wrapping. That's compartment syndrome, and it's an emergency. The surgeon has to cut the stocking open.
+6. For our patient, the surgeon opens the fascia carefully, and now we can see muscle.
 
 ## VO04
 
-1. Part one. Skin and fascia.
-2. Injections, incisions and burns are all described by depth. So learn the layers in order.
-3. Pinch your forearm. What you lift is skin plus the fat under it.
-4. From the outside in. The epidermis. Stacked cells, toughened with keratin, and no blood vessels. Epi means upon. It sits upon the dermis.
-5. Then the dermis. Mostly collagen and elastic fibres, with the vessels, nerves, hair follicles and sweat glands. In most places, the whole skin is only one to two millimetres thick.
-6. Then the subcutaneous tissue. Fat, with the superficial veins and skin nerves. Older books call it superficial fascia.
-7. If a cut stays in the epidermis, it doesn't bleed. No vessels.
-8. The dermis has a grain. In 1861, Karl Langer punched round holes in skin from donated bodies. The holes pulled into lined-up slits, because the collagen runs one way.
-9. Those are tension lines, also called Langer's or cleavage lines. On the trunk and neck they run across. On the limbs they spiral along the length.
-10. In your exam, write: incisions parallel to tension lines gape less and leave narrower scars.
+1. The big muscle that makes the round shape of your shoulder is lying right in front of us, and next to it is the big chest muscle. The joint is behind them. So do you cut through one?
+2. You'd rather not. A muscle is a bundle of long fibres that only pull along their length, and if you cut across them, they heal with a scar that can't pull. So the surgeon looks for a gap. Between those two muscles there's a natural groove with a vein running in it. If you follow the groove, you can push the muscles apart and get in without cutting either of them.
+3. And this is a good moment to feel why they're shaped differently. In your upper arm, the biceps has long fibres that run from one end to the other. A long fibre can shorten a long way, so it moves your forearm a long distance.
+4. The shoulder muscle has short fibres that come in at an angle, like the barbs on a feather. Lots of short ones fit in the same space. So which one is built for distance, and which one is built for force?
+> [stop: no need to wait, the pause is added in the edit]
+5. Long and straight is for distance, and short and packed is for force. There's the trade again. You can't have the most of both from the same amount of muscle.
 
 ## VO05
 
-1. Below the fat, a tough, shiny sheet wraps the muscles: the deep fascia. It barely stretches.
-2. In a limb, it sends walls in to the bone. Those walls are intermuscular septa, and they split the limb into compartments.
-3. Picture a sleeve with zipped pockets. This is an analogy. Each pocket holds muscles with a similar job and, usually, one nerve. The leg has four. The arm has two: flexors in front, extensors behind.
-4. In your exam, write: deep fascia and septa divide limbs into compartments with shared function and nerve supply.
-5. At the wrist and ankle, it thickens into bands that hold tendons down. Retinacula. Latin for a rope that holds back.
-6. If you damage this. A broken tibia bleeds into a closed compartment. The fascia won't stretch, so pressure climbs until nerves and muscle starve. Compartment syndrome. Classic clue: severe pain on passive stretch. The fix is a fasciotomy, cutting the fascia open.
-7. The flexor retinaculum roofs the carpal tunnel. Squeeze that tunnel, and the median nerve suffers.
+1. Behind them, right across the front of the joint, there's one more muscle in our way. You may never have heard of it. But let me tell you where it goes, and you'll be able to work out what it does.
+2. It starts on the inner face of the shoulder blade, the side that lies against your ribs. It runs forwards, across the front of the shoulder joint, and it's fixed to the front of the upper arm bone.
+3. A muscle can only do one thing. It pulls its two ends together. So put your right hand on the front of your left shoulder, and imagine a rope pulling from there back towards your chest. Which way does your arm turn?
+> [stop: no need to wait, the pause is added in the edit]
+4. It turns inwards, so your hand comes towards your stomach. That's medial rotation. You worked that out without learning it, just from the two ends.
+5. That's how to learn muscles. Don't start with a list of actions. Find out where it starts, where it ends and which side of the joint it crosses, and the action falls out.
+6. And there's a second thing this one does, just by being there. It lies across the front of the ball, so it helps to stop it sliding forwards. Remember that.
 
 ## VO06
 
-1. Exam trap. "The superficial fascia divides the limb into compartments." It sounds tidy. It's wrong.
-2. Superficial fascia is the old name for the fatty layer. The compartment walls come from the deep fascia. Only the deep one builds the pockets.
+1. But that raises a question. If a muscle turns the arm inwards, why doesn't the arm just fly inwards whenever it tightens?
+2. Because there's always another muscle on the opposite side. When one shortens, the other lets go gradually, and that's what makes a movement smooth. The one doing the job is the agonist, and the one that opposes it is the antagonist.
+3. And there are helpers. Try something. Make a tight fist, and look at your wrist. It bent back slightly, without being asked. Now bend your wrist forwards as far as it goes, and try to make the same fist. Why is it so weak?
+> [stop: no need to wait, the pause is added in the edit]
+4. The muscles that close your fingers also cross your wrist. So when your wrist is bent forwards, they're already short, and they've hardly got any pull left for the fingers. Normally the muscles on the back of the forearm stop that happening. They hold the wrist steady, and then the fingers can use all of their pull. Muscles that help like that are called synergists.
+5. Around the shoulder, that holding job is almost everything. Four small muscles sit round the ball like a hand round a cup. Every time you lift your arm, they squeeze the ball into the socket. They're called the rotator cuff, and the one we've just moved aside is one of them.
 
 ## VO07
 
-1. Checkpoint one. Pause and answer.
-2. A surgeon wants the finest scar on the lower abdomen. The cut should run: A, across the tension lines. B, parallel to the tension lines. C, vertically, whatever the lines do. D, the direction doesn't matter.
+1. Now we're down to bone, and bones keep a record of what's been pulling on them.
+2. Run a finger along any bone and you'll find rough places and smooth places. Why would a bone be rough in one spot?
 > [stop: no need to wait, the pause is added in the edit]
-3. It's B. Along the lines, collagen isn't pulled apart, so the edges stay together. On the trunk the lines run across, which is why most caesarean scars are low and horizontal.
+3. Because something is pulling there. Where a tendon is fixed, the bone builds itself up into a lump. So a rough bump means that a rope was attached. A smooth surface means that another bone slides on it. And a hole means that something passes through, a nerve or a vessel.
+4. At the top of the arm bone there are two bumps, a big one and a small one. The muscle we just met is fixed to the small one. And next to them there's a smooth round ball, covered in shiny cartilage. So without knowing a single name, you can tell which part belongs to the joint.
+5. That's all the names of bone markings are. They're words for bigger and smaller bumps, hollows and holes.
 
 ## VO08
 
-1. Speed round. Name each picture. Two seconds.
-2. One. The top layer of skin.
+1. And if you cut that bone open, you'd see the same trade once more. A bone has to be strong, but you have to carry it around all day.
+2. So the shaft is a tube. The wall is hard, compact bone, and the middle is hollow and filled with marrow. A tube is nearly as hard to bend as a solid rod, and it's much lighter. At the ends, where the load comes in from different directions, the inside is a honeycomb of little struts.
+3. And it's alive. The skin around the bone, the periosteum, is full of nerves, which is why a kick on the shin is so painful. It can also build new bone, so that's where a lot of the healing comes from.
+4. In a child, there's one more thing near the end, a thin plate of cartilage where the bone grows longer. So if a child breaks a bone right through that plate, what would you worry about?
 > [stop: no need to wait, the pause is added in the edit]
-3. Two. This yellow, fatty layer.
-> [stop: no need to wait, the pause is added in the edit]
-4. Three. This band across the front of the wrist.
-> [stop: no need to wait, the pause is added in the edit]
-5. Four. This closed pocket of muscles.
-> [stop: no need to wait, the pause is added in the edit]
-6. Five. From last time. This arm, moving out to the side.
-> [stop: no need to wait, the pause is added in the edit]
-7. Answers. Epidermis. Subcutaneous tissue. Flexor retinaculum. A compartment. Abduction.
+5. You'd worry that it stops growing, or that one side grows and the other doesn't. In an adult the plate has turned to bone, so that worry is gone.
 
 ## VO09
 
-1. Part two. The skeleton.
-2. An adult has two hundred and six bones. Today you learn to sort them.
-3. First sort: the axis. The axial skeleton is the central pillar: skull, vertebral column, ribs and sternum, plus the hyoid and ear bones. Eighty bones.
-4. The appendicular skeleton hangs off it. The limbs, plus the girdles that attach them. One hundred and twenty-six.
-5. Second sort: shape. Long, short, flat, irregular and sesamoid. Mnemonic: Little Sheep Find Interesting Seeds.
-6. Long means longer than wide, not big: finger bones are long bones. Short bones are cubes, like the carpals. Flat bones protect, like the skull roof. Irregular fits nothing else, like a vertebra.
-7. Sesamoid comes from sesame seed: a bone inside a tendon. The patella is the biggest.
+1. And now we've reached the joint. A joint is just a place where two bones meet, and the question for every one of them is how much it should move.
+2. The bones on the top of your skull meet too, but you don't want them to move at all, because there's a brain underneath. So they're stitched together with short, tough fibres.
+3. The bones in your spine need to give a little, so between them there's a pad of cartilage. It bends slightly and it soaks up shock.
+4. But your shoulder has to swing. If you tie two bones together with fibre or glue them with cartilage, they'll never do that. So what would you put between them?
+> [stop: no need to wait, the pause is added in the edit]
+5. You'd put in a space. The two ends are covered in smooth cartilage, and there's a thin film of slippery fluid between them. A sleeve goes round the outside to keep it all in. That's a synovial joint, and it moves beautifully.
+6. But look at what you've given up. In the skull, the bones hold each other. Here, nothing fixes one bone to the other except that sleeve and whatever's around it.
 
 ## VO10
 
-1. Now the bumps and holes. Examiners love handing you a bone and asking, "what's this?" One rule does most of the work. Rough for ropes, smooth for joints, holes for cables.
-2. Rough markings are where tendons and ligaments pull. A small one is a tubercle. A bigger one, a tuberosity. Tuber is Latin for a lump. A projection is a process. A ridge is a crest.
-3. Smooth, rounded markings make joints. A condyle, from the Greek for knuckle. The bump just above it is an epicondyle, for attachments, not the joint.
-4. A foramen is a hole for nerves and vessels. A fossa is a shallow hollow. Latin for a ditch.
-5. Use it. The rough bump where biceps pulls on the radius? Rough means rope. The radial tuberosity.
-6. Hit your medial epicondyle, the funny bone, and the tingle is the ulnar nerve running behind it.
+1. So once there's a space, what decides which way a joint can move? It's mostly the shape of the ends.
+2. Your elbow is like a door hinge. A rounded bar sits in a groove, so it bends one way and nothing else. Your knuckles are oval, so they bend, and they also go a bit from side to side.
+3. And if you want to go in every direction, you need a ball in a cup. That's your hip, and that's your shoulder. So why aren't they the same?
+4. Hold your fist inside your other hand, and wrap your fingers right round it. That's your hip. The socket is deep, and it covers about half of the ball. Then there are thick ligaments around it, among the strongest in the body. You can move your fist, but you can't pull it out.
+5. Now put your fist on your flat palm. That's your shoulder. The socket is shallow, and it only touches about a third of the ball at any moment. People say it's like a golf ball sitting on a tee. Now swing your fist around. What did you gain, and what did you lose?
+> [stop: no need to wait, the pause is added in the edit]
+6. You gained almost complete freedom, and you lost the grip.
 
 ## VO11
 
-1. Let's open a long bone.
-2. The shaft is the diaphysis. The ends are the epiphyses. The flared zone between them is the metaphysis.
-3. The shaft wall is compact bone, thick and solid. The ends are spongy bone, a honeycomb of struts. Inside the shaft is the medullary cavity. In adults it holds yellow, fatty marrow; red, blood-forming marrow sits in spongy bone.
-4. In a child, a thin plate of hyaline cartilage sits between epiphysis and metaphysis: the epiphyseal plate, where growth in length happens. By the late teens or early twenties it becomes an epiphyseal line.
-5. If you break through this plate in a child, that bone may grow short or crooked.
-6. Around the outside is the periosteum. Peri, around. Osteon, bone. A tough fibrous outer layer, and an inner layer that makes bone. It covers everything except the joint surfaces. And it's full of nerves, so a kick to the shin really hurts.
-7. Blood supply. A nutrient artery enters through the nutrient foramen to feed the marrow and inner wall. Periosteal arteries feed the outer wall.
-8. Which way does the nutrient canal point? To the elbow I go, from the knee I flee.
+1. So a shoulder can't rely on its shape. It depends on soft things instead. There's a rim of tough cartilage around the edge of the socket, which makes it a bit deeper. There's the sleeve, which is thicker at the front. And there's the cuff of muscles, squeezing the ball in.
+2. Now remember what she was doing. Her arm was up, and out, and turned back. In that position the ball pushes forwards. The muscle at the front has slid up out of the way, and the weakest part of the sleeve is left on its own, low down at the front.
+3. So the first time, when she fell, the ball burst out forwards. What did it tear on the way?
+> [stop: no need to wait, the pause is added in the edit]
+4. It tore the rim off the front of the socket, and the sleeve with it. And cartilage has hardly any blood supply, so it didn't grow back in the right place.
+5. After that, the front of the cup was missing its edge. The second time took less force, and the third time only took a bag.
+6. So the surgeon isn't going to carve her a new socket. They're going to fix that torn rim back on to the bone, so the cup gets its edge back, and tighten the sleeve. And then the muscles need months of training, because they're the part that she can make stronger.
 
 ## VO12
 
-1. Exam trap. "The clavicle, scapula and hip bone belong to the axial skeleton." They feel central. They're not.
-2. They're girdles, and girdles are appendicular: they hang the limbs on the axis. The sacrum is axial. The hip bone beside it isn't.
+1. So now you explain it to her. She asks you, why does my shoulder come out, when my hip never does? Say it the way you'd say it to a patient.
+> [stop: no need to wait, the pause is added in the edit]
+2. Here's roughly what I'd hope for. Both are a ball in a socket. Your hip has a deep socket and very strong ligaments, so it's stable, but it can't move as far. Your shoulder has a shallow socket, so it can move almost anywhere, and it needs a rim, a sleeve and muscles to keep the ball in place. The first injury tore the rim and stretched the sleeve, so now there's less to stop it.
+3. If you said that the shoulder is badly designed, I'd disagree with you. Try throwing a ball with a hip.
 
 ## VO13
 
-1. Checkpoint two. Pause and answer.
-2. A twelve-year-old breaks the lower femur through the epiphyseal plate. The main long-term worry? A, loss of the periosteum. B, the femur may not grow normally in length. C, red marrow stops making blood. D, the nutrient artery is cut.
+1. Now the names, so you get the marks.
+2. The skin has an epidermis and a dermis, and beneath them is the subcutaneous tissue, or superficial fascia. Cutting along the tension lines leaves a finer scar.
+3. The adult skeleton has two hundred and six bones. Eighty are axial, and a hundred and twenty-six are appendicular, and the girdles count as appendicular.
+4. The shaft of a long bone is the diaphysis, the end is the epiphysis, and the metaphysis is between them.
+5. Joints are fibrous, like the sutures. Or they're cartilaginous, and those are primary, like the growth plate, or secondary, like the discs and the pubic symphysis. Or they're synovial.
+6. There are six synovial shapes, and this list you do have to learn. Plane, hinge, pivot, condyloid, saddle, and ball and socket. Please Help People Carry Shopping Bags.
+7. And the exam sentence for today is that stability and mobility are inversely related.
+8. One last question. A child has a sore knee, but the knee is completely normal. The nerves that supply the knee also supply another joint. Which joint would you examine?
 > [stop: no need to wait, the pause is added in the edit]
-3. It's B. The plate is where the bone grows in length. Damage it in a child, and the leg can end up short or angled. The nutrient artery enters the shaft, far from the plate.
+9. The hip. A nerve that supplies a joint also supplies the muscles that move it and the skin over them, and that's called Hilton's law. The hip and the knee share nerves, so hip pain can be felt in the knee.
 
 ## VO14
 
-1. Speed round two. Name it.
-2. One. The shaft of this bone.
-> [stop: no need to wait, the pause is added in the edit]
-3. Two. This thin cartilage line in a child's femur.
-> [stop: no need to wait, the pause is added in the edit]
-4. Three. This hole, with an artery going in.
-> [stop: no need to wait, the pause is added in the edit]
-5. Four. The kneecap's type of bone.
-> [stop: no need to wait, the pause is added in the edit]
-6. Five. From part one. This tough sheet over the muscles.
-> [stop: no need to wait, the pause is added in the edit]
-7. Answers. Diaphysis. Epiphyseal plate. Nutrient foramen. Sesamoid. Deep fascia.
-
-## VO15
-
-1. Part three. Joints.
-2. The type of joint tells you how far it moves, and how it gets injured.
-3. Sort joints by what holds the bones together. Fibrous, cartilaginous, or synovial, with a fluid-filled cavity.
-4. Fibrous joints barely move. Sutures join skull bones. A syndesmosis ties bones with a ligament or sheet, like the membrane between radius and ulna. A gomphosis is a tooth in its socket. Gomphos is Greek for a bolt. Mnemonic: Stitch, Strap, Socket.
-5. Cartilaginous joints come in two. Primary use hyaline cartilage, like the growth plate, mostly temporary. Secondary use fibrocartilage in the midline: symphyses, like the pubic symphysis and intervertebral discs.
-6. Primary, plate. Secondary, symphysis.
-
-## VO16
-
-1. Synovial joints really move. Each has articular cartilage, a cavity with synovial fluid, and a capsule lined by synovial membrane.
-2. Now the six types. This is an analogy: a door hinge swings one way, a ball in a cup turns any way. The shape of the surfaces sets the number of axes.
-3. Mnemonic, in order of axes. Please Help People Carry Shopping Bags. Zero, one, one, two, two, three.
-4. Plane. Flat surfaces that glide. The acromioclavicular joint. No real axis.
-5. Hinge. One axis, bending and straightening. The elbow and the finger joints.
-6. Pivot. One axis, rotation. The atlas turning around the dens of the axis.
-7. Condyloid. An oval in an oval. Two axes. The wrist and your knuckles.
-8. Saddle. Two saddles crossed. Two axes. The base of the thumb.
-9. Ball and socket. Three axes. The shoulder and the hip.
-10. In your exam, write the type, the axes and one example.
-
-## VO17
-
-1. Here's the trade-off. The more a joint moves, the less stable it is.
-2. Three things hold a joint: bone shape, ligaments and muscles.
-3. Shoulder versus hip. Both ball and socket. The shoulder's socket is shallow. This is an analogy: a golf ball on a tee. It moves the most, and dislocates most often, usually forwards.
-4. The hip has a deep socket and very strong ligaments. It usually takes a car crash to dislocate it.
-5. In your exam, write: stability and mobility are inversely related.
-6. One last joint rule: Hilton's law. The nerve to a joint also supplies the muscles that move it, and the skin over their attachments.
-7. Why? A damaged joint sends pain along that nerve, and the same nerve tightens the muscles around it. A built-in splint.
-
-## VO18
-
-1. Viva question. Answer out loud before I do.
-2. A seven-year-old limps with knee pain, but the knee is normal. Using Hilton's law, what else should be examined, and why?
-> [stop: no need to wait, the pause is added in the edit]
-3. Three marking points.
-4. One. Hilton's law: the nerve to a joint also supplies the muscles moving it and the skin over their attachments.
-5. Two. The obturator and femoral nerves supply both the hip and the knee.
-6. Three. So pain from the hip can be felt in the knee. Knee pain in a child? Examine the hip too.
-
-## VO19
-
-1. Exam trap. "The pubic symphysis is a fibrous joint." Or, "the joint between two vertebral bodies is synovial." Both wrong.
-2. They're symphyses: secondary cartilaginous joints. Fibrocartilage, in the midline, a little movement and a lot of strength. Sym, together. Physis, growth.
-
-## VO20
-
-1. Checkpoint three. Pause and answer.
-2. You shake your head to say no. Which joint does most of that movement? A, the atlanto-occipital joint. B, the median atlanto-axial joint. C, the intervertebral discs. D, the temporomandibular joint.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's B. The atlas turns around the dens of the axis: a pivot, one axis. Nodding yes happens mostly at the atlanto-occipital joint. Yes at the atlas, no at the axis.
-
-## VO21
-
-1. Speed round three. Name it.
-2. One. A tooth in its socket.
-> [stop: no need to wait, the pause is added in the edit]
-3. Two. The base of the thumb.
-> [stop: no need to wait, the pause is added in the edit]
-4. Three. This joint between the two pubic bones.
-> [stop: no need to wait, the pause is added in the edit]
-5. Four. From part two. This membrane around the bone.
-> [stop: no need to wait, the pause is added in the edit]
-6. Five. From part one. This layer, with collagen, vessels and hair follicles.
-> [stop: no need to wait, the pause is added in the edit]
-7. Answers. Gomphosis. Saddle. Pubic symphysis, a secondary cartilaginous joint. Periosteum. Dermis.
-
-## VO22
-
-1. Part four. Skeletal muscle.
-2. Know where a muscle attaches, and you can work out what it does.
-3. A fleshy belly attaches to bone by a tendon. A flat, sheet-like tendon is an aponeurosis.
-4. The end that usually stays still is the origin, usually proximal. The end that moves is the insertion. Many books now say proximal and distal attachments.
-5. Use it. Biceps crosses the front of the elbow to the radial tuberosity, that rough bump from part two. So it bends the elbow.
-6. Shapes, fast. Five Penguins Carry Cold Fish. Fusiform, pennate, circular, convergent and flat.
-7. Fusiform is a spindle, like biceps. Pennate, from penna, a feather: short fibres slanting into a tendon, like deltoid. Circular closes an opening, like orbicularis oris. Convergent fans to a point, like pectoralis major. Flat is a sheet, like external oblique.
-8. Pennate packs in more fibres: more force, less range.
-
-## VO23
-
-1. Muscles never work alone. Make a fist, and four roles switch on.
-2. The agonist, or prime mover, makes the movement: the long finger flexors.
-3. The antagonist, the finger extensors, relaxes so the fist can close.
-4. Synergists cancel unwanted movement. The finger flexors also cross the wrist and would bend it. So the wrist extensors hold it straight. Try a fist with your wrist bent. It's weak.
-5. Fixators steady the base. Shoulder and elbow muscles hold the arm firm.
-6. Mnemonic: Mover, Opposer, Helper, Holder. Agonist, antagonist, synergist, fixator.
-7. Roles change. Biceps is the agonist bending the elbow, the antagonist straightening it.
-
-## VO24
-
-1. Most muscle names are descriptions. Decode them for free facts.
-2. Seven clues. Some Students Learn New Anatomy After Dinner. Shape, size, location, number of heads, attachments, action and direction of fibres.
-3. Deltoid, from the Greek letter delta. Maximus, longus, brevis. Tibialis anterior. Biceps, triceps. Sternocleidomastoid: sternum, clavicle, mastoid. Flexor, supinator. Rectus, straight. Oblique, slanted.
-4. Use it. Extensor carpi radialis longus. Extensor, it extends. Carpi, the wrist. Radialis, on the radial side. Longus, the long one. Four facts from one name.
-5. One name origin to keep. Sartorius, from sartor, a tailor. It helps you sit cross-legged, like tailors sewing.
-
-## VO25
-
-1. Exam trap. "The origin of a muscle never moves." Wrong.
-2. That's the usual case, not a law. In a pull-up, your hands are fixed and latissimus dorsi pulls your trunk up. The so-called origin moves.
-3. In your exam, write: the proximal attachment is usually more fixed, but either attachment can move. That's a reverse action.
-
-## VO26
-
-1. Checkpoint four. Pause and answer.
-2. You clench your fist hard. The wrist extensors contract to stop the wrist from bending. What's their role? A, agonist. B, antagonist. C, synergist. D, fixator.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's C, synergist. The finger flexors cross the wrist, and the wrist extensors cancel that unwanted flexion. A fixator steadies the base, further up.
-
-## VO27
-
-1. Last speed round, from part four.
-2. One. A spindle-shaped muscle.
-> [stop: no need to wait, the pause is added in the edit]
-3. Two. A feather-shaped muscle.
-> [stop: no need to wait, the pause is added in the edit]
-4. Three. The muscle that makes the movement.
-> [stop: no need to wait, the pause is added in the edit]
-5. Four. The muscle that cancels an unwanted movement.
-> [stop: no need to wait, the pause is added in the edit]
-6. Five. Biceps, triceps. Which naming clue?
-> [stop: no need to wait, the pause is added in the edit]
-7. Fusiform. Pennate. Agonist. Synergist. Number of heads.
-8. The recap page. Epidermis, dermis, subcutaneous tissue. Deep fascia builds compartments. Cut along tension lines. Eighty axial, one hundred and twenty-six appendicular. Rough for ropes, smooth for joints, holes for cables.
-9. Please Help People Carry Shopping Bags: zero, one, one, two, two, three. More mobility, less stability. Mover, Opposer, Helper, Holder. Screenshot this page.
-10. Sixty new terms today. Add the fifty from video one, and that's a hundred and ten in your bank.
-11. The full mnemonic sheet for this video is free. Link in the description.
-
-## VO28
-
-1. Final question for the comments. One person's shoulder has dislocated three times, but their hip never has. Using bone shape, ligaments and muscles, explain why.
-2. Next in anatomy: the cardiovascular, lymphatic and nervous systems overview.
-3. See you there.
+1. So it was the same trade all the way in. Skin, fascia, muscle and bone each give up something so that you can move, and still hold together. The shoulder gave up the most, and in return you can reach nearly everything.
+2. So next time you meet a joint, don't start with its name. Ask how far it moves, and then ask what's stopping it from coming apart.
+3. Next time in anatomy, we'll follow the things that run through all these layers, the vessels and the nerves. The summary sheet for this lesson is free, and the link is in the description.
+4. See you there.

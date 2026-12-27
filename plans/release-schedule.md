@@ -47,12 +47,19 @@ Videos 2–3's per-video practice exams are already made: hold them back, or pos
 | 1 | Foundations | 1–3 | done | done | done | delivered |
 | 2 | Cell & membrane | 4–5 | done (owner fact-check pending) | done | done | main, 6 Shorts, practice exam delivered (exam reviewed) |
 | 3 | Transport I: diffusion, Fick, channels & carriers | 6–7 | done (owner fact-check pending) | done | done | main delivered (15:38) · Shorts + exam in the queue |
-| 4 | Transport II: pumps, secondary active, vesicles | 8, 9, 11 | done (Lecture v2; owner fact-check pending) | done | owner to record | — |
+| 4 | Transport II: pumps, secondary active, vesicles | 8, 9, 11 | done (Lecture v2; owner fact-check pending) | done | recorded | delivered |
 | 5 | Water: osmosis, tonicity, cell volume | 10, 18 | done (Lecture v2; owner fact-check pending) | done | recorded 25 Dec, redos in; rendered 25 Dec with 3 Shorts, Spotify episode and captions | — |
-| 6 | Junctions and signalling | 12–14 | rewritten as a lecture 25 Dec (owner fact-check pending) | prompts ready | owner to record | — |
-| 7 | Membrane potentials | 15–17 | done (Lecture v2; owner fact-check pending) | prompts ready | owner to record | — |
-| 8 | Nerve & Muscle 1: the action potential | N&M 2–4 | done (Lecture v2; owner fact-check pending) | prompts ready | owner to record | — |
-| 9 | Nerve & Muscle 2: nerve conduction, myelin, fibre types | N&M 1, 5–7 | — | prompts ready | — | — |
-| 10 | Biochemistry · Bioenergetics I: free energy, ATP, redox | BCM 4: 1–3 | rewritten as a lecture 25 Dec | prompts ready | — | — |
+| 6 | Biochemistry 1 · Bioenergetics I: free energy, ATP, redox | BCM 4: 1–3 | rewritten as a lecture 25 Dec (owner fact-check pending) | in `clips/` | owner to record | ready, placeholder timings |
+| 7 | Junctions and signalling | 12–14 | rewritten as a lecture 25 Dec (owner fact-check pending) | in `clips/` | owner to record | ready, placeholder timings |
+| 8 | Anatomy 1 · Terminology | ANA 1: 1–4 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
+| 9 | Membrane potentials | 15–17 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
+| 10 | Nerve & Muscle 1: the action potential | N&M 2–4 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
+| 11 | Biochemistry 2 · PDH and the Krebs cycle | BCM 4: 4–6 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
+| 12 | Nerve & Muscle 2: nerve conduction, myelin, fibre types, injury | N&M 1, 5–8 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
+| 13 | Anatomy 2 · Skin, skeleton, joints, muscles | ANA 1: 5–8 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
+| 14 | Nerve & Muscle 3: the synapse | N&M 9–11 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
+| 15 | Nerve & Muscle 4: neurotransmitters and the NMJ | N&M 12–14 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
+| 16 | Biochemistry 3 · ETC and ATP synthase | BCM 4: 7–9 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
+| 17 | Nerve & Muscle 5: muscle contraction | N&M 15–17 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
 
-Flow prompts for videos 6–10: `plans/flow-prompts-next-12.md`.
+Flow prompts: `plans/flow-prompts-next-12.md`.

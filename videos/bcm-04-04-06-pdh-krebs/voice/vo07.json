@@ -1,38 +1,43 @@
 [
  {
-  "text": "Three enzymes need five cofactors. This is the most tested list in the whole topic.",
+  "text": "But where's the energy? The carbon dioxide is just the empty packaging. What we want is the electrons, and they're being taken off all the way round.",
   "who": null,
   "start": 0.0,
-  "end": 6.122
+  "end": 11.02
  },
  {
-  "text": "Tender Loving Care For Nancy.",
+  "text": "When the six becomes five, a carbon leaves and a taxi drives off full. When the five becomes four, it's the same, another carbon and another taxi.",
   "who": null,
-  "start": 6.722,
-  "end": 8.763
+  "start": 11.62,
+  "end": 22.641
  },
  {
-  "text": "T, thiamine pyrophosphate, on E one. L, lipoic acid, on E two. C, coenzyme A, which takes the acetyl. F, FAD, and N, NAD, both on E three.",
+  "text": "Now there are four carbons, but they're not in the right shape to start again. So the rest of the way round, the cell rearranges them, and it takes more electrons as it goes. One pair goes to FAD, which is a slightly different taxi, and one more pair goes to NAD.",
   "who": null,
-  "start": 9.363,
-  "end": 20.792
+  "start": 23.241,
+  "end": 44.465
  },
  {
-  "text": "Four come from B vitamins. Thiamine is B one. Riboflavin, B two, makes FAD. Niacin, B three, makes NAD. Pantothenic acid, B five, makes coenzyme A.",
+  "text": "And somewhere in the middle, one step lets go of enough energy to make one GTP, which is worth the same as an ATP.",
   "who": null,
-  "start": 21.392,
-  "end": 32.004
+  "start": 45.065,
+  "end": 54.861
  },
  {
-  "text": "So the vitamins are one, two, three and five. Everything up to five, except four. Lipoic acid is the odd one out. Your body makes its own.",
+  "text": "So let's count one turn. That's three NAD taxis, one FAD, one GTP, and two carbon dioxides. Did you notice how little ATP we made?",
   "who": null,
-  "start": 32.604,
-  "end": 43.624
+  "start": 55.461,
+  "end": 65.665
  },
  {
-  "text": "Keep this list. Another enzyme with the exact same five turns up in part two.",
+  "pause": true,
+  "start": 66.465,
+  "end": 69.465
+ },
+ {
+  "text": "We made one. That surprises everybody, because this is supposed to be the centre of energy metabolism. But the roundabout doesn't really make ATP. It fills taxis, and the taxis are worth a lot. When they're emptied later on, each NAD gives about two and a half ATP, and the FAD gives about one and a half. So one turn is worth about ten.",
   "who": null,
-  "start": 44.224,
-  "end": 50.347
+  "start": 69.465,
+  "end": 95.588
  }
 ]

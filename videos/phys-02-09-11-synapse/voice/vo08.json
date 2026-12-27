@@ -1,38 +1,43 @@
 [
  {
-  "text": "Step three. The transmitter crosses the cleft by diffusion and binds receptors on the postsynaptic membrane. There are two families.",
+  "text": "So now, think about his motor neurons. All day long they're getting yes messages, from the brain, from the skin, from the muscles themselves. And next to them there are small neurons whose only job is to say no. They're the drain.",
   "who": null,
   "start": 0.0,
-  "end": 8.163
+  "end": 17.143
  },
  {
-  "text": "Ionotropic receptors are the channel. The transmitter binds, the channel opens, and ions flow within about a millisecond. Nicotinic acetylcholine receptors work like this.",
+  "text": "The poison gets into the ends of his nerves out in the body. Then it's carried backwards up the inside of the axon, all the way to the spinal cord, or to the brainstem if it's a nerve to the jaw. That takes days. Then it crosses over into those small neurons, and it cuts their zips. So who has gone silent?",
   "who": null,
-  "start": 8.763,
-  "end": 18.559
+  "start": 17.743,
+  "end": 43.049
  },
  {
-  "text": "Metabotropic receptors are G-protein coupled. The transmitter binds, a G protein switches on, and it opens a separate channel or changes a second messenger. Slower, tens to hundreds of milliseconds, but longer lasting. Muscarinic receptors are the classic example.",
-  "who": null,
-  "start": 19.159,
-  "end": 35.078
+  "pause": true,
+  "start": 43.849,
+  "end": 48.849
  },
  {
-  "text": "You've met this order before. I Get Kinda Nervous. Ion channel is fastest. G protein next.",
+  "text": "The ones that say no. The motor neurons can still release their message perfectly well. But somebody has blocked the drain, and all the taps are still running.",
   "who": null,
-  "start": 35.678,
-  "end": 42.208
+  "start": 48.849,
+  "end": 60.278
  },
  {
-  "text": "Memory trick for today. Ionotropic: it IS the channel. Metabotropic: it sends a Message.",
+  "text": "So the bath overflows, and it keeps overflowing. Every ordinary little yes is now enough. That's why a slammed door sets off his whole body.",
   "who": null,
-  "start": 42.808,
-  "end": 48.522
+  "start": 60.878,
+  "end": 71.082
  },
  {
-  "text": "In your exam, write: ionotropic receptors are ligand-gated ion channels giving fast, brief responses. Metabotropic receptors act through G proteins, giving slower, longer-lasting responses.",
+  "text": "And something else is lost. When you bend your elbow, a no message is sent to the muscle on the other side, so that it lets go. In him, that message never arrives. So both sides pull at once, and that's why he's rigid, and why it hurts so much.",
   "who": null,
-  "start": 49.122,
-  "end": 58.918
+  "start": 71.682,
+  "end": 92.09
+ },
+ {
+  "text": "And the jaw goes early, because the nerves to it are short, so the poison doesn't have so far to travel.",
+  "who": null,
+  "start": 92.69,
+  "end": 101.261
  }
 ]

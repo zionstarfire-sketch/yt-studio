@@ -1,38 +1,37 @@
 [
  {
-  "text": "Part one. Neurons and glia.",
+  "text": "Picture a garden hose, an old one, with little holes all along it. You turn on the tap, and at the near end there's plenty of pressure. But water leaks out all the way down, so at the far end it only drips.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 17.551
  },
  {
-  "text": "A neuron has four jobs. Receive. Add up. Send. Hand over. Each part of the cell does one of them.",
+  "text": "An axon is like that. The charge is meant to run along the inside, but the membrane isn't perfect, and some of it leaks out.",
   "who": null,
-  "start": 2.641,
-  "end": 10.804
+  "start": 18.151,
+  "end": 28.355
  },
  {
-  "text": "Dendrites receive. The soma, the cell body, makes the proteins. The axon hillock adds up and decides. It's packed with sodium channels, so it has the lowest threshold.",
+  "text": "And the hose is stretchy as well. Before the pressure can move on, it has to fill out each bit of the wall. The membrane does that too, because it soaks up charge before its voltage changes. So the push gets weaker with distance, and it gets delayed as well.",
   "who": null,
-  "start": 11.404,
-  "end": 22.833
+  "start": 28.955,
+  "end": 49.363
  },
  {
-  "text": "The axon sends. And the terminals hand over, to the next cell.",
+  "text": "So if I gave you that hose, and I wanted more water at the far end and I wanted it sooner, what would you do to it?",
   "who": null,
-  "start": 23.433,
-  "end": 28.331
+  "start": 49.963,
+  "end": 60.984
  },
  {
-  "text": "By shape, there are three. Multipolar, like your motor neurons. Bipolar, in the retina. And pseudounipolar, one stalk that splits in two. Those are sensory neurons, in the dorsal root ganglion.",
-  "who": null,
-  "start": 28.931,
-  "end": 41.584
+  "pause": true,
+  "start": 61.784,
+  "end": 66.784
  },
  {
-  "text": "By job, they're sensory, motor, or interneurons in between.",
+  "text": "Most people say a wider hose, or wrap some tape round it. Those are the only two answers that nature found, and your body uses both of them.",
   "who": null,
-  "start": 42.184,
-  "end": 45.857
+  "start": 66.784,
+  "end": 78.212
  }
 ]

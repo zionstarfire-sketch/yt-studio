@@ -1,38 +1,48 @@
 [
  {
-  "text": "Part two. The neuromuscular junction.",
+  "text": "Anaesthetists use this junction on purpose. For some operations they need the muscles to be completely loose, so they block the door, and there are two very different ways to do it.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 13.061
  },
  {
-  "text": "In the brain, one neuron listens to thousands of inputs and adds them up. Your muscle can't work like that. When a motor neuron fires, the muscle fibre has to fire. Every time.",
+  "text": "One is to put something in the lock that fits, but doesn't turn. That's how curare works, the poison that hunters in South America put on their arrows. It sits in the receptor and does nothing. The other way is to use something that does turn the lock, and then won't leave. That's succinylcholine. It's two acetylcholine molecules joined together, and the enzyme in the gap can't cut it.",
   "who": null,
-  "start": 2.641,
-  "end": 16.11
+  "start": 13.661,
+  "end": 41.824
  },
  {
-  "text": "So this synapse is built for reliability. One spike in the nerve gives one spike in the muscle fibre.",
+  "text": "The first patient just goes loose. What would you see in the second one, before they go loose?",
   "who": null,
-  "start": 16.71,
-  "end": 24.465
+  "start": 42.424,
+  "end": 49.771
  },
  {
-  "text": "Here's the layout. The motor axon loses its myelin and spreads into terminal branches over the muscle fibre. That patch of muscle membrane is the motor end plate.",
-  "who": null,
-  "start": 25.065,
-  "end": 36.494
+  "pause": true,
+  "start": 50.571,
+  "end": 54.571
  },
  {
-  "text": "Between them is the synaptic cleft, about twenty to thirty nanometres wide.",
+  "text": "You'd see twitches, because the door really does open. Then the sodium channels plug, and the muscle goes quiet. You've just seen that with the insecticide.",
   "who": null,
-  "start": 37.094,
-  "end": 41.992
+  "start": 54.571,
+  "end": 65.184
  },
  {
-  "text": "Under the terminal, the muscle membrane is folded into junctional folds. More membrane, more room for receptors. The nicotinic receptors pack the crests of the folds. Acetylcholinesterase sits in the cleft, anchored in the basal lamina.",
+  "text": "So now the operation is over, and you want the muscles back. You have a drug that slows the enzyme. Which patient can you give it to?",
   "who": null,
-  "start": 42.592,
-  "end": 57.286
+  "start": 65.784,
+  "end": 76.804
+ },
+ {
+  "pause": true,
+  "start": 77.604,
+  "end": 81.604
+ },
+ {
+  "text": "The first one. More acetylcholine can push the curare out of the locks. In the second one, the doors are already stuck open, and more acetylcholine would only make that worse. That one simply has to wear off.",
+  "who": null,
+  "start": 81.604,
+  "end": 97.114
  }
 ]

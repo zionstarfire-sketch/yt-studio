@@ -1,25 +1,61 @@
 [
  {
-  "text": "Checkpoint two. Pause and answer.",
+  "text": "Now the names, so you get the marks.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 3.265
  },
  {
-  "text": "A twelve-year-old breaks the lower femur through the epiphyseal plate. The main long-term worry? A, loss of the periosteum. B, the femur may not grow normally in length. C, red marrow stops making blood. D, the nutrient artery is cut.",
+  "text": "The skin has an epidermis and a dermis, and beneath them is the subcutaneous tissue, or superficial fascia. Cutting along the tension lines leaves a finer scar.",
   "who": null,
-  "start": 2.641,
-  "end": 18.967
+  "start": 3.865,
+  "end": 14.886
+ },
+ {
+  "text": "The adult skeleton has two hundred and six bones. Eighty are axial, and a hundred and twenty-six are appendicular, and the girdles count as appendicular.",
+  "who": null,
+  "start": 15.486,
+  "end": 25.69
+ },
+ {
+  "text": "The shaft of a long bone is the diaphysis, the end is the epiphysis, and the metaphysis is between them.",
+  "who": null,
+  "start": 26.29,
+  "end": 34.453
+ },
+ {
+  "text": "Joints are fibrous, like the sutures. Or they're cartilaginous, and those are primary, like the growth plate, or secondary, like the discs and the pubic symphysis. Or they're synovial.",
+  "who": null,
+  "start": 35.053,
+  "end": 46.89
+ },
+ {
+  "text": "There are six synovial shapes, and this list you do have to learn. Plane, hinge, pivot, condyloid, saddle, and ball and socket. Please Help People Carry Shopping Bags.",
+  "who": null,
+  "start": 47.49,
+  "end": 58.918
+ },
+ {
+  "text": "And the exam sentence for today is that stability and mobility are inversely related.",
+  "who": null,
+  "start": 59.518,
+  "end": 65.233
+ },
+ {
+  "text": "One last question. A child has a sore knee, but the knee is completely normal. The nerves that supply the knee also supply another joint. Which joint would you examine?",
+  "who": null,
+  "start": 65.833,
+  "end": 78.078
  },
  {
   "pause": true,
-  "start": 19.567,
-  "end": 22.567
+  "start": 78.878,
+  "end": 83.878
  },
  {
-  "text": "It's B. The plate is where the bone grows in length. Damage it in a child, and the leg can end up short or angled. The nutrient artery enters the shaft, far from the plate.",
+  "text": "The hip. A nerve that supplies a joint also supplies the muscles that move it and the skin over them, and that's called Hilton's law. The hip and the knee share nerves, so hip pain can be felt in the knee.",
   "who": null,
-  "start": 22.567,
-  "end": 36.853
+  "start": 83.878,
+  "end": 100.612
  }
 ]

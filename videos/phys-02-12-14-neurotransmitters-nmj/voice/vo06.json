@@ -1,38 +1,48 @@
 [
  {
-  "text": "Acetylcholine is made from choline and acetyl coenzyme A, by choline acetyltransferase.",
+  "text": "So there's a healthy junction, with three coins for a one-coin gate. Now make it work hard.",
   "who": null,
   "start": 0.0,
-  "end": 4.898
+  "end": 6.939
  },
  {
-  "text": "The catecholamines come from tyrosine. Tyrosine to DOPA. DOPA to dopamine. Dopamine to noradrenaline. Noradrenaline to adrenaline, mostly in the adrenal medulla.",
+  "text": "The first few bubbles are ready at the edge. When spikes come quickly, the nerve can't bring up new ones fast enough, so each spike releases a bit less than the last. Let's say it falls by about a quarter. That happens in you and me as well. So why don't we notice?",
   "who": null,
-  "start": 5.498,
-  "end": 14.478
+  "start": 7.539,
+  "end": 29.171
  },
  {
-  "text": "Tiny Dogs Don't Nibble Erasers. The first step, tyrosine hydroxylase, is the rate-limiting one.",
-  "who": null,
-  "start": 15.078,
-  "end": 20.792
+  "pause": true,
+  "start": 29.971,
+  "end": 33.971
  },
  {
-  "text": "Serotonin comes from tryptophan. GABA comes from glutamate, by glutamic acid decarboxylase.",
+  "text": "Three coins become a bit more than two, and the toll is still one. So every fibre still fires. The drop is hidden inside the margin.",
   "who": null,
-  "start": 21.392,
-  "end": 26.29
+  "start": 33.971,
+  "end": 44.584
  },
  {
-  "text": "Then the transmitter has to go, or the signal never ends. Three ways. Chop, Catch or Drift.",
+  "text": "But now suppose that somebody started with only just enough, one coin and nothing to spare. The first squeeze works. Then the release falls by the same quarter, and what have they got?",
   "who": null,
-  "start": 26.89,
-  "end": 33.829
+  "start": 45.184,
+  "end": 58.653
  },
  {
-  "text": "Chop: an enzyme destroys it. Acetylcholine and acetylcholinesterase. Catch: it's pumped back into the terminal. That's reuptake, for the amines and glutamate. Drift: it diffuses away. Peptides and nitric oxide.",
+  "pause": true,
+  "start": 59.453,
+  "end": 62.453
+ },
+ {
+  "text": "They've got three quarters of a coin. The gate stays shut, and that fibre drops out. Then another fibre does, and another. The grip gets weaker each time. And after a rest, the nerve has moved new bubbles up to the edge, so it works again.",
   "who": null,
-  "start": 34.429,
-  "end": 46.673
+  "start": 62.453,
+  "end": 81.229
+ },
+ {
+  "text": "That's her. That's exactly what she showed you with your hand. So where has her margin gone?",
+  "who": null,
+  "start": 81.829,
+  "end": 88.767
  }
 ]

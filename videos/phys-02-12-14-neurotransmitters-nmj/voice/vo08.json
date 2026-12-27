@@ -1,20 +1,37 @@
 [
  {
-  "text": "Exam trap. A question calls acetylcholine an excitatory transmitter. Full stop. It's tempting.",
+  "text": "Then you meet somebody else. He's sixty and he's smoked all his life. His thighs are weak, his mouth is dry, and his reflexes are almost gone. You ask him to squeeze your hand, again and again. And for a few seconds, he gets stronger.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 18.367
  },
  {
-  "text": "But it's excitatory at skeletal muscle and inhibitory at the heart. Same molecule, different receptor.",
+  "text": "If the receptors were missing, that wouldn't happen. So where would the problem have to be, if using it makes it better?",
   "who": null,
-  "start": 5.906,
-  "end": 12.029
+  "start": 18.967,
+  "end": 27.947
  },
  {
-  "text": "In your exam, write: the effect of a neurotransmitter is determined by the receptor it binds, not by the transmitter itself.",
+  "pause": true,
+  "start": 28.747,
+  "end": 33.747
+ },
+ {
+  "text": "It has to be on the nerve side. Think about what throws the bottles, which is calcium. His antibodies are blocking the calcium channels in the nerve ending. So the first spike lets in only a little, and it hardly releases anything.",
   "who": null,
-  "start": 12.629,
-  "end": 21.2
+  "start": 33.747,
+  "end": 50.89
+ },
+ {
+  "text": "But if you send spikes quickly, the calcium from each one is still there when the next arrives. It builds up, and the release climbs back towards normal.",
+  "who": null,
+  "start": 51.49,
+  "end": 62.918
+ },
+ {
+  "text": "So she runs out of margin, and he builds it up. It's called Lambert-Eaton syndrome. In about half of these patients there's a lung cancer behind it. The cancer cells carry the same kind of calcium channel, so when the body attacks the cancer, it hits the nerves as well.",
+  "who": null,
+  "start": 63.518,
+  "end": 83.927
  }
 ]

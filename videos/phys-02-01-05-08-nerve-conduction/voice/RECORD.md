@@ -1,241 +1,130 @@
-# Read-aloud sheet: Script: Nerve conduction · neurons and glia, how the impulse travels, myelin and saltatory conduction, nerve fibre types, nerve injury (topics 1, 5, 6, 7, 8)
+# Read-aloud sheet: Script: Nerve conduction, taught as one lecture · why a stubbed toe hurts twice (topics 1, 5–8)
 
 Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–20 cm from your mouth, slightly to the side. Say each line once; if you stumble, pause and say the **whole line** again, the edit keeps the last take. Leave a breath between lines. Save as `voice/raw/vo01.m4a`, `vo02.m4a`... (one file per section) or one long `take1.m4a`.
 
 ## VO01
 
-1. Stub your toe. First you feel a sharp hit. Then, about a second later, the deep ache rolls in.
-2. Same toe. Same nerve. Two messages, arriving at different times.
-3. Because inside that nerve are cables of very different speeds. Today you'll see why.
+1. You're walking barefoot in the dark, and you hit your toe on the leg of the bed. There's a sharp pain at once, so quick that your foot has already moved.
+2. And then there's a small gap, where you've just got time to think, this is going to hurt. And about a second later, the second pain arrives. It's slow and burning, and it's much worse.
+3. You only hit your toe once. It's the same toe, the same brain and the same leg in between. So why does the news arrive twice?
+4. And there's something we left over from last time. A dentist can take away your pain, and you can still feel the drill pressing. I think you'll see at the end that these are the same question.
 
 ## VO02
 
-1. By the end of this video you'll be able to do three things.
-2. Explain why myelinated fibres are so much faster than unmyelinated ones, and what goes wrong in multiple sclerosis and Guillain-Barré.
-3. Rank the nerve fibre types by speed, and say which one pressure, hypoxia or a local anaesthetic knocks out first.
-4. And calculate a conduction velocity, then grade a nerve injury.
-5. Five short parts, a checkpoint after each.
+1. Let's treat it like a journey, because we know the distance. From your toe to the base of your spine is about a metre, and most of the trip to the brain is done by then.
+2. The second pain takes about a second. So how fast was that message travelling?
+> [stop: no need to wait, the pause is added in the edit]
+3. It was about one metre a second. That's a slow walk. The first pain takes well under a tenth of a second, so it must be doing something like twenty metres a second, which is faster than any sprinter.
+4. So there must be at least two different sets of wires between your toe and your spine, and one is about twenty times faster than the other.
+5. The wires are axons, the long arms that nerve cells send out. The cell body for your toe sits next to your spine, and its axon runs all the way down your leg in one piece. They carry the same sort of spike and use the same sodium channels. So what could make one so much slower?
 
 ## VO03
 
-1. Quick recall. Three questions. Pause if you need to.
-2. One. Which ion causes the upstroke of the action potential?
-3. Two. Why does lidocaine take away pain before it takes away touch?
-4. Three. From the membrane potentials video. If the potassium outside the cell rises, what happens to the resting potential?
+1. To answer that, we need to look at how a spike moves at all. It doesn't slide down the axon like a train. It's made again and again.
+2. When one patch fires, sodium rushes in, and there's suddenly a lot of positive charge at that spot. It spreads along the inside, and it pushes the next patch towards threshold. When that patch gets there, it fires too, and it pushes the one after it.
+3. Last time we called them dominoes. So the message is made fresh at every step, and that's why it arrives at your spine as strong as it left your toe.
+4. But every time a patch fires, it has to open its channels, and that costs time. Now suppose that the charge from one patch could reach much further down before it faded. What would that do to the speed?
 > [stop: no need to wait, the pause is added in the edit]
-5. One. Sodium, rushing in through voltage-gated sodium channels.
-6. Two. Small pain fibres are blocked first. Big touch fibres last. Today you'll see which fibres those are, by name.
-7. Three. It becomes less negative. The cell is partly depolarised.
+5. You'd need fewer steps, so you'd get there sooner. So the whole question is how far the push gets before it dies away.
 
 ## VO04
 
-1. Part one. Neurons and glia.
-2. A neuron has four jobs. Receive. Add up. Send. Hand over. Each part of the cell does one of them.
-3. Dendrites receive. The soma, the cell body, makes the proteins. The axon hillock adds up and decides. It's packed with sodium channels, so it has the lowest threshold.
-4. The axon sends. And the terminals hand over, to the next cell.
-5. By shape, there are three. Multipolar, like your motor neurons. Bipolar, in the retina. And pseudounipolar, one stalk that splits in two. Those are sensory neurons, in the dorsal root ganglion.
-6. By job, they're sensory, motor, or interneurons in between.
+1. Picture a garden hose, an old one, with little holes all along it. You turn on the tap, and at the near end there's plenty of pressure. But water leaks out all the way down, so at the far end it only drips.
+2. An axon is like that. The charge is meant to run along the inside, but the membrane isn't perfect, and some of it leaks out.
+3. And the hose is stretchy as well. Before the pressure can move on, it has to fill out each bit of the wall. The membrane does that too, because it soaks up charge before its voltage changes. So the push gets weaker with distance, and it gets delayed as well.
+4. So if I gave you that hose, and I wanted more water at the far end and I wanted it sooner, what would you do to it?
+> [stop: no need to wait, the pause is added in the edit]
+5. Most people say a wider hose, or wrap some tape round it. Those are the only two answers that nature found, and your body uses both of them.
 
 ## VO05
 
-1. Now the support cells, the glia. Five types matter.
-2. Astrocytes mop up extra potassium and transmitter, and support the blood-brain barrier.
-3. Oligodendrocytes make myelin in the brain and spinal cord.
-4. Schwann cells make myelin in the peripheral nerves.
-5. Microglia are the brain's immune cells.
-6. And ependymal cells line the ventricles, and help make cerebrospinal fluid.
-7. Memory trick for the five. Some Old Men Eat Apples. Schwann, oligodendrocyte, microglia, ependymal, astrocyte.
-8. And to keep the myelin makers apart. The oligodendrocyte is an octopus. One cell, many arms, many central axons. The Schwann cell is single. One cell, one segment of one peripheral axon.
+1. We'll take the wide one first. In a thin pipe, most of the water is rubbing against the wall. In a wide one, there's a big easy channel down the middle, so the push travels further before it leaks away.
+2. The squid does this. It has a nerve that makes it shoot backwards when something attacks, and it's about half a millimetre wide. You can see it without a microscope. It's so big that we learned most of what we know about spikes by pushing wires inside it.
+3. So why don't we just have big ones like that?
+> [stop: no need to wait, the pause is added in the edit]
+4. It's the space. In a bare axon, if you want to double the speed, you have to make it about four times wider. Your optic nerve has around a million axons in it. If they were all as thick as the squid's, the nerve would be half a metre across.
+5. So that way works, but it takes up far too much room. We need the tape.
 
 ## VO06
 
-1. Exam trap. Unmyelinated means no Schwann cell. Sounds logical. It's wrong.
-2. Unmyelinated fibres in peripheral nerves still sit in Schwann cells. Several thin axons tuck into grooves in one Schwann cell. It just doesn't wrap them in layers.
-3. So every peripheral axon has a Schwann cell. Only some get myelin.
+1. The tape is myelin. Helper cells come up to the axon and wind themselves round it, sometimes more than a hundred times, until it's covered in layers of fatty membrane.
+2. What does that do for our hose? It covers the holes, so much less charge leaks out. And it makes the wall thick and stiff, so it doesn't soak up so much charge either. So the push shoots along under the wrapping, almost without losing anything.
+3. Now somebody will ask why we don't wrap the whole thing from end to end. What would go wrong?
+> [stop: no need to wait, the pause is added in the edit]
+4. Even good tape isn't perfect, so the push still fades in the end. And under the tape, there's no way for sodium to get in and make it fresh again. So the wrapping has gaps, about one every millimetre, and those gaps are packed with sodium channels. They're called the nodes of Ranvier.
+5. So the spike is made at one gap, the push runs under the wrapping to the next gap, and it's made again there. If you only look at the gaps, it seems to jump. That's all saltatory conduction means. Saltare is Latin for to leap.
+6. And it's up to fifty times faster than a bare axon, without taking up more space. It's cheaper as well, because sodium only comes in at the gaps, so there's less for the pump to clean up.
 
 ## VO07
 
-1. Checkpoint one. Pause and answer.
-2. An autoimmune disease destroys myelin in the optic nerve and spinal cord. Which cell is the target? A: Schwann cell. B: oligodendrocyte. C: astrocyte. D: microglia.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's B. The optic nerve and spinal cord are central nervous system. Central myelin is made by oligodendrocytes, the octopus. That disease is multiple sclerosis, and we'll explain its symptoms in Part 3.
+1. That's a lovely design, as long as the tape stays on. In some diseases the immune system strips it off. So what happens to a message when it reaches a bare stretch?
+2. You might think it just goes back to being a slow, ordinary axon. But the part under the tape was never meant to be bare. It hardly has any sodium channels. So the push arrives, it starts leaking out through all those holes, and there's nothing there to make it fresh. It gets slow, and if the bare stretch is long enough, it doesn't reach the next gap at all.
+3. And which nerves suffer depends on who did the wrapping. In your brain and spinal cord, the wrapping is done by cells called oligodendrocytes. In the rest of your body, it's Schwann cells. So if somebody has an attack on the wrapping in the brain and spinal cord only, that's multiple sclerosis. If it's the nerves in the limbs, coming on over days, that's Guillain-Barré syndrome.
+4. And warmth can make it worse for a while. Channels close faster when they're warm, so less charge gets in, and a message that was only just making it now fails. Some people with multiple sclerosis notice that their vision blurs after a hot bath.
 
 ## VO08
 
-1. Part two. Conduction of the nerve impulse.
-2. An action potential happens on one patch of membrane. So how does the next patch know to fire?
-3. At the active patch, sodium has flooded in, so the inside is positive. Just ahead, it's still negative.
-4. Positive charge flows forward inside the axon. It leaves through the membrane ahead, then loops back outside to the active patch. These loops are local circuit currents.
-5. That outward current depolarises the next patch to threshold. It fires, and passes the current on.
+1. So now we know what makes a wire fast. It's thick and it's wrapped. But thick wrapped wires take space and they're expensive to build, so the body doesn't give them to everybody. If you were handing them out, which messages would get the best ones?
+> [stop: no need to wait, the pause is added in the edit]
+2. You'd ask which ones can't wait. The fastest go to your muscles, and to the sensors that tell you where your limbs are. If that news arrived late, you'd fall over. Those run at up to a hundred and twenty metres a second.
+3. Touch and pressure get the next size down, thick and well wrapped. Then there's a thin fibre with a thin wrapping, and it carries sharp pain and cold.
+4. And at the bottom there's one that's tiny, with no wrapping at all. It crawls along at about one metre a second, and it carries dull, burning pain, and warmth, and itch.
 
 ## VO09
 
-1. Two numbers decide how fast this goes. Picture it like this. This is an analogy.
-2. An axon is a long leaky garden hose. Water flows along, but some leaks out through holes. And the wall is stretchy, so it has to bulge and fill before the pressure moves on.
-3. The holes are the membrane resistance. The stretchy wall is the membrane capacitance. It has to charge up before the voltage changes.
-4. The first number is the length constant. It's the distance a passive voltage travels before it falls to thirty-seven percent. Fewer leaks, or a wider hose, and it travels further.
-5. The second is the time constant. It's how long the membrane takes to reach sixty-three percent of a voltage change. A less stretchy wall means a shorter time constant, so each patch charges up faster.
-6. Conduction is fastest with a long length constant and a short time constant. Hold on to that. Myelin does both.
-7. In your exam, write: conduction velocity increases with a longer length constant and a shorter time constant.
+1. So let's go back to the bedroom. When you hit your toe, you set off two kinds of pain fibre at the same moment.
+2. The one with the thin wrapping gets to your spine in about a twentieth of a second. It tells you what happened and where, and it's quick enough to pull your foot back.
+3. The bare one is still walking up your leg. It gets there about a second later, and it doesn't care about pulling the foot away. It tells you that something is damaged, and it goes on telling you, so that you'll leave it alone and let it heal.
+4. So it's one injury, with two messengers, and they travel in two different hoses. The gap between the two pains is just the difference in their speed, over one metre of leg.
+5. And if you'd hit your nose, would you notice that gap?
+> [stop: no need to wait, the pause is added in the edit]
+6. You'd hardly notice it. The distance is so short that both of them arrive almost together. The further from your brain, the easier it is to feel them apart.
 
 ## VO10
 
-1. Now use it. What happens if you double an axon's diameter?
-2. A wider tube has less internal resistance, so current goes further before leaking away. The length constant gets longer, and conduction gets faster.
-3. In a bare axon, speed rises with the square root of diameter. Double the width, about one point four times the speed.
-4. That's why the squid has a giant axon, about half a millimetre wide. Your spinal cord has no room for that. So we use myelin.
-5. Why only forward? The patch behind is refractory. Current flows back into it, but it can't fire.
-6. Stimulate an axon in the middle and impulses run both ways. In the body, they start at one end, so they travel one way.
+1. Now the drill. The nerve in your jaw is a bundle, with all of those sizes inside it. Lidocaine reaches the small ones first. A message has to be stopped at a few gaps in a row, and in a small fibre the gaps are close together, so a small puddle of the drug covers enough of them. In a thick fibre the gaps are far apart, so it takes more.
+2. So the small fibres go quiet, and those are the ones that carry pain. The thicker ones that carry pressure can still be working. That's why you feel the pushing, and it doesn't hurt.
+3. But you've met the opposite of this, too. When you sleep on your arm and wake up with it numb, which fibres do you think went first?
+> [stop: no need to wait, the pause is added in the edit]
+4. The big ones. Squeezing a nerve hurts the large wrapped fibres first. So touch and the sense of where your arm is disappear, and you can't move it properly, but you might still feel a pinch.
 
 ## VO11
 
-1. Exam trap. Axons can only conduct in one direction. Tempting. Wrong.
-2. The axon itself can conduct either way. One-way travel in the body comes from the refractory patch behind the impulse, and from where impulses start. And at a synapse, only one side releases transmitter.
+1. If speed tells you the condition of the wrapping, then it's worth measuring it in a patient, and it's surprisingly easy.
+2. You give a small shock to a nerve at the wrist, and you time how long the muscle takes to twitch. Let's say it's three and a half milliseconds. But that isn't only the nerve. Some of that time was spent getting across to the muscle. How would you get rid of that part?
+> [stop: no need to wait, the pause is added in the edit]
+3. You do it again from further up. You shock the same nerve at the elbow, and now it takes seven and a half. The extra part at the end is the same both times, so if you subtract, it cancels out. The difference is four milliseconds.
+4. If the two points are two hundred and forty millimetres apart, you divide two hundred and forty by four, and it's sixty metres a second. That's normal for the arm. If it came out at twenty-five, you'd suspect the wrapping.
+5. And if the speed were fine, but the twitch was small, then the wires that are left are working well, and some of them are missing. That tells you that axons have been lost.
 
 ## VO12
 
-1. Checkpoint two. Pause and answer.
-2. Which change would make a bare axon conduct faster? A: more leak channels in the membrane. B: a smaller diameter. C: lower internal resistance. D: higher membrane capacitance.
+1. And wires do go missing. If an axon is cut, the part beyond the cut dies over the following days, because it's been separated from the cell body that fed it.
+2. But in your arms and legs, the Schwann cells stay behind. They clear up, and they line up to form an empty tunnel, and the stump starts growing down it. It goes at about a millimetre a day. So if a nerve is cut twenty-five centimetres from the muscle, how long will it take?
 > [stop: no need to wait, the pause is added in the edit]
-3. It's C. Lower internal resistance means a longer length constant. More leaks and a smaller diameter shorten it. Higher capacitance slows charging.
+3. About two hundred and fifty days, so most of a year. And that's if the tunnel is still lined up. If the nerve was only squeezed for a night, nothing was cut, and it comes back by itself.
+4. In the brain and spinal cord it hardly happens at all. The cells there don't build that tunnel, and they even give off signals that stop growth. That's a big part of why a spinal cord injury is so hard to recover from.
 
 ## VO13
 
-1. Part three. Myelin and saltatory conduction.
-2. Myelin is membrane wrapped round the axon many times. Like tape round our leaky hose.
-3. First, it raises membrane resistance. Far fewer leaks, so current travels further inside. Long length constant.
-4. Second, it lowers capacitance, because the insulator is thicker. Less charge is needed to change the voltage, so each stretch charges faster.
-5. Between the sheaths are tiny gaps, the nodes of Ranvier. That's where the sodium channels are packed. There are almost none under the myelin.
+1. So here's your turn. Someone asks you why a stubbed toe hurts twice. Explain it to them, and tell them what makes one messenger faster.
+> [stop: no need to wait, the pause is added in the edit]
+2. Here's roughly what I'd say. Two kinds of fibre carry pain. In both, a spike is remade patch by patch, and the speed depends on how far the charge spreads before it leaks. One fibre is thicker and wrapped in myelin, so the charge gets further, and that pain arrives first. The other is thin and bare, so it goes at walking speed, and it comes about a second later.
+3. If you said that one is wrapped, but not why wrapping helps, go back to the hose.
 
 ## VO14
 
-1. So the impulse is regenerated only at the nodes. Current flows quickly under the myelin. At the next node it reaches threshold, and fires a fresh action potential.
-2. It looks like it jumps, node to node. Saltare is Latin for to jump. Saltatory conduction.
-3. That makes it up to fifty times faster than a bare axon of the same size.
-4. And cheaper. Ions only cross at the nodes, so the pump has far less to put back.
-5. In your exam, write: myelin increases membrane resistance and decreases membrane capacitance, so current spreads further and faster, and the action potential is regenerated only at the nodes of Ranvier.
+1. Now the names, so you get the marks.
+2. How far the push spreads is called the length constant, and how slowly the membrane charges is the time constant. Myelin raises the resistance of the membrane and lowers its capacitance.
+3. The fibre types go in order of speed. A alpha is for motor and position sense, A beta is for touch and pressure, A gamma goes to the muscle spindle, and A delta is for sharp pain and cold. B fibres are preganglionic autonomic, and C fibres are for slow pain and warmth. The C fibres are the only ones without myelin.
+4. Pressure blocks the A fibres first. Local anaesthetics block the small fibres first.
+5. The breakdown beyond a cut is Wallerian degeneration. If only conduction is blocked, it's neurapraxia. If the axon is cut but the tube around it is intact, it's axonotmesis. If the whole nerve is cut, it's neurotmesis.
+6. One last question. A woman has had tingling in both feet for a few days, and now her legs are weak. Her nerve conduction is very slow. Where is the problem, and which cells have been attacked?
+> [stop: no need to wait, the pause is added in the edit]
+7. It's the wrapping in the peripheral nerves, so it's the Schwann cells' myelin. It fits Guillain-Barré syndrome.
 
 ## VO15
 
-1. So what happens if you strip the myelin?
-2. Current now leaks out through the bare stretch. The next node gets less, and reaches threshold late. Conduction slows. If too much leaks, the node never fires. That's conduction block.
-3. In multiple sclerosis, the immune system attacks central myelin. Patches in the optic nerve blur vision. Patches in the cord cause weakness or numbness. Heat can make symptoms worse for a while, because it makes conduction block more likely.
-4. In Guillain-Barré syndrome, the attack hits peripheral myelin, the Schwann cell's. Often a few weeks after an infection. Weakness climbs from the legs upward, and reflexes vanish. If it reaches the breathing muscles, it's an emergency.
-5. Same mechanism, two addresses.
-
-## VO16
-
-1. Exam trap. Myelin speeds conduction by increasing capacitance. It's the opposite.
-2. Myelin decreases capacitance and increases resistance. Less charge needed, less leak. Write both directions the right way round.
-
-## VO17
-
-1. Checkpoint three. Pause and answer.
-2. In a demyelinated segment, why can conduction fail completely? A: sodium channels under the old myelin are too many. B: current leaks out, so the next node doesn't reach threshold. C: the length constant gets longer. D: the potassium pump stops.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's B. Without insulation, current escapes before the next node. The length constant gets shorter, not longer. And the bare stretch has few sodium channels to rescue it.
-
-## VO18
-
-1. Viva question. Answer out loud before I do.
-2. Why does myelination increase conduction velocity?
-> [stop: no need to wait, the pause is added in the edit]
-3. Three marking points. One. Higher membrane resistance, so less leak and a longer length constant. Two. Lower capacitance, so less charge is needed and each segment depolarises faster. Three. Sodium channels sit at the nodes, so the action potential is regenerated only there. Saltatory conduction, which also saves energy.
-
-## VO19
-
-1. Part four. Classification of nerve fibres.
-2. A nerve is a bundle of fibres of different sizes. Bigger and myelinated means faster.
-3. Erlanger and Gasser named them by letter. Fastest to slowest, it simply follows the alphabet. A alpha, A beta, A gamma, A delta, then B, then C.
-4. A alpha. The biggest, about seventy to a hundred and twenty metres per second. Muscle position sense, and the motor nerves to skeletal muscle.
-5. A beta, thirty to seventy. Touch and pressure.
-6. A gamma, fifteen to thirty. Motor to the muscle spindles.
-7. A delta, twelve to thirty. Sharp, fast pain and cold. That's your first pain from the toe.
-8. B, three to fifteen. Preganglionic autonomic fibres.
-9. And C. No myelin at all. About half a metre to two metres per second. Slow, aching pain, warmth, and postganglionic autonomic fibres. That's your second pain.
-10. For the jobs, remember: Action, Brush, Gauge, Dagger, Before, Crawl. Action and position. A brush of touch. Gauging the spindle. A dagger of pain. Before the ganglion. And the crawling ache.
-
-## VO20
-
-1. There's a second system, only for sensory fibres from muscle and skin. Roman numerals. Lloyd and Hunt.
-2. One a, from the muscle spindle. One b, from the Golgi tendon organ. Both are A alpha size.
-3. Two is touch and the secondary spindle endings, A beta size. Three is A delta. Four is C.
-4. So: letters for any fibre, numbers for sensory ones. One is the fastest, four the slowest.
-
-## VO21
-
-1. Exam favourite. Which fibres fail first?
-2. Sit cross-legged too long, and your foot falls asleep. Pressure blocks the biggest fibres first, the A fibres. Position sense and touch go. Pain fibres hold on longest.
-3. Hypoxia hits B fibres first.
-4. Local anaesthetics do the opposite of pressure. They block the smallest fibres first. C and A delta. So pain goes, and pressure stays. That's your dentist again.
-5. Memory trick. Pressure picks the plump. Anaesthetic likes the little. Hypoxia hits B.
-6. Diabetic neuropathy damages the longest nerves first, so it starts in the feet. Clinics press a ten-gram nylon filament on the sole. Can't feel it? That's loss of protective sensation. A stone in the shoe could go unnoticed.
-
-## VO22
-
-1. How do we measure speed in a real patient? A nerve conduction study.
-2. Stimulate the median nerve at the wrist and record from a thumb muscle. The response comes three and a half milliseconds later.
-3. Now stimulate at the elbow. Seven and a half milliseconds.
-4. Why not use one latency? Each includes time at the neuromuscular junction and in the muscle. Subtract them, and that cancels out.
-5. Seven and a half minus three and a half is four milliseconds. The distance between the two points is two hundred and forty millimetres.
-6. Two hundred and forty millimetres over four milliseconds is sixty millimetres per millisecond. That's sixty metres per second. A normal arm motor nerve is above about fifty.
-7. What if the difference were eight milliseconds? Thirty metres per second. That's demyelination, like Guillain-Barré. Normal speed but a small response? Think lost axons.
-
-## VO23
-
-1. Exam trap. Local anaesthetics block the big fibres first, like pressure does. Wrong.
-2. Pressure picks the plump. Anaesthetic likes the little. Mix them up, and your dentist would leave the pain and take the touch.
-
-## VO24
-
-1. Checkpoint four. Pause and answer.
-2. A tight plaster cast presses on a nerve for hours. Which sensation is likely to be lost first? A: slow burning pain. B: vibration and position sense. C: warmth. D: sweating.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's B. Pressure blocks the largest fibres first, and vibration and position travel in big A fibres. Slow pain and warmth use C fibres, the last to go. Sweating is autonomic, carried by small fibres.
-
-## VO25
-
-1. Part five. Nerve injury and regeneration.
-2. An axon can be a metre long, but its proteins come from the cell body. Cut it, and the far part starves.
-3. So within days, the axon distal to the cut breaks into fragments. Its myelin breaks down too. Macrophages and Schwann cells clear the debris. That's Wallerian degeneration.
-4. The cell body swells and its Nissl substance disperses. Chromatolysis. Repair mode.
-5. Schwann cells then line up into tubes, the bands of Büngner. The stump sprouts, and one sprout follows the tube to its target.
-6. It grows at about one millimetre a day. About an inch a month.
-7. Schwann cells make this possible. In the brain and cord, oligodendrocytes and scar tissue block regrowth, so central axons barely regenerate.
-
-## VO26
-
-1. Not every injury cuts the axon. Seddon graded them in three.
-2. Neurapraxia. The axon is intact. A patch of myelin is damaged, so conduction is blocked there. No Wallerian degeneration. Recovery in days to weeks. Like the arm that's numb after you sleep on it.
-3. Axonotmesis. The axon is cut, but its connective-tissue tube survives. Wallerian degeneration, then regrowth along the same tube. Good, but slow.
-4. Neurotmesis. The whole nerve is cut. Sprouts lose their way. Without surgical repair, recovery is poor.
-5. Memory trick. Pause, Axon, Total.
-6. Use it. An axonotmesis two hundred and fifty millimetres from its muscle. At one millimetre a day, that's about two hundred and fifty days. Around eight months.
-
-## VO27
-
-1. Exam trap. Every nerve injury causes Wallerian degeneration. Wrong.
-2. Neurapraxia doesn't. The axon is never cut, so the distal part stays alive. That's why it recovers in weeks, not months.
-
-## VO28
-
-1. Checkpoint five. Pause and answer.
-2. A fracture cuts axons in a nerve, but the nerve sheath stays continuous. What grade is it, and what do you expect? A: neurapraxia, recovery in days. B: axonotmesis, slow regrowth at about one millimetre a day. C: neurotmesis, no recovery without surgery. D: no injury, because the sheath is intact.
-> [stop: no need to wait, the pause is added in the edit]
-3. It's B. Axons cut, tube intact. That's axonotmesis. The distal axon degenerates, then regrows along its old tube.
-
-## VO29
-
-1. Let's recap on one page.
-2. Glia: Some Old Men Eat Apples. Oligodendrocyte, the octopus, for central myelin. Schwann, single, for peripheral.
-3. Local circuit currents carry the impulse. Long length constant, short time constant, faster.
-4. Myelin raises resistance, lowers capacitance, and the impulse jumps node to node. Lose it centrally, MS. Peripherally, Guillain-Barré.
-5. A alpha to C, fastest to slowest. Up to a hundred and twenty metres per second, down to half a metre. Pressure picks the plump, anaesthetic likes the little, hypoxia hits B.
-6. Velocity equals distance over the latency difference. Injury: pause, axon, total. Regrowth about one millimetre a day.
-7. The full mnemonic sheet for this video is free. Link in the description.
-8. Final question for the comments. A patient with Guillain-Barré has a median nerve velocity of twenty-five metres per second. Using length constant and capacitance, explain why the nerve got slower.
-
-## VO30
-
-1. The impulse has reached the end of the axon. Next, it has to cross a gap to the next cell. The synapse. Calcium, vesicles, and why a synapse only works one way.
-2. See you there.
+1. So a nerve is only a leaky hose, and the body has two ways to make it carry further. It makes it wider, or it wraps it up. And it only spends that on the messages that can't wait.
+2. But the message has reached the end of the wire now, and there's a problem. The wire stops, and the next cell doesn't touch it. There's a gap, and electricity can't cross it. So next time in physiology we'll find out how a nerve gets across, and what happens when a poison cuts one single protein there. The summary sheet for this lesson is free, and the link is in the description.
+3. See you there.

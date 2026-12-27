@@ -1,32 +1,43 @@
 [
  {
-  "text": "By the end of this video you'll be able to do three things.",
+  "text": "Let's begin with a nerve cell at rest. From last time, it's sitting at about minus seventy millivolts, because potassium has most of the votes. Sodium is crowded outside, and it's locked out.",
   "who": null,
   "start": 0.0,
-  "end": 5.306
+  "end": 13.469
  },
  {
-  "text": "Tell a graded potential from an action potential, in one table.",
+  "text": "Now something touches it. Maybe another nerve sends it a little chemical, or something presses on your skin. A few channels open, a bit of positive charge gets in, and the voltage goes from minus seventy to, let's say, minus sixty-five.",
   "who": null,
-  "start": 5.906,
-  "end": 10.396
+  "start": 14.069,
+  "end": 30.804
  },
  {
-  "text": "Draw the action potential and name the ion behind every phase.",
+  "text": "What happens to that small change? It spreads along the membrane, but the membrane leaks. So a little further on it's smaller, and a bit further it's gone, and the cell settles back to minus seventy.",
   "who": null,
-  "start": 10.996,
-  "end": 15.486
+  "start": 31.404,
+  "end": 46.098
  },
  {
-  "text": "And explain refractory periods, then read a strength–duration curve like an examiner.",
+  "text": "Think of a long line of dominoes, and you touch the first one very gently. It wobbles, and it settles back. The second domino never hears about it.",
   "who": null,
-  "start": 16.086,
-  "end": 20.984
+  "start": 46.698,
+  "end": 58.127
  },
  {
-  "text": "Three parts. A checkpoint after each.",
+  "text": "That wobble is called a graded potential, because it comes in every size. A harder touch gives a bigger wobble. And if you touch it twice, quickly, the second push catches it while it's still leaning. So what do you think happens?",
   "who": null,
-  "start": 21.584,
-  "end": 24.033
+  "start": 58.727,
+  "end": 75.869
+ },
+ {
+  "pause": true,
+  "start": 76.669,
+  "end": 79.669
+ },
+ {
+  "text": "The two add up, and it leans further. So small pushes can join together, and that's important, because at some point the domino isn't going to settle back.",
+  "who": null,
+  "start": 79.669,
+  "end": 91.098
  }
 ]

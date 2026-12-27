@@ -1,44 +1,37 @@
 [
  {
-  "text": "Step two. The vesicles full of transmitter are already docked at the membrane, held there by proteins called SNAREs.",
+  "text": "Now picture one motor neuron in the gardener's spinal cord, one of the cells that tell a back muscle to tighten. It has thousands of nerve endings sitting on it, and they're all talking at once. Some say yes and some say no. How does it decide?",
   "who": null,
   "start": 0.0,
-  "end": 7.755
+  "end": 19.184
  },
  {
-  "text": "One SNARE sits on the vesicle: synaptobrevin, also called VAMP. Two sit on the target membrane: syntaxin, and SNAP twenty-five.",
+  "text": "It doesn't count votes one by one. Think of a bathtub. Each yes is a tap that lets in a little water. Each no is a drain that lets some out. If the water reaches the rim, it spills over, and the neuron fires.",
   "who": null,
-  "start": 8.355,
-  "end": 16.518
+  "start": 19.984,
+  "end": 37.943
  },
  {
-  "text": "Picture it as a zip. This is an analogy. One half on the vesicle, the other half on the membrane.",
+  "text": "The rim is threshold. And it's lowest at one particular place, where the axon leaves the cell, because the sodium channels are packed most tightly there. So that's where the decision is made.",
   "who": null,
-  "start": 17.118,
-  "end": 25.282
+  "start": 38.543,
+  "end": 52.012
  },
  {
-  "text": "Calcium binds a sensor on the vesicle called synaptotagmin. The zip closes all the way, pulls the two membranes together, and they fuse.",
+  "text": "One tap isn't enough. A single yes might move the voltage by less than a millivolt, and it needs about fifteen. So how could you fill the bath?",
   "who": null,
-  "start": 25.882,
-  "end": 35.269
+  "start": 52.612,
+  "end": 64.041
  },
  {
-  "text": "The vesicle opens into the cleft and empties its transmitter. That's exocytosis.",
-  "who": null,
-  "start": 35.869,
-  "end": 40.767
+  "pause": true,
+  "start": 64.841,
+  "end": 68.841
  },
  {
-  "text": "Memory trick. V for the vesicle: VAMP. S for the surface: syntaxin and SNAP twenty-five.",
+  "text": "You could open lots of taps at the same time. Or you could keep turning on the same one, again and again, before the water has had time to run out. Each small yes lasts about fifteen thousandths of a second, so if the next one comes quickly, it lands on top.",
   "who": null,
-  "start": 41.367,
-  "end": 47.49
- },
- {
-  "text": "In your exam, write: calcium entry through voltage-gated calcium channels triggers vesicle fusion via the SNARE complex, with synaptotagmin as the calcium sensor.",
-  "who": null,
-  "start": 48.09,
-  "end": 57.478
+  "start": 68.841,
+  "end": 90.065
  }
 ]

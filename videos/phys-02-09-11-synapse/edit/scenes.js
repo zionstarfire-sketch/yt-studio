@@ -1,3 +1,4 @@
+// OUT OF DATE (27 Dec 2026): cued to the old script. Rebuild from the new script.md before rendering.
 // The synapse: chemical synapse, EPSPs/IPSPs and summation, properties of synapses (VO01-VO28). Data only: builders live in tools/kit.js.
 // Main look = Notebook. Signature: ONE hand-drawn postsynaptic voltage–time graph (liveGraph), axes first, built in VO13-VO14,
 // back for the worked example (VO16, as stacked steps), the trap (VO18), checkpoint 2 (VO19) and the recap.

@@ -1,49 +1,37 @@
 [
  {
-  "text": "Quick recall. Three questions. Pause if you need to.",
+  "text": "To answer that, we need to look at how a spike moves at all. It doesn't slide down the axon like a train. It's made again and again.",
   "who": null,
   "start": 0.0,
-  "end": 3.673
+  "end": 11.429
  },
  {
-  "text": "One. Which ion causes the upstroke of the action potential?",
+  "text": "When one patch fires, sodium rushes in, and there's suddenly a lot of positive charge at that spot. It spreads along the inside, and it pushes the next patch towards threshold. When that patch gets there, it fires too, and it pushes the one after it.",
   "who": null,
-  "start": 4.273,
-  "end": 8.355
+  "start": 12.029,
+  "end": 30.804
  },
  {
-  "text": "Two. Why does lidocaine take away pain before it takes away touch?",
+  "text": "Last time we called them dominoes. So the message is made fresh at every step, and that's why it arrives at your spine as strong as it left your toe.",
   "who": null,
-  "start": 9.155,
-  "end": 14.053
+  "start": 31.404,
+  "end": 43.649
  },
  {
-  "text": "Three. From the membrane potentials video. If the potassium outside the cell rises, what happens to the resting potential?",
+  "text": "But every time a patch fires, it has to open its channels, and that costs time. Now suppose that the charge from one patch could reach much further down before it faded. What would that do to the speed?",
   "who": null,
-  "start": 14.853,
-  "end": 22.608
+  "start": 44.249,
+  "end": 60.167
  },
  {
   "pause": true,
-  "start": 23.408,
-  "end": 26.408
+  "start": 60.967,
+  "end": 64.967
  },
  {
-  "text": "One. Sodium, rushing in through voltage-gated sodium channels.",
+  "text": "You'd need fewer steps, so you'd get there sooner. So the whole question is how far the push gets before it dies away.",
   "who": null,
-  "start": 26.408,
-  "end": 29.673
- },
- {
-  "text": "Two. Small pain fibres are blocked first. Big touch fibres last. Today you'll see which fibres those are, by name.",
-  "who": null,
-  "start": 30.273,
-  "end": 38.437
- },
- {
-  "text": "Three. It becomes less negative. The cell is partly depolarised.",
-  "who": null,
-  "start": 39.037,
-  "end": 43.118
+  "start": 64.967,
+  "end": 74.355
  }
 ]

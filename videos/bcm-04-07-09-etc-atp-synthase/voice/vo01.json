@@ -1,20 +1,32 @@
 [
  {
-  "text": "Right now, every one of your cells is running something like a hydroelectric dam.",
+  "text": "In 1974, two scientists did an experiment that shouldn't have worked.",
   "who": null,
   "start": 0.0,
-  "end": 5.714
+  "end": 4.49
  },
  {
-  "text": "Together they make roughly your own body weight in ATP every day.",
+  "text": "They made tiny bubbles out of fat, with nothing inside. Into the skin of the bubbles they put two proteins that had never met. One came from a purple microbe that lives in very salty water. The other came from the heart of a cow.",
   "who": null,
-  "start": 6.314,
-  "end": 11.212
+  "start": 5.39,
+  "end": 23.757
  },
  {
-  "text": "And one small poison can shut every one of them down in minutes. Today we build the dam.",
+  "text": "There was no food in there. There were no electrons being passed along, and none of the enzymes that we've talked about. They switched on a lamp, and the bubbles made ATP.",
   "who": null,
-  "start": 11.812,
-  "end": 19.159
+  "start": 24.357,
+  "end": 37.418
+ },
+ {
+  "text": "Now, a leaf can make ATP from light, but it needs a lot of machinery to do it. Here there were only two proteins, and one of them had never seen light in its life. So what did a lamp have to do with a cow's heart? And what were those two proteins doing for each other?",
+  "who": null,
+  "start": 38.018,
+  "end": 61.284
+ },
+ {
+  "text": "When you can answer that, you'll understand how you make nearly all of the energy you've ever used.",
+  "who": null,
+  "start": 62.084,
+  "end": 69.431
  }
 ]

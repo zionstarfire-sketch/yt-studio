@@ -1,32 +1,37 @@
 [
  {
-  "text": "Everything depends on this protein, so let's look at it properly.",
+  "text": "There's one odd case left. What if the push is strong enough, but it creeps up very slowly?",
   "who": null,
   "start": 0.0,
-  "end": 4.49
+  "end": 7.347
  },
  {
-  "text": "The voltage-gated sodium channel has two gates.",
+  "text": "You'd think it has to work in the end, because it does get past minus fifty-five. But often the nerve never fires.",
   "who": null,
-  "start": 5.09,
-  "end": 7.947
+  "start": 8.147,
+  "end": 17.127
  },
  {
-  "text": "On the outside, the activation gate. It's shut at rest and opens fast when the membrane depolarises.",
+  "text": "Think about what the channels are doing while you creep up. A few of them open, and their plugs swing in. The next few open, and they get plugged too. By the time you arrive at threshold, a lot of your dominoes are already on the floor, one at a time, and there aren't enough left to start the chain. That's called accommodation.",
   "who": null,
-  "start": 8.547,
-  "end": 15.486
+  "start": 17.727,
+  "end": 43.441
  },
  {
-  "text": "On the inside, the inactivation gate. It's a ball on a chain. It's open at rest. When the membrane depolarises it swings in and plugs the pore. But it's slow, so it shuts a fraction of a millisecond after the activation gate opens.",
+  "text": "And you've already met a patient like that. The man with high potassium had cells that were stuck at a less negative voltage. So what were his sodium channels doing all that time?",
   "who": null,
-  "start": 16.086,
-  "end": 33.637
+  "start": 44.041,
+  "end": 57.51
  },
  {
-  "text": "So the channel has three states. Closed and ready. Open. And inactivated: plugged, and unable to open again until the membrane repolarises.",
+  "pause": true,
+  "start": 58.31,
+  "end": 62.31
+ },
+ {
+  "text": "They were getting plugged, and staying plugged. That's why a very high potassium ends in weak muscles and a slow heart, even though the cells are closer to threshold.",
   "who": null,
-  "start": 34.237,
-  "end": 43.216
+  "start": 62.31,
+  "end": 74.147
  }
 ]

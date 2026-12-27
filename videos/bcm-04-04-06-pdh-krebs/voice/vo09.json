@@ -1,38 +1,31 @@
 [
  {
-  "text": "Two more ways to jam the gate.",
+  "text": "You could check every step of this cycle, and you wouldn't find oxygen anywhere. It isn't used once. And yet if you take oxygen away, the whole thing stops within moments. How can it depend on something it never touches?",
   "who": null,
   "start": 0.0,
-  "end": 2.857
+  "end": 16.327
  },
  {
-  "text": "First, arsenic. Arsenite grabs the two sulphur groups on lipoic acid and holds on. E two stops swinging. Classic exam clues are vomiting, rice-water diarrhoea and a garlic smell on the breath.",
-  "who": null,
-  "start": 3.457,
-  "end": 16.518
+  "pause": true,
+  "start": 17.127,
+  "end": 22.127
  },
  {
-  "text": "Second, an inherited one. Pyruvate dehydrogenase deficiency. Most often it's a fault in the E one alpha subunit, and that gene is on the X chromosome.",
+  "text": "It's the taxis. There are only so many of them, and they have to be emptied before they can come back. In our first lesson, the electrons went down a staircase and oxygen was waiting at the bottom. If there's no oxygen, nobody gets out at the bottom, so every taxi stays full.",
   "who": null,
-  "start": 17.118,
-  "end": 27.731
+  "start": 22.127,
+  "end": 43.759
  },
  {
-  "text": "The gate barely opens from birth. Pyruvate backs up into lactate and alanine. So the baby has lactic acidosis, and the brain doesn't develop properly.",
+  "text": "And the roundabout can't load a full taxi. So it stops, and the gate stops as well.",
   "who": null,
-  "start": 28.331,
-  "end": 38.535
+  "start": 44.359,
+  "end": 51.298
  },
  {
-  "text": "The standard answer is a ketogenic diet. Fats and ketone bodies make acetyl coenzyme A without using the gate.",
+  "text": "So you can have the sugar, the vitamin and the enzymes, and still be stuck, because everything here depends on empty taxis.",
   "who": null,
-  "start": 39.135,
-  "end": 46.89
- },
- {
-  "text": "In your exam, write: PDH deficiency causes lactic acidosis because pyruvate is diverted to lactate. It's managed with a ketogenic diet, including the purely ketogenic amino acids lysine and leucine.",
-  "who": null,
-  "start": 47.49,
-  "end": 59.735
+  "start": 51.898,
+  "end": 60.878
  }
 ]

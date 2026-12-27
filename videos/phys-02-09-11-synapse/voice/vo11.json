@@ -1,14 +1,37 @@
 [
  {
-  "text": "Exam trap. A question asks what triggers transmitter release, and sodium entry into the terminal looks right. It's wrong.",
+  "text": "All of this takes time. The zip and the calcium need about half a millisecond, and drifting over the gap takes almost none of that. It sounds like nothing, but you can use it.",
   "who": null,
   "start": 0.0,
-  "end": 7.755
+  "end": 13.878
  },
  {
-  "text": "Sodium carries the action potential into the terminal. But calcium is the trigger. Block the calcium channels and the action potential still arrives, yet nothing is released.",
+  "text": "When a doctor taps your knee, a message runs up to your spinal cord and another runs back. If you take away the time spent in the nerves, what's left in the spinal cord is a bit more than half a millisecond. So how many synapses did it cross?",
   "who": null,
-  "start": 8.355,
-  "end": 19.376
+  "start": 14.478,
+  "end": 34.478
+ },
+ {
+  "pause": true,
+  "start": 35.278,
+  "end": 39.278
+ },
+ {
+  "text": "There's only time for one. That's how we know that the knee jerk is the simplest reflex you have.",
+  "who": null,
+  "start": 39.278,
+  "end": 47.033
+ },
+ {
+  "text": "The crossing also makes everything one-way, because the bubbles are only on one side and the receptors are on the other. An axon can carry a spike in either direction if you shock it in the middle. The synapses are what make sure that messages only go forward.",
+  "who": null,
+  "start": 47.633,
+  "end": 67.224
+ },
+ {
+  "text": "And there are a few places where the body doesn't want any delay, like the heart. There, the cells are joined directly by little tunnels, and the current goes straight through. It's faster, but a tunnel can't say no, and it can't turn a message up. That's why the brain mostly uses the bottles.",
+  "who": null,
+  "start": 67.824,
+  "end": 89.865
  }
 ]

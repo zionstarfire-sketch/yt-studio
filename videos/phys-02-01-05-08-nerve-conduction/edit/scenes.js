@@ -1,3 +1,4 @@
+// OUT OF DATE (27 Dec 2026): cued to the old script. Rebuild from the new script.md before rendering.
 // Nerve conduction: neurons and glia, local circuits, length/time constants, myelin and saltatory conduction, fibre types, nerve injury (VO01-VO30).
 // Data only: builders live in tools/kit.js. Main look = Notebook. Signature: ONE hand-drawn "leaky cable" circuit (cable()) built in Part 2 (VO09),
 // wrapped in myelin in Part 3 (VO13), stripped for MS / Guillain-Barré (VO15) and back on the recap (VO29).

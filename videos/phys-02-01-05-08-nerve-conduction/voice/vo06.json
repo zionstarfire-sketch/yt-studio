@@ -1,20 +1,43 @@
 [
  {
-  "text": "Exam trap. Unmyelinated means no Schwann cell. Sounds logical. It's wrong.",
+  "text": "The tape is myelin. Helper cells come up to the axon and wind themselves round it, sometimes more than a hundred times, until it's covered in layers of fatty membrane.",
   "who": null,
   "start": 0.0,
-  "end": 4.49
+  "end": 12.245
  },
  {
-  "text": "Unmyelinated fibres in peripheral nerves still sit in Schwann cells. Several thin axons tuck into grooves in one Schwann cell. It just doesn't wrap them in layers.",
+  "text": "What does that do for our hose? It covers the holes, so much less charge leaks out. And it makes the wall thick and stiff, so it doesn't soak up so much charge either. So the push shoots along under the wrapping, almost without losing anything.",
   "who": null,
-  "start": 5.09,
-  "end": 16.11
+  "start": 12.845,
+  "end": 31.62
  },
  {
-  "text": "So every peripheral axon has a Schwann cell. Only some get myelin.",
+  "text": "Now somebody will ask why we don't wrap the whole thing from end to end. What would go wrong?",
   "who": null,
-  "start": 16.71,
-  "end": 21.608
+  "start": 32.22,
+  "end": 39.976
+ },
+ {
+  "pause": true,
+  "start": 40.776,
+  "end": 44.776
+ },
+ {
+  "text": "Even good tape isn't perfect, so the push still fades in the end. And under the tape, there's no way for sodium to get in and make it fresh again. So the wrapping has gaps, about one every millimetre, and those gaps are packed with sodium channels. They're called the nodes of Ranvier.",
+  "who": null,
+  "start": 44.776,
+  "end": 66.408
+ },
+ {
+  "text": "So the spike is made at one gap, the push runs under the wrapping to the next gap, and it's made again there. If you only look at the gaps, it seems to jump. That's all saltatory conduction means. Saltare is Latin for to leap.",
+  "who": null,
+  "start": 67.008,
+  "end": 85.376
+ },
+ {
+  "text": "And it's up to fifty times faster than a bare axon, without taking up more space. It's cheaper as well, because sodium only comes in at the gaps, so there's less for the pump to clean up.",
+  "who": null,
+  "start": 85.976,
+  "end": 101.078
  }
 ]

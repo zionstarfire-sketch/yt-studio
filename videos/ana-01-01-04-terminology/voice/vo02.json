@@ -1,44 +1,43 @@
 [
  {
-  "text": "This is the channel's first anatomy video. From now on, anatomy videos join the physiology ones.",
+  "text": "Let your arm hang by your side, and turn your palm to face forwards. Touch the edge of your wrist on the thumb side. It's on the outside, away from your body.",
   "who": null,
   "start": 0.0,
-  "end": 6.531
+  "end": 13.061
  },
  {
-  "text": "Fewer mechanisms, more names. So I'll test you as we go.",
+  "text": "Now leave your finger there, and turn your palm to face backwards. Where's that same spot now?",
   "who": null,
-  "start": 7.131,
-  "end": 11.62
+  "start": 13.661,
+  "end": 20.6
  },
  {
-  "text": "By the end, you'll be able to do three things.",
-  "who": null,
-  "start": 12.22,
-  "end": 16.302
+  "pause": true,
+  "start": 21.4,
+  "end": 24.4
  },
  {
-  "text": "Put a body in the anatomical position and slice it in the four planes, without mixing up coronal and sagittal.",
+  "text": "It's on the inside, against your leg. You haven't moved to a different place on your arm. You turned your hand over, and outside became inside.",
   "who": null,
-  "start": 16.902,
-  "end": 25.065
+  "start": 24.4,
+  "end": 35.012
  },
  {
-  "text": "Describe where anything is, using six pairs of words.",
+  "text": "And it gets worse, because some people say the inside of the arm and mean the soft side, where you'd feel a pulse. So that one word already has two meanings, and both of them change when the arm moves.",
   "who": null,
-  "start": 25.665,
-  "end": 29.339
+  "start": 35.612,
+  "end": 51.939
  },
  {
-  "text": "And name every movement your exam asks about, with the plane it happens in.",
+  "text": "Above and below have the same problem. If he's standing, his elbow is above his wrist. If he's lying on a bed with his arm up on a pillow, it isn't.",
   "who": null,
-  "start": 29.939,
-  "end": 35.653
+  "start": 52.539,
+  "end": 65.192
  },
  {
-  "text": "A recall round every few minutes. Say the answers out loud. That's how anatomy sticks.",
+  "text": "So no matter how careful the nurse is, everyday words can't do this job. What would you change to fix it?",
   "who": null,
-  "start": 36.253,
-  "end": 42.376
+  "start": 65.792,
+  "end": 74.363
  }
 ]

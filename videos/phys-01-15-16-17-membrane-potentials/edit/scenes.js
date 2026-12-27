@@ -1,3 +1,4 @@
+// OUT OF DATE (27 Dec 2026): cued to the old script. Rebuild from the new script.md before rendering.
 // Membrane potentials: diffusion potential, Nernst, RMP, Gibbs-Donnan (VO01-VO26). Data only: builders live in tools/kit.js.
 // Main look = Notebook (equations, the voltage ladder, worked calculations). Breaks: Cinema (K.full + K.cine) and Case file (hyperkalaemia patient).
 // Flow frame sets (renders/phys-01-15-16-17-membrane-potentials/flow, 24 fps; placeholders until the owner's clips arrive):

@@ -1,20 +1,32 @@
 [
  {
-  "text": "A man with kidney failure misses two dialysis sessions. He feels weak. His heart tracing shows tall, pointed T waves.",
+  "text": "A man whose kidneys have failed misses two dialysis sessions. He feels weak, and when they check his blood, his potassium is seven and a half. It should be around four.",
   "who": null,
   "start": 0.0,
-  "end": 8.163
+  "end": 12.653
  },
  {
-  "text": "His blood potassium is seven and a half. Normal is about three and a half to five.",
+  "text": "So he has about three and a half millimoles too much in every litre. That's a pinch of an ordinary salt, the same potassium you get from a banana.",
   "who": null,
-  "start": 8.763,
-  "end": 15.702
+  "start": 13.253,
+  "end": 25.09
  },
  {
-  "text": "That's a few extra millimoles of an ordinary salt. And it can stop his heart. Why?",
+  "text": "And each of his cells already holds about a hundred and forty in every litre. They're packed with it. So you'd think another three or four on the outside would make no difference at all.",
   "who": null,
-  "start": 16.302,
-  "end": 22.833
+  "start": 25.69,
+  "end": 39.976
+ },
+ {
+  "text": "But the doctors treat it as an emergency, because it could stop his heart in the next few minutes.",
+  "who": null,
+  "start": 40.576,
+  "end": 48.331
+ },
+ {
+  "text": "So why does so little potassium matter so much? To answer that, we have to find out what the potassium was doing there in the first place.",
+  "who": null,
+  "start": 48.931,
+  "end": 59.951
  }
 ]

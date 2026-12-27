@@ -1,32 +1,25 @@
 [
  {
-  "text": "Both roads meet at Q. Q carries the electrons to complex three, cytochrome b c one.",
+  "text": "So now you explain it to me. How does an electron from your breakfast end up making ATP, if the two of them never meet? Take it from the taxi.",
   "who": null,
   "start": 0.0,
-  "end": 6.531
+  "end": 12.245
  },
  {
-  "text": "Complex three pumps four more protons.",
-  "who": null,
-  "start": 7.131,
-  "end": 9.58
+  "pause": true,
+  "start": 12.845,
+  "end": 18.845
  },
  {
-  "text": "Then the second mobile carrier, cytochrome c. It's a small protein that's water-soluble, so it can't sit in the fat. It moves along the outer face of the inner membrane, in the intermembrane space.",
+  "text": "I'd want something like this. NADH gives its electrons to the chain in the inner membrane. As they fall towards oxygen, the energy is used to pump protons out. The membrane doesn't let them back in, so there's a gradient, with a voltage and a difference in concentration. The protons come back through ATP synthase, and that turns it, and the turning makes ATP.",
   "who": null,
-  "start": 10.18,
-  "end": 24.057
+  "start": 18.845,
+  "end": 44.967
  },
  {
-  "text": "Memory trick for the two mobile carriers. Q in the lipid. C in the space.",
+  "text": "If you said that the electrons go to ATP synthase, that's the mistake most people make. Go back to the bubble, because there weren't any electrons in it.",
   "who": null,
-  "start": 24.657,
-  "end": 30.78
- },
- {
-  "text": "Cytochrome c hands the electrons to complex four, cytochrome c oxidase. It uses copper and haem iron, in cytochromes a and a three. And it pumps two protons.",
-  "who": null,
-  "start": 31.38,
-  "end": 42.808
+  "start": 45.567,
+  "end": 56.996
  }
 ]

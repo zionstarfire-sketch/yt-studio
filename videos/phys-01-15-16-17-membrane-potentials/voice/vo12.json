@@ -1,25 +1,26 @@
 [
  {
-  "text": "Checkpoint one. Pause and answer.",
+  "text": "So his heart cells are sitting less negative than they should. Why is that dangerous?",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 6.122
  },
  {
-  "text": "A membrane is permeable only to sodium. Sodium is ten times higher outside than inside. At equilibrium, what's the voltage inside? A: minus sixty-one. B: zero. C: plus sixty-one. D: plus one hundred and twenty-two.",
+  "text": "At first it brings them closer to the point where they fire, so they're jumpy. But heart cells fire by opening sodium channels, and those channels have a safety catch. If the cell stays less negative for too long, the catch closes and the channels lock. The catch only opens again when the cell goes properly negative.",
   "who": null,
-  "start": 2.641,
-  "end": 16.927
+  "start": 6.922,
+  "end": 30.188
  },
  {
-  "pause": true,
-  "start": 17.527,
-  "end": 20.527
- },
- {
-  "text": "It's C. Tenfold gradient, sixty-one millivolts. Sodium moves in and carries positive charge with it, so the inside goes positive. D would need a hundredfold gradient.",
+  "text": "His cells can't get there. So more and more sodium channels stay locked, and the signal crawls through the heart instead of racing through it. On a heart tracing, the T waves get tall and pointed first, and then the main spike gets wider and wider. After that the rhythm can fall apart.",
   "who": null,
-  "start": 20.527,
-  "end": 31.139
+  "start": 30.788,
+  "end": 52.42
+ },
+ {
+  "text": "So the doctors give him calcium into a vein. It doesn't lower his potassium at all. It steadies the membrane, and it buys time, while other treatments push the potassium back into his cells and then out of his body.",
+  "who": null,
+  "start": 53.02,
+  "end": 69.347
  }
 ]

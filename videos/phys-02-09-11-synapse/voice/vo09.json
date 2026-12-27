@@ -1,38 +1,31 @@
 [
  {
-  "text": "Step four. The signal has to stop, or the next message gets lost. Three ways.",
+  "text": "So you should be able to do botulinum by yourself. It uses the same scissors, but it doesn't travel to the spinal cord. It stays at the end of the motor nerve, where it touches the muscle. What does the patient look like, and why?",
   "who": null,
   "start": 0.0,
-  "end": 6.122
+  "end": 18.367
  },
  {
-  "text": "Diffusion. Some transmitter simply drifts out of the cleft.",
-  "who": null,
-  "start": 6.722,
-  "end": 10.396
+  "pause": true,
+  "start": 19.167,
+  "end": 24.167
  },
  {
-  "text": "Uptake. The terminal pumps it back in to reuse it. That's how noradrenaline, dopamine and serotonin are cleared.",
+  "text": "He's floppy. This time it's the yes that has been cut off, the final one, from the nerve to the muscle. The motor neurons are fine and they fire normally, and the muscle never hears about it.",
   "who": null,
-  "start": 10.996,
-  "end": 18.343
+  "start": 24.167,
+  "end": 39.269
  },
  {
-  "text": "Enzymes. Acetylcholinesterase splits acetylcholine in the cleft within milliseconds.",
+  "text": "So it isn't what a poison does that decides the picture. It's whose message it takes away. Tetanus takes away the brakes, and botulinum takes away the accelerator.",
   "who": null,
-  "start": 18.943,
-  "end": 22.616
+  "start": 39.869,
+  "end": 51.298
  },
  {
-  "text": "Memory trick. The signal is DUE to end. Diffusion, Uptake, Enzymes.",
+  "text": "That's one of the most useful ideas in the whole nervous system, and you'll meet it again with sedatives, epilepsy and movement disorders. If you quieten something that was keeping others quiet, you get more activity.",
   "who": null,
-  "start": 23.216,
-  "end": 27.706
- },
- {
-  "text": "Now use it. Block serotonin uptake, and serotonin stays in the cleft longer. That's how SSRI antidepressants work. Block acetylcholinesterase, and acetylcholine builds up. That's the next video.",
-  "who": null,
-  "start": 28.306,
-  "end": 39.735
+  "start": 51.898,
+  "end": 66.592
  }
 ]

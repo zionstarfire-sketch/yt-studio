@@ -1,55 +1,37 @@
 [
  {
-  "text": "Quick recall first. Three questions. Pause if you need to.",
+  "text": "So we need to look at the building. A mitochondrion has two membranes, one inside the other. The outer one is full of holes. Small things drift through it as if it wasn't there.",
   "who": null,
   "start": 0.0,
-  "end": 4.082
+  "end": 13.878
  },
  {
-  "text": "One. From the Krebs cycle video: what does one turn of the cycle hand over, per acetyl-CoA?",
+  "text": "The inner one is the opposite. Almost nothing gets through without its own special door. Even a proton can't get through, and a proton is the smallest ion there is, just a hydrogen atom without its electron.",
   "who": null,
-  "start": 4.682,
-  "end": 11.62
+  "start": 14.478,
+  "end": 29.58
  },
  {
-  "text": "Two. Which Krebs cycle enzyme is stuck in the inner mitochondrial membrane, not floating in the matrix?",
+  "text": "And the inner one is folded, over and over, so there's an enormous amount of it packed into a small space. In a heart cell, about a third of the whole cell is mitochondria.",
   "who": null,
-  "start": 12.42,
-  "end": 19.359
+  "start": 30.18,
+  "end": 44.057
  },
  {
-  "text": "Three. From the redox video: which has the more negative redox potential, NADH or oxygen? And which way do electrons flow?",
+  "text": "If you were an engineer, and somebody showed you a very tight wall, folded up so that there's as much of it as possible, what would you think it was for?",
   "who": null,
-  "start": 20.159,
-  "end": 28.731
+  "start": 44.657,
+  "end": 57.31
  },
  {
   "pause": true,
-  "start": 29.531,
-  "end": 32.531
+  "start": 58.11,
+  "end": 62.11
  },
  {
-  "text": "One. Three NADH, one FADH2, one GTP and two carbon dioxide.",
+  "text": "You'd think it was for holding something back.",
   "who": null,
-  "start": 32.531,
-  "end": 37.02
- },
- {
-  "text": "Two. Succinate dehydrogenase. Keep it in mind. Today it gets a second name.",
-  "who": null,
-  "start": 37.92,
-  "end": 43.227
- },
- {
-  "text": "Three. NADH, at about minus zero point three two volts. Oxygen sits at about plus zero point eight two. Electrons flow from negative to positive. Downhill.",
-  "who": null,
-  "start": 43.827,
-  "end": 54.439
- },
- {
-  "text": "Today we spend those NADH and that FADH2.",
-  "who": null,
-  "start": 55.039,
-  "end": 58.304
+  "start": 62.11,
+  "end": 65.376
  }
 ]

@@ -1,5 +1,7 @@
 # Hooks, titles and captions: How muscle contracts · sarcomere, excitation–contraction coupling, cross-bridge cycle (~16 min)
 
+> **Out of date since 27 Dec 2026:** the script was rewritten as a lecture, so the VO numbers, chapters and in-video questions below belong to the old version. Claude redoes this file with the edit, once the recording is in.
+
 Written by Claude in the house style. **Picks are in bold.** Search doors per `plans/search-strategy.md`.
 
 ## Opening hook (first 10 seconds)
@@ -10,7 +12,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors per `p
 Say the main phrase early: the hook and VO02 should say "muscle contraction" or "how muscle contracts" within the first 30 s. **Suggested edit for the owner:** VO02's first line could read "By the end of this video on muscle contraction, you'll be able to do three things." (the current script says the topics but not the phrase "muscle contraction").
 
 ## Title options
-1. **Muscle Contraction Explained: Sliding Filament Theory, Cross-Bridge Cycle & Excitation–Contraction Coupling**
+1. **Muscle Contraction Explained | Sliding Filament Theory & Cross-Bridge Cycle | Physiology**
 2. Sliding Filament Theory & Sarcomere Bands (A Band, I Band, H Zone) | Muscle Physiology
 3. Excitation–Contraction Coupling in Skeletal Muscle | T Tubules, Ryanodine Receptor, Cross-Bridge Cycle | USMLE, MBBS, A-Level
 

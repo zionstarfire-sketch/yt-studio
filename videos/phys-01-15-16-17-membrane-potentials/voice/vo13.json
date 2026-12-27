@@ -1,26 +1,25 @@
 [
  {
-  "text": "Part two. The resting membrane potential.",
+  "text": "So now you explain it to me. He has a hundred and forty inside, and only three and a half extra outside. Why is his heart in danger? Start with the crowding, and go one step at a time.",
   "who": null,
   "start": 0.0,
-  "end": 2.449
+  "end": 15.918
  },
  {
-  "text": "This is the voltage every nerve and muscle cell starts from. In a typical neuron, it's about minus seventy millivolts. In skeletal muscle and large nerve fibres, about minus ninety.",
-  "who": null,
-  "start": 3.049,
-  "end": 15.294
+  "pause": true,
+  "start": 16.518,
+  "end": 22.518
  },
  {
-  "text": "Look at those numbers next to the ladder. Minus ninety is very close to potassium's minus ninety-four. Nowhere near sodium's plus sixty-one.",
+  "text": "I'd hope for something like this. Potassium leaks out because it's crowded inside, and that leaves the inside negative. How negative depends on the ratio between inside and outside. The outside number is small, so a few extra millimoles nearly halve the ratio. The cells become less negative, their sodium channels lock, and the signal can't get through the heart properly.",
   "who": null,
-  "start": 15.894,
-  "end": 24.873
+  "start": 22.518,
+  "end": 47.416
  },
  {
-  "text": "So potassium is clearly in charge. The question is why it isn't exactly minus ninety-four.",
+  "text": "If you said the ratio, you've got the most important word in the lesson.",
   "who": null,
-  "start": 25.473,
-  "end": 31.596
+  "start": 48.016,
+  "end": 53.731
  }
 ]

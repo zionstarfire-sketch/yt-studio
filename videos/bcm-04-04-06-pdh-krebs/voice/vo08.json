@@ -1,32 +1,31 @@
 [
  {
-  "text": "Back to our patient. Heavy alcohol use often means a poor diet and poor thiamine absorption. So pyruvate dehydrogenase slows down.",
+  "text": "Let's go back to one of those steps, where the five carbons become four. A carbon is cut off as carbon dioxide, electrons go to a taxi, and what's left is hooked onto coenzyme A. Does that sound familiar?",
   "who": null,
   "start": 0.0,
-  "end": 8.571
+  "end": 15.918
  },
  {
-  "text": "The brain runs almost entirely on glucose, so it's hit first. Pyruvate piles up and gets turned into lactate.",
-  "who": null,
-  "start": 9.171,
-  "end": 16.927
+  "pause": true,
+  "start": 16.718,
+  "end": 19.718
  },
  {
-  "text": "That's Wernicke's encephalopathy. The classic triad spells CoA, like coenzyme A. Confusion. Ophthalmoplegia, the eye movement problem. Ataxia, the unsteady walk.",
+  "text": "It's exactly what the first gate did. It's a different enzyme, but it's built the same way, and it uses the same set of tools. So what does it need?",
   "who": null,
-  "start": 17.527,
-  "end": 26.098
+  "start": 19.718,
+  "end": 31.963
  },
  {
-  "text": "And the glucose drip? It pushed more pyruvate at a gate that couldn't open. In your exam, thiamine is given before glucose.",
+  "text": "It needs thiamine. So our man isn't only stuck at the entrance. Even the carbon that does get through is held up again halfway round.",
   "who": null,
-  "start": 26.698,
-  "end": 35.678
+  "start": 32.763,
+  "end": 42.967
  },
  {
-  "text": "Thiamine deficiency also causes beriberi, once common where people lived on polished white rice. Dry beriberi damages nerves. Wet beriberi causes heart failure and swelling.",
+  "text": "And that also closes the escape route we talked about. In the end, fat has to go round the same roundabout.",
   "who": null,
-  "start": 36.278,
-  "end": 46.482
+  "start": 43.567,
+  "end": 52.139
  }
 ]

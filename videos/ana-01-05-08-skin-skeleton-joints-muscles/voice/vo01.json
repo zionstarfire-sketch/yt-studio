@@ -1,20 +1,26 @@
 [
  {
-  "text": "Watch a long jumper land. In under a second, hips, knees and ankles fold, and dozens of muscles brake the fall.",
+  "text": "A young woman reaches up and back to pull a bag off a high shelf, and her shoulder slides out of its socket. It's the third time this year. The first time was a hard fall, but this time it was just a bag.",
   "who": null,
   "start": 0.0,
-  "end": 8.571
+  "end": 17.959
  },
  {
-  "text": "Every joint in that landing is doing a different job.",
+  "text": "Now think about her hip. It's the same kind of joint, a ball sitting in a socket. It carries her whole weight, and it takes the shock every time she runs. It has never come out, and it almost certainly never will.",
   "who": null,
-  "start": 9.171,
-  "end": 13.253
+  "start": 18.559,
+  "end": 35.702
  },
  {
-  "text": "Today you get the toolkit that every region of anatomy uses. Skin, fascia, bone, joints and muscle.",
+  "text": "So why does the joint that does the heavy work stay in, while the one that only had to lift a bag comes apart?",
   "who": null,
-  "start": 13.853,
-  "end": 20.792
+  "start": 36.302,
+  "end": 46.098
+ },
+ {
+  "text": "She's having an operation to fix it. So we'll go in with the surgeon, one layer at a time, and see what's supposed to be holding that shoulder together.",
+  "who": null,
+  "start": 46.898,
+  "end": 58.735
  }
 ]

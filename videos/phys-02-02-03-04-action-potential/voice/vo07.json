@@ -1,20 +1,43 @@
 [
  {
-  "text": "Exam trap. A question says a stronger stimulus gives a bigger action potential. It's tempting. It's wrong.",
+  "text": "Once a domino has fallen, you can push it as hard as you like, and nothing happens. It has to be standing before it can fall again.",
   "who": null,
   "start": 0.0,
-  "end": 6.939
+  "end": 11.02
  },
  {
-  "text": "The spike is all-or-none, so its height is fixed. A stronger stimulus gives more spikes per second.",
+  "text": "In the nerve, it's those sodium channels. They opened, and the plug swung in. A plugged channel isn't the same as a closed one. A closed channel is ready, and it'll open as soon as the voltage rises. A plugged one can't open at all until the cell has gone back to being negative, and the plug has swung out.",
   "who": null,
-  "start": 7.539,
-  "end": 14.478
+  "start": 11.62,
+  "end": 36.11
  },
  {
-  "text": "The nervous system codes strength by frequency, not by height.",
+  "text": "So for about a millisecond, nearly all the channels are either already open or plugged. What would the strongest shock in the world do in that moment?",
   "who": null,
-  "start": 15.078,
-  "end": 19.159
+  "start": 36.71,
+  "end": 47.731
+ },
+ {
+  "pause": true,
+  "start": 48.531,
+  "end": 51.531
+ },
+ {
+  "text": "Nothing. That's the absolute refractory period.",
+  "who": null,
+  "start": 51.531,
+  "end": 53.98
+ },
+ {
+  "text": "Just after that, some of the channels have reset, but not all of them, and extra potassium is still leaking out and holding the voltage down. So now you can fire it, but you need a harder push than usual, and you get a smaller spike. That's the relative refractory period.",
+  "who": null,
+  "start": 54.58,
+  "end": 75.396
+ },
+ {
+  "text": "And it puts a speed limit on the nerve. If it needs about a millisecond each time, then the fastest it could possibly go is around a thousand spikes a second.",
+  "who": null,
+  "start": 75.996,
+  "end": 88.649
  }
 ]

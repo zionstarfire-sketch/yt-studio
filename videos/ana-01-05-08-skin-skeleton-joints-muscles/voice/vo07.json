@@ -1,25 +1,37 @@
 [
  {
-  "text": "Checkpoint one. Pause and answer.",
+  "text": "Now we're down to bone, and bones keep a record of what's been pulling on them.",
   "who": null,
   "start": 0.0,
-  "end": 2.041
+  "end": 6.531
  },
  {
-  "text": "A surgeon wants the finest scar on the lower abdomen. The cut should run: A, across the tension lines. B, parallel to the tension lines. C, vertically, whatever the lines do. D, the direction doesn't matter.",
+  "text": "Run a finger along any bone and you'll find rough places and smooth places. Why would a bone be rough in one spot?",
   "who": null,
-  "start": 2.641,
-  "end": 17.335
+  "start": 7.131,
+  "end": 16.518
  },
  {
   "pause": true,
-  "start": 17.935,
-  "end": 20.935
+  "start": 17.318,
+  "end": 20.318
  },
  {
-  "text": "It's B. Along the lines, collagen isn't pulled apart, so the edges stay together. On the trunk the lines run across, which is why most caesarean scars are low and horizontal.",
+  "text": "Because something is pulling there. Where a tendon is fixed, the bone builds itself up into a lump. So a rough bump means that a rope was attached. A smooth surface means that another bone slides on it. And a hole means that something passes through, a nerve or a vessel.",
   "who": null,
-  "start": 20.935,
-  "end": 33.588
+  "start": 20.318,
+  "end": 41.135
+ },
+ {
+  "text": "At the top of the arm bone there are two bumps, a big one and a small one. The muscle we just met is fixed to the small one. And next to them there's a smooth round ball, covered in shiny cartilage. So without knowing a single name, you can tell which part belongs to the joint.",
+  "who": null,
+  "start": 41.735,
+  "end": 65.0
+ },
+ {
+  "text": "That's all the names of bone markings are. They're words for bigger and smaller bumps, hollows and holes.",
+  "who": null,
+  "start": 65.6,
+  "end": 72.947
  }
 ]

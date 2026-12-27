@@ -1,32 +1,25 @@
 [
  {
-  "text": "Part three. Myelin and saltatory conduction.",
+  "text": "So here's your turn. Someone asks you why a stubbed toe hurts twice. Explain it to them, and tell them what makes one messenger faster.",
   "who": null,
   "start": 0.0,
-  "end": 2.449
+  "end": 10.204
  },
  {
-  "text": "Myelin is membrane wrapped round the axon many times. Like tape round our leaky hose.",
-  "who": null,
-  "start": 3.049,
-  "end": 9.171
+  "pause": true,
+  "start": 10.804,
+  "end": 16.804
  },
  {
-  "text": "First, it raises membrane resistance. Far fewer leaks, so current travels further inside. Long length constant.",
+  "text": "Here's roughly what I'd say. Two kinds of fibre carry pain. In both, a spike is remade patch by patch, and the speed depends on how far the charge spreads before it leaks. One fibre is thicker and wrapped in myelin, so the charge gets further, and that pain arrives first. The other is thin and bare, so it goes at walking speed, and it comes about a second later.",
   "who": null,
-  "start": 9.771,
-  "end": 16.302
+  "start": 16.804,
+  "end": 45.376
  },
  {
-  "text": "Second, it lowers capacitance, because the insulator is thicker. Less charge is needed to change the voltage, so each stretch charges faster.",
+  "text": "If you said that one is wrapped, but not why wrapping helps, go back to the hose.",
   "who": null,
-  "start": 16.902,
-  "end": 25.882
- },
- {
-  "text": "Between the sheaths are tiny gaps, the nodes of Ranvier. That's where the sodium channels are packed. There are almost none under the myelin.",
-  "who": null,
-  "start": 26.482,
-  "end": 36.278
+  "start": 45.976,
+  "end": 52.914
  }
 ]

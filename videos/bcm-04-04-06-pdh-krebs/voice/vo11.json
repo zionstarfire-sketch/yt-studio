@@ -1,20 +1,31 @@
 [
  {
-  "text": "Exam trap. You learn that phosphorylation switches glycogen phosphorylase on, so you assume it switches everything on.",
+  "text": "A real roundabout has exits, and so does this one. Cells take pieces off it to build with. Citrate can leave to make fat. The five-carbon one can become an amino acid, and one of the fours goes to make haem, for your red cells.",
   "who": null,
   "start": 0.0,
-  "end": 6.939
+  "end": 18.367
  },
  {
-  "text": "Not here. Phosphorylated PDH is off.",
+  "text": "But if you keep taking pieces off, soon there are no fours left to pick up the next two. So there has to be a way to top it up, and there is. An enzyme called pyruvate carboxylase takes a pyruvate, three carbons, and adds one to make a four.",
   "who": null,
-  "start": 7.539,
-  "end": 9.988
+  "start": 18.967,
+  "end": 39.376
  },
  {
-  "text": "P for phosphate. P for padlock.",
+  "text": "And now you can settle something people argue about all the time. Can your body turn fat into sugar? Fat arrives as two carbons, and to make sugar you'd need to end up with extra fours. So what happens to those two carbons on the way round?",
   "who": null,
-  "start": 10.588,
-  "end": 13.037
+  "start": 39.976,
+  "end": 59.159
+ },
+ {
+  "pause": true,
+  "start": 59.959,
+  "end": 64.959
+ },
+ {
+  "text": "Two come on, and two leave as carbon dioxide. You end the turn with exactly the four you started with, so there's nothing extra to build with. And you can't go back through the gate, because it's one-way. So you can't make sugar from ordinary fatty acids.",
+  "who": null,
+  "start": 64.959,
+  "end": 84.143
  }
 ]

@@ -1,49 +1,31 @@
 [
  {
-  "text": "Quick recall. Three questions. Pause if you need to.",
+  "text": "Imagine a toll gate that costs one coin. You're sending a driver through it all day long, and the gate must never stay shut. How many coins would you give the driver?",
   "who": null,
   "start": 0.0,
-  "end": 3.673
- },
- {
-  "text": "One. Which ion has to enter the nerve terminal before vesicles release their transmitter?",
-  "who": null,
-  "start": 4.273,
-  "end": 9.988
- },
- {
-  "text": "Two. What's the difference between an ionotropic and a metabotropic receptor?",
-  "who": null,
-  "start": 10.788,
-  "end": 15.278
- },
- {
-  "text": "Three. From the action potential video: in the absolute refractory period, what state are the sodium channels in?",
-  "who": null,
-  "start": 16.078,
-  "end": 23.424
+  "end": 13.061
  },
  {
   "pause": true,
-  "start": 24.224,
-  "end": 27.224
+  "start": 13.861,
+  "end": 16.861
  },
  {
-  "text": "One. Calcium, through voltage-gated calcium channels.",
+  "text": "You wouldn't give exactly one, because if they ever dropped it, you'd be stuck. You'd send two or three every time.",
   "who": null,
-  "start": 27.224,
-  "end": 29.673
+  "start": 16.861,
+  "end": 25.433
  },
  {
-  "text": "Two. Ionotropic receptors are ion channels themselves, so they act in milliseconds. Metabotropic receptors work through G proteins. Slower, longer.",
+  "text": "That's what your nerve does. When a spike arrives, calcium comes in, and about a hundred and twenty-five bubbles open at once. Each of them holds around ten thousand molecules of a chemical called acetylcholine. So for a single twitch, the nerve throws more than a million molecules at the muscle.",
   "who": null,
-  "start": 30.273,
-  "end": 38.437
+  "start": 26.033,
+  "end": 46.849
  },
  {
-  "text": "Three. Inactivated. Plugged by the ball and chain. Keep that one ready. It comes back in part three.",
+  "text": "That's far more than it needs, and it does it for every spike.",
   "who": null,
-  "start": 39.037,
-  "end": 46.384
+  "start": 47.449,
+  "end": 52.755
  }
 ]

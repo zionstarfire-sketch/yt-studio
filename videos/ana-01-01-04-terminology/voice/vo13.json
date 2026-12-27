@@ -1,20 +1,55 @@
 [
  {
-  "text": "Exam trap. \"The head is proximal to the chest.\" It sounds fine. It's wrong.",
+  "text": "Now the definitions, the way an examiner wants them.",
   "who": null,
   "start": 0.0,
-  "end": 5.714
+  "end": 3.673
  },
  {
-  "text": "Proximal and distal are for limbs. And for things that branch or run like a tube, like arteries, nerves and the gut, measured from where they start.",
+  "text": "The anatomical position is standing upright, with the head, eyes and toes directed forwards, the upper limbs by the sides with the palms facing forwards, and the lower limbs together. All descriptions refer to it, whatever position the patient is really in.",
   "who": null,
-  "start": 6.314,
-  "end": 17.335
+  "start": 4.273,
+  "end": 21.416
  },
  {
-  "text": "On the head and trunk, use superior and inferior. The head is superior to the chest. The knee is proximal to the ankle.",
+  "text": "Lying face up is supine, and lying face down is prone.",
   "who": null,
-  "start": 17.935,
-  "end": 27.322
+  "start": 22.016,
+  "end": 26.506
+ },
+ {
+  "text": "A sagittal plane divides the body into left and right parts. A coronal plane divides it into anterior and posterior parts. A transverse plane divides it into superior and inferior parts.",
+  "who": null,
+  "start": 27.106,
+  "end": 39.759
+ },
+ {
+  "text": "Pronation and supination take place at the proximal and distal radioulnar joints.",
+  "who": null,
+  "start": 40.359,
+  "end": 45.257
+ },
+ {
+  "text": "Gross anatomy is what you can see with the naked eye, and microscopic anatomy, or histology, needs a microscope.",
+  "who": null,
+  "start": 45.857,
+  "end": 53.612
+ },
+ {
+  "text": "One last question. A patient is hit on the outer side of the leg, just below the knee, and afterwards the toes drag when they walk. Which movement is lost, and which word describes where they were hit?",
+  "who": null,
+  "start": 54.212,
+  "end": 69.722
+ },
+ {
+  "pause": true,
+  "start": 70.522,
+  "end": 75.522
+ },
+ {
+  "text": "Dorsiflexion is lost, and they were hit on the lateral side. A nerve called the common fibular nerve wraps around the bone just there, and it supplies the muscles that lift the foot.",
+  "who": null,
+  "start": 75.522,
+  "end": 88.992
  }
 ]
