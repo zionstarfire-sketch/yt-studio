@@ -6,9 +6,9 @@ The thermodynamics of metabolism, the role of ATP, the TCA cycle as the central 
 ## Topics
 | # | Topic | Key points a video must cover | Status |
 |---|---|---|---|
-| 1 | Free energy and thermodynamics | Gibbs free energy (delta G); exergonic vs endergonic; standard free energy (delta G0'); relation to equilibrium constant; coupled reactions | scripted |
-| 2 | ATP and high-energy compounds | Structure of ATP; phosphoanhydride bonds; ATP-ADP cycle; other high-energy compounds (creatine phosphate, PEP, 1,3-BPG, thioesters) | scripted |
-| 3 | Biological oxidation and redox | Oxidation-reduction; redox potential (E0'); electron carriers NAD+, NADP+, FAD, FMN; dehydrogenases and oxidases | scripted |
+| 1 | Free energy and thermodynamics | Gibbs free energy (delta G); exergonic vs endergonic; standard free energy (delta G0'); relation to equilibrium constant; coupled reactions | recorded |
+| 2 | ATP and high-energy compounds | Structure of ATP; phosphoanhydride bonds; ATP-ADP cycle; other high-energy compounds (creatine phosphate, PEP, 1,3-BPG, thioesters) | recorded |
+| 3 | Biological oxidation and redox | Oxidation-reduction; redox potential (E0'); electron carriers NAD+, NADP+, FAD, FMN; dehydrogenases and oxidases | recorded |
 | 4 | Pyruvate dehydrogenase complex | Conversion of pyruvate to acetyl-CoA; five cofactors (TPP, lipoic acid, CoA, FAD, NAD); regulation by phosphorylation; PDH deficiency and lactic acidosis; arsenic inhibition | scripted |
 | 5 | TCA cycle reactions | Eight steps from citrate to oxaloacetate; location in mitochondrial matrix; products per acetyl-CoA (3 NADH, 1 FADH2, 1 GTP, 2 CO2) | scripted |
 | 6 | Regulation and amphibolic role of TCA cycle | Rate-limiting enzymes (citrate synthase, isocitrate dehydrogenase, alpha-ketoglutarate dehydrogenase); inhibition by ATP and NADH; anaplerotic reactions (pyruvate carboxylase); intermediates for biosynthesis | scripted |
