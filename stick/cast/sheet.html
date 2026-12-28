@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#fbf3e4;width:1600px;height:2000px;overflow:hidden}svg{display:block;font-family:sans-serif}</style></head><body><svg id="s" width="1600" height="2000"></svg><script>
+const S = document.getElementById('s');
+const el = (p, t, a) => { const e = document.createElementNS('http://www.w3.org/2000/svg', t); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+const line = (g, pts, w, c) => el(g, 'path', { d: 'M' + pts.map(p => p.join(' ')).join(' L '), fill: 'none', stroke: c, 'stroke-width': w, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+const path = (g, d, a) => el(g, 'path', { d, ...a });
+const text = (x, y, s, size, c, w = 'bold', anchor = 'middle') => { el(S, 'text', { x, y, 'font-size': size, fill: c, 'font-weight': w, 'text-anchor': anchor }).textContent = s; };
+/* mouths, drawn at head centre, r = head radius; light on dark bodies */
+function mouth(g, x, y, r, kind, ink) { const m = y + r * .38, a = { fill: 'none', stroke: ink, 'stroke-width': r * .11, 'stroke-linecap': 'round' };
+  if (kind === 'smirk') path(g, `M${x - r * .25} ${m + r * .04} Q${x + r * .15} ${m + r * .16} ${x + r * .45} ${m - r * .14}`, a);
+  if (kind === 'flat') path(g, `M${x - r * .1} ${m} L${x + r * .42} ${m - r * .02}`, a);
+  if (kind === 'smile') path(g, `M${x - r * .2} ${m - r * .06} Q${x + r * .14} ${m + r * .26} ${x + r * .48} ${m - r * .06}`, a);
+  if (kind === 'grin') path(g, `M${x - r * .24} ${m - r * .12} L${x + r * .52} ${m - r * .12} Q${x + r * .44} ${m + r * .34} ${x + r * .14} ${m + r * .34} Q${x - r * .16} ${m + r * .34} ${x - r * .24} ${m - r * .12}Z`, { fill: ink });
+  if (kind === 'shout') el(g, 'ellipse', { cx: x + r * .16, cy: m + r * .04, rx: r * .22, ry: r * .3, fill: ink });
+  if (kind === 'grit') { el(g, 'rect', { x: x - r * .2, y: m - r * .12, width: r * .68, height: r * .26, rx: r * .08, fill: ink }); for (const k of [.02, .25]) line(g, [[x + r * k, m - r * .12], [x + r * k, m + r * .14]], r * .045, '#00000066'); }
+  if (kind === 'hurt') path(g, `M${x - r * .2} ${m + r * .08} q${r * .12} ${-r * .2} ${r * .24} 0 t${r * .24} 0 t${r * .2} 0`, a); }
+const C = {
+  ember: { c: '#d8264f', d: '#9c1438', ink: '#fff3ea', w: 30, r: 58, fx: '#ff8a2b' },
+  atlas: { c: '#2f3690', d: '#1d2264', ink: '#f2f0ff', w: 44, r: 60, fx: '#8c7bff' },
+  moss: { c: '#2f7d4a', d: '#1c5431', ink: '#f1ffe9', w: 30, r: 58, fx: '#8a9aa0' },
+  zuzu: { c: '#f59a00', d: '#b46a00', ink: '#3a1d00', w: 25, r: 56, fx: '#ffd83d' } };
+const flame = (g, x, y, s, rot = 0) => { const q = el(g, 'g', { transform: `translate(${x} ${y}) rotate(${rot}) scale(${s})` }); path(q, 'M0 20 C-34 8 -30 -30 -4 -52 C-6 -26 14 -30 12 -62 C40 -34 36 8 0 20Z', { fill: '#ff6a1f' }); path(q, 'M0 16 C-16 8 -14 -14 2 -28 C4 -12 16 -12 14 -26 C26 -8 20 12 0 16Z', { fill: '#ffd34a' }); };
+const rock = (g, x, y, s, c = '#8f877d') => { const q = el(g, 'g', { transform: `translate(${x} ${y}) scale(${s})` }); path(q, 'M-30 -6 L-12 -28 L20 -22 L32 4 L12 26 L-22 20Z', { fill: c, stroke: '#4d463f', 'stroke-width': 4, 'stroke-linejoin': 'round' }); path(q, 'M-12 -28 L2 -2 L32 4 M2 -2 L-22 20', { fill: 'none', stroke: '#4d463f', 'stroke-width': 3 }); };
+const bolt = (g, x, y, s, rot = 0) => path(el(g, 'g', { transform: `translate(${x} ${y}) rotate(${rot}) scale(${s})` }), 'M6 -42 L-18 6 L-2 6 L-10 42 L20 -10 L3 -10 L14 -42Z', { fill: '#ffd83d', stroke: '#c78100', 'stroke-width': 3, 'stroke-linejoin': 'round' });
+/* a figure: origin between the feet, y up is negative. P = joints */
+function figure(x, y, k, P, mo, pose, scale = 1) {
+  const g = el(S, 'g', { transform: `translate(${x} ${y}) scale(${scale})` }), q = C[k], w = q.w, hd = P.head;
+  el(g, 'ellipse', { cx: 0, cy: 6, rx: 110, ry: 16, fill: '#00000018' });
+  if (k === 'atlas') el(g, 'ellipse', { cx: P.hip[0], cy: P.neck[1] + 50, rx: 170, ry: 52, fill: 'none', stroke: q.fx, 'stroke-width': 5, 'stroke-dasharray': '26 18', transform: `rotate(-12 ${P.hip[0]} ${P.neck[1] + 50})`, opacity: .8 });
+  if (k === 'ember') { const tail = `M${hd[0] - 30} ${hd[1] - 40} C${hd[0] - 130} ${hd[1] - 90} ${hd[0] - 100} ${hd[1] + 20} ${hd[0] - 190} ${hd[1] + 40} C${hd[0] - 150} ${hd[1] + 45} ${hd[0] - 110} ${hd[1] + 50} ${hd[0] - 92} ${hd[1] + 10} C${hd[0] - 80} ${hd[1] - 20} ${hd[0] - 70} ${hd[1]} ${hd[0] - 44} ${hd[1] + 16}Z`; path(g, tail, { fill: '#ff6a1f' }); path(g, `M${hd[0] - 44} ${hd[1] - 22} C${hd[0] - 100} ${hd[1] - 46} ${hd[0] - 90} ${hd[1] + 14} ${hd[0] - 140} ${hd[1] + 32} C${hd[0] - 100} ${hd[1] + 30} ${hd[0] - 80} ${hd[1] - 6} ${hd[0] - 50} ${hd[1] + 2}Z`, { fill: '#ffc93c' }); }
+  // far limbs, torso, near limbs
+  line(g, [P.neck, P.elB, P.haB], w * .92, q.d); line(g, [P.hip, P.knB, P.ftB], w, q.d);
+  if (k === 'atlas') { line(g, [P.neck, P.hip], w * 1.55, q.c); line(g, [[P.neck[0] - 26, P.neck[1] + 14], [P.neck[0] + 26, P.neck[1] + 14]], w, q.c); }
+  else line(g, [P.neck, P.hip], w * 1.08, q.c);
+  if (k === 'ember') path(g, `M${P.hip[0]} ${P.hip[1] - 26} L${P.hip[0] - 46} ${P.hip[1] + 46} L${P.hip[0] - 8} ${P.hip[1] + 24} L${P.hip[0] + 4} ${P.hip[1] + 54} L${P.hip[0] + 40} ${P.hip[1] + 32}Z`, { fill: q.d });
+  line(g, [P.hip, P.knF, P.ftF], w, q.c);
+  if (k === 'moss' && P.staff) { line(g, P.staff, 16, '#8a6a48'); const t = P.staff[0]; rock(g, t[0], t[1] - 14, 1.25); path(g, `M${t[0]} ${t[1] + 14} q34 6 30 42 q-32 -4 -30 -42`, { fill: '#7cb342' }); }
+  line(g, [P.neck, P.elF, P.haF], w * .92, q.c);
+  if (k === 'atlas') for (const h of [P.haF, P.haB]) el(g, 'circle', { cx: h[0], cy: h[1], r: 40, fill: h === P.haF ? q.c : q.d });
+  if (k === 'moss') for (const h of [P.haB]) rock(g, h[0], h[1], .95);
+  el(g, 'circle', { cx: hd[0], cy: hd[1], r: q.r, fill: q.c });
+  if (k === 'ember') { path(g, `M${hd[0] - 56} ${hd[1] - 16} C${hd[0] - 46} ${hd[1] - 74} ${hd[0] + 24} ${hd[1] - 78} ${hd[0] + 50} ${hd[1] - 34} C${hd[0] + 10} ${hd[1] - 46} ${hd[0] - 30} ${hd[1] - 36} ${hd[0] - 56} ${hd[1] - 16}Z`, { fill: '#ff6a1f' }); flame(g, P.haF[0], P.haF[1] - 22, pose === 'act' ? 1.5 : .8, pose === 'act' ? 70 : 0); }
+  if (k === 'zuzu') { path(g, `M${hd[0] - 34} ${hd[1] - 44} L${hd[0] - 46} ${hd[1] - 104} L${hd[0] - 6} ${hd[1] - 68} L${hd[0] + 8} ${hd[1] - 122} L${hd[0] + 26} ${hd[1] - 68} L${hd[0] + 66} ${hd[1] - 92} L${hd[0] + 42} ${hd[1] - 34}Z`, { fill: '#ffd83d', stroke: q.d, 'stroke-width': 4, 'stroke-linejoin': 'round' }); line(g, [[P.neck[0] - 24, P.neck[1] + 6], [P.neck[0] + 24, P.neck[1] + 2]], 18, '#2a8fd6'); line(g, [[P.neck[0] - 20, P.neck[1] + 6], [P.neck[0] - 74, P.neck[1] + 24], [P.neck[0] - 96, P.neck[1] + 8]], 15, '#2a8fd6'); }
+  if (k === 'moss') path(g, `M${hd[0] - 50} ${hd[1] - 30} q50 -60 100 -4 q-52 -20 -100 4`, { fill: '#cfd8d2' });
+  mouth(g, hd[0] + 4, hd[1], q.r, mo, q.ink);
+  if (k === 'atlas') { const c = pose === 'act' ? [[150, -430], [190, -250], [-160, -120], [-130, -440]] : [[140, -235], [-160, -330]]; for (const [rx, ry] of c) rock(g, rx, ry, .8); }
+  if (k === 'zuzu' && pose === 'act') { bolt(g, P.haF[0] + 50, P.haF[1] - 20, 1.3, 40); bolt(g, -140, -200, 1, -30); bolt(g, -90, -60, .8, 20); }
+  if (k === 'zuzu' && pose !== 'act') bolt(g, P.haF[0] + 26, P.haF[1] + 4, .7, 15);
+  if (k === 'ember' && pose === 'act') { flame(g, P.ftF[0] + 20, P.ftF[1] - 6, 1.1, 100); flame(g, P.haB[0], P.haB[1] - 20, .8, -40); }
+}
+const J = (head, neck, hip, elF, haF, elB, haB, knF, ftF, knB, ftB, staff) => ({ head, neck, hip, elF, haF, elB, haB, knF, ftF, knB, ftB, staff });
+const STAND = {
+  ember: J([8, -372], [0, -308], [-8, -185], [52, -250], [78, -300], [-48, -238], [-30, -190], [34, -98], [52, 0], [-44, -96], [-60, 0]),
+  atlas: J([6, -388], [0, -318], [0, -178], [76, -262], [84, -172], [-76, -262], [-86, -172], [42, -94], [58, 0], [-42, -94], [-58, 0]),
+  moss: J([58, -316], [24, -266], [-28, -168], [74, -216], [108, -196], [-30, -196], [-52, -146], [12, -92], [20, 0], [-44, -88], [-58, 0], [[118, -340], [104, 0]]),
+  zuzu: J([4, -240], [0, -180], [0, -108], [46, -140], [66, -112], [-46, -140], [-64, -112], [24, -56], [34, 0], [-24, -56], [-34, 0]) };
+const ACT = {
+  ember: J([40, -360], [16, -302], [-34, -196], [96, -300], [176, -308], [-44, -262], [-96, -226], [56, -172], [150, -196], [-46, -100], [-70, 0]),
+  atlas: J([24, -330], [6, -268], [-12, -150], [84, -268], [112, -360], [-84, -258], [-108, -352], [70, -110], [92, 0], [-78, -100], [-104, 0]),
+  moss: J([44, -300], [14, -248], [-26, -154], [78, -250], [106, -224], [-64, -256], [-110, -300], [42, -104], [62, 0], [-70, -76], [-106, 0], [[128, -322], [92, -2]]),
+  zuzu: J([54, -268], [22, -220], [-30, -156], [82, -234], [126, -250], [-20, -166], [-66, -156], [22, -94], [74, -108], [-82, -124], [-112, -76]) };
+const ROWS = [
+  ['ember', 'EMBER', 'the woman · fire', 'fast, proud, fights with kicks', 'smirk', 'shout'],
+  ['atlas', 'ATLAS', 'the man · ten neutron stars', 'slow, heavy, bends everything near him', 'flat', 'grit'],
+  ['moss', 'BABA MOSS', 'the elder · stone and root', 'calm, barely moves, the ground does the work', 'smile', 'shout'],
+  ['zuzu', 'ZUZU', 'the child · lightning', 'never still, cheeky, too fast to hit', 'grin', 'grin'] ];
+text(800, 76, 'THE CAST — first design', 46, '#3b332b');
+ROWS.forEach(([k, name, role, way, mo, mo2], i) => { const top = 110 + i * 470, q = C[k], base = top + 448;
+  el(S, 'rect', { x: 30, y: top, width: 1540, height: 458, rx: 26, fill: i % 2 ? '#f5ead6' : '#fffaf0' });
+  text(64, top + 74, name, 54, q.c, 'bold', 'start'); text(64, top + 118, role, 28, '#3b332b', 'bold', 'start');
+  way.split(', ').forEach((t, j) => text(64, top + 160 + j * 34, t, 24, '#7a6e60', 'normal', 'start'));
+  figure(610, base - 8, k, STAND[k], mo, 'stand', .88); figure(960, base - 8, k, ACT[k], mo2, 'act', .88);
+  [mo, mo === mo2 ? 'shout' : mo2, 'hurt', mo === 'smile' ? 'grit' : 'smile'].forEach((m, j) => { const x = 1270 + (j % 2) * 170, y = top + 140 + Math.floor(j / 2) * 180; el(S, 'circle', { cx: x, cy: y, r: 66, fill: q.c }); mouth(S, x, y, 66, m, q.ink); }); });
+window.renderAt = () => {}; window.ready = true;
+</script></body></html>
