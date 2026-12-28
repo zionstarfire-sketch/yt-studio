@@ -1,0 +1,7 @@
+<!doctype html><html><body style="margin:0;background:#f8efda"><canvas id="c" width="1400" height="1100"></canvas><script type="module">
+import { fighter } from './rig.js';
+const g = document.getElementById('c').getContext('2d'); g.fillStyle = '#f8efda'; g.fillRect(0, 0, 1400, 1100);
+const P = { hip: [0, .45], chest: [.01, .70], head: [.02, .875], hf: [.15, .42], hb: [-.16, .43], ff: [.13, 0], fb: [-.14, 0] };
+for (const [n, x, label] of [['ember', 400, 'EMBER'], ['atlas', 990, 'ATLAS']]) { g.fillStyle = 'rgba(90,60,20,.14)'; g.beginPath(); g.ellipse(x, 1010, 190, 20, 0, 0, 7); g.fill(); fighter(g, n, n === 'atlas' ? { ...P, hf: [-.21, .44], hb: [.2, .44], ef: 1, eb: -1 } : P, x, 1000, 1.38, 1, n === 'ember' ? 'smirk' : 'rest'); g.fillStyle = '#3b332b'; g.font = 'bold 40px sans-serif'; g.textAlign = 'center'; g.fillText(label, x, 1070); }
+window.renderAt = () => {}; window.ready = true;
+</script></body></html>
