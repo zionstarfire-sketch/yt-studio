@@ -1,0 +1,90 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas><script type="module">
+import { CAST, fighter } from './rig.js';
+import { M, at as mouthAt } from './mouth.js';
+const out = document.getElementById('c').getContext('2d'), buf = document.createElement('canvas'); buf.width = 1080; buf.height = 1920; const g = buf.getContext('2d');
+const bg = new Image(); bg.src = '../assets/harbour.png'; await bg.decode();
+const clamp = x => Math.min(1, Math.max(0, x)), lerp = (a, b, k) => a + (b - a) * k, inv = (a, b, t) => clamp((t - a) / (b - a));
+const E = { io: k => k * k * (3 - 2 * k), in: k => k * k * k, out: k => 1 - (1 - k) ** 3, snap: k => 1 - (1 - k) ** 5, lin: k => k, back: k => 1 + 2.7 * (k - 1) ** 3 + 1.7 * (k - 1) ** 2 };
+const GY = 1650, CONTACT = 3.0;
+const BASE = { x: 0, y: 0, rot: 0, hip: [0, .45], chest: [.01, .70], head: [.02, .875], hf: [.14, .43], hb: [-.15, .44], ff: [.14, 0], fb: [-.14, 0], ef: 1, eb: 1, kf: -1, kb: -1 };
+/* keys: [time, changes, ease]; a pose value holds until changed */
+function track(keys) { let cur = { ...BASE }; const L = keys.map(([t, p, e]) => { cur = { ...cur, ...p }; return [t, cur, e || 'io']; });
+  return t => { let i = 0; while (i < L.length - 1 && L[i + 1][0] <= t) i++; const a = L[i], b = L[i + 1]; if (!b) return { ...a[1] }; const k = E[b[2]](inv(a[0], b[0], t)), o = {}; for (const n in a[1]) o[n] = Array.isArray(a[1][n]) ? a[1][n].map((v, j) => lerp(v, b[1][n][j], k)) : lerp(a[1][n], b[1][n], k); return o; }; }
+const LOW = { hip: [-.06, .25], chest: [.11, .42], head: [.21, .57], hf: [.31, .09], hb: [-.33, .57], ff: [.30, 0], fb: [-.36, 0] };
+const RUN1 = { hip: [0, .40], chest: [.19, .60], head: [.31, .73], hf: [-.10, .46], hb: [-.20, .66], ff: [.34, .07], fb: [-.40, .19] };
+const RUN2 = { hip: [0, .44], chest: [.20, .64], head: [.32, .77], hf: [-.02, .50], hb: [-.14, .62], ff: [-.20, .14], fb: [.22, .02], kf: -1 };
+const KICK = { hip: [0, .50], chest: [-.18, .67], head: [-.28, .82], hf: [-.34, .56], hb: [-.44, .80], ff: [.47, .50], fb: [-.10, .24], kf: -.25, kb: 1 };
+const ember = track([
+  [0, { x: 330 }], [.22, { hip: [0, .47], chest: [-.01, .72], head: [-.01, .90], hf: [.16, .50] }], [.75, { ...LOW, x: 320 }, 'out'], [1.22, { hip: [-.09, .235], chest: [.09, .40], head: [.19, .55], hb: [-.37, .60] }, 'io'],
+  [1.33, { ...RUN1, x: 170 }, 'snap'], [1.50, { ...RUN2, x: 215 }, 'io'], [1.66, { ...RUN1, x: 260 }], [1.82, { ...RUN2, x: 285 }], [2.0, { hip: [-.02, .27], chest: [.12, .45], head: [.22, .60], hf: [-.14, .34], hb: [-.30, .52], ff: [.18, 0], fb: [-.24, 0], x: 250 }, 'out'],
+  [2.30, { hip: [0, .55], chest: [.04, .80], head: [.07, .97], hf: [.20, .92], hb: [-.22, .60], ff: [.08, .20], fb: [-.16, .02], x: 215, y: 190, kf: -1 }, 'out'],
+  [2.72, { hip: [-.02, .50], chest: [-.12, .71], head: [-.17, .88], hf: [-.24, .70], hb: [-.30, .90], ff: [.10, .34], fb: [-.20, .30], x: 265, y: 265, rot: -.12 }, 'out'],
+  [2.90, { ff: [.04, .38], head: [-.19, .89], y: 268 }, 'io'],                                   // the hang before it lands
+  [3.0, { ...KICK, x: 395, y: 205, rot: .05 }, 'in'], [4.05, { x: 410, y: 196, chest: [-.20, .66], head: [-.31, .80], hf: [-.38, .60] }, 'lin'],
+  [4.18, { hip: [0, .50], chest: [-.20, .60], head: [-.33, .70], hf: [-.10, .86], hb: [-.30, .86], ff: [.30, .66], fb: [.22, .40], x: 375, y: 260, rot: -.7, kf: -1, kb: -1 }, 'snap'],
+  [4.55, { hip: [0, .46], chest: [.0, .66], head: [.03, .80], hf: [.16, .60], hb: [-.18, .60], ff: [.14, .34], fb: [-.10, .30], x: 345, y: 330, rot: -3.6 }, 'lin'],
+  [4.95, { hip: [0, .48], chest: [.05, .72], head: [.08, .89], hf: [.30, .66], hb: [-.30, .70], ff: [.12, .10], fb: [-.18, .12], x: 320, y: 120, rot: -6.283 }, 'lin'],
+  [5.12, { hip: [-.04, .25], chest: [.12, .43], head: [.23, .57], hf: [.30, .05], hb: [-.36, .52], ff: [.26, 0], fb: [-.34, 0], x: 320, y: 0, kf: -1, kb: -1 }, 'in'],
+  [5.55, { hip: [-.05, .27], x: 265 }, 'out'], [6.5, { hip: [-.02, .33], chest: [.09, .53], head: [.16, .69], hf: [.20, .42], hb: [-.24, .44], x: 262 }, 'io']]);
+const atlasBase = { x: 800, hf: [-.20, .43], hb: [.19, .43], eb: -1 };
+const atlas = track([
+  [0, atlasBase], [2.35, { chest: [.01, .70] }], [2.82, { hip: [-.01, .43], chest: [-.02, .68], head: [-.01, .855] }, 'io'],
+  [3.0, { hip: [-.02, .39], chest: [-.04, .63], head: [-.05, .81], ff: [.20, 0], fb: [-.22, 0], x: 806 }, 'snap'], [3.14, { x: 838, hip: [-.03, .37] }, 'out'], [4.05, { x: 852, hip: [-.02, .39] }, 'out'],
+  [4.16, { chest: [.07, .66], head: [.11, .83], x: 825 }, 'snap'], [4.45, { chest: [.05, .68], head: [.08, .85], hf: [.34, .70], x: 815 }, 'out'], [5.2, { ...BASE, ...atlasBase, x: 815 }, 'io'], [6.5, { chest: [.0, .71], head: [.0, .885] }]]);
+const SE = .85, SA = .9, EH = 640 * SE, AH = 690 * SA;
+function emberAt(t) { const p = ember(t); p.ax = p.x; p.ay = GY - p.y; return p; }
+const footOf = p => { const px = p.ff[0] * EH, py = -p.ff[1] * EH, cy = -p.hip[1] * EH, c = Math.cos(p.rot), s = Math.sin(p.rot); return [p.ax + px * c - (py - cy) * s, p.ay + cy + px * s + (py - cy) * c]; };
+function atlasAt(t) { const p = atlas(t), w = E.snap(inv(2.86, 3.0, t)) * (1 - E.io(inv(4.14, 4.5, t))); if (w > 0) { const f = footOf(emberAt(Math.min(t, 4.14))), tgt = [(p.x - f[0]) / AH, (GY - f[1]) / AH]; p.hf = [lerp(p.hf[0], tgt[0], w), lerp(p.hf[1], tgt[1], w)]; p.ef = lerp(p.ef, -1, w); } return p; }
+const eMouth = [[0, 'rest'], [.6, 'grit'], [1.25, 'grit'], [1.36, 'shout'], [1.9, 'grit'], [2.3, 'grit'], [2.95, 'shout'], [3.45, 'shout'], [3.62, 'O'], [4.3, 'O'], [4.9, 'grit'], [5.8, 'grit'], [6.2, 'smirk']];
+const aMouth = [[0, 'rest'], [2.95, 'rest'], [3.1, 'rest'], [3.7, 'rest'], [3.95, 'smirk'], [4.15, 'E'], [4.3, 'smirk'], [6.5, 'smirk']];
+function drawEmber(t, alpha = 1) { const p = emberAt(t), cy = p.ay - p.hip[1] * EH; g.save(); g.globalAlpha *= alpha; g.translate(p.ax, cy); g.rotate(p.rot); g.translate(-p.ax, -cy); fighter(g, 'ember', p, p.ax, p.ay, SE, 1, mouthAt(eMouth, t)); g.restore(); }
+const drawAtlas = t => fighter(g, 'atlas', atlasAt(t), atlasAt(t).x, GY, SA, -1, mouthAt(aMouth, t));
+/* camera: one entry per shot [start, end, fn(t) -> cx, cy, zoom, roll] */
+const CAM = [
+  [0, 1.30, t => [345 + 6 * t, 1440 + 10 * t, lerp(1.62, 1.9, E.io(inv(0, 1.25, t))), 0]],
+  [1.30, 2.02, t => [lerp(300, 440, E.out(inv(1.3, 2.0, t))), 1390, lerp(1.55, 1.4, inv(1.3, 2, t)), -.04]],
+  [2.02, 3.0, t => [lerp(465, 510, E.io(inv(2, 3, t))), lerp(1330, 1150, E.out(inv(2.0, 2.6, t))), lerp(1.08, 1.16, E.in(inv(2.5, 3, t))), lerp(0, -.07, E.io(inv(2, 2.9, t)))]],
+  [3.0, 4.14, t => [lerp(515, 535, inv(3, 4.1, t)), 1230, lerp(1.14, 1.23, E.out(inv(3.0, 4.1, t))), lerp(.06, .02, inv(3, 4.1, t))]],
+  [4.14, 6.6, t => [lerp(580, 500, E.io(inv(4.2, 5.6, t))), lerp(1200, 1340, E.io(inv(4.4, 5.3, t))), lerp(1.12, 1.2, E.io(inv(5.2, 6.5, t))), 0]]];
+const shot = t => CAM.find(c => t >= c[0] && t < c[1]) || CAM[CAM.length - 1];
+const rnd = i => { const v = Math.sin(i * 91.7 + 13.3) * 43758.5; return v - Math.floor(v); };
+function puff(t, t0, x, y, n, sp, size, seed) { const a = t - t0; if (a < 0 || a > 1.3) return; for (let i = 0; i < n; i++) { const r = rnd(seed + i), d = (rnd(seed + i + 40) - .5) * 2, k = E.out(clamp(a / 1.1)); g.fillStyle = `rgba(206,188,156,${.85 * (1 - a / 1.3)})`; g.beginPath(); g.arc(x + d * sp * k, y - r * sp * .35 * k - 8, size * (.45 + r) * (.4 + k), 0, 7); g.fill(); } }
+function chips(t, t0, x, y, n, seed) { const a = t - t0; if (a < 0 || a > 1.6) return; for (let i = 0; i < n; i++) { const vx = (rnd(seed + i) - .5) * 700, vy = -250 - rnd(seed + i + 7) * 650, px = x + vx * a, py = y + vy * a + 900 * a * a; if (py > y + 90) continue; g.save(); g.translate(px, py); g.rotate(a * (rnd(seed + i + 3) * 14 - 7)); const s = 7 + rnd(seed + i + 9) * 18; g.fillStyle = '#d3c6af'; g.strokeStyle = '#6b5d4f'; g.lineWidth = 3; g.beginPath(); g.moveTo(-s, 0); g.lineTo(0, -s * .8); g.lineTo(s * .9, -s * .1); g.lineTo(s * .2, s * .7); g.closePath(); g.fill(); g.stroke(); g.restore(); } }
+function cracks(x, y, R, k) { if (k <= 0) return; g.strokeStyle = '#6b5d4f'; g.lineCap = 'round'; for (let i = 0; i < 11; i++) { let a = i / 11 * 6.283 + rnd(i) * .5, px = x, py = y; g.lineWidth = 8; g.beginPath(); g.moveTo(px, py); for (let s = 0; s < 4 && s < k * 4; s++) { const f = Math.min(1, k * 4 - s); a += (rnd(i * 5 + s) - .5) * .9; const nx = px + Math.cos(a) * R / 4, ny = py + Math.sin(a) * R / 12; g.lineTo(lerp(px, nx, f), lerp(py, ny, f)); px = nx; py = ny; } g.stroke(); } }
+function lines(t, cx, cy, n, inner, col, seed) { g.fillStyle = col; for (let i = 0; i < n; i++) { const a = rnd(seed + i) * 6.283, r = inner * (1 + rnd(seed + i + 60)), c = Math.cos(a), s = Math.sin(a), w = 4 + rnd(seed + i + 120) * 18; g.beginPath(); g.moveTo(cx + c * r, cy + s * r); g.lineTo(cx + c * 2400 - s * w, cy + s * 2400 + c * w); g.lineTo(cx + c * 2400 + s * w, cy + s * 2400 - c * w); g.fill(); } }
+/* a soft smear behind a fast limb */
+function smear(t, get, width, col) { const pts = []; for (let i = 0; i < 9; i++) pts.push(get(t - i * .012)); let len = 0; for (let i = 1; i < pts.length; i++) len += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); if (len < 120) return; g.save(); g.strokeStyle = col; g.lineCap = 'round'; for (let i = 1; i < pts.length; i++) { g.globalAlpha = .55 * (1 - i / pts.length) * clamp((len - 120) / 160); g.lineWidth = width * (1 - i / pts.length * .7); g.beginPath(); g.moveTo(...pts[i - 1]); g.lineTo(...pts[i]); g.stroke(); } g.restore(); }
+function world(t, s) {
+  let [cx, cy, z, roll] = s[2](t); const hit = t - CONTACT, sh = (hit > 0 ? 34 * Math.exp(-hit * 6) : 0) + (t > 5.1 ? 12 * Math.exp(-(t - 5.1) * 8) : 0) + 2.5;
+  cx += Math.sin(t * 97) * sh / z * (sh > 3 ? 1 : .3); cy += Math.cos(t * 83) * sh / z * (sh > 3 ? 1 : .3);
+  const co = Math.cos(roll), si = Math.abs(Math.sin(roll)), hw = 540 * co + 960 * si + 6, hh = 960 * co + 540 * si + 6, zz = Math.max(z, hw / 540, hh / 960); cx = Math.min(1080 - hw / zz, Math.max(hw / zz, cx)); cy = Math.min(1920 - hh / zz, Math.max(hh / zz, cy));
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.translate(540, 960); g.rotate(roll); g.scale(zz, zz); g.translate(-cx, -cy); g.drawImage(bg, 0, 0);
+  cracks(860, GY + 8, 620, E.out(inv(3.02, 3.7, t)));
+  for (const [x, w] of [[emberAt(t).ax, 130 * (1 - clamp(emberAt(t).y / 500))], [atlasAt(t).x, 190]]) { g.fillStyle = 'rgba(90,60,20,.2)'; g.beginPath(); g.ellipse(x, GY + 10, w, w * .11, 0, 0, 7); g.fill(); }
+  puff(t, .55, 320, GY, 9, 190, 20, 1); puff(t, 1.24, 290, GY, 20, 300, 34, 2); puff(t, 2.04, 250, GY, 16, 260, 30, 3);
+  if (t > 1.3 && t < 1.95) for (const [d, a] of [[.13, .16], [.09, .24], [.05, .36]]) if (t - d > 1.26) drawEmber(t - d, a);
+  drawAtlas(t);
+  smear(t, u => footOf(emberAt(u)), 58, '#d42a52');
+  drawEmber(t);
+  puff(t, 3.05, 850, GY, 26, 420, 40, 4); chips(t, 3.02, 850, GY, 26, 5); puff(t, 5.1, 290, GY, 22, 300, 32, 6); chips(t, 5.1, 300, GY, 8, 9);
+  if (hit > 0 && hit < .75) { const f = footOf(emberAt(Math.min(t, 4.1))); for (const [d, R] of [[0, 330], [.09, 520]]) { const k = (hit - d) * 1.7; if (k > 0 && k < 1) { g.strokeStyle = `rgba(255,255,255,${1 - k})`; g.lineWidth = 30 * (1 - k) + 3; g.beginPath(); g.ellipse(f[0], f[1], R * E.out(k) * .55, R * E.out(k), 0, 0, 7); g.stroke(); } } }
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  if (t > 1.3 && t < 1.95) lines(t, 900, 960, 46, 560, 'rgba(255,255,255,.75)', 200 + Math.floor(t * 15));
+  if (t > 2.72 && t < 3.0) lines(t, 660, 900, 70, 520, `rgba(255,255,255,${.8 * inv(2.72, 2.9, t)})`, 300 + Math.floor(t * 15));
+}
+/* black and white impact art: positive, then negative */
+const mask = document.createElement('canvas'); mask.width = 1080; mask.height = 1920;
+function impact(t) { const neg = t >= CONTACT + .09, ink = neg ? '#fdf8ee' : '#121014', paper = neg ? '#121014' : '#fdf8ee', [cx, cy, z, roll] = CAM[3][2](CONTACT); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = paper; g.fillRect(0, 0, 1080, 1920);
+  const f = footOf(emberAt(CONTACT)), sx = 540 + (f[0] - cx) * z, sy = 960 + (f[1] - cy) * z; lines(t, sx, sy, 120, 260, ink, neg ? 700 : 500);
+  g.translate(540, 960); g.rotate(roll); g.scale(z, z); g.translate(-cx, -cy); const p = emberAt(CONTACT), a = atlasAt(CONTACT), c = p.ay - p.hip[1] * EH;
+  fighter(g, 'atlas', a, a.x, GY, SA, -1, null, { col: ink }); g.save(); g.translate(p.ax, c); g.rotate(p.rot); g.translate(-p.ax, -c); fighter(g, 'ember', p, p.ax, p.ay, SE, 1, null, { col: ink }); g.restore();
+  g.setTransform(1, 0, 0, 1, 0, 0); for (const [k, col] of [[1, ink], [.55, paper]]) { g.fillStyle = col; g.beginPath(); for (let i = 0; i < 26; i++) { const an = i / 26 * 6.283, r = 250 * k * (i % 2 ? .35 : .75 + rnd(i + 800) * .7); g.lineTo(sx + Math.cos(an) * r, sy + Math.sin(an) * r); } g.fill(); } }
+window.renderAt = t => {
+  out.globalAlpha = 1;
+  if (t >= CONTACT && t < CONTACT + .15) { impact(t); out.drawImage(buf, 0, 0); return; }
+  const s = shot(t), N = 7, shutter = 1 / 75;
+  for (let i = 0; i < N; i++) { world(Math.max(s[0], t - shutter * (1 - i / (N - 1))), s); out.globalAlpha = 1 / (i + 1); out.drawImage(buf, 0, 0); }
+  out.globalAlpha = 1;
+};
+window.ready = true;
+</script></body></html>

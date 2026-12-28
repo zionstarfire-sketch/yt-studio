@@ -22,7 +22,7 @@ export function fighter(g, name, p, x, y, scale = 1, dir = 1, mouth = 'rest', o 
   const up = [head[0] - chest[0], head[1] - chest[1]], ul = Math.hypot(...up) || 1, U = [up[0] / ul, up[1] / ul], F = [-U[1] * dir, U[0] * dir]; // spine up and the front of the body
   const at = (base, f_, u_) => [base[0] + F[0] * f_ + U[0] * u_, base[1] + F[1] * f_ + U[1] * u_];
   g.save(); g.fillStyle = col;
-  const sh = s => at(chest, s * R * (f.muscle ? -.62 : .42), R * .34);
+  const sh = s => at(chest, s * R * (f.muscle || f.bust ? -.62 : .42), R * .34);
   const arm = (hand, s, bend, pad = 0) => { const a = sh(s), b = P(hand), m = middle(a, b, S(.37), bend * dir); hose(g, a, m, b, [S(f.arm[0]) + pad, S(f.arm[1]) + pad, S(f.arm[2]) + pad], .82, f.muscle ? [[.2, S(.014)], [.66, S(.012)]] : []); if (f.muscle) { g.beginPath(); g.arc(a[0], a[1], S(.062) + pad, 0, 7); g.fill(); g.beginPath(); g.arc(b[0], b[1], S(.048) + pad, 0, 7); g.fill(); } };
   const leg = (foot, s, bend) => { const a = at(hip, s * S(f.hp) * .34, 0), b = P([foot[0], foot[1] + f.leg[2]]), m = middle(a, b, S(.47), bend * dir); hose(g, a, m, b, [S(f.leg[0]), S(f.leg[1]), S(f.leg[2])], .82, f.muscle ? [[.25, S(.006)], [.72, S(.004)]] : []); const toe = foot[1] < .02 ? [b[0] + S(.055) * dir, b[1] + S(.006)] : [b[0] + (b[0] - m[0]) * .2 + S(.02) * dir, b[1] + (b[1] - m[1]) * .2]; hose(g, b, [(b[0] + toe[0]) / 2, (b[1] + toe[1]) / 2], toe, [S(f.leg[2]), S(f.leg[2]) * .9, S(f.leg[2]) * .7]); };
   const edge = () => { g.strokeStyle = f.shade; g.lineWidth = S(.008); g.lineCap = 'round'; };
