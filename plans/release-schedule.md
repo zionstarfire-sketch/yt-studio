@@ -50,9 +50,9 @@ Videos 2–3's per-video practice exams are already made: hold them back, or pos
 | 4 | Transport II: pumps, secondary active, vesicles | 8, 9, 11 | done (Lecture v2; owner fact-check pending) | done | recorded | delivered |
 | 5 | Water: osmosis, tonicity, cell volume | 10, 18 | done (Lecture v2; owner fact-check pending) | done | recorded 25 Dec, redos in; rendered 25 Dec with 3 Shorts, Spotify episode and captions | — |
 | 6 | Biochemistry 1 · Bioenergetics I: free energy, ATP, redox | BCM 4: 1–3 | rewritten as a lecture 25 Dec (owner fact-check pending) | in `clips/` | **recorded 28 Dec** (77/77 lines) | main rendered 28 Dec (14:18) · Shorts on hold (owner) |
-| 7 | Junctions and signalling | 12–14 | rewritten as a lecture 25 Dec (owner fact-check pending) | in `clips/` | owner to record | ready, placeholder timings |
+| 7 | Junctions, signalling, receptors, Nernst, resting potential (**first five-topic video**) | 12–16 | rewritten 28 Dec: 5 topics, one patient, 5 core points (owner fact-check pending) | in `clips/` | owner to record | new 2D-heavy edit, placeholder timings |
 | 8 | Anatomy 1 · Terminology | ANA 1: 1–4 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
-| 9 | Membrane potentials | 15–17 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
+| 9 | On hold: topics 15–16 moved to video 7; topic 17 to be regrouped | 17 | to be rebuilt | in `clips/` | don't record yet | — |
 | 10 | Nerve & Muscle 1: the action potential | N&M 2–4 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
 | 11 | Biochemistry 2 · PDH and the Krebs cycle | BCM 4: 4–6 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |
 | 12 | Nerve & Muscle 2: nerve conduction, myelin, fibre types, injury | N&M 1, 5–8 | rewritten as a lecture 27 Dec (owner fact-check pending) | in `clips/` | owner to record | redo from the new script |

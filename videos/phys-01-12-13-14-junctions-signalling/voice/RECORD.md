@@ -1,4 +1,4 @@
-# Read-aloud sheet: Script: Junctions and signalling, taught as one lecture · how a healthy-looking gut can drain you of litres of water (topics 12–14)
+# Read-aloud sheet: Script: Junctions and signalling, taught as one lecture · how a healthy-looking gut can drain you of litres of water (topics 12–16)
 
 Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–20 cm from your mouth, slightly to the side. Say each line once; if you stumble, pause and say the **whole line** again, the edit keeps the last take. Leave a breath between lines. Save as `voice/raw/vo01.m4a`, `vo02.m4a`... (one file per section) or one long `take1.m4a`.
 
@@ -8,6 +8,7 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 2. So you'd expect his gut to be a mess. You'd expect ulcers, bleeding, big holes in the lining.
 3. But if you take a piece of it and look under a microscope, it looks almost normal. The cells are all there, sitting side by side, and they look healthy.
 4. So here's what I want us to work out. How does a lining that looks healthy lose litres of water in a day?
+5. This one man will take us through five topics. How cells are joined, how they send messages, how a receptor works, and then two that people find hard, the Nernst equation and the resting membrane potential. At the end of each one I'll stop and tell you the core point, so you know exactly what to write down.
 
 ## VO02
 
@@ -15,7 +16,7 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 2. The lining of your gut is one single layer of cells. On one side there's food and bacteria, and on the other side there's your blood. So something has to seal the gaps.
 3. Think of the zip on a plastic food bag. Near the top of every cell, proteins from two neighbours meet and zip together, all the way around. That's called a tight junction, and the main proteins are the claudins.
 4. So anything crossing your gut has two choices. It can go between the cells, if the zip lets it past. Or it can go through a cell, in one side and out the other, and then the cell is in charge, because it owns the channels and the pumps.
-5. And not every zip is closed equally tightly. In the first part of the kidney tubule they're loose, because the job there is to take back a huge amount of salt and water. In your bladder they're very tight. Why would the bladder need that?
+5. And not every zip is closed equally tightly. In the first part of the kidney tubule they're loose, because it has to take back a huge amount of salt and water. In your bladder they're very tight. Why would the bladder need that?
 > [stop: no need to wait, the pause is added in the edit]
 6. Because it stores urine for hours. If the zips were loose, what your kidneys had just thrown away would seep straight back into your blood.
 7. So could cholera be opening the zips? It's a fair guess, but that isn't the main problem here. The zips are mostly holding.
@@ -36,11 +37,12 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 
 1. And it isn't one cell doing it. It's millions of them. So something must be telling them to.
 2. Some cells can pass a message straight to the cell next door. They have tiny tunnels between them, called gap junctions, made of proteins called connexins. Charge can run through the tunnels, and so can small molecules. That's how your heart muscle beats together. One cell fires, and the next one gets it directly.
-3. But most messages have to travel, and what changes is how far.
-4. If I write a note to myself, that's a cell releasing something that acts back on itself. We call that autocrine.
-5. If I speak to the people in this room, that's paracrine. The message reaches the neighbours and no further. When a mosquito bites you, the histamine that makes the skin around it red is doing that.
-6. If I phone one person, that's a nerve. It has one private line to one cell, and the message gets there in milliseconds.
-7. And if I go on the radio, that's a hormone. It goes out in the blood, and every cell in the body gets it.
+3. That gives us our first core point. Tight junctions seal, desmosomes hold, and gap junctions share. If you know those three verbs, you know what each one is for, and you can work out what goes wrong when it breaks.
+4. But most messages have to travel, and what changes is how far.
+5. If I write a note to myself, that's a cell releasing something that acts back on itself. We call that autocrine.
+6. If I speak to the people in this room, that's paracrine. The message reaches the neighbours and no further. When a mosquito bites you, the histamine that makes the skin around it red is doing that.
+7. If I phone one person, that's a nerve. It has one private line to one cell, and the message gets there in milliseconds.
+8. And if I go on the radio, that's a hormone. It goes out in the blood, and every cell in the body gets it.
 
 ## VO05
 
@@ -52,6 +54,7 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 > [stop: no need to wait, the pause is added in the edit]
 5. The two vessels have different receptors. In the skin it's mostly one called alpha one, and in the leg muscles it's one called beta two. Adrenaline presses both of them, and each one is wired to do something different on the inside.
 6. So a receptor is like a button on the outside of a building. The person pressing it doesn't choose what happens. The wiring does.
+7. So here's the second core point. We name a message by how far it travels, autocrine, paracrine, neural or endocrine. But it's the receptor that decides which cell hears it, and what it means.
 
 ## VO06
 
@@ -111,28 +114,72 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 6. So if a steroid has to switch on a gene, and the cell then has to build a new protein, how long do you think that takes?
 > [stop: no need to wait, the pause is added in the edit]
 7. Hours. So in a sudden, severe allergic reaction, a steroid can't rescue anybody in the first few minutes, and adrenaline can. You don't have to memorise that. It comes straight from where the receptor is.
+8. Third core point. A G protein is on while it holds GTP, and it turns itself off by cutting the GTP to GDP. Gs raises cyclic AMP, Gi lowers it, and Gq raises calcium.
 
 ## VO12
 
-1. Let's go back to our man, and this time you explain him to me. His gut lining looks healthy, so why is he losing litres of water? Start from the poison, and go one step at a time.
-> [stop: no need to wait, the pause is added in the edit]
-2. Here's what I'd hope to hear. The toxin breaks the timer on a switch called Gs. So the switch stays on, the enzyme keeps making cyclic AMP, and a channel stays open. Chloride leaves, sodium follows, and water follows the salt.
-3. And the lining looks healthy because it is. The zips and the rivets are fine. If you missed a step, think of the stairs with the light that never goes off, and walk through it again.
+1. Let's go back to our man. The fluid has gone in, his pulse is strong again, and he looks saved.
+2. But the next morning he can't lift his legs off the bed. His muscles aren't damaged, and neither are his nerves. They just don't answer.
+3. His blood test shows one thing. His potassium is two and a half, and it should be about four. The stool that took his water took a lot of potassium with it, and not enough was put back.
+4. Now that's strange. Each of his cells is packed with potassium, about a hundred and forty in every litre. So why should it matter if the fluid outside is short by one and a half?
+5. To answer that, we need to know what potassium is doing for a cell that's just sitting there.
 
 ## VO13
 
-1. Now the names, the way an examiner wants them.
-2. Tight junctions seal the space between epithelial cells. They act as a gate for the paracellular route, which means between the cells, and as a fence that keeps the top and the bottom of the cell different. Going through the cell is called transcellular.
-3. Desmosomes anchor cells to each other through cadherins, linked to intermediate filaments. Antibodies against desmoglein, which is one of those cadherins, cause pemphigus vulgaris. Antibodies against hemidesmosomes cause bullous pemphigoid.
-4. Gap junctions are channels made of connexins, and they connect the cytoplasm of two cells.
-5. A G protein is activated when its alpha subunit swaps GDP for GTP, and it switches itself off through its own GTPase activity. Gs raises cyclic AMP, Gi lowers it, and Gq works through phospholipase C, IP3 and calcium.
-6. And the one that ties it together. Cholera toxin blocks the GTPase activity of Gs alpha, so cyclic AMP stays high and the CFTR chloride channel stays open.
-7. One last question, the kind they like. A drug blocks the enzyme that breaks down cyclic AMP. In the heart, does it act more like adrenaline, or more like the vagus?
+1. Potassium is crowded inside, and the resting membrane is full of channels that only let potassium through. They're called leak channels, and they're open all the time. So what will potassium do?
 > [stop: no need to wait, the pause is added in the edit]
-8. Like adrenaline. If cyclic AMP isn't broken down, it stays high, and that's what the accelerator does. The heart squeezes harder, and that's how a drug called milrinone works.
+2. It leaves. But it carries a positive charge, so each one that goes takes a plus sign out with it. The big negative proteins inside can't follow. So the inside becomes a little negative, and negative pulls positive back.
+3. Picture a dog on a stretchy lead, with the door open. The dog wants to be outside, so it runs. But the further it goes, the harder the lead pulls, until the pull is exactly as strong as the dog. And there it stays.
+4. The crowding is the dog. The voltage is the lead.
+5. And it only takes a few. Fewer than one in ten thousand potassium ions have to leave before the pull is strong enough to hold all the others. So the cell now has a voltage, and it's still full of potassium.
 
 ## VO14
 
-1. So a cell does what its switches tell it, and what keeps you safe is that every switch turns itself off. Cholera only had to break one timer.
-2. We said today that charge runs from one heart cell to the next through those little tunnels. But we never asked where the charge comes from. That's what we'll do next time, with the membrane potential. The summary sheet for this lesson is free, and the link is in the description.
+1. So how strong is that voltage? Well, the lead has to match the dog, so it depends on how crowded the inside is compared with the outside. It's the ratio that counts.
+2. At body temperature, it works like this. If potassium is ten times more crowded inside, you need sixty-one millivolts to hold it. If it's a hundred times more crowded, you need twice that, a hundred and twenty-two. Every time you multiply by ten, you add another sixty-one.
+3. Now a healthy cell. A hundred and forty inside, four outside. That's thirty-five times. So where should the voltage be?
+> [stop: no need to wait, the pause is added in the edit]
+4. Somewhere between sixty-one and a hundred and twenty-two. If you do the sum, it's ninety-four. And it was positive charge that left, so the inside is negative. Minus ninety-four millivolts.
+5. You've just used the Nernst equation, and that's our fourth core point. It gives you the voltage that exactly balances one ion's crowding. It's sixty-one, times the log of outside over inside, for an ion with one positive charge.
+
+## VO15
+
+1. But if you put a fine electrode inside a real muscle fibre, you don't read minus ninety-four. You read about minus ninety. In a typical nerve cell it's about minus seventy. So something is pulling it up. Which ion would do that?
+> [stop: no need to wait, the pause is added in the edit]
+2. Sodium. It's crowded outside, about ten times more, so it wants to come in, and it would like the inside to be plus sixty-one.
+3. So think of it as a vote. Each ion pulls towards its own number, but what gives it votes is how easily it gets through the membrane. At rest there are lots of open channels for potassium and hardly any for sodium. Potassium has about a hundred votes, and sodium has one.
+4. And the pump? It throws three sodium out and brings two potassium in, and it burns ATP to do that. It only adds a few millivolts by itself. Its real job is to keep the crowding there. It charges the battery.
+5. So this is the fifth core point. The resting membrane potential sits close to potassium's number, because the resting membrane is most permeable to potassium. Change the potassium outside, and you change the whole cell.
+
+## VO16
+
+1. So now go back to his bed. Inside it's still about a hundred and forty. Outside it's dropped from four to two and a half. What happens to the ratio?
+> [stop: no need to wait, the pause is added in the edit]
+2. It goes up. It was thirty-five times, and now it's fifty-six. Outside, the number is so small that losing one and a half is a big change.
+3. So the dog wants out even more, and the lead gets tighter. Potassium's number moves from minus ninety-four to about minus a hundred and seven, and the cell follows it down.
+4. And a muscle only fires when its voltage climbs up to a certain line. His cells are now sitting further below that line, so the normal signal can't lift them far enough. The nerve asks, and the muscle doesn't answer.
+5. So look at what the real packet of rehydration salts has in it. Sugar, sodium, and potassium. Whoever designed it was thinking about both of the things he lost.
+
+## VO17
+
+1. Now you explain him to me, in two steps. First, his gut lining looks healthy, so why did he lose litres of water? And then, why couldn't he lift his legs?
+> [stop: no need to wait, the pause is added in the edit]
+2. Here's what I'd hope to hear. The toxin breaks the timer on Gs, so cyclic AMP stays high and a channel stays open. Chloride leaves, sodium follows, and water follows the salt. The lining looks healthy because it is. It's obeying an order that never ends.
+3. And potassium went out with that water. With less potassium outside, the ratio is bigger, so the resting cell is more negative, and it's further from firing.
+4. If you missed a step, go back to the light that never goes off, or to the dog on the lead.
+
+## VO18
+
+1. Most of the exam wording you already have, so here are the few names that are left.
+2. Going between cells is the paracellular route, and going through them is transcellular. Desmosomes use cadherins, and antibodies against one of them, desmoglein, cause pemphigus vulgaris. Gap junctions are made of connexins.
+3. Cholera toxin blocks the GTPase activity of Gs alpha, and the channel that stays open is called CFTR.
+4. The Goldman equation is the one that adds up all the votes. When a cell becomes less negative, we say it's depolarised. When it becomes more negative, it's hyperpolarised. Low blood potassium is called hypokalaemia, and it hyperpolarises the resting cell.
+5. One last question, the kind they like. Another patient's kidneys have failed, and their potassium has gone up to seven and a half. Is the resting cell more negative, or less?
+> [stop: no need to wait, the pause is added in the edit]
+6. Less. The crowding outside went up, so the ratio is smaller, and the lead goes slack. That brings the heart cells closer to firing, and then their sodium channels start to lock. That's why high potassium is an emergency.
+
+## VO19
+
+1. So let's count them. Junctions seal, hold and share. The receptor decides what a message means. A G protein switches itself off. Nernst gives you one ion's voltage. And at rest, potassium has the most votes. That's five topics, and one man who walks home.
+2. Today sodium was stuck outside with one vote in a hundred. Next time in physiology we'll open the door for it, and watch a nerve fire. The summary sheet for this lesson is free, and the link is in the description.
 3. See you there.

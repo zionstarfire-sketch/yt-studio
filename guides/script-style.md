@@ -15,6 +15,10 @@ The owner, twice: *"those scripts are too flat"* and *"it sounds like reading a 
 8. **They teach it back** before the recap: a pause, then what a good answer sounds like.
 9. **It works with eyes closed.** Describe every picture in words; no "on the screen", "this graph", "in this video", "comments". The same recording goes to YouTube and Spotify.
 
+10. **Five topics per video, one story (owner, 28 Dec 2026, from video 7).** Take five neighbouring topics only if ONE problem or patient can carry all of them, and say near the start which five are coming. About 3,400–3,700 spoken words, 20–21 min. If a topic doesn't fit the story, give it to the next video instead of bolting it on. Judge it by the retention graph of video 7 against videos 4–6.
+11. **Say the core point (owner, 28 Dec 2026).** Each topic ends with one signposted line: "That's our first core point…", 1–3 sentences a student could write down word for word, including the formal name. It appears on screen as a yellow CORE card (n of 5) with the topic's name. The close counts all five again.
+12. **Never just a voice (owner, 28 Dec 2026).** Every page needs a drawing, 3D or clip that shows what's being said, not only words. Text without a picture may stand for at most 4 seconds. `node tools/check.js <scene.html>` lists every longer stretch as BARE: fix them all before rendering.
+
 **Final check:** read only the first line of each section. Do they tell the story by themselves?
 
 ## Lecture v2: understand it, don't memorise it (owner's request, 21 Dec 2026, from video 4)

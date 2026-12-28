@@ -1,2 +1,4 @@
 # Scripts still in the old style: hidden from the /record page until Claude has rewritten them as lectures
 # (guides/script-style.md, "Teach like a lecturer"). One folder per line; delete the line when its rewrite is done.
+# 28 Dec 2026: topics 15-16 moved into video 7 (five-topic lecture), so this script would repeat it. To be rebuilt.
+phys-01-15-16-17-membrane-potentials

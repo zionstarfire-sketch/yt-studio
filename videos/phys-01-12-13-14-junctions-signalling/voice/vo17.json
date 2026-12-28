@@ -1,0 +1,31 @@
+[
+ {
+  "text": "Now you explain him to me, in two steps. First, his gut lining looks healthy, so why did he lose litres of water? And then, why couldn't he lift his legs?",
+  "who": null,
+  "start": 0.0,
+  "end": 12.653
+ },
+ {
+  "pause": true,
+  "start": 13.453,
+  "end": 19.453
+ },
+ {
+  "text": "Here's what I'd hope to hear. The toxin breaks the timer on Gs, so cyclic AMP stays high and a channel stays open. Chloride leaves, sodium follows, and water follows the salt. The lining looks healthy because it is. It's obeying an order that never ends.",
+  "who": null,
+  "start": 19.453,
+  "end": 38.229
+ },
+ {
+  "text": "And potassium went out with that water. With less potassium outside, the ratio is bigger, so the resting cell is more negative, and it's further from firing.",
+  "who": null,
+  "start": 38.829,
+  "end": 49.849
+ },
+ {
+  "text": "If you missed a step, go back to the light that never goes off, or to the dog on the lead.",
+  "who": null,
+  "start": 50.449,
+  "end": 59.02
+ }
+]

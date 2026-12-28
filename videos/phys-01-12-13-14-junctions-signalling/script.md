@@ -1,10 +1,12 @@
-# Script: Junctions and signalling, taught as one lecture · how a healthy-looking gut can drain you of litres of water (topics 12–14)
+# Script: Junctions and signalling, taught as one lecture · how a healthy-looking gut can drain you of litres of water (topics 12–16)
 
-**Course:** Physiology → General & Cell Physiology → topics 12–14 (Intercellular connections and epithelial transport · Cell signalling: how cells talk · Receptors and second messengers) · **Target:** ~16 min
+**Course:** Physiology → General & Cell Physiology → topics 12–16 (Intercellular connections and epithelial transport · Cell signalling: how cells talk · Receptors and second messengers · Diffusion potential and the Nernst equation · The resting membrane potential) · **Target:** ~20 min
+**Five topics (owner's request, 28 Dec 2026):** the first five-topic lecture. One patient carries all of them, and each topic ends with its **core point** said out loud (Core 1–5). Topics 15–16 come from the video 9 script. The folder keeps its old name so links don't break.
 **Style:** real lecture (`guides/script-style.md`, "Teach like a lecturer").
 **Voice:** the owner records it once (read from `voice/RECORD.md`), for YouTube and Spotify. Every picture is described in words, so nothing depends on the screen.
 **Clips:** Flow 01 cloudy stream · 02 cobblestone cells · 03 tunnels between cells · 04 one receptor, signal multiplying · 05 radio mast. **3D:** A the three junctions · B the G-protein switch · C the Gq pathway · D the switch jammed by cholera toxin.
-**The one thing it teaches:** cells do what their switches tell them, and every switch needs a way to turn itself off. Every section gets closer to the one switch that cholera breaks.
+**3D/2D for topics 15–16:** all 2D drawings (dog on a stretchy lead, ladder of tens, ballot box, battery).
+**The one thing it teaches:** one broken switch drains this man, first of water and then of potassium, and each loss explains what you see at the bedside.
 
 ---
 
@@ -13,15 +15,16 @@
 > So you'd expect his gut to be a mess. You'd expect ulcers, bleeding, big holes in the lining.
 > But if you take a piece of it and look under a microscope, it looks almost normal. The cells are all there, sitting side by side, and they look healthy.
 > So here's what I want us to work out. How does a lining that looks healthy lose litres of water in a day?
+> This one man will take us through five topics. How cells are joined, how they send messages, how a receptor works, and then two that people find hard, the Nernst equation and the resting membrane potential. At the end of each one I'll stop and tell you the core point, so you know exactly what to write down.
 
-**On screen:** Flow 01 cloudy stream, cup · then a neat row of gut cells under a microscope ring · the question stays up.
+**On screen:** Flow 01 cloudy stream, cup · then a neat row of gut cells under a microscope ring · the question stays up · five empty boxes, one per topic, that fill as we go.
 
 ## VO02 · First guess: the wall is leaking
 > Let's start with the obvious guess. Maybe water is getting out between the cells.
 > The lining of your gut is one single layer of cells. On one side there's food and bacteria, and on the other side there's your blood. So something has to seal the gaps.
 > Think of the zip on a plastic food bag. Near the top of every cell, proteins from two neighbours meet and zip together, all the way around. That's called a tight junction, and the main proteins are the claudins.
 > So anything crossing your gut has two choices. It can go between the cells, if the zip lets it past. Or it can go through a cell, in one side and out the other, and then the cell is in charge, because it owns the channels and the pumps.
-> And not every zip is closed equally tightly. In the first part of the kidney tubule they're loose, because the job there is to take back a huge amount of salt and water. In your bladder they're very tight. Why would the bladder need that?
+> And not every zip is closed equally tightly. In the first part of the kidney tubule they're loose, because it has to take back a huge amount of salt and water. In your bladder they're very tight. Why would the bladder need that?
 > *(pause 3 seconds)*
 > Because it stores urine for hours. If the zips were loose, what your kidneys had just thrown away would seep straight back into your blood.
 > So could cholera be opening the zips? It's a fair guess, but that isn't the main problem here. The zips are mostly holding.
@@ -44,6 +47,7 @@
 ## VO04 · Who told them to?
 > And it isn't one cell doing it. It's millions of them. So something must be telling them to.
 > Some cells can pass a message straight to the cell next door. They have tiny tunnels between them, called gap junctions, made of proteins called connexins. Charge can run through the tunnels, and so can small molecules. That's how your heart muscle beats together. One cell fires, and the next one gets it directly.
+> That gives us our first core point. Tight junctions seal, desmosomes hold, and gap junctions share. If you know those three verbs, you know what each one is for, and you can work out what goes wrong when it breaks.
 > But most messages have to travel, and what changes is how far.
 > If I write a note to myself, that's a cell releasing something that acts back on itself. We call that autocrine.
 > If I speak to the people in this room, that's paracrine. The message reaches the neighbours and no further. When a mosquito bites you, the histamine that makes the skin around it red is doing that.
@@ -61,6 +65,7 @@
 > *(pause 4 seconds)*
 > The two vessels have different receptors. In the skin it's mostly one called alpha one, and in the leg muscles it's one called beta two. Adrenaline presses both of them, and each one is wired to do something different on the inside.
 > So a receptor is like a button on the outside of a building. The person pressing it doesn't choose what happens. The wiring does.
+> So here's the second core point. We name a message by how far it travels, autocrine, paracrine, neural or endocrine. But it's the receptor that decides which cell hears it, and what it means.
 
 **On screen:** radio waves over many cells, one lights up · skin vessel narrows | leg vessel widens · a button on a wall with wires going in.
 
@@ -126,36 +131,85 @@
 > So if a steroid has to switch on a gene, and the cell then has to build a new protein, how long do you think that takes?
 > *(pause 3 seconds)*
 > Hours. So in a sudden, severe allergic reaction, a steroid can't rescue anybody in the first few minutes, and adrenaline can. You don't have to memorise that. It comes straight from where the receptor is.
+> Third core point. A G protein is on while it holds GTP, and it turns itself off by cutting the GTP to GDP. Gs raises cyclic AMP, Gi lowers it, and Gq raises calcium.
 
 **On screen:** one time line: milliseconds (channel) · seconds (G protein) · minutes to hours (enzyme) · hours to days (genes).
 
-## VO12 · Now you explain it
-> Let's go back to our man, and this time you explain him to me. His gut lining looks healthy, so why is he losing litres of water? Start from the poison, and go one step at a time.
+## VO12 · The next morning
+> Let's go back to our man. The fluid has gone in, his pulse is strong again, and he looks saved.
+> But the next morning he can't lift his legs off the bed. His muscles aren't damaged, and neither are his nerves. They just don't answer.
+> His blood test shows one thing. His potassium is two and a half, and it should be about four. The stool that took his water took a lot of potassium with it, and not enough was put back.
+> Now that's strange. Each of his cells is packed with potassium, about a hundred and forty in every litre. So why should it matter if the fluid outside is short by one and a half?
+> To answer that, we need to know what potassium is doing for a cell that's just sitting there.
+
+**On screen:** the man in bed, legs that won't lift · cell full of K⁺ "140", outside "4 → 2.5" · the question stays up.
+
+## VO13 · The dog on the lead
+> Potassium is crowded inside, and the resting membrane is full of channels that only let potassium through. They're called leak channels, and they're open all the time. So what will potassium do?
+> *(pause 3 seconds)*
+> It leaves. But it carries a positive charge, so each one that goes takes a plus sign out with it. The big negative proteins inside can't follow. So the inside becomes a little negative, and negative pulls positive back.
+> Picture a dog on a stretchy lead, with the door open. The dog wants to be outside, so it runs. But the further it goes, the harder the lead pulls, until the pull is exactly as strong as the dog. And there it stays.
+> The crowding is the dog. The voltage is the lead.
+> And it only takes a few. Fewer than one in ten thousand potassium ions have to leave before the pull is strong enough to hold all the others. So the cell now has a voltage, and it's still full of potassium.
+
+**On screen:** 2D: dog on a stretchy lead through an open door · then the cell: K⁺ leaving through leak channels, minus signs lining the inside, arrows becoming equal.
+
+## VO14 · How tight is the lead?
+> So how strong is that voltage? Well, the lead has to match the dog, so it depends on how crowded the inside is compared with the outside. It's the ratio that counts.
+> At body temperature, it works like this. If potassium is ten times more crowded inside, you need sixty-one millivolts to hold it. If it's a hundred times more crowded, you need twice that, a hundred and twenty-two. Every time you multiply by ten, you add another sixty-one.
+> Now a healthy cell. A hundred and forty inside, four outside. That's thirty-five times. So where should the voltage be?
+> *(pause 4 seconds)*
+> Somewhere between sixty-one and a hundred and twenty-two. If you do the sum, it's ninety-four. And it was positive charge that left, so the inside is negative. Minus ninety-four millivolts.
+> You've just used the Nernst equation, and that's our fourth core point. It gives you the voltage that exactly balances one ion's crowding. It's sixty-one, times the log of outside over inside, for an ion with one positive charge.
+
+**On screen:** 2D ladder of tens: ×10 = 61, ×100 = 122 · 140 ÷ 4 = 35 lands on the ladder at 94 · the equation written under it.
+
+## VO15 · Who gets the vote?
+> But if you put a fine electrode inside a real muscle fibre, you don't read minus ninety-four. You read about minus ninety. In a typical nerve cell it's about minus seventy. So something is pulling it up. Which ion would do that?
+> *(pause 3 seconds)*
+> Sodium. It's crowded outside, about ten times more, so it wants to come in, and it would like the inside to be plus sixty-one.
+> So think of it as a vote. Each ion pulls towards its own number, but what gives it votes is how easily it gets through the membrane. At rest there are lots of open channels for potassium and hardly any for sodium. Potassium has about a hundred votes, and sodium has one.
+> And the pump? It throws three sodium out and brings two potassium in, and it burns ATP to do that. It only adds a few millivolts by itself. Its real job is to keep the crowding there. It charges the battery.
+> So this is the fifth core point. The resting membrane potential sits close to potassium's number, because the resting membrane is most permeable to potassium. Change the potassium outside, and you change the whole cell.
+
+**On screen:** 2D scale from −94 to +61 with the needle near −90 · ballot box, 100 K⁺ slips and 1 Na⁺ slip · pump as a phone charger, 3 out, 2 in.
+
+## VO16 · Why his legs won't lift
+> So now go back to his bed. Inside it's still about a hundred and forty. Outside it's dropped from four to two and a half. What happens to the ratio?
+> *(pause 4 seconds)*
+> It goes up. It was thirty-five times, and now it's fifty-six. Outside, the number is so small that losing one and a half is a big change.
+> So the dog wants out even more, and the lead gets tighter. Potassium's number moves from minus ninety-four to about minus a hundred and seven, and the cell follows it down.
+> And a muscle only fires when its voltage climbs up to a certain line. His cells are now sitting further below that line, so the normal signal can't lift them far enough. The nerve asks, and the muscle doesn't answer.
+> So look at what the real packet of rehydration salts has in it. Sugar, sodium, and potassium. Whoever designed it was thinking about both of the things he lost.
+
+**On screen:** 140 : 4 = 35 → 140 : 2.5 = 56 · the ladder rung slides from −94 to −107 · needle drops away from the firing line · packet with three ingredients.
+
+## VO17 · Now you explain it
+> Now you explain him to me, in two steps. First, his gut lining looks healthy, so why did he lose litres of water? And then, why couldn't he lift his legs?
+> *(pause 6 seconds)*
+> Here's what I'd hope to hear. The toxin breaks the timer on Gs, so cyclic AMP stays high and a channel stays open. Chloride leaves, sodium follows, and water follows the salt. The lining looks healthy because it is. It's obeying an order that never ends.
+> And potassium went out with that water. With less potassium outside, the ratio is bigger, so the resting cell is more negative, and it's further from firing.
+> If you missed a step, go back to the light that never goes off, or to the dog on the lead.
+
+**On screen:** two rows of pictures: gut chain, then muscle chain, one link at a time.
+
+## VO18 · The exam version
+> Most of the exam wording you already have, so here are the few names that are left.
+> Going between cells is the paracellular route, and going through them is transcellular. Desmosomes use cadherins, and antibodies against one of them, desmoglein, cause pemphigus vulgaris. Gap junctions are made of connexins.
+> Cholera toxin blocks the GTPase activity of Gs alpha, and the channel that stays open is called CFTR.
+> The Goldman equation is the one that adds up all the votes. When a cell becomes less negative, we say it's depolarised. When it becomes more negative, it's hyperpolarised. Low blood potassium is called hypokalaemia, and it hyperpolarises the resting cell.
+> One last question, the kind they like. Another patient's kidneys have failed, and their potassium has gone up to seven and a half. Is the resting cell more negative, or less?
 > *(pause 5 seconds)*
-> Here's what I'd hope to hear. The toxin breaks the timer on a switch called Gs. So the switch stays on, the enzyme keeps making cyclic AMP, and a channel stays open. Chloride leaves, sodium follows, and water follows the salt.
-> And the lining looks healthy because it is. The zips and the rivets are fine. If you missed a step, think of the stairs with the light that never goes off, and walk through it again.
+> Less. The crowding outside went up, so the ratio is smaller, and the lead goes slack. That brings the heart cells closer to firing, and then their sodium channels start to lock. That's why high potassium is an emergency.
 
-**On screen:** the microscope view again, countdown · then the chain, one link at a time.
+**On screen:** each name written next to its small drawing from earlier · last question with a countdown, lead going slack.
 
-## VO13 · Putting it in exam words
-> Now the names, the way an examiner wants them.
-> Tight junctions seal the space between epithelial cells. They act as a gate for the paracellular route, which means between the cells, and as a fence that keeps the top and the bottom of the cell different. Going through the cell is called transcellular.
-> Desmosomes anchor cells to each other through cadherins, linked to intermediate filaments. Antibodies against desmoglein, which is one of those cadherins, cause pemphigus vulgaris. Antibodies against hemidesmosomes cause bullous pemphigoid.
-> Gap junctions are channels made of connexins, and they connect the cytoplasm of two cells.
-> A G protein is activated when its alpha subunit swaps GDP for GTP, and it switches itself off through its own GTPase activity. Gs raises cyclic AMP, Gi lowers it, and Gq works through phospholipase C, IP3 and calcium.
-> And the one that ties it together. Cholera toxin blocks the GTPase activity of Gs alpha, so cyclic AMP stays high and the CFTR chloride channel stays open.
-> One last question, the kind they like. A drug blocks the enzyme that breaks down cyclic AMP. In the heart, does it act more like adrenaline, or more like the vagus?
-> *(pause 5 seconds)*
-> Like adrenaline. If cyclic AMP isn't broken down, it stays high, and that's what the accelerator does. The heart squeezes harder, and that's how a drug called milrinone works.
-
-**On screen:** the terms, one at a time · last question with a countdown.
-
-## VO14 · Close
-> So a cell does what its switches tell it, and what keeps you safe is that every switch turns itself off. Cholera only had to break one timer.
-> We said today that charge runs from one heart cell to the next through those little tunnels. But we never asked where the charge comes from. That's what we'll do next time, with the membrane potential. The summary sheet for this lesson is free, and the link is in the description.
+## VO19 · Close
+> So let's count them. Junctions seal, hold and share. The receptor decides what a message means. A G protein switches itself off. Nernst gives you one ion's voltage. And at rest, potassium has the most votes. That's five topics, and one man who walks home.
+> Today sodium was stuck outside with one vote in a hundred. Next time in physiology we'll open the door for it, and watch a nerve fire. The summary sheet for this lesson is free, and the link is in the description.
 > See you there.
 
-**On screen:** Theo waves, credit line, sources.
+**On screen:** the five boxes from the start, all full · Theo waves, credit line, sources.
 
 ---
 
@@ -163,6 +217,10 @@
 - Guyton & Hall, Textbook of Medical Physiology, 14th ed., ch. 2 (cell junctions), ch. 4 (transport across epithelia), ch. 75 (Introduction to Endocrinology: hormone classes, receptors, second messengers, amplification), ch. 61 (autonomic receptors), ch. 66 (cholera diarrhoea)
 - Ganong's Review of Medical Physiology, 26th ed., ch. 2 (intercellular connections, intercellular communication, G proteins, second messengers)
 - Boron & Boulpaep, Medical Physiology, 3rd ed., ch. 2 and 3 (junctional complexes, signal transduction)
+- Guyton & Hall, 14th ed., ch. 5 (Nernst and Goldman equations, origin of the resting membrane potential); Boron & Boulpaep, 3rd ed., ch. 6
+- WHO/UNICEF. Oral Rehydration Salts: production of the new ORS (2006): glucose, sodium chloride, potassium chloride, trisodium citrate
+- Soleimani A et al. Water and electrolyte disorders in severe acute diarrhoea treated by the WHO protocol. J Renal Inj Prev 2017;6(2):109–112. PMID: 28497085 (low potassium common, and often still low after rehydration)
+- Shrestha R et al. Hypokalemic quadriparesis. R I Med J 2015;98(3):32–33. PMID: 26056834 (low potassium hyperpolarises muscle cells → harder to excite → weakness)
 - Rang & Dale's Pharmacology, 9th ed., ch. 3 (receptor families and time scales)
 - Kumar & Clark / Robbins Basic Pathology (pemphigus vulgaris: anti-desmoglein; bullous pemphigoid: anti-hemidesmosome BP180/BP230)
 - WHO cholera fact sheet (rice-water stools, oral rehydration)
@@ -195,5 +253,9 @@ Every fact is from the version checked against PubMed on 24 Dec 2026 (`factcheck
 - VO09 ORS works through SGLT1, which cAMP doesn't block. NEW: "has saved millions of lives" (a widely quoted estimate; GBD 2021 credits oral rehydration for part of the fall from 2.9 to 1.2 million diarrhoeal deaths a year since 1990) and "grow new cells… a few days" (gut epithelium renews in about 3–5 days).
 - VO10 Gs/Gi/Gq; β1 → Gs, cardiac M2 → Gi; α1 → Gq → IP3 → Ca²⁺ → vasoconstriction. Pertussis toxin locks Gi off → cAMP ↑.
 - VO11 time scales (Rang & Dale ch. 3); insulin receptor tyrosine kinase; thyroid hormone needs transporters; adrenaline first in anaphylaxis (WAO 2020). Mechanism, not advice.
-- VO13 milrinone = PDE3 inhibitor.
-- Left out on purpose (PDF, Shorts, later videos): PKA/PKC detail, DAG's job, the full α/β/M receptor table, "the twos say no", MAPK/PI3K, the "I Get Kinda Nervous" mnemonic.
+- VO12 NEW: cholera stool is rich in potassium; hypokalaemia (2.5 mmol/L, normal about 3.5–5) after rehydration that doesn't replace enough potassium; muscle weakness.
+- VO13–VO15 from the video 9 script: leak channels, "fewer than one in ten thousand" (estimate for a ~10 µm cell), 61 mV per tenfold (Guyton), E_K = 61 × log(4/140) ≈ −94, −90 mV muscle, −70 mV typical neuron, permeability ~100:1, pump adds ~4 mV.
+- VO16 NEW sum: 140 ÷ 2.5 = 56; 61 × log(2.5/140) ≈ −107. The real resting potential moves a little less than E_K. Weakness taught as hyperpolarisation = further from threshold (standard teaching, simplified).
+- VO16 ORS contains glucose, sodium chloride, potassium chloride and citrate (citrate is not named).
+- VO18 hyperkalaemia: closer to threshold first, then Na⁺-channel inactivation.
+- Left out on purpose (PDF, Shorts, later videos): the milrinone question, bullous pemphigoid's antibody target, gate/fence wording, PKA/PKC detail, DAG's job, the full α/β/M receptor table, "the twos say no", MAPK/PI3K, the "I Get Kinda Nervous" mnemonic.

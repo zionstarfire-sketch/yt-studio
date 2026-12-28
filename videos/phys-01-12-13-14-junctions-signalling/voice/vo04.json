@@ -12,33 +12,39 @@
   "end": 29.988
  },
  {
-  "text": "But most messages have to travel, and what changes is how far.",
+  "text": "That gives us our first core point. Tight junctions seal, desmosomes hold, and gap junctions share. If you know those three verbs, you know what each one is for, and you can work out what goes wrong when it breaks.",
   "who": null,
   "start": 30.588,
-  "end": 35.486
+  "end": 46.914
+ },
+ {
+  "text": "But most messages have to travel, and what changes is how far.",
+  "who": null,
+  "start": 47.514,
+  "end": 52.412
  },
  {
   "text": "If I write a note to myself, that's a cell releasing something that acts back on itself. We call that autocrine.",
   "who": null,
-  "start": 36.086,
-  "end": 44.657
+  "start": 53.012,
+  "end": 61.584
  },
  {
   "text": "If I speak to the people in this room, that's paracrine. The message reaches the neighbours and no further. When a mosquito bites you, the histamine that makes the skin around it red is doing that.",
   "who": null,
-  "start": 45.257,
-  "end": 59.951
+  "start": 62.184,
+  "end": 76.878
  },
  {
   "text": "If I phone one person, that's a nerve. It has one private line to one cell, and the message gets there in milliseconds.",
   "who": null,
-  "start": 60.551,
-  "end": 69.939
+  "start": 77.478,
+  "end": 86.865
  },
  {
   "text": "And if I go on the radio, that's a hormone. It goes out in the blood, and every cell in the body gets it.",
   "who": null,
-  "start": 70.539,
-  "end": 80.335
+  "start": 87.465,
+  "end": 97.261
  }
 ]

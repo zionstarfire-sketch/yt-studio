@@ -1,25 +1,32 @@
 [
  {
-  "text": "Let's go back to our man, and this time you explain him to me. His gut lining looks healthy, so why is he losing litres of water? Start from the poison, and go one step at a time.",
+  "text": "Let's go back to our man. The fluid has gone in, his pulse is strong again, and he looks saved.",
   "who": null,
   "start": 0.0,
-  "end": 15.51
+  "end": 8.163
  },
  {
-  "pause": true,
-  "start": 16.11,
-  "end": 21.11
- },
- {
-  "text": "Here's what I'd hope to hear. The toxin breaks the timer on a switch called Gs. So the switch stays on, the enzyme keeps making cyclic AMP, and a channel stays open. Chloride leaves, sodium follows, and water follows the salt.",
+  "text": "But the next morning he can't lift his legs off the bed. His muscles aren't damaged, and neither are his nerves. They just don't answer.",
   "who": null,
-  "start": 21.11,
-  "end": 37.845
+  "start": 8.763,
+  "end": 18.967
  },
  {
-  "text": "And the lining looks healthy because it is. The zips and the rivets are fine. If you missed a step, think of the stairs with the light that never goes off, and walk through it again.",
+  "text": "His blood test shows one thing. His potassium is two and a half, and it should be about four. The stool that took his water took a lot of potassium with it, and not enough was put back.",
   "who": null,
-  "start": 38.445,
-  "end": 53.139
+  "start": 19.567,
+  "end": 35.078
+ },
+ {
+  "text": "Now that's strange. Each of his cells is packed with potassium, about a hundred and forty in every litre. So why should it matter if the fluid outside is short by one and a half?",
+  "who": null,
+  "start": 35.678,
+  "end": 49.963
+ },
+ {
+  "text": "To answer that, we need to know what potassium is doing for a cell that's just sitting there.",
+  "who": null,
+  "start": 50.763,
+  "end": 58.11
  }
 ]

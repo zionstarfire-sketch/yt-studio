@@ -1,20 +1,37 @@
 [
  {
-  "text": "So a cell does what its switches tell it, and what keeps you safe is that every switch turns itself off. Cholera only had to break one timer.",
+  "text": "So how strong is that voltage? Well, the lead has to match the dog, so it depends on how crowded the inside is compared with the outside. It's the ratio that counts.",
   "who": null,
   "start": 0.0,
-  "end": 11.429
+  "end": 13.061
  },
  {
-  "text": "We said today that charge runs from one heart cell to the next through those little tunnels. But we never asked where the charge comes from. That's what we'll do next time, with the membrane potential. The summary sheet for this lesson is free, and the link is in the description.",
+  "text": "At body temperature, it works like this. If potassium is ten times more crowded inside, you need sixty-one millivolts to hold it. If it's a hundred times more crowded, you need twice that, a hundred and twenty-two. Every time you multiply by ten, you add another sixty-one.",
   "who": null,
-  "start": 12.029,
+  "start": 13.661,
   "end": 32.845
  },
  {
-  "text": "See you there.",
+  "text": "Now a healthy cell. A hundred and forty inside, four outside. That's thirty-five times. So where should the voltage be?",
   "who": null,
   "start": 33.445,
-  "end": 34.669
+  "end": 41.608
+ },
+ {
+  "pause": true,
+  "start": 42.408,
+  "end": 46.408
+ },
+ {
+  "text": "Somewhere between sixty-one and a hundred and twenty-two. If you do the sum, it's ninety-four. And it was positive charge that left, so the inside is negative. Minus ninety-four millivolts.",
+  "who": null,
+  "start": 46.408,
+  "end": 58.653
+ },
+ {
+  "text": "You've just used the Nernst equation, and that's our fourth core point. It gives you the voltage that exactly balances one ion's crowding. It's sixty-one, times the log of outside over inside, for an ion with one positive charge.",
+  "who": null,
+  "start": 59.253,
+  "end": 75.171
  }
 ]
