@@ -1,0 +1,116 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:K;src:url(/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;font-family:K;color:#23182e}
+canvas{position:absolute;left:0;top:0}
+.chip{position:absolute;background:#fffaf2;border:6px solid #23182e;border-radius:26px;padding:8px 34px;box-shadow:10px 10px 0 rgba(35,24,46,.25)}
+#time{left:60px;top:50px;font-size:64px}
+#title{left:50%;bottom:60px;font-size:60px;white-space:nowrap}
+#card{left:1130px;top:250px;width:620px;padding:30px 46px;font-size:46px;line-height:1.4;transform:rotate(-2deg)}
+#card b{display:block;font-size:74px;color:#e5483b;line-height:1.15}
+#flash{position:absolute;inset:0;background:#fff}
+</style><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head><body>
+<canvas id="c"></canvas>
+<div id="time" class="chip">7:00</div><div id="title" class="chip">What if you woke up mosquito-sized?</div>
+<div id="card" class="chip"><b>Damage report #1</b>Weapon: one raindrop<br>Weight: up to 50 × yours<br>Physics has noticed you.</div>
+<div id="flash"></div>
+<script type="module">
+import * as T from 'three';
+import { createKoo, S, B, INK } from '../koo.js';
+import { roomSet, townSet, gardenSet, skyTexture, rnd } from '../world.js';
+import { RoomEnvironment } from '/node_modules/three/examples/jsm/environments/RoomEnvironment.js';
+import { EffectComposer } from '/node_modules/three/examples/jsm/postprocessing/EffectComposer.js';
+import { RenderPass } from '/node_modules/three/examples/jsm/postprocessing/RenderPass.js';
+import { GTAOPass } from '/node_modules/three/examples/jsm/postprocessing/GTAOPass.js';
+import { BokehPass } from '/node_modules/three/examples/jsm/postprocessing/BokehPass.js';
+import { OutputPass } from '/node_modules/three/examples/jsm/postprocessing/OutputPass.js';
+const starts = await (await fetch('timings.json')).json(); // [s1..s6, end]
+const r = new T.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
+r.setSize(1920, 1080); r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap;
+r.toneMapping = T.NeutralToneMapping;
+const sc = new T.Scene(); const sky = [skyTexture(false), skyTexture(true)]; sc.background = sky[0];
+sc.environment = new T.PMREMGenerator(r).fromScene(new RoomEnvironment(), .04).texture; sc.environmentIntensity = .25;
+const cam = new T.PerspectiveCamera(30, 16/9, .02, 600);
+const hemi = new T.HemisphereLight(0xdcefff, 0xb08a68, 1.5); sc.add(hemi);
+const sun = new T.DirectionalLight(0xffe4bd, 2.6); sun.position.set(-8, 14, 12); sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096); sun.shadow.radius = 4;
+sun.shadow.bias = -.0005; sun.shadow.normalBias = .03; Object.assign(sun.shadow.camera, { left: -20, right: 20, top: 20, bottom: -20, far: 70 }); sc.add(sun);
+const koo = createKoo(); sc.add(koo.root);
+const blob = new T.Mesh(new T.CircleGeometry(1.2, 40).rotateX(-Math.PI/2), new T.MeshBasicMaterial({ color: INK, transparent: true, opacity: .22, depthWrite: false })); sc.add(blob);
+const room = roomSet(); sc.add(room);
+const clock = new T.Group(); clock.position.set(3.6, 3.75, -2.6); room.add(clock);
+const std = c => new T.MeshStandardMaterial({ color: c, roughness: .35 });
+const part = (geo, c, x, y) => { const m = new T.Mesh(geo, std(c)); m.position.set(x, y, 0); m.castShadow = m.receiveShadow = true; clock.add(m); };
+part(B(2.2, 1.5, 1, .3), 0xe5483b, 0, 0); for (const x of [-.7, .7]) part(S(.38), 0xffc933, x, .95);
+{ const c = document.createElement('canvas'); c.width = 256; c.height = 128; const g = c.getContext('2d'); g.fillStyle = '#fffaf2'; g.fillRect(0, 0, 256, 128); g.fillStyle = '#23182e'; g.font = 'bold 84px monospace'; g.textAlign = 'center'; g.fillText('7:00', 128, 94);
+  const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; const m = new T.Mesh(new T.PlaneGeometry(1.7, .85), new T.MeshBasicMaterial({ map: t })); m.position.z = .52; clock.add(m); }
+// ---------- garden (mosquito scale) and town
+const garden = gardenSet(); sc.add(garden); const flowers = garden.userData.flowers;
+const town = townSet(); sc.add(town);
+const dropMat = new T.MeshStandardMaterial({ color: 0x7cc8f5, roughness: .08, metalness: .25, transparent: true, opacity: .8 });
+const dropGeo = new T.LatheGeometry(Array.from({ length: 30 }, (_, i) => { const a = i / 29 * Math.PI; return new T.Vector2(Math.sin(a) * Math.pow(Math.sin(a / 2), 1.4), -Math.cos(a) + (i / 29) ** 4 * .9); }), 48);
+const mkDrop = s => { const d = new T.Mesh(dropGeo, dropMat); d.add(new T.Mesh(dropGeo, new T.ShaderMaterial({ side: T.BackSide,
+    vertexShader: 'void main(){gl_Position=projectionMatrix*modelViewMatrix*vec4(position+normalize(normal)*.04,1.);}', fragmentShader: 'void main(){gl_FragColor=vec4(.02,.01,.05,1.);}' })));
+  const hi = new T.Mesh(S(.16, .7, 1.4, .4), new T.MeshBasicMaterial({ color: 0xffffff })); hi.position.set(-.45, -.25, .84); d.add(hi); d.scale.setScalar(s); garden.add(d); return d; };
+const rain = Array.from({ length: 22 }, () => ({ d: mkDrop(.45 + rnd() * .7), x: -30 + rnd() * 60, p: rnd(), z: -4 - rnd() * 18 }));
+const giant = mkDrop(3.3);
+
+const composer = new EffectComposer(r); composer.addPass(new RenderPass(sc, cam));
+const ao = new GTAOPass(sc, cam, 1920, 1080); ao.updateGtaoMaterial({ radius: .9, distanceFallOff: 1, thickness: 1, samples: 12 }); ao.blendIntensity = .9; composer.addPass(ao);
+const dof = new BokehPass(sc, cam, { focus: 20, aperture: .0006, maxblur: .008 }); composer.addPass(dof); composer.addPass(new OutputPass());
+const $ = id => document.getElementById(id);
+const clamp = x => Math.min(1, Math.max(0, x)), ease = x => { x = clamp(x); return x * x * (3 - 2 * x); }, mix = (a, b, k) => a + (b - a) * k;
+const pop = x => { x = clamp(x); return 1 + 2.7 * (x - 1) ** 3 + 1.7 * (x - 1) ** 2; };
+const look = (p, t) => { cam.position.set(...p); cam.lookAt(...t); };
+
+window.renderAt = t => {
+  let i = 0; while (i < 5 && t >= starts[i + 1]) i++;
+  const u = t - starts[i], len = starts[i + 1] - starts[i], breathe = Math.sin(t * 3);
+  const inRoom = i < 3; const inTown = i === 3 && u < 2.6; room.visible = inRoom; town.visible = inTown; garden.visible = !inRoom && !inTown;
+  sc.background = sky[i >= 4 ? 1 : 0]; hemi.intensity = i >= 4 ? 1.3 : 1.5; sun.intensity = i >= 4 ? 1.1 : 2.6;
+  const k = koo.root; k.rotation.set(0, 0, 0); k.scale.setScalar(1); blob.visible = false; clock.rotation.z = 0; let pose;
+
+  if (i === 0) {
+    const awake = u > 2.3;
+    k.position.set(-4.3, 1.0 + (awake ? pop((u - 2.3) * 3) * .15 : breathe * .04), -.4);
+    pose = { mood: awake ? 'flat' : 'sleep', tilt: awake ? 0 : .16, nod: awake ? 0 : .12 };
+    if (u > .9) { clock.rotation.z = Math.sin(t * 60) * .13; clock.scale.setScalar(1 + .06 * Math.abs(Math.sin(t * 14))); } else clock.scale.setScalar(1);
+    const z = ease(u / len); look([mix(.5, -1.6, z), 6.4, mix(23, 18, z)], [mix(-1.2, -2.2, z), 3.8, 0]);
+  } else if (i === 1) {
+    const grow = pop((u - 1.5) * 2), arm = ease(u / .8) * (1 - ease((u - 2.6) / .6));
+    k.position.set(3, 0, 4); blob.visible = true;
+    pose = { mood: u < 1.6 ? 'flat' : 'wow', armL: arm * 2.2, armR: arm * 2.2, insect: u > 1.5 ? grow : 0, flap: .4 + Math.sin(t * 9) * .12, tilt: u < 1.6 ? 0 : -.08 };
+    const z = ease((u - 1.2) / 1.5); look([3 + mix(0, .6, z), mix(5, 5.4, z), mix(22, 19, z)], [3, 3.2, 4]);
+  } else if (i === 2) {
+    const s = Math.exp(Math.log(.07) * ease((u - .3) / 2.6)); k.scale.setScalar(s); k.position.set(3, 0, 4); blob.visible = true;
+    pose = { mood: 'wow', insect: 1, flap: .4 + Math.sin(t * 22) * .2, armL: .7, armR: .7, tilt: Math.sin(t * 7) * .08 };
+    const d = 24 * Math.pow(s, .72); look([3 + d * .1, 3.4 * s + d * .22, 4 + d], [3, 3.1 * s + (1 - s) * .12, 4]);
+  } else if (i === 3) {
+    const x = mix(-7, 1, ease(u / 2.2));
+    k.position.set(x + Math.sin(t * 2.2) * .5, Math.sin(t * 3.4) * .45 - .5, 0); k.rotation.set(.12, .12, -.22 + Math.sin(t * 2) * .06);
+    pose = { mood: u < 1.3 ? 'happy' : 'smug', insect: 1.15, flap: .25 + Math.sin(t * 95) * .5, armL: 1.25, armR: 1.25, legL: .5, legR: .25 };
+    if (inTown) { k.position.set(mix(-4, -1, u / 2.6), 2.6 + Math.sin(t * 3.4) * .35, 9); k.rotation.set(.12, .25, -.22); look([0, 6, 32], [0, 4.6, 0]); }
+    else look([1.5, 3, 26], [0, 2.2, 0]);
+  } else {
+    const last = i === 5;
+    k.position.set(last ? -2.6 : 0, Math.sin(t * 3.4) * .3 - .5, 0); k.rotation.y = .05;
+    pose = { mood: last ? 'flat' : u < 1.4 ? 'smug' : 'wow', insect: 1.15, flap: .25 + Math.sin(t * 95) * .5, armL: .9, armR: .9, legL: .3, legR: .15, nod: !last && u > 1.4 ? -.25 : 0 };
+    look(last ? [1.5, 3.4, 30] : [0, 2.5, mix(27, 31, ease(u / len))], last ? [1, 3.4, 0] : [0, 3.3, 0]);
+  }
+  koo.set(pose);
+  blob.visible = blob.visible && !inTown; blob.position.set(k.position.x, .02 * k.scale.x, k.position.z); blob.scale.setScalar(k.scale.x);
+  flowers.forEach((f, n) => f.rotation.z = Math.sin(t + n) * .05);
+  rain.forEach(o => { o.d.visible = i >= 4 && (i === 5 || u > o.p * 1.6); const f = (o.p + t * .85) % 1; o.d.position.set(o.x, 24 - f * 34, o.z); });
+  giant.visible = i >= 4 && (i === 5 || u > 2);
+  if (i === 4) giant.position.set(.3, mix(19, 9.8, ease((u - 2) / (len - 2))), 0);
+  if (i === 5) giant.position.set(-2.6, mix(9.6, 8.2, u / len) + Math.sin(t * 30) * .03, 0);
+
+  $('time').style.display = i === 0 ? '' : 'none';
+  $('title').style.display = i === 0 ? '' : 'none'; $('title').style.transform = `translateX(-50%) scale(${pop(u * 2.5)})`;
+  $('card').style.display = i === 5 && u > 1 ? '' : 'none'; $('card').style.transform = `rotate(-2deg) scale(${pop((u - 1) * 3)})`;
+  $('flash').style.opacity = i === 3 ? clamp(1 - u * 4) : 0;
+  const focus = cam.position.distanceTo(k.position.clone().add(new T.Vector3(0, 3 * k.scale.y, 0)));
+  dof.uniforms.focus.value = focus; dof.uniforms.aperture.value = .012 / focus * (i === 2 ? 1.6 : 1); dof.uniforms.maxblur.value = .007;
+  ao.enabled = i < 3 || inTown; ao.updateGtaoMaterial({ radius: .9 * Math.max(.1, k.scale.x) });
+  composer.render();
+};
+await document.fonts.load('40px K'); window.ready = true;
+</script></body></html>
