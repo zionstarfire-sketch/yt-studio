@@ -1,0 +1,123 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { track, joints, EASE } from './rig.js';
+const W = 1080, H = 1920, out = document.getElementById('c').getContext('2d');
+const mk = (w = W, h = H) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; };
+const [buf, main] = mk(); let g = main;
+const bg = new Image(); bg.src = 'assets/street.png'; await bg.decode();
+const [blur, bx] = mk(); bx.filter = 'blur(9px)'; bx.drawImage(bg, -20, -20, W + 40, H + 40);
+const clamp = x => Math.min(1, Math.max(0, x)), lerp = (a, b, k) => a + (b - a) * k;
+let seed = 5; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const INK = '#120c1c', VX = 578, VY = 1200;                       // vanishing point of the painting
+const ground = z => VY + 560 / z, scaleAt = z => 1.55 / z, sideAt = (x, z) => VX + x / z;
+
+// ---------- painted-look fighter: tapered limbs, shadow side, warm rim light from the far end of the street
+function seg(a, b, w1, w2, col) { const an = Math.atan2(b[1] - a[1], b[0] - a[0]) + Math.PI / 2, c = Math.cos(an), s = Math.sin(an); g.fillStyle = col; g.beginPath();
+  g.moveTo(a[0] + c * w1, a[1] + s * w1); g.lineTo(b[0] + c * w2, b[1] + s * w2); g.arc(b[0], b[1], w2, an, an + Math.PI, true); g.lineTo(a[0] - c * w1, a[1] - s * w1); g.arc(a[0], a[1], w1, an + Math.PI, an + 2 * Math.PI, true); g.fill(); }
+function fighter(J, P, mood) {
+  const bones = (pad, col, dx = 0, dy = 0) => { const m = p => [p[0] + dx, p[1] + dy], B = (a, b, w1, w2, c) => seg(m(a), m(b), Math.max(2, w1 + pad), Math.max(2, w2 + pad), c && col === P.body ? c : col);
+    B(J.sh, J.eb, 23, 17, P.back); B(J.eb, J.hb, 17, 14, P.back); B(J.hip, J.kb, 28, 20, P.back); B(J.kb, J.fb, 20, 14, P.back);
+    B(J.hip, J.sh, 27, 38); B(J.hip, J.kf, 30, 21); B(J.kf, J.ff, 21, 15); B(J.sh, J.ef, 24, 18); B(J.ef, J.hf, 18, 15);
+    g.fillStyle = col; g.beginPath(); g.arc(J.head[0] + dx, J.head[1] + dy, 62 + pad, 0, 7); g.fill(); };
+  bones(8, INK);
+  P = { ...P };
+  bones(0, P.body);
+  // rim light: the same shape shifted towards the sun, kept inside the body
+  const [lay, l] = [rim, rx]; l.setTransform(1, 0, 0, 1, 0, 0); l.clearRect(0, 0, W, H); l.setTransform(g.getTransform());
+  const keep = g; swap(l); bones(0, P.rim); l.globalCompositeOperation = 'destination-out'; const bk = P.back; P.back = '#000'; bones(0, '#000', -J.face * 2 - 6, 9); P.back = bk; l.globalCompositeOperation = 'source-over'; swap(keep);
+  keep.save(); keep.setTransform(1, 0, 0, 1, 0, 0); keep.drawImage(lay, 0, 0); keep.restore();
+  const [x, y] = J.head, f = J.face; g.save(); g.translate(x, y); g.scale(f, 1);
+  g.shadowColor = P.glow; g.shadowBlur = 34; g.fillStyle = P.eye; g.beginPath();
+  if (mood === 'wide') g.ellipse(28, -4, 15, 20, 0, 0, 7); else { const t = mood === 'angry' ? 8 : 0; g.moveTo(4, -16 - t); g.quadraticCurveTo(34, -10, 58, -2 + t * .3); g.quadraticCurveTo(40, 12, 14, 6); } g.fill(); g.fill(); g.restore();
+  // headband tails
+  g.strokeStyle = P.band; g.lineCap = 'round'; for (let k = 0; k < 2; k++) { g.lineWidth = 17 - k * 5; g.beginPath(); let px = x - f * 50, py = y - 24 + k * 12; g.moveTo(px, py); for (let i = 1; i <= 6; i++) g.lineTo(px - f * i * 30, py + i * (k * 7 - 2) + Math.sin(now * 11 - i + k * 2) * i * 4); g.stroke(); }
+  g.lineWidth = 16; g.beginPath(); g.arc(x, y, 58, -Math.PI + .25, -.25); g.stroke();
+}
+const [rim, rx] = mk(); function swap(c) { g = c; }
+const HERO = { body: '#1d2446', back: '#121731', rim: '#7fd8ff', eye: '#d9fbff', glow: '#35c8ff', band: '#35c8ff' };
+const FOE = { body: '#e9e0d2', back: '#9c8f86', rim: '#fffbe8', eye: '#ff3b2f', glow: '#ff3b2f', band: '#d3262f' };
+let now = 0;
+function place(tr, t, x, gy, s, P, mood) { const J = joints(tr, t); g.save(); g.translate(x, gy); g.scale(s, s);
+  g.fillStyle = 'rgba(20,10,30,.38)'; g.beginPath(); g.ellipse(J.hip[0], 8, 150 * clamp(1 + (J.hip[1] + 244) / 500), 26, 0, 0, 7); g.fill(); fighter(J, P, mood); g.restore();
+  const w = p => [x + p[0] * s, gy + p[1] * s]; return { hf: w(J.hf), hb: w(J.hb), head: w(J.head), ff: w(J.ff) }; }
+
+// ---------- ice
+function shard(x, y, h, w, lean, alpha = 1) { if (h < 4) return; const tip = [x + lean * h, y - h], m = [x + lean * h * .45 + w * .12, y - h * .5];
+  const face = (pts, c0, c1) => { const gr = g.createLinearGradient(x, y, tip[0], tip[1]); gr.addColorStop(0, c0); gr.addColorStop(1, c1); g.fillStyle = gr; g.beginPath(); g.moveTo(...pts[0]); pts.slice(1).forEach(p => g.lineTo(...p)); g.closePath(); g.fill(); };
+  g.save(); g.globalAlpha = alpha; face([[x - w, y], [m[0] - w * .7, m[1]], tip, m, [x, y + w * .2]], 'rgba(70,140,200,.88)', 'rgba(215,248,255,.95)'); face([[x, y + w * .2], m, tip, [m[0] + w * .6, m[1] + h * .08], [x + w, y]], 'rgba(30,80,150,.85)', 'rgba(150,220,255,.9)');
+  g.strokeStyle = 'rgba(255,255,255,.95)'; g.lineWidth = Math.max(1.5, w * .05); g.beginPath(); g.moveTo(x - w, y); g.lineTo(m[0] - w * .7, m[1]); g.lineTo(...tip); g.lineTo(...m); g.lineTo(x, y + w * .2); g.stroke(); g.restore(); }
+function cluster(x, y, s, k, n, id) { if (k <= 0) return; seed = 100 + id * 77; const e = EASE.back(clamp(k));
+  g.save(); g.globalCompositeOperation = 'screen'; const gr = g.createRadialGradient(x, y - 60 * s, 5, x, y - 60 * s, 330 * s); gr.addColorStop(0, `rgba(90,200,255,${.55 * clamp(k)})`); gr.addColorStop(1, 'rgba(90,200,255,0)'); g.fillStyle = gr; g.fillRect(x - 400 * s, y - 460 * s, 800 * s, 640 * s); g.restore();
+  for (let i = 0; i < n; i++) { const o = (rnd() - .5) * 2; shard(x + o * 190 * s, y + rnd() * 40 * s, (130 + rnd() * 320) * s * e * (1 - Math.abs(o) * .45), (24 + rnd() * 34) * s, o * .5 + (rnd() - .5) * .25); } }
+function frost(x, y, r, a) { g.save(); g.translate(x, y); g.scale(1, .3); const gr = g.createRadialGradient(0, 0, 0, 0, 0, r); gr.addColorStop(0, `rgba(225,250,255,${a})`); gr.addColorStop(.7, `rgba(140,210,255,${a * .7})`); gr.addColorStop(1, 'rgba(140,210,255,0)'); g.fillStyle = gr; g.beginPath(); g.arc(0, 0, r, 0, 7); g.fill(); g.restore(); }
+function motes(t, n, sp) { seed = 9; for (let i = 0; i < n; i++) { const x = rnd() * W, y = ((rnd() * H - t * sp * (.4 + rnd())) % H + H) % H, r = 1.5 + rnd() * 5; g.fillStyle = `rgba(225,248,255,${.25 + rnd() * .6})`; g.beginPath(); g.arc(x + Math.sin(t * 3 + i) * 14, y, r, 0, 7); g.fill(); } }
+function lines(x, y, a, t) { seed = 31 + Math.floor(t * 30); g.strokeStyle = `rgba(255,255,255,${a})`; for (let i = 0; i < 60; i++) { const an = rnd() * 6.28, r0 = 340 + rnd() * 500; g.lineWidth = 2 + rnd() * 7; g.beginPath(); g.moveTo(x + Math.cos(an) * r0, y + Math.sin(an) * r0); g.lineTo(x + Math.cos(an) * (r0 + 300 + rnd() * 600), y + Math.sin(an) * (r0 + 300 + rnd() * 600)); g.stroke(); } }
+function ring(x, y, k, R) { if (k <= 0 || k >= 1) return; g.save(); g.globalCompositeOperation = 'screen'; g.strokeStyle = `rgba(200,240,255,${1 - k})`; g.lineWidth = 70 * (1 - k) + 3; g.beginPath(); g.ellipse(x, y, R * EASE.out(k), R * .72 * EASE.out(k), -.25, 0, 7); g.stroke(); g.restore(); }
+function camera(x, y, z, shake, t, img = bg) { g.setTransform(1, 0, 0, 1, 0, 0); g.translate(W / 2 + Math.sin(t * 91) * shake, H / 2 + Math.cos(t * 77) * shake); g.scale(z, z); g.translate(-x, -y); g.drawImage(img, 0, 0); }
+
+// ---------- the moves
+const stance = { h: 244, lean: .04, head: 0, rot: 0, hf: [30, 172], hb: [-40, 170], ff: [70, 0], fb: [-75, 0], face: 1, x: 0 };
+const slam = track([[0, stance], [.5, { h: 268, lean: -.22, head: -.15, hf: [-20, -190], hb: [-110, 90] }, 'out'], [.72, { h: 278, hf: [-50, -200] }, 'soft'],
+  [.9, { h: 112, lean: .95, head: -.55, hf: [130, 120], hb: [-150, -30], ff: [150, 0], fb: [-150, 0] }, 'in'], [1.3, { h: 108, lean: .98 }, 'soft']]);
+const stagger = track([[0, { ...stance, face: -1, h: 232, lean: .14, hf: [100, 40], hb: [55, 70] }], [.9, { h: 228 }, 'soft'], [1.55, {}], [1.8, { h: 150, lean: .45, hf: [-70, 90], hb: [-120, 40] }, 'out'],
+  [2.2, { h: 650, lean: -.2, ff: [90, 250], fb: [-20, 150], hf: [40, -90], hb: [-110, -30] }, 'out']]);
+const fly = track([[0, { ...stance, face: -1, h: 420, lean: .5, rot: -.3, ff: [20, 270], fb: [-140, 200], hf: [-90, 40], hb: [-60, -60] }], [.4, { rot: 5.6, h: 470, ff: [120, 280], fb: [-30, 160] }, 'io'],
+  [.75, { rot: 6.283, lean: -.5, h: 430, ff: [235, 420], fb: [-10, 230], hf: [-110, 0], hb: [-80, -80] }, 'back']]);
+const block = track([[0, { ...stance, h: 214, lean: .1, ff: [105, 0], fb: [-105, 0] }], [.12, { h: 196, lean: -.1, head: .1, hf: [95, -50], hb: [110, 10] }, 'snap'], [.3, {}],
+  [.55, { x: -70, h: 160, lean: -.45, hf: [70, -40], hb: [95, 20] }, 'out'], [1.5, { x: -130, h: 186, lean: -.1, hf: [80, 10] }, 'out']]);
+const kicker = track([[0, { ...stance, face: -1, h: 400, lean: -.45, rot: 0, ff: [240, 400], fb: [-20, 230], hf: [-110, 0], hb: [-80, -80] }], [.12, { h: 380, ff: [250, 345] }, 'in'], [.3, {}],
+  [.6, { x: -60, h: 520, lean: -.2, rot: -.9, ff: [120, 250], fb: [20, 160], hf: [60, -90] }, 'out'], [1.1, { x: -200, h: 250, rot: -6.283, lean: .35, ff: [100, 0], fb: [-110, 0], hf: [120, 60], hb: [-120, 20] }, 'io'], [1.5, { h: 200, lean: .55 }, 'out']]);
+
+function world(t) {
+  now = t; g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+  if (t < 1.3) {                                   // 1. palm slam
+    const u = t, k = EASE.soft(u / 1.3); camera(lerp(540, 500, k), lerp(960, 1080, k), lerp(1, 1.14, k), u > .9 ? 34 * Math.exp(-(u - .9) * 7) : 0, t);
+    place(stagger, u, sideAt(150, 2.3), ground(2.3), scaleAt(2.3), FOE, 'calm');
+    if (u > .9) frost(450, 1720, 80 + 700 * EASE.out((u - .9) * 2.5), .85);
+    const p = place(slam, u, 340, 1720, 1.34, HERO, u > .55 ? 'angry' : 'calm');
+    if (u > .9) { for (let i = 0; i < 5; i++) cluster(p.hf[0] + 40 + i * 62, 1735 - i * 40, .5 - i * .04, (u - .9 - i * .045) * 6, 5, i); ring(p.hf[0], 1710, (u - .9) * 2.6, 620); }
+    motes(t, 40, 60);
+  } else if (t < 2.2) {                            // 2. the ice runs down the street
+    const u = t - 1.3, k = EASE.io(u / .9); camera(lerp(520, VX, k), lerp(1150, VY + 40, k), lerp(1.2, 1.55, k), 14, t);
+    const zz = [1, 1.25, 1.55, 1.9, 2.3, 2.7];
+    for (let i = zz.length - 1; i >= 0; i--) { const z = zz[i], age = u - i * .1; if (age > 0) { frost(sideAt((i % 2 ? 90 : -120), z), ground(z), 420 / z, .7); cluster(sideAt((i % 2 ? 110 : -140), z), ground(z), 1.3 / z, age * 4.5, 9, 10 + i); } if (i === 4) place(stagger, t + .25, sideAt(160, 2.45), ground(2.45), scaleAt(2.45), FOE, 'wide'); }
+    motes(t, 90, 260); if (u > .35) lines(VX, VY - 100, .22, t);
+  } else if (t < 2.75) {                           // 3. close-up
+    const u = t - 2.2, k = u / .55; camera(420, 800, 1.9 + k * .12, 3, t, blur);
+    g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = 'rgba(20,40,90,.35)'; g.fillRect(0, 0, W, H);
+    place(track([[0, { ...stance, lean: .16, head: .06 }]]), 0, 380 + k * 40, 2860, 4.6 + k * .25, HERO, u > .22 ? 'angry' : 'calm');
+    for (let i = 0; i < 7; i++) shard(40 + i * 180, H + 30, 240 + (i * 97 % 230), 70, (i - 3) * .09, .9);
+    motes(t, 110, 420);
+  } else if (t < 3.5) {                            // 4. the rival comes over the ice
+    const u = t - 2.75, k = EASE.in(u / .75); camera(lerp(600, 560, k), lerp(980, 1010, k), 1.3 - k * .1, 6 + k * 14, t);
+    for (let i = 5; i >= 0; i--) cluster(sideAt(i % 2 ? 260 : -270, 1.1 + i * .35), ground(1.1 + i * .35), 1.2 / (1.1 + i * .35), 1, 9, 10 + i);
+    lines(lerp(700, 560, k), lerp(760, 960, k), .3 + .4 * k, t);
+    place(fly, u, lerp(720, 640, k), lerp(1130, 1900, k), lerp(.55, 1.55, k), FOE, 'angry'); motes(t, 80, 500);
+  } else {                                         // 5. impact, then slow motion
+    const r = t - 3.5, u = r < .12 ? r : r < .27 ? .12 : .12 + (r - .27) * (r < .9 ? .55 : .85);          // freeze, then slow
+    const hit = r - .12, k = EASE.out(clamp(hit / 1.3)); camera(lerp(560, 520, k), lerp(1060, 1010, k), lerp(1.26, 1.04, k), hit > 0 ? 60 * Math.exp(-hit * 4.5) : 0, t);
+    for (let i = 4; i >= 2; i--) cluster(sideAt(i % 2 ? 300 : -320, 1 + i * .4), ground(1 + i * .4), 1.1 / (1 + i * .4), 1, 8, 10 + i);
+    frost(520, 1680, 650, .7);
+    if (hit < 0) cluster(230, 1700, .9, 1, 7, 40);
+    place(block, u, 360, 1680, 1.28, HERO, 'angry');
+    place(kicker, u, 780, 1680, 1.28, FOE, hit < .3 ? 'angry' : 'wide');
+    const cx = 560, cy = 1190;
+    if (hit > 0) { ring(cx, cy, hit * 1.6, 900); ring(cx, cy, (hit - .12) * 1.3, 1300);
+      seed = 222; for (let i = 0; i < 46; i++) { const an = rnd() * 6.28, v = 250 + rnd() * 1500, d = v * (1 - Math.exp(-hit * 2.4)) / 2.4 * 1.7, z = 1 + rnd() * rnd() * 2.6 * clamp(hit), x = cx + Math.cos(an) * d * z, y = cy + Math.sin(an) * d * .9 + 320 * hit * hit;
+        g.save(); g.translate(x, y); g.rotate(an + 1.57 + hit * (rnd() - .5) * 5); shard(0, 0, (30 + rnd() * 120) * z, (9 + rnd() * 22) * z, (rnd() - .5) * .5, .95); g.restore(); }
+      g.save(); g.globalCompositeOperation = 'screen'; const gr = g.createRadialGradient(cx, cy, 0, cx, cy, 560); gr.addColorStop(0, `rgba(235,252,255,${.95 * Math.exp(-hit * 5)})`); gr.addColorStop(1, 'rgba(80,190,255,0)'); g.fillStyle = gr; g.fillRect(cx - 600, cy - 600, 1200, 1200); g.restore();
+      if (hit < .35) lines(cx, cy, .7 * (1 - hit / .35), t); }
+    motes(u, 100, 200);
+  }
+}
+window.renderAt = t => {
+  const N = 4; out.setTransform(1, 0, 0, 1, 0, 0);
+  const start = [0, 1.3, 2.2, 2.75, 3.5].filter(s => s <= t + 1e-6).pop();                  // blur never crosses a cut
+  for (let i = 0; i < N; i++) { world(Math.max(start, t - i / 240)); out.globalAlpha = 1 / (i + 1); out.drawImage(buf, 0, 0); }
+  out.globalAlpha = 1;
+  if (t >= 3.62 && t < 3.69) { out.globalCompositeOperation = 'difference'; out.fillStyle = '#fff'; out.fillRect(0, 0, W, H); }
+  out.globalCompositeOperation = 'soft-light'; const gr = out.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, '#ffb066'); gr.addColorStop(1, '#27406e'); out.fillStyle = gr; out.fillRect(0, 0, W, H);
+  out.globalCompositeOperation = 'source-over'; const v = out.createRadialGradient(W / 2, H / 2, 600, W / 2, H / 2, 1250); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(10,5,20,.55)'); out.fillStyle = v; out.fillRect(0, 0, W, H);
+};
+window.ready = true;
+</script></body></html>
