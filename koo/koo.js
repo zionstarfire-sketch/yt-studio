@@ -12,8 +12,10 @@ const inkMat = w => new T.ShaderMaterial({ side: T.BackSide, uniforms: { c: { va
   fragmentShader: 'uniform vec3 c;void main(){gl_FragColor=vec4(c,1.);\n#include <colorspace_fragment>\n}' });
 export const O = inkMat(.085), Othin = inkMat(.035);
 // flat white head with a soft lavender rim, unaffected by scene lights
-const skinMat = new T.ShaderMaterial({ vertexShader: 'varying vec3 n;void main(){n=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-  fragmentShader: 'varying vec3 n;void main(){float k=smoothstep(.05,.5,dot(normalize(n),normalize(vec3(.35,.45,.8))));gl_FragColor=vec4(mix(vec3(.66,.62,.86),vec3(.985,.98,1.),k),1.);\n#include <colorspace_fragment>\n}' });
+const headMat = (rim, lit) => new T.ShaderMaterial({ vertexShader: 'varying vec3 n;void main(){n=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+  uniforms: { rim: { value: new T.Vector3(...rim) }, lit: { value: new T.Vector3(...lit) } },
+  fragmentShader: 'uniform vec3 rim,lit;varying vec3 n;void main(){float k=smoothstep(.05,.5,dot(normalize(n),normalize(vec3(.35,.45,.8))));gl_FragColor=vec4(mix(rim,lit,k),1.);\n#include <colorspace_fragment>\n}' });
+const skinMat = headMat([.66,.62,.86], [.985,.98,1]), yellowMat = headMat([.82,.47,.07], [1,.76,.19]); // linear colour values
 export function add(p, geo, col, x = 0, y = 0, z = 0, o = O, rz = 0) {
   const m = new T.Mesh(geo, M(col)); m.position.set(x, y, z); m.rotation.z = rz; m.castShadow = m.receiveShadow = true;
   if (o) m.add(new T.Mesh(geo, o)); p.add(m); return m;
@@ -49,28 +51,29 @@ function faceTexture(mood) {
   const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8; return t;
 }
 
-export function createKoo({ hoodie = 0xf5a814, hoodie2 = 0xd98a06, shoes = 0xe5483b, extras = true, hat = null, hair = null } = {}) {
-  const HOOD = hoodie, HOOD2 = hoodie2, SKIN = 0xfffaf2, DARK = 0x2c2a38;
+export function createKoo({ hoodie = 0xf5a814, hoodie2 = 0xd98a06, shoes = 0xe5483b, extras = true, tuft = extras, yellow = false, lift = 0, build = 1, hat = null, hair = null } = {}) {
+  const HOOD = hoodie, HOOD2 = hoodie2, SKIN = yellow ? 0xffd84a : 0xfffaf2, DARK = 0x2c2a38;
   const root = new T.Group();
   const pivot = (x, y, z, parent = root) => { const g = new T.Group(); g.position.set(x, y, z); parent.add(g); return g; };
-  add(root, new T.LatheGeometry([[0,0],[.66,.03],[.72,.25],[.6,.85],[.42,1.18],[0,1.25]].map(a => new T.Vector2(...a)), 48), HOOD, 0, 1.3, 0);
-  const legs = [-1, 1].map(s => { const g = pivot(s * .34, 1.42, 0); tube(g, [[0,0,0],[s*.02,-.55,0],[s*.04,-1.05,0]], .23, 0x34324a); add(g, S(.34,1.05,.7,1.35), shoes, s*.08, -1.18, .12); return g; });
-  const arms = [-1, 1].map(s => { const g = pivot(s * .5, 2.28, 0); tube(g, [[0,0,0],[s*.45,-.36,.1],[s*.52,-.86,.2]], .18, HOOD); add(g, S(.24), SKIN, s*.52, -1.06, .22); return g; });
-  add(root, S(.86,1.15,.7,.8), HOOD2, 0, 2.35, -.5);
-  add(root, new T.TorusGeometry(.56,.19,20,48).rotateX(Math.PI/2), HOOD, 0, 2.5, 0);
-  add(root, B(.9,.45,.14,.07), HOOD2, 0, 1.62, .68, Othin);
-  for (const x of [-.22,.22]) tube(root, [[x,2.38,.68],[x*1.1,2.1,.8],[x*1.2,1.85,.76]], .035, 0xffffff, null);
-  if (extras) { add(root, new T.TorusGeometry(.8,.1,16,64).rotateX(Math.PI/2+.25), DARK, 0, 2.62, .05);
-  for (const x of [-.82,.82]) { add(root, S(.34,.7,1,1), DARK, x, 2.55, .38); add(root, S(.2,.6,1,1), 0x35c2a0, x*1.18, 2.55, .38, Othin); } }
+  const upper = pivot(0, lift, 0);
+  add(upper, new T.LatheGeometry([[0,0],[.66,.03],[.72,.25],[.6,.85],[.42,1.18],[0,1.25]].map(a => new T.Vector2(...a)), 48), HOOD, 0, 1.3, 0).scale.set(build, 1, 1 + (build - 1) * .6);
+  const legs = [-1, 1].map(s => { const g = pivot(s * .34 * build, 1.42 + lift, 0); const L = (1.05 + lift) / 1.05; tube(g, [[0,0,0],[s*.02,-.55*L,0],[s*.04,-1.05*L,0]], .23 * build, 0x34324a); add(g, S(.34,1.05,.7,1.35), shoes, s*.08, -1.18 - lift, .12); return g; });
+  const arms = [-1, 1].map(s => { const g = pivot(s * .5 * build * build, 2.28, 0, upper); tube(g, [[0,0,0],[s*.45,-.36,.1],[s*.52,-.86,.2]], .18 * build * build, HOOD); add(g, S(.24 * build), SKIN, s*.52, -1.06, .22); return g; });
+  add(upper, S(.86,1.15,.7,.8), HOOD2, 0, 2.35, -.5);
+  add(upper, new T.TorusGeometry(.56,.19,20,48).rotateX(Math.PI/2), HOOD, 0, 2.5, 0);
+  add(upper, B(.9,.45,.14,.07), HOOD2, 0, 1.62, .68, Othin);
+  for (const x of [-.22,.22]) tube(upper, [[x,2.38,.68],[x*1.1,2.1,.8],[x*1.2,1.85,.76]], .035, 0xffffff, null);
+  if (extras) { add(upper, new T.TorusGeometry(.8,.1,16,64).rotateX(Math.PI/2+.25), DARK, 0, 2.62, .05);
+  for (const x of [-.82,.82]) { add(upper, S(.34,.7,1,1), DARK, x, 2.55, .38); add(upper, S(.2,.6,1,1), 0x35c2a0, x*1.18, 2.55, .38, Othin); } }
 
-  const head = pivot(0, 2.7, 0), hy = 1.25; // neck pivot
-  add(head, S(1.42,1.04,.98,.9), SKIN, 0, hy, 0).material = skinMat;
+  const head = pivot(0, 2.7, 0, upper), hy = 1.25; // neck pivot
+  add(head, S(1.42,1.04,.98,.9), SKIN, 0, hy, 0).material = yellow ? yellowMat : skinMat;
   const tex = Object.fromEntries(['happy','flat','smug','wow','sleep'].map(m => [m, faceTexture(m)]));
   const faceMat = new T.MeshBasicMaterial({ map: tex.flat, transparent: true });
   const face = new T.Mesh(new T.PlaneGeometry(2.2, 1.75), faceMat); face.position.set(0, hy - .17, 1.33); head.add(face);
-  if (extras) { tube(head, [[-.15,hy+1.3,.3],[0,hy+1.8,.35],[.45,hy+1.95,.35],[.7,hy+1.73,.3]], .13, 0x2b2233);
+  if (tuft) { tube(head, [[-.15,hy+1.3,.3],[0,hy+1.8,.35],[.45,hy+1.95,.35],[.7,hy+1.73,.3]], .13, 0x2b2233);
   tube(head, [[-.38,hy+1.29,.25],[-.45,hy+1.6,.3],[-.25,hy+1.77,.3]], .1, 0x2b2233);
-  const pl = add(head, B(.46,.17,.05,.02), 0xf2a27e, .82, hy+.77, 1.0, Othin, -.6); pl.rotation.y = .6; }
+  const pl = !tuft ? { rotation: {} } : add(head, B(.46,.17,.05,.02), 0xf2a27e, .82, hy+.77, 1.0, Othin, -.6); pl.rotation.y = .6; }
   if (hair !== null) { add(head, new T.SphereGeometry(1.5, 40, 20, 0, 7, 0, 1.15).scale(1.07,.98,.94), hair, 0, hy, -.06).rotation.x = -.25; add(head, S(.6), hair, 0, hy+1.3, -.5); }
   if (hat !== null) { add(head, new T.CylinderGeometry(.85,1.0,.7,32), hat, 0, hy+1.45, 0); add(head, new T.CylinderGeometry(1.75,1.75,.14,40), hat, 0, hy+1.1, 0); }
 
@@ -78,7 +81,7 @@ export function createKoo({ hoodie = 0xf5a814, hoodie2 = 0xd98a06, shoes = 0xe54
   const feelers = [-1, 1].map(s => { const g = pivot(s*.75, hy+1.05, .2, head); tube(g, [[0,0,0],[s*.25,.6,0],[s*.75,.85,.1]], .06, DARK); add(g, S(.17), 0x7a5cd6, s*.8, .86, .1); return g; });
   const wingGeo = new T.CircleGeometry(1, 48).scale(1.6, .62, 1).translate(1.55, 0, 0);
   const wingMat = new T.MeshBasicMaterial({ color: 0xd6f1ff, transparent: true, opacity: .72, side: T.DoubleSide, depthWrite: false });
-  const wings = [-1, 1].map(s => { const side = pivot(s*.35, 2.15, -.7); side.scale.x = s; const g = pivot(0, 0, 0, side);
+  const wings = [-1, 1].map(s => { const side = pivot(s*.35, 2.15, -.7, upper); side.scale.x = s; const g = pivot(0, 0, 0, side);
     g.add(new T.Mesh(wingGeo, wingMat));
     g.add(new T.LineLoop(new T.BufferGeometry().setFromPoints(Array.from({length:48}, (_, i) => { const a = i/48*Math.PI*2; return new T.Vector3(1.55+1.6*Math.cos(a), .62*Math.sin(a), 0); })), new T.LineBasicMaterial({ color: INK })));
     return g; });
