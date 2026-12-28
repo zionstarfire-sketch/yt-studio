@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head><body><canvas id="c"></canvas>
+<script type="module">
+import * as T from 'three';
+import { createKoo, add as ink, S, B, INK } from './koo.js';
+import { M, add, box, sph, cyl, canvasTex, tree, house, bunting, lamp, mountains, clouds, skyTexture, rnd } from './world.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
+import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+const W = innerWidth, H = innerHeight;
+const r = new T.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
+r.setSize(W, H); r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap;
+const sc = new T.Scene(); sc.background = skyTexture(false); sc.fog = new T.Fog(0xbcd6f2, 70, 260);
+const cam = new T.PerspectiveCamera(34, W / H, .1, 600);
+sc.add(new T.HemisphereLight(0xdce8ff, 0xb59a8a, 1.75));
+const sun = new T.DirectionalLight(0xffe2b8, 2.3); sun.position.set(18, 22, 14); sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096); sun.shadow.bias = -.0004; sun.shadow.normalBias = .03;
+Object.assign(sun.shadow.camera, { left: -35, right: 35, top: 35, bottom: -35, far: 90 }); sc.add(sun);
+
+// ground: road running into the distance, kerbs, pavements
+const flatten = (w, d, mat, x, y, z) => add(sc, new T.PlaneGeometry(w, d).rotateX(-Math.PI / 2), mat, x, y, z, false);
+flatten(500, 400, M(0x6fa838, 1), 0, -.08, -150);
+const stones = (base, rx, ry) => new T.MeshStandardMaterial({ roughness: .9, map: canvasTex(512, 512, (g) => { g.fillStyle = '#857a72'; g.fillRect(0, 0, 512, 512); for (let y = 0; y < 16; y++) for (let x = -1; x < 16; x++) { g.fillStyle = `hsl(${base},17%,${62 + rnd() * 13}%)`; g.beginPath(); g.roundRect(x * 32 + (y % 2) * 16 + 2, y * 32 + 2, 28, 28, 7); g.fill(); } }, rx, ry) });
+flatten(12, 130, M(0x9a98a8, .95), -3, 0, -48);
+for (let z = 10; z > -90; z -= 5) flatten(.35, 2.4, M(0xf4efe0, .9), -3, .02, z);
+for (const [x, w] of [[-13, 8], [9.5, 13]]) { flatten(w, 130, stones(30, w / 5, 24), x, .12, -48); }
+for (let z = 14; z > -100; z -= 1.7) for (const x of [-9, 3]) box(sc, .55, .4, 1.6, 0xd9d0c2, x, .15, z, .1);
+
+// houses on both sides, facing the street
+const walls = ['#ecc48c', '#f1e2bd', '#dd9c98', '#b3d1c2', '#c2bfe6', '#efd197'], roofs = ['#a8503f', '#8e4a44', '#6d5f8f', '#b5603c'], shut = [0x3f7f8c, 0x6f9a4a, 0x8a5a9e, 0xb5483a, 0x3f6fb0];
+for (let i = 0; i < 8; i++) { const z = -9 - i * 8.6; house(sc, -19, z, 7.6, 7 + rnd() * 3, walls[i % 6], roofs[i % 4], shut[i % 5], Math.PI / 2); house(sc, 18.5, z + 3, 7.6, 7 + rnd() * 3, walls[(i + 3) % 6], roofs[(i + 1) % 4], shut[(i + 2) % 5], -Math.PI / 2); }
+house(sc, -9, -92, 7, 10, walls[2], roofs[2], shut[0]); house(sc, 3, -96, 8, 8, walls[0], roofs[0], shut[1]);
+for (const [x, z, s] of [[-13.5, -16, 1.25], [12.5, -22, 1.5], [-12.5, -38, 1.1], [12, -46, 1.2], [8, -74, 1.4], [-15, -68, 1.3], [15, -7, 1.3]]) tree(sc, x, z, s);
+for (const z of [-12, -30, -52]) bunting(sc, -15, 14.5, 11.5, z);
+for (const [x, z] of [[4.4, -9], [-10.4, -21], [4.4, -31]]) lamp(sc, x, z);
+mountains(sc, -150); clouds(sc);
+
+// market stall
+const stall = new T.Group(); stall.position.set(11.5, 0, -11); stall.rotation.y = -.55; sc.add(stall);
+box(stall, 6, 1.7, 2, 0xa9713f, 0, .95, 0); for (const x of [-2.9, 2.9]) cyl(stall, .1, .1, 4.6, 0x7b5238, x, 2.3, -.8);
+for (let i = 0; i < 9; i++) { const s = box(stall, .7, .14, 2.8, i % 2 ? 0xf6efe2 : 0xd8402a, -2.8 + i * .7, 4.75, 0, .05); s.rotation.x = .28; }
+for (let i = 0; i < 60; i++) sph(stall, .25, [0xd8402a, 0xf2a51f, 0x6fae38, 0xf2d21f][Math.floor(i / 15)], -2.7 + Math.floor(i / 15) * 1.45 + rnd() * .9, 2 + rnd() * .3, -.5 + rnd());
+
+// delivery truck (world object: no ink outline)
+const truck = new T.Group(); sc.add(truck);
+const red = new T.MeshStandardMaterial({ color: 0xd8402a, roughness: .35 }), cream = M(0xf6efe2, .5), dark = M(0x2b2c3a, .6), glass = M(0x7fb4da, .12, { metalness: .4 });
+box(truck, 3.6, 3.2, 2.6, red, 0, 2.7, 3, .5); box(truck, 3.2, 1.25, .12, glass, 0, 3.45, 4.34, .05); box(truck, .12, 1.25, 1.8, glass, 1.83, 3.45, 3.1, .05);
+box(truck, 3.7, .35, 2.7, cream, 0, 2.2, 3, .1); box(truck, 2.2, .85, .2, dark, 0, 1.75, 4.32); for (let i = 0; i < 4; i++) box(truck, 2, .07, .1, cream, 0, 1.48 + i * .18, 4.45, .02);
+for (const x of [-1.35, 1.35]) sph(truck, .3, M(0xfff6c8, .2, { emissive: 0xffe9a0, emissiveIntensity: .5 }), x, 1.75, 4.35, [1, 1, .5]);
+box(truck, 3.8, .45, .5, cream, 0, 1.05, 4.35, .2); box(truck, 3.2, .7, 7.4, dark, 0, 1.25, .4);
+box(truck, 3.7, 2.1, 4.6, red, 0, 2.65, -1, .25); for (let z = -2.8; z <= .9; z += .9) box(truck, 3.8, 1.8, .18, 0xb52f22, 0, 2.65, z, .05);
+const wheels = []; for (const x of [-1.75, 1.75]) for (const z of [3.1, -.9, -2.6]) { const w = new T.Group(); w.position.set(x, .85, z); truck.add(w); wheels.push(w); cyl(w, .85, .85, .65, dark, 0, 0, 0).rotation.z = Math.PI / 2; cyl(w, .36, .36, .72, cream, 0, 0, 0).rotation.z = Math.PI / 2; box(w, .75, .14, .5, dark, 0, 0, 0, .03); }
+
+// people
+const person = (o, x, z, ry, s) => { const p = createKoo({ extras: false, ...o }); p.root.position.set(x, .12, z); p.root.rotation.y = ry; p.root.scale.setScalar(s); sc.add(p.root); return p; };
+const crowd = [[{ hoodie: 0x3f9a6a, hoodie2: 0x2f7a52, hair: 0x6b3f2a, shoes: 0x4a3a7a }, 5.6, -10, -.35, .85, 'happy'], [{ hoodie: 0xd8608a, hoodie2: 0xb84a72, hair: 0x2b1a4a, shoes: 0xffffff }, 8, -12.5, -.6, .8, 'wow'],
+  [{ hoodie: 0x8a5ac8, hoodie2: 0x6f44a8, hat: 0xe8c56a, shoes: 0x4a3a7a }, 10.4, -8.5, -.7, .85, 'happy'], [{ hoodie: 0xd8402a, hoodie2: 0xb52f22, hair: 0xe0a040, shoes: 0x2b2c3a }, -11.5, -14, .7, .85, 'happy'], [{ hoodie: 0x35a0c8, hoodie2: 0x2880a4, hat: 0x6b3f2a, shoes: 0x2b2c3a }, -12, -28, .8, .8, 'wow']]
+  .map(([o, x, z, ry, s, m]) => ({ p: person(o, x, z, ry, s), m }));
+const koo = createKoo(); koo.root.scale.setScalar(1.12); sc.add(koo.root);
+
+const composer = new EffectComposer(r); composer.addPass(new RenderPass(sc, cam));
+const ao = new GTAOPass(sc, cam, W, H); ao.updateGtaoMaterial({ radius: 1.1, samples: 12 }); ao.blendIntensity = .95;
+const aoHide = []; sc.traverse(o => { if (o.material && o.material.transparent) aoHide.push(o); });
+const normalPass = ao.renderOverride.bind(ao);
+ao.renderOverride = (...a) => { const v = aoHide.map(o => o.visible); aoHide.forEach(o => o.visible = false); normalPass(...a); aoHide.forEach((o, i) => o.visible = v[i]); }; composer.addPass(ao);
+const dof = new BokehPass(sc, cam, { focus: 17, aperture: .00045, maxblur: .0045 }); composer.addPass(dof); composer.addPass(new OutputPass());
+const clamp = x => Math.min(1, Math.max(0, x)), back = x => { x = clamp(x); return 1 + 2.7 * (x - 1) ** 3 + 1.7 * (x - 1) ** 2; };
+window.renderAt = t => {
+  // 0-1.2 s: deadpan while the truck rolls in; 1.2 s: snap to shock; 2.4 s: smug
+  const stop = 1 - (1 - clamp(t / 2.2)) ** 3; truck.position.set(-6.4, 0, -30 + 19 * stop); truck.rotation.y = .5; wheels.forEach(w => w.rotation.x = stop * 22);
+  truck.position.y = t < 2.2 ? Math.abs(Math.sin(t * 14)) * .08 : 0;
+  const mood = t < 1.2 ? 'flat' : t < 2.4 ? 'wow' : 'smug', hit = t < 1.2 ? 0 : t < 2.4 ? t - 1.2 : t - 2.4;
+  const sq = t < 1.2 ? Math.sin(t * 5) * .012 : (1 - back(hit * 3)) * .14;
+  koo.root.position.set(3.3, .12 + (mood === 'wow' ? Math.sin(clamp(hit / .35) * Math.PI) * .5 : 0), 1.5); koo.root.scale.set(1.12 * (1 + sq * .6), 1.12 * (1 - sq), 1.12);
+  koo.root.rotation.y = -.22;
+  koo.set({ mood, armR: mood === 'wow' ? 1.9 * back(hit * 3.5) : mood === 'smug' ? .5 : 0, armL: mood === 'wow' ? 1.6 * back(hit * 3.5) : 0, tilt: mood === 'smug' ? -.12 * back(hit * 3) : Math.sin(t * 2) * .03, nod: mood === 'wow' ? -.08 : 0 });
+  crowd.forEach(({ p, m }, n) => { p.root.position.y = .12 + (t > 1.3 ? Math.abs(Math.sin((t - 1.3) * 7 + n)) * .3 : 0); p.set({ mood: t > 1.3 ? m : 'happy', armL: t > 1.3 && n % 2 ? 2.2 : 0, armR: t > 1.3 && !(n % 2) ? 2.2 : 0, tilt: Math.sin(t * 2 + n) * .06 }); });
+  const push = clamp(t / 3); cam.position.set(-1.2 + push * .4, 5.4, 19.5 - push * 1.3); cam.lookAt(.4, 3.9, -4);
+  dof.uniforms.focus.value = cam.position.distanceTo(koo.root.position);
+  composer.render();
+};
+window.pick = (px, py) => { const rc = new T.Raycaster(); rc.setFromCamera(new T.Vector2(px / W * 2 - 1, 1 - py / H * 2), cam); return rc.intersectObjects(sc.children, true).filter(h => h.object.visible).slice(0, 4).map(h => [h.object.geometry.type, JSON.stringify(h.object.geometry.parameters), h.point.toArray().map(v => v.toFixed(1)).join(), h.object.material.type]); };
+ao.enabled = false; // this pass draws a stray black box; shadows carry the depth
+window.ready = true;
+</script></body></html>

@@ -5,15 +5,15 @@ import { RoundedBoxGeometry } from '/node_modules/three/examples/jsm/geometries/
 let seed = 11; export const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const pick = a => a[Math.floor(rnd() * a.length)];
 const cache = new Map();
-const M = (col, rough = .75, extra) => { const k = col + ':' + rough; if (extra) return new T.MeshStandardMaterial({ color: col, roughness: rough, ...extra });
+export const M = (col, rough = .75, extra) => { const k = col + ':' + rough; if (extra) return new T.MeshStandardMaterial({ color: col, roughness: rough, ...extra });
   return cache.get(k) || (cache.set(k, new T.MeshStandardMaterial({ color: col, roughness: rough })), cache.get(k)); };
-function canvasTex(w, h, draw, rx = 1, ry = 1) { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
+export function canvasTex(w, h, draw, rx = 1, ry = 1) { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
   const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.wrapS = t.wrapT = T.RepeatWrapping; t.repeat.set(rx, ry); t.anisotropy = 8; return t; }
 const speckle = (g, w, h, n, a = .08) => { for (let i = 0; i < n; i++) { g.fillStyle = rnd() < .5 ? `rgba(0,0,0,${a * rnd()})` : `rgba(255,255,255,${a * rnd()})`; g.beginPath(); g.arc(rnd() * w, rnd() * h, 1 + rnd() * 3, 0, 7); g.fill(); } };
-function add(p, geo, mat, x = 0, y = 0, z = 0, cast = true) { const m = new T.Mesh(geo, typeof mat === 'number' ? M(mat) : mat); m.position.set(x, y, z); m.castShadow = cast; m.receiveShadow = true; p.add(m); return m; }
-const box = (p, w, h, d, mat, x, y, z, r = .12) => add(p, new RoundedBoxGeometry(w, h, d, 4, Math.min(r, w / 2.01, h / 2.01, d / 2.01)), mat, x, y, z);
-const sph = (p, a, mat, x, y, z, s = [1, 1, 1]) => { const m = add(p, new T.SphereGeometry(a, 24, 18), mat, x, y, z); m.scale.set(...s); return m; };
-const cyl = (p, r1, r2, h, mat, x, y, z, n = 24) => add(p, new T.CylinderGeometry(r1, r2, h, n), mat, x, y, z);
+export function add(p, geo, mat, x = 0, y = 0, z = 0, cast = true) { const m = new T.Mesh(geo, typeof mat === 'number' ? M(mat) : mat); m.position.set(x, y, z); m.castShadow = cast; m.receiveShadow = true; p.add(m); return m; }
+export const box = (p, w, h, d, mat, x, y, z, r = .12) => add(p, new RoundedBoxGeometry(w, h, d, 4, Math.min(r, w / 2.01, h / 2.01, d / 2.01)), mat, x, y, z);
+export const sph = (p, a, mat, x, y, z, s = [1, 1, 1]) => { const m = add(p, new T.SphereGeometry(a, 24, 18), mat, x, y, z); m.scale.set(...s); return m; };
+export const cyl = (p, r1, r2, h, mat, x, y, z, n = 24) => add(p, new T.CylinderGeometry(r1, r2, h, n), mat, x, y, z);
 function instanced(p, geo, mat, list, cast = false) { const m = new T.InstancedMesh(geo, mat, list.length), o = new T.Object3D(), c = new T.Color();
   list.forEach((d, i) => { o.position.set(d.x, d.y, d.z); o.rotation.set(d.rx || 0, d.ry || 0, d.rz || 0); o.scale.set(d.sx || d.s || 1, d.sy || d.s || 1, d.sz || d.s || 1); o.updateMatrix(); m.setMatrixAt(i, o.matrix); m.setColorAt(i, c.set(d.c)); });
   m.castShadow = cast; m.receiveShadow = true; p.add(m); return m; }
@@ -22,7 +22,7 @@ export function skyTexture(rain) { return canvasTex(16, 512, (g, w, h) => { cons
   (rain ? ['#4e6684', '#8aa0b8', '#c3ccd4'] : ['#3d8fe0', '#8cc8f4', '#e9f4f8']).forEach((c, i) => gr.addColorStop([0, .45, .75][i], c)); g.fillStyle = gr; g.fillRect(0, 0, w, h); }); }
 
 // ---------------- town pieces
-function tree(p, x, z, s, y = 0) { const g = new T.Group(); g.position.set(x, y, z); g.scale.setScalar(s); p.add(g);
+export function tree(p, x, z, s, y = 0) { const g = new T.Group(); g.position.set(x, y, z); g.scale.setScalar(s); p.add(g);
   cyl(g, .22, .34, 2.6, 0x7b5238, 0, 1.3, 0, 10);
   const leaves = []; for (let i = 0; i < 90; i++) { const a = rnd() * Math.PI * 2, b = Math.acos(2 * rnd() - 1), r = 1.35 + rnd() * .35;
     leaves.push({ x: r * Math.sin(b) * Math.cos(a), y: 3.6 + r * Math.cos(b) * .85, z: r * Math.sin(b) * Math.sin(a), s: .42 + rnd() * .3, c: pick([0x4f9a3c, 0x63ad45, 0x7cc04e, 0x458c3a]) }); }
@@ -32,7 +32,7 @@ const plaster = c => canvasTex(256, 256, (g, w, h) => { g.fillStyle = c; g.fillR
 const roofTex = c => canvasTex(256, 256, (g, w, h) => { g.fillStyle = c; g.fillRect(0, 0, w, h); for (let y = 0; y < 8; y++) for (let x = -1; x < 9; x++) { const ox = x * 32 + (y % 2) * 16;
   g.fillStyle = `rgba(0,0,0,${.05 + rnd() * .16})`; g.fillRect(ox + 1, y * 32, 30, 30); g.fillStyle = 'rgba(0,0,0,.3)'; g.beginPath(); g.ellipse(ox + 16, y * 32 + 30, 15, 6, 0, 0, Math.PI); g.fill(); } }, 2, 2);
 
-function house(p, x, z, w, h, wall, roof, shutter, ry = 0) { const g = new T.Group(); g.position.set(x, 0, z); g.rotation.y = ry; p.add(g); const d = 5, f = d / 2;
+export function house(p, x, z, w, h, wall, roof, shutter, ry = 0) { const g = new T.Group(); g.position.set(x, 0, z); g.rotation.y = ry; p.add(g); const d = 5, f = d / 2;
   box(g, w, h, d, new T.MeshStandardMaterial({ map: plaster(wall), roughness: .9 }), 0, h / 2, 0, .1);
   box(g, w + .15, .6, d + .15, 0xb9a894, 0, .3, 0);
   const rh = 2.4, shape = new T.Shape([new T.Vector2(-w / 2 - .45, 0), new T.Vector2(w / 2 + .45, 0), new T.Vector2(0, rh)]);
@@ -50,16 +50,16 @@ function house(p, x, z, w, h, wall, roof, shutter, ry = 0) { const g = new T.Gro
   box(g, 2, 1.7, .2, 0xf6efe2, w * .2, 1.55, f); box(g, 1.75, 1.45, .1, glass, w * .2, 1.55, f + .1);
   const aw = pick([0xe5483b, 0x2f8f8a, 0xe0a020]); for (let i = 0; i < 7; i++) { const s = box(g, .36, .1, 1.1, i % 2 ? 0xf6efe2 : aw, w * .2 - 1.08 + i * .36, 2.75, f + .5, .04); s.rotation.x = .45; } }
 
-function bunting(p, x0, x1, y, z) { const n = Math.round((x1 - x0) / .75), flags = [];
+export function bunting(p, x0, x1, y, z) { const n = Math.round((x1 - x0) / .75), flags = [];
   for (let i = 0; i <= n; i++) { const k = i / n, x = x0 + (x1 - x0) * k, yy = y - Math.sin(k * Math.PI) * 1.3; flags.push({ x, y: yy - .3, z, rz: Math.PI, c: [0xe5483b, 0xffd45c, 0x35c2a0, 0x4f86e0, 0xff8fb1][i % 5] }); }
   instanced(p, new T.ConeGeometry(.28, .55, 3).scale(1, 1, .12), new T.MeshStandardMaterial({ roughness: .7 }), flags);
   p.add(new T.Line(new T.BufferGeometry().setFromPoints(flags.map(f => new T.Vector3(f.x, f.y + .3, f.z))), new T.LineBasicMaterial({ color: 0x554433 }))); }
 
-function lamp(p, x, z) { cyl(p, .12, .18, 5.5, M(0x2f3a44, .4, { metalness: .6 }), x, 2.75, z, 10); box(p, .8, .9, .8, M(0x2f3a44, .4), x, 5.9, z); sph(p, .3, M(0xfff0b0, .4, { emissive: 0xffd45c, emissiveIntensity: .6 }), x, 5.85, z + .3); cyl(p, 0, .7, .5, 0x2f3a44, x, 6.55, z, 4); }
+export function lamp(p, x, z) { cyl(p, .12, .18, 5.5, M(0x2f3a44, .4, { metalness: .6 }), x, 2.75, z, 10); box(p, .8, .9, .8, M(0x2f3a44, .4), x, 5.9, z); sph(p, .3, M(0xfff0b0, .4, { emissive: 0xffd45c, emissiveIntensity: .6 }), x, 5.85, z + .3); cyl(p, 0, .7, .5, 0x2f3a44, x, 6.55, z, 4); }
 
-function mountains(p, z, y = 0) { for (let i = 0; i < 11; i++) { const h = 22 + rnd() * 22, r = 20 + rnd() * 14, x = -130 + i * 26 + rnd() * 10, zz = z - rnd() * 20;
+export function mountains(p, z, y = 0) { for (let i = 0; i < 11; i++) { const h = 22 + rnd() * 22, r = 20 + rnd() * 14, x = -130 + i * 26 + rnd() * 10, zz = z - rnd() * 20;
   add(p, new T.ConeGeometry(r, h, 9), M(pick([0x7f96b4, 0x8ba3bd, 0x718aa8]), 1), x, y + h / 2 - 2, zz, false); add(p, new T.ConeGeometry(r * .3, h * .3, 9), M(0xf4f7fb, 1), x, y + h * .85 - 1.9, zz, false); } }
-function clouds(p) { for (const [x, y, z] of [[-45, 34, -100], [18, 42, -110], [60, 30, -95]]) for (let i = 0; i < 9; i++) sph(p, 3 + rnd() * 3, M(0xffffff, 1, { emissive: 0x99aabb, emissiveIntensity: .35 }), x + (i - 4) * 3, y + rnd() * 2.5, z + rnd() * 3, [1, .7, .7]).castShadow = false; }
+export function clouds(p) { for (const [x, y, z] of [[-45, 34, -100], [18, 42, -110], [60, 30, -95]]) for (let i = 0; i < 9; i++) sph(p, 3 + rnd() * 3, M(0xffffff, 1, { emissive: 0x99aabb, emissiveIntensity: .35 }), x + (i - 4) * 3, y + rnd() * 2.5, z + rnd() * 3, [1, .7, .7]).castShadow = false; }
 
 export function townSet({ streets = true } = {}) { const g = new T.Group();
   const cobble = canvasTex(512, 512, (c, w, h) => { c.fillStyle = '#8f8578'; c.fillRect(0, 0, w, h); for (let y = 0; y < 16; y++) for (let x = -1; x < 16; x++) { const l = 62 + rnd() * 14; c.fillStyle = `hsl(32,16%,${l}%)`; c.beginPath(); c.roundRect(x * 32 + (y % 2) * 16 + 2, y * 32 + 2, 28, 28, 9); c.fill(); } speckle(c, w, h, 1500); }, 9, 5);
