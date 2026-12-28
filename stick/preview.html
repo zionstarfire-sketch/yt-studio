@@ -1,0 +1,12 @@
+<!doctype html><html><body style="margin:0;background:#fff"><canvas id="c" width="1600" height="1800"></canvas>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script><script type="module">
+import { clip } from './mocap.js';
+const names = ['88_06-jump-and-spin-kick', '87_01-jump-with-kick-and-spin', '88_05-cartwheel-into-backflip', '135_04-front-kick', '141_14-punch-and-kick', '143_23-punching', '90_05-jump-kick', '88_01-backflip', '111_19-punch-kick'];
+const g = document.getElementById('c').getContext('2d'), bones = [['root', 'thorax'], ['thorax', 'head'], ['thorax', 'lradius'], ['lradius', 'lwrist'], ['thorax', 'rradius'], ['rradius', 'rwrist'], ['root', 'ltibia'], ['ltibia', 'lfoot'], ['root', 'rtibia'], ['rtibia', 'rfoot']];
+let row = 0; for (const n of names) { const c = await clip(n); g.fillStyle = '#000'; g.font = '22px sans-serif'; g.fillText(`${n}  ${c.dur.toFixed(1)}s`, 10, row * 200 + 22);
+  for (let i = 0; i < 16; i++) { const t = c.dur * i / 16, J = c.at(t), x0 = i * 100 + 50, y0 = row * 200 + 185, r = J.root;
+    for (const [a, b] of bones) { g.strokeStyle = a.includes('l') && b[0] === 'l' ? '#c33' : '#222'; g.lineWidth = 4; g.beginPath(); g.moveTo(x0 + (J[a][0] - r[0] + J[a][2] - r[2]) * 55, y0 - J[a][1] * 70); g.lineTo(x0 + (J[b][0] - r[0] + J[b][2] - r[2]) * 55, y0 - J[b][1] * 70); g.stroke(); }
+    g.fillStyle = '#888'; g.font = '14px sans-serif'; g.fillText(t.toFixed(1), x0 - 10, y0 + 14); }
+  row++; }
+window.renderAt = () => {}; window.ready = true;
+</script></body></html>

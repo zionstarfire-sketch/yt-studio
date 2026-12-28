@@ -1,0 +1,102 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import { clip } from './mocap.js';
+const W = 1080, H = 1920, out = document.getElementById('c').getContext('2d');
+const buf = document.createElement('canvas'); buf.width = W; buf.height = H; const g = buf.getContext('2d');
+const bg = new Image(); bg.src = 'assets/street.png'; await bg.decode();
+const [punch, flip, spin, cart] = await Promise.all(['141_14-punch-and-kick', '88_01-backflip', '88_06-jump-and-spin-kick', '88_05-cartwheel-into-backflip'].map(clip));
+const clamp = x => Math.min(1, Math.max(0, x)), lerp = (a, b, k) => a + (b - a) * k, soft = k => { k = clamp(k); return k * k * (3 - 2 * k); };
+const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+const INK = '#120c1c', HIT = 4.0;
+
+// ---------- choreography: each segment is a clip, turned to aim along x and moved to where it is needed
+const turn = (J, a, off, o) => { const c = Math.cos(a), s = Math.sin(a), r = {}; for (const k in J) { const x = J[k][0] - o[0], z = J[k][2] - o[2]; r[k] = [x * c + z * s + off[0], J[k][1], -x * s + z * c + off[1]]; } return r; };
+const yawTo = (v, dir) => Math.atan2(v[2], v[0]) - (dir > 0 ? 0 : Math.PI);          // rotate vector v onto +x / -x
+function seg(c, start, from, rate = 1) { return { c, start, from, rate, a: 0, off: [0, 0], o: [0, 0, 0] }; }
+const raw = (s, t) => s.c.at(s.from + (t - s.start) * s.rate);
+const pos = (s, t) => turn(raw(s, t), s.a, s.off, s.o);
+const forward = J => { const l = sub(J.lfemur, J.rfemur); return [-l[2], 0, l[0]]; };
+const strikeAt = (c, a, b) => { let best; for (let u = a; u < b; u += 1 / 60) { const J = c.at(u); for (const f of ['lfoot', 'rfoot', 'lwrist', 'rwrist']) { const d = Math.hypot(J[f][0] - J.root[0], J[f][2] - J.root[2]) + J[f][1] * .15; if (!best || d > best.d) best = { d, u, f }; } } return best; };
+const aimLimb = (s, hit, dir) => { const J = s.c.at(hit.u); s.a = yawTo(sub(J[hit.f], J.root), dir); s.o = [J.root[0], 0, J.root[2]]; };
+// rival attacks (faces left, -x)
+const R1 = seg(punch, 0, 1.45); const k1 = strikeAt(punch, 2.7, 3.2); aimLimb(R1, k1, -1); R1.off = [.95, 0];
+// his reaction after the hit: cartwheel and backflip away (+x)
+const R2 = seg(cart, HIT, .08); { const d = sub(cart.at(1.9).root, cart.at(.08).root); R2.a = yawTo(d, 1); R2.o = [cart.at(.08).root[0], 0, cart.at(.08).root[2]]; R2.off = [pos(R1, HIT).root[0], pos(R1, HIT).root[2]]; }
+// hero's spin kick lands on the rival's chest
+const H2 = seg(spin, 2.75, .05); const k2 = strikeAt(spin, .9, 1.7); H2.start = HIT - (k2.u - H2.from); aimLimb(H2, k2, 1);
+{ const target = pos(R1, HIT).thorax, foot = pos(H2, HIT)[k2.f]; H2.off = [H2.off[0] + target[0] - foot[0] - .08, H2.off[1] + target[2] - foot[2]]; H2.lift = target[1] - foot[1]; }
+// before that: a backflip out of the way of the rival's kicks, ending where the spin starts
+const H1 = seg(flip, 0, -.55); { const a = flip.at(.1); H1.a = yawTo(forward(a), 1); H1.o = [a.root[0], 0, a.root[2]]; const end = pos(H1, H2.start).root, want = pos(H2, H2.start).root; H1.off = [want[0] - end[0], want[2] - end[2]]; }
+const mixJ = (a, b, k) => { const o = {}; for (const key in a) o[key] = a[key].map((v, i) => lerp(v, b[key][i], k)); return o; };
+function hero(t) { const k = soft((t - H2.start + .18) / .36); let J = k <= 0 ? pos(H1, t) : k >= 1 ? pos(H2, t) : mixJ(pos(H1, t), pos(H2, t), k);
+  const lift = (H2.lift || 0) * Math.exp(-(((t - HIT) / .35) ** 2)); if (lift) for (const key in J) J[key] = [J[key][0], Math.max(.03, J[key][1] + lift), J[key][2]]; return J; }
+function rival(t) { const k = soft((t - HIT) / .22); return k <= 0 ? pos(R1, t) : k >= 1 ? pos(R2, t) : mixJ(pos(R1, t), pos(R2, t), k); }
+
+// ---------- time: freeze on contact, then slow motion
+const animTime = t => t < HIT ? t : t < HIT + .12 ? HIT : t < HIT + .92 ? HIT + (t - HIT - .12) * .38 : HIT + .304 + (t - HIT - .92);
+// ---------- camera: orbits and follows the two fighters
+const F = 1700, HZ = 1200, CAMH = 1.35;
+const mean = (fn, t) => { let s = 0; for (let i = -4; i <= 4; i++) s += fn(t + i * .13); return s / 9; };          // smooth following
+function cam(t) { const px = mean(u => (hero(u).root[0] + rival(u).root[0]) / 2, t), sep = mean(u => Math.abs(hero(u).root[0] - rival(u).root[0]), t);
+  const punchIn = Math.exp(-(((t - HIT - .5) / .55) ** 2));
+  return { px, dist: Math.max(5.6, sep * 1.55 + 2.4) - punchIn * .9, yaw: lerp(-.3, .34, soft(t / 6.2)) - .2 * punchIn, rise: .25 * soft((t - 6) / 2) }; }
+let C;
+const P = p => { const dx = p[0] - C.px, dz = p[2], c = Math.cos(C.yaw), s = Math.sin(C.yaw), X = dx * c - dz * s, Z = C.dist - (dx * s + dz * c), k = F / Math.max(1.2, Z); return [W / 2 + X * k, HZ + (CAMH + C.rise - p[1]) * k, k]; };
+function capsule(a, b, ra, rb, col) { const an = Math.atan2(b[1] - a[1], b[0] - a[0]) + Math.PI / 2, c = Math.cos(an), s = Math.sin(an); g.fillStyle = col; g.beginPath(); g.moveTo(a[0] + c * ra, a[1] + s * ra); g.lineTo(b[0] + c * rb, b[1] + s * rb); g.arc(b[0], b[1], rb, an, an + Math.PI, true); g.lineTo(a[0] - c * ra, a[1] - s * ra); g.arc(a[0], a[1], ra, an + Math.PI, an + Math.PI * 2, true); g.fill(); }
+const BONES = [['root', 'thorax', .075, .095], ['thorax', 'lowerneck', .08, .05], ['lhumerus', 'lradius', .062, .047], ['lradius', 'lwrist', .047, .036], ['lwrist', 'lfingers', .042, .036], ['rhumerus', 'rradius', .062, .047], ['rradius', 'rwrist', .047, .036], ['rwrist', 'rfingers', .042, .036],
+  ['thorax', 'lhumerus', .08, .062], ['thorax', 'rhumerus', .08, .062], ['root', 'lfemur', .08, .072], ['root', 'rfemur', .08, .072], ['lfemur', 'ltibia', .075, .055], ['ltibia', 'lfoot', .055, .04], ['lfoot', 'ltoes', .042, .034], ['rfemur', 'rtibia', .075, .055], ['rtibia', 'rfoot', .055, .04], ['rfoot', 'rtoes', .042, .034]];
+const HERO = { body: '#1f2850', back: '#141a38', rim: '#62d4ff', eye: '#e2fcff', glow: '#35c8ff', band: '#35c8ff' };
+const FOE = { body: '#efe6d8', back: '#a99b91', rim: '#ffffff', eye: '#ff3b2f', glow: '#ff3b2f', band: '#d3262f' };
+function fighter(fn, t, pal) {
+  const J = fn(t), p = {}; for (const k in J) p[k] = P(J[k]);
+  const headW = J.head.map((v, i) => v + (J.head_end[i] - v) * .45), hd = P(headW), mid = p.root[2] ? 1 / p.root[2] : 1;
+  const sh = P([J.root[0], 0, J.root[2]]); g.fillStyle = `rgba(20,8,30,${.42 * clamp(1.3 - J.root[1] * .5)})`; g.beginPath(); g.ellipse(sh[0], sh[1], .4 * sh[2], .08 * sh[2], 0, 0, 7); g.fill();
+  const parts = BONES.map(([a, b, ra, rb]) => ({ z: (p[a][2] + p[b][2]) / 2, a: p[a], b: p[b], ra, rb })); parts.push({ z: hd[2] + 1e-3, head: true }); parts.sort((x, y) => x.z - y.z);
+  for (const q of parts) if (!q.head) capsule(q.a, q.b, q.ra * q.a[2] + 7, q.rb * q.b[2] + 7, INK); g.fillStyle = INK; g.beginPath(); g.arc(hd[0], hd[1], .15 * hd[2] + 7, 0, 7); g.fill();
+  for (const q of parts) {
+    if (q.head) { const r = .15 * hd[2]; g.fillStyle = INK; g.beginPath(); g.arc(hd[0], hd[1], r + 4, 0, 7); g.fill(); g.fillStyle = pal.body; g.beginPath(); g.arc(hd[0], hd[1], r, 0, 7); g.fill();
+      g.strokeStyle = pal.rim; g.lineWidth = r * .14; g.beginPath(); g.arc(hd[0], hd[1], r * .86, -1.9, .5); g.stroke();
+      const f = forward(J), n = Math.hypot(f[0], f[2]) || 1, look = P([headW[0] + f[0] / n * .2, headW[1], headW[2] + f[2] / n * .2]), dx = (look[0] - hd[0]) / (.2 * hd[2]);
+      g.save(); g.translate(hd[0], hd[1]); g.strokeStyle = pal.band; g.lineCap = 'round'; const tail = -Math.sign(dx || 1);
+      for (let i = 0; i < 2; i++) { g.lineWidth = r * (.2 - i * .06); g.beginPath(); g.moveTo(tail * r * .85, -r * .4 + i * r * .2); for (let m = 1; m <= 6; m++) { const old = P(fn(t - m * .045).head); const new_ = P(J.head); g.lineTo(tail * (r * .85 + m * r * .36) + (old[0] - new_[0]) * .55, -r * .4 + i * r * .2 + (old[1] - new_[1]) * .55 + Math.sin(t * 12 - m + i * 2) * m * r * .06 + m * m * r * .02); } g.stroke(); }
+      g.lineWidth = r * .24; g.beginPath(); g.arc(0, 0, r * .93, Math.PI + .3, -.3); g.stroke();
+      if (Math.abs(dx) > .12 || (look[2] > hd[2])) { g.translate(dx * r * .45, -r * .05); g.scale(dx < 0 ? -1 : 1, 1); g.shadowColor = pal.glow; g.shadowBlur = 30; g.fillStyle = pal.eye; g.beginPath(); g.moveTo(-r * .34, -r * .24); g.quadraticCurveTo(0, -r * .12, r * .42, r * .02); g.quadraticCurveTo(r * .12, r * .2, -r * .18, r * .1); g.fill(); g.fill(); }
+      g.restore();
+    } else { const far = q.z < p.root[2] * .985, col = far ? pal.back : pal.body; capsule(q.a, q.b, q.ra * q.a[2] + 3, q.rb * q.b[2] + 3, far ? INK : col); capsule(q.a, q.b, q.ra * q.a[2], q.rb * q.b[2], col);
+      if (!far) capsule([q.a[0] + q.ra * q.a[2] * .55, q.a[1] - q.ra * q.a[2] * .2], [q.b[0] + q.rb * q.b[2] * .55, q.b[1] - q.rb * q.b[2] * .2], q.ra * q.a[2] * .24, q.rb * q.b[2] * .24, pal.rim); }
+  }
+}
+function smear(fn, t, pal) { for (const n of ['lfoot', 'rfoot', 'lwrist', 'rwrist']) { const pts = []; for (let i = 0; i < 8; i++) pts.push(P(fn(t - i * .016)[n])); const len = pts.reduce((s, q, i) => i ? s + Math.hypot(q[0] - pts[i - 1][0], q[1] - pts[i - 1][1]) : 0, 0); if (len < 190) continue;
+  g.save(); g.globalCompositeOperation = 'screen'; g.strokeStyle = pal.glow; g.lineCap = 'round'; for (let i = 1; i < pts.length; i++) { g.globalAlpha = .6 * (1 - i / pts.length) * clamp((len - 190) / 150); g.lineWidth = .11 * pts[i][2] * (1 - i / pts.length); g.beginPath(); g.moveTo(pts[i - 1][0], pts[i - 1][1]); g.lineTo(pts[i][0], pts[i][1]); g.stroke(); } g.restore(); } }
+let seed = 3; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const bits = Array.from({ length: 60 }, () => ({ a: rnd() * 6.28, e: rnd() * 1.4 - .3, v: 1.5 + rnd() * 5, s: .03 + rnd() * .11, r: rnd() * 6 }));
+const impact = (() => { const J = rival(HIT); return J.thorax; })();
+
+function world(t) {
+  const a = animTime(t); C = cam(t);
+  const since = t - HIT, shake = since > 0 ? 55 * Math.exp(-since * 5) : 0;
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+  const zoom = 1.22 + clamp((6 - C.dist) * .07) + .02 * t / 8;
+  g.save(); g.translate(W / 2 + Math.max(-90, Math.min(90, -C.yaw * 240 - C.px * 14)) + Math.sin(t * 91) * shake, HZ + C.rise * 140 + Math.cos(t * 77) * shake); g.scale(zoom, zoom); g.drawImage(bg, -578, -1200); g.restore();
+  g.translate(Math.sin(t * 91) * shake, Math.cos(t * 77) * shake);
+  const order = [[hero, HERO], [rival, FOE]].sort((x, y) => P(x[0](a).root)[2] - P(y[0](a).root)[2]);
+  for (const [fn, pal] of order) { smear(fn, a, pal); fighter(fn, a, pal); }
+  if (since > 0) { const q = P(impact); g.save(); g.globalCompositeOperation = 'screen';
+    for (const [d, R] of [[0, 560], [.1, 850]]) { const k = (since - d) * 1.5; if (k > 0 && k < 1) { g.strokeStyle = `rgba(205,240,255,${1 - k})`; g.lineWidth = 55 * (1 - k) + 3; g.beginPath(); g.ellipse(q[0], q[1], R * (1 - (1 - k) ** 3), R * .8 * (1 - (1 - k) ** 3), -.3, 0, 7); g.stroke(); } }
+    const glow = g.createRadialGradient(q[0], q[1], 0, q[0], q[1], 480); glow.addColorStop(0, `rgba(235,252,255,${.95 * Math.exp(-since * 6)})`); glow.addColorStop(1, 'rgba(70,180,255,0)'); g.fillStyle = glow; g.fillRect(q[0] - 500, q[1] - 500, 1000, 1000); g.restore();
+    const u = a - HIT + since * .25; for (const b of bits) { const d = b.v * (1 - Math.exp(-u * 3)) / 3 * 1.6, p3 = [impact[0] + Math.cos(b.a) * d * Math.cos(b.e), impact[1] + Math.sin(b.e) * d - 2.2 * u * u, impact[2] + Math.sin(b.a) * d * Math.cos(b.e)]; if (p3[1] < 0) continue; const s = P(p3), z = b.s * s[2];
+      g.save(); g.translate(s[0], s[1]); g.rotate(b.r + u * 8); const gr = g.createLinearGradient(-z, -z, z, z); gr.addColorStop(0, '#eefcff'); gr.addColorStop(1, '#3a86cf'); g.fillStyle = gr; g.beginPath(); g.moveTo(0, -z * 1.6); g.lineTo(z * .5, z * .3); g.lineTo(-z * .2, z); g.lineTo(-z * .55, 0); g.fill(); g.restore(); } }
+  seed = 41; g.fillStyle = 'rgba(255,236,190,.5)'; for (let i = 0; i < 50; i++) { const x = rnd() * W, y = ((rnd() * H - a * 40 * (.3 + rnd())) % H + H) % H; g.beginPath(); g.arc(x + Math.sin(a * 2 + i) * 16, y, 1.5 + rnd() * 3.5, 0, 7); g.fill(); }
+}
+window.renderAt = t => {
+  const N = 4; out.setTransform(1, 0, 0, 1, 0, 0);
+  for (let i = 0; i < N; i++) { world(Math.max(0, t - i / 200)); out.globalAlpha = 1 / (i + 1); out.drawImage(buf, 0, 0); }
+  out.globalAlpha = 1;
+  if (t >= HIT && t < HIT + .065) { out.globalCompositeOperation = 'difference'; out.fillStyle = '#fff'; out.fillRect(0, 0, W, H); }
+  out.globalCompositeOperation = 'soft-light'; const gr = out.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, '#ffb066'); gr.addColorStop(1, '#27406e'); out.fillStyle = gr; out.fillRect(0, 0, W, H);
+  out.globalCompositeOperation = 'source-over'; const v = out.createRadialGradient(W / 2, H / 2, 620, W / 2, H / 2, 1250); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(10,5,20,.5)'); out.fillStyle = v; out.fillRect(0, 0, W, H);
+};
+window.info = { k1, k2, start: H2.start };
+window.ready = true;
+</script></body></html>
