@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")/../.."
 ep=koo/ep01-mosquito; out=renders/koo-ep01
-ls $ep/voice/vo06.mp3 >/dev/null 2>&1 || python3 tools/tts/voice.py $ep
+ls $ep/voice/vo06.mp3 >/dev/null 2>&1 || python3 tools/tts/voice.py $ep --voice am_puck --speed 1.05 --style lecture
 mkdir -p $out/frames
 python3 - <<'PY'
 import json, subprocess

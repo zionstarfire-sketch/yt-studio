@@ -93,6 +93,15 @@ export function gardenSet() { const g = new T.Group(); const Y = -8;
   for (const [x, z, s] of [[-17, -1, 1.3], [17, -3, 1], [-7, -12, .8]]) { const m = new T.Group(); m.position.set(x, Y, z); m.scale.setScalar(s); g.add(m); cyl(m, .7, 1, 3, 0xf3e6cc, 0, 1.5, 0);
     add(m, new T.SphereGeometry(2.3, 28, 14, 0, 7, 0, Math.PI / 2).scale(1, .8, 1), M(0xe5483b, .45), 0, 2.8, 0); for (let k = 0; k < 9; k++) { const a = k * 2.1, b = .35 + (k % 3) * .32; sph(m, .28, 0xfff6e8, Math.sin(b) * Math.cos(a) * 2.3, 2.8 + Math.cos(b) * 1.84, Math.sin(b) * Math.sin(a) * 2.3, [1, .5, 1]); } }
   for (let i = 0; i < 35; i++) sph(g, .5 + rnd() * 1.3, pick([0xb6ada0, 0x9d958a, 0xcfc6b8]), (rnd() - .5) * 60, Y, -20 + rnd() * 26, [1, .55, 1]);
+  // ladybirds, snail, butterflies, dandelions
+  for (const [x, y, z, s2] of [[-9, -1.5, -3, 1], [13, -2.5, 1, .8]]) { const b = new T.Group(); b.position.set(x, y, z); b.scale.setScalar(s2); b.rotation.set(.5, .4, 0); g.add(b);
+    add(b, new T.SphereGeometry(1.3, 32, 16, 0, 7, 0, Math.PI / 2).scale(1, .8, 1.2), M(0xe5483b, .3)); sph(b, .6, 0x222233, 0, .2, 1.6); box(b, .08, .1, 2.8, 0x222233, 0, 1.04, -.1, .03);
+    for (const [a, c] of [[-.6, -.6], [.6, -.2], [-.55, .6], [.55, .8]]) sph(b, .26, 0x222233, a, .85, c, [1, .5, 1]); for (const d of [-1, 1]) { sph(b, .13, 0xffffff, d * .3, .45, 2.1); cyl(b, .05, .05, 1, 0x222233, d * .35, .8, 2, 6).rotation.z = -d * .5; } }
+  { const sn = new T.Group(); sn.position.set(8, -5.2, 3); g.add(sn); sph(sn, 1.5, 0xc98a52, 0, 1.4, 0, [1, 1, .6]); for (const [r2, c] of [[1.1, 0xa86a3a], [.65, 0xc98a52], [.3, 0x8a5430]]) add(sn, new T.TorusGeometry(r2, .12, 10, 40), M(c), 0, 1.4, .85);
+    sph(sn, .7, 0xe8d29a, 0, .2, 0, [3.2, .7, 1]); sph(sn, .65, 0xe8d29a, 2, .9, 0); for (const d of [-.3, .3]) { cyl(sn, .08, .08, 1.2, 0xe8d29a, 2.2 + d, 1.8, 0, 8); sph(sn, .2, 0x222233, 2.2 + d, 2.45, 0); } }
+  for (const [x, y, z, col] of [[-15, 7, -6, 0x4fb0f0], [9, 11, -9, 0xff9d3b], [19, 5, -4, 0xb993ff]]) { const b = new T.Group(); b.position.set(x, y, z); b.rotation.set(.2, .3, .25); g.add(b); cyl(b, .13, .13, 1.6, 0x33253a, 0, 0, 0, 8);
+    for (const d of [-1, 1]) { sph(b, 1, M(col, .5), d * 1.05, .45, 0, [1, .85, .1]); sph(b, .7, M(col, .5), d * .8, -.55, 0, [1, .8, .1]); sph(b, .28, 0xffffff, d * 1.3, .6, .12, [1, 1, .2]); } }
+  for (const [x, y, z] of [[-5, 1, -13], [17, 8, -15], [-25, -1, -8]]) { cyl(g, .15, .2, y - Y, 0x4f8a37, x, (y + Y) / 2, z, 8); sph(g, .5, 0xd9c9a0, x, y, z); for (let i = 0; i < 90; i++) { const a = rnd() * 7, b2 = Math.acos(2 * rnd() - 1); sph(g, .13, 0xffffff, x + 1.5 * Math.sin(b2) * Math.cos(a), y + 1.5 * Math.cos(b2), z + 1.5 * Math.sin(b2) * Math.sin(a)); } }
   return g; }
 
 // ---------------- bedroom
