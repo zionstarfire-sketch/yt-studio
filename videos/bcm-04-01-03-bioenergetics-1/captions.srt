@@ -1,0 +1,1265 @@
+1
+00:00:00,600 --> 00:00:03,254
+Put a sugar cube on a table and leave it
+there.
+
+2
+00:00:03,254 --> 00:00:06,020
+Come back in a year, and it's still a
+sugar cube.
+
+3
+00:00:06,620 --> 00:00:07,290
+Now eat one.
+
+4
+00:00:07,290 --> 00:00:11,311
+Within a few hours, your cells will have
+turned a lot of that sugar into
+
+5
+00:00:11,311 --> 00:00:12,707
+carbon dioxide and water.
+
+6
+00:00:12,707 --> 00:00:15,890
+That's exactly what you'd get if you
+burned it in a fire.
+
+7
+00:00:16,490 --> 00:00:18,177
+And that should bother you.
+
+8
+00:00:18,177 --> 00:00:20,238
+A fire needs hundreds of degrees.
+
+9
+00:00:20,238 --> 00:00:22,737
+You did it at thirty-seven, soaking wet,
+
+10
+00:00:22,737 --> 00:00:25,610
+and you didn't even get warm enough to
+notice.
+
+11
+00:00:26,210 --> 00:00:28,453
+There's a second strange thing.
+
+12
+00:00:28,453 --> 00:00:32,434
+When a fire burns sugar, all you get is
+heat and light.
+
+13
+00:00:32,434 --> 00:00:37,210
+When you burn it, you get to walk, and
+think, and build new cells.
+
+14
+00:00:37,260 --> 00:00:40,376
+So how does your body burn sugar without a
+fire,
+
+15
+00:00:40,376 --> 00:00:44,011
+and how does it get work out of it instead
+of just heat?
+
+16
+00:00:44,011 --> 00:00:46,738
+That's really what bioenergetics is about,
+
+17
+00:00:46,738 --> 00:00:49,010
+and we can answer it with one idea.
+
+18
+00:00:49,810 --> 00:00:51,665
+Think about water on a hill.
+
+19
+00:00:51,665 --> 00:00:53,188
+It runs down by itself.
+
+20
+00:00:53,188 --> 00:00:55,440
+It never climbs back up by itself.
+
+21
+00:00:56,040 --> 00:00:58,088
+Chemical reactions are the same.
+
+22
+00:00:58,088 --> 00:01:00,841
+Every set of molecules sits at some
+height,
+
+23
+00:01:00,841 --> 00:01:05,002
+and by height I mean how much energy it
+has available to do work.
+
+24
+00:01:05,002 --> 00:01:06,666
+That's called free energy.
+
+25
+00:01:06,666 --> 00:01:10,059
+If the products sit lower than what you
+started with,
+
+26
+00:01:10,059 --> 00:01:12,044
+the reaction can run by itself.
+
+27
+00:01:12,044 --> 00:01:13,900
+If they sit higher, it can't.
+
+28
+00:01:13,950 --> 00:01:18,993
+So the only thing we need to know is how
+far it drops from start to
+
+29
+00:01:18,993 --> 00:01:21,175
+finish. We call that delta G.
+
+30
+00:01:21,175 --> 00:01:25,390
+If delta G is negative, we ended up lower,
+so it can go.
+
+31
+00:01:25,990 --> 00:01:29,738
+Now, sugar and oxygen sit at the top of an
+enormous hill.
+
+32
+00:01:29,738 --> 00:01:32,565
+Carbon dioxide and water are at the
+bottom.
+
+33
+00:01:32,565 --> 00:01:37,365
+The drop is about two thousand eight
+hundred kilojoules for every mole of
+
+34
+00:01:37,365 --> 00:01:38,165
+sugar.
+
+35
+00:01:38,360 --> 00:01:39,707
+So here's the problem.
+
+36
+00:01:39,707 --> 00:01:41,299
+If it's that far downhill,
+
+37
+00:01:41,299 --> 00:01:44,300
+why is the sugar cube still sitting on the
+table?
+
+38
+00:01:49,900 --> 00:01:51,997
+Because there's a bump at the top.
+
+39
+00:01:51,997 --> 00:01:55,945
+Picture a boulder sitting in a small dip
+at the edge of a cliff.
+
+40
+00:01:55,945 --> 00:02:00,510
+It's got a huge drop in front of it, but
+it has to get over the lip first.
+
+41
+00:02:01,110 --> 00:02:03,892
+The bump is called the activation energy.
+
+42
+00:02:03,892 --> 00:02:07,352
+A match gives the sugar enough heat to get
+over it,
+
+43
+00:02:07,352 --> 00:02:09,320
+and then it goes all at once.
+
+44
+00:02:09,920 --> 00:02:11,852
+Your cells don't have a match.
+
+45
+00:02:11,852 --> 00:02:15,587
+They have enzymes, and an enzyme doesn't
+push the boulder.
+
+46
+00:02:15,587 --> 00:02:19,580
+It makes the bump lower, so that ordinary
+body heat is enough.
+
+47
+00:02:20,180 --> 00:02:22,911
+Notice what the enzyme didn't touch.
+
+48
+00:02:22,911 --> 00:02:26,402
+The top is where it was, and so is the
+bottom.
+
+49
+00:02:26,402 --> 00:02:31,030
+So the drop, delta G, is exactly the same
+with or without it.
+
+50
+00:02:31,630 --> 00:02:35,122
+That gives you a clean way to think about
+any reaction.
+
+51
+00:02:35,122 --> 00:02:37,091
+Delta G tells you if it can go.
+
+52
+00:02:37,091 --> 00:02:38,869
+The enzyme decides how fast.
+
+53
+00:02:38,869 --> 00:02:42,234
+A very negative delta G doesn't mean a
+fast reaction,
+
+54
+00:02:42,234 --> 00:02:44,330
+and the sugar cube is your proof.
+
+55
+00:02:44,930 --> 00:02:47,418
+So that's our first question answered.
+
+56
+00:02:47,418 --> 00:02:52,198
+We can burn sugar at thirty-seven degrees
+because enzymes lower the bump.
+
+57
+00:02:52,198 --> 00:02:55,275
+But we'd still only get heat, all of it
+wasted.
+
+58
+00:02:55,275 --> 00:02:57,370
+So how do we get work out of it?
+
+59
+00:02:58,170 --> 00:03:00,796
+Let's take a real job the cell needs to
+do.
+
+60
+00:03:00,796 --> 00:03:02,934
+As soon as sugar comes into a cell,
+
+61
+00:03:02,934 --> 00:03:05,621
+the cell wants to stick a phosphate onto
+it,
+
+62
+00:03:05,621 --> 00:03:07,820
+partly so that it can't leave again.
+
+63
+00:03:08,420 --> 00:03:10,920
+The trouble is that this one is uphill.
+
+64
+00:03:10,920 --> 00:03:15,087
+Sugar with a phosphate on sits higher than
+the two of them apart,
+
+65
+00:03:15,087 --> 00:03:17,523
+by about fourteen kilojoules per mole.
+
+66
+00:03:17,523 --> 00:03:19,510
+So left alone, it won't happen.
+
+67
+00:03:20,110 --> 00:03:23,057
+People solved this problem long ago with
+water.
+
+68
+00:03:23,057 --> 00:03:27,320
+If you want to lift a heavy sack, you put
+a wheel under a waterfall,
+
+69
+00:03:27,320 --> 00:03:29,202
+and tie the sack to the wheel.
+
+70
+00:03:29,202 --> 00:03:32,650
+The water falls, the wheel turns, and the
+sack goes up.
+
+71
+00:03:33,250 --> 00:03:35,217
+The sack isn't breaking any rules.
+
+72
+00:03:35,217 --> 00:03:39,210
+If you add the fall and the lift together,
+the total still goes down.
+
+73
+00:03:39,810 --> 00:03:42,990
+In the cell, the waterfall is a molecule
+called ATP,
+
+74
+00:03:42,990 --> 00:03:44,763
+losing one of its phosphates.
+
+75
+00:03:44,763 --> 00:03:47,270
+That's a drop of about thirty kilojoules.
+
+76
+00:03:47,870 --> 00:03:51,067
+So you've got a fall of thirty, and a lift
+of fourteen.
+
+77
+00:03:51,067 --> 00:03:53,740
+Does the whole thing go, and what's left
+over?
+
+78
+00:03:58,540 --> 00:03:59,059
+It goes.
+
+79
+00:03:59,059 --> 00:04:01,914
+Minus thirty plus fourteen is minus
+sixteen,
+
+80
+00:04:01,914 --> 00:04:04,510
+so overall we're still heading downhill.
+
+81
+00:04:05,110 --> 00:04:06,315
+But the rope matters.
+
+82
+00:04:06,315 --> 00:04:08,898
+If ATP falls apart in one corner of the
+cell,
+
+83
+00:04:08,898 --> 00:04:11,996
+and the sugar is in another corner, you
+just get heat.
+
+84
+00:04:11,996 --> 00:04:14,062
+One enzyme has to hold both of them,
+
+85
+00:04:14,062 --> 00:04:17,391
+and pass the phosphate straight from the
+ATP to the sugar.
+
+86
+00:04:17,391 --> 00:04:21,580
+Here that enzyme is called hexokinase, and
+this trick is called coupling.
+
+87
+00:04:22,380 --> 00:04:24,398
+You might have an objection here.
+
+88
+00:04:24,398 --> 00:04:28,189
+The sugar itself is a waterfall of two
+thousand eight hundred.
+
+89
+00:04:28,189 --> 00:04:29,840
+Why bother with ATP at all?
+
+90
+00:04:29,840 --> 00:04:32,470
+Why not tie the jobs straight to the
+sugar?
+
+91
+00:04:36,270 --> 00:04:37,712
+Because it's far too big.
+
+92
+00:04:37,712 --> 00:04:41,691
+It would be like paying for a cup of
+coffee with a gold bar and never
+
+93
+00:04:41,691 --> 00:04:42,786
+getting any change.
+
+94
+00:04:42,786 --> 00:04:44,170
+The job needed fourteen.
+
+95
+00:04:44,170 --> 00:04:46,650
+You'd waste nearly all of the rest as
+heat.
+
+96
+00:04:47,250 --> 00:04:48,692
+ATP is the small change.
+
+97
+00:04:48,692 --> 00:04:51,577
+Thirty at a time is enough to pay for most
+jobs,
+
+98
+00:04:51,577 --> 00:04:53,320
+with only a little left over.
+
+99
+00:04:53,920 --> 00:04:56,806
+And because it's change, you don't keep
+much of it.
+
+100
+00:04:56,806 --> 00:04:59,918
+You're carrying maybe a hundred grams of
+ATP right now.
+
+101
+00:04:59,918 --> 00:05:01,729
+But over a day, even a lazy one,
+
+102
+00:05:01,729 --> 00:05:05,350
+you'll go through something close to your
+own body weight of it.
+
+103
+00:05:05,950 --> 00:05:07,920
+So how can both of those be true?
+
+104
+00:05:11,720 --> 00:05:14,856
+The same molecules get used again and
+again.
+
+105
+00:05:14,856 --> 00:05:17,564
+ATP loses a phosphate and becomes ADP.
+
+106
+00:05:17,564 --> 00:05:20,984
+The energy from food puts the phosphate
+back on.
+
+107
+00:05:20,984 --> 00:05:24,120
+Each one goes round hundreds of times a
+day.
+
+108
+00:05:24,720 --> 00:05:27,845
+So don't think of ATP as a store of
+energy.
+
+109
+00:05:27,845 --> 00:05:30,243
+Your stores are fat and glycogen.
+
+110
+00:05:30,243 --> 00:05:32,350
+ATP is what's in your pocket.
+
+111
+00:05:33,150 --> 00:05:35,664
+We've been leaning on that number, thirty,
+
+112
+00:05:35,664 --> 00:05:38,297
+and I haven't told you why ATP falls so
+far.
+
+113
+00:05:38,297 --> 00:05:42,546
+You'll often read that the energy is
+stored in the last phosphate bond,
+
+114
+00:05:42,546 --> 00:05:44,880
+and that breaking the bond lets it out.
+
+115
+00:05:45,480 --> 00:05:47,822
+That can't be right, and you can check it.
+
+116
+00:05:47,822 --> 00:05:50,332
+Pulling two things apart always costs
+energy.
+
+117
+00:05:50,332 --> 00:05:52,340
+Think of two magnets stuck together.
+
+118
+00:05:52,340 --> 00:05:55,240
+You've never been pushed forward by
+separating them.
+
+119
+00:05:55,840 --> 00:05:57,559
+So where does it come from?
+
+120
+00:05:57,559 --> 00:05:58,769
+Look at ATP itself.
+
+121
+00:05:58,769 --> 00:06:00,870
+It has three phosphates in a row,
+
+122
+00:06:00,870 --> 00:06:05,518
+and at the pH in your body they carry
+about four negative charges between
+
+123
+00:06:05,518 --> 00:06:08,001
+them, all squashed together at one end.
+
+124
+00:06:08,001 --> 00:06:10,230
+And negatives push each other away.
+
+125
+00:06:10,830 --> 00:06:13,207
+So it's a molecule that isn't comfortable.
+
+126
+00:06:13,207 --> 00:06:16,149
+When water comes in and takes off the end
+phosphate,
+
+127
+00:06:16,149 --> 00:06:18,130
+the charges finally get some space.
+
+128
+00:06:18,730 --> 00:06:22,488
+The phosphate that leaves can spread its
+charge around itself,
+
+129
+00:06:22,488 --> 00:06:25,095
+which it couldn't do while it was
+attached.
+
+130
+00:06:25,095 --> 00:06:27,519
+And both pieces get surrounded by water,
+
+131
+00:06:27,519 --> 00:06:29,580
+which settles them down even more.
+
+132
+00:06:29,630 --> 00:06:32,249
+So the energy didn't come out of the bond.
+
+133
+00:06:32,249 --> 00:06:36,489
+It came from the difference between an
+uncomfortable molecule at the
+
+134
+00:06:36,489 --> 00:06:39,108
+start and two comfortable ones at the end.
+
+135
+00:06:39,108 --> 00:06:40,355
+It's the hill again.
+
+136
+00:06:40,355 --> 00:06:43,660
+ATP is high up, and ADP and phosphate are
+lower down.
+
+137
+00:06:44,460 --> 00:06:46,115
+But now we've got a debt.
+
+138
+00:06:46,115 --> 00:06:50,152
+Every time ATP falls to ADP, somebody has
+to push it back up.
+
+139
+00:06:50,152 --> 00:06:52,866
+That's thirty uphill, so by our own rule,
+
+140
+00:06:52,866 --> 00:06:56,970
+it has to be tied to something that falls
+further than thirty.
+
+141
+00:06:57,570 --> 00:06:59,784
+A few molecules can do it directly.
+
+142
+00:06:59,784 --> 00:07:04,024
+One of them is in your muscles, and it's
+called creatine phosphate.
+
+143
+00:07:04,024 --> 00:07:07,630
+When its phosphate comes off, it drops
+about forty-three.
+
+144
+00:07:07,680 --> 00:07:10,690
+So can creatine phosphate rebuild ATP?
+
+145
+00:07:14,490 --> 00:07:14,708
+Yes.
+
+146
+00:07:14,708 --> 00:07:17,328
+Forty-three down is enough to pay for
+thirty up.
+
+147
+00:07:17,328 --> 00:07:20,221
+That's what covers the first few seconds
+of a sprint,
+
+148
+00:07:20,221 --> 00:07:22,350
+before the slower machinery gets going.
+
+149
+00:07:22,950 --> 00:07:25,945
+Two others turn up when you break down
+sugar.
+
+150
+00:07:25,945 --> 00:07:29,272
+They have long names, phosphoenolpyruvate
+and one,
+
+151
+00:07:29,272 --> 00:07:33,997
+three-bisphosphoglycerate, but all you
+need is that they sit above ATP.
+
+152
+00:07:33,997 --> 00:07:37,990
+So they can hand it a phosphate, and it
+still runs downhill.
+
+153
+00:07:38,040 --> 00:07:40,420
+And it explains why ATP is so useful.
+
+154
+00:07:40,420 --> 00:07:41,836
+It sits in the middle.
+
+155
+00:07:41,836 --> 00:07:46,468
+Molecules above it can fill it up, and it
+can pay for the ones below it,
+
+156
+00:07:46,468 --> 00:07:48,720
+like our sugar with a phosphate on.
+
+157
+00:07:49,320 --> 00:07:50,944
+But this is a small income.
+
+158
+00:07:50,944 --> 00:07:53,470
+It only makes a little ATP for each sugar.
+
+159
+00:07:53,470 --> 00:07:56,778
+Most of that huge drop, the two thousand
+eight hundred,
+
+160
+00:07:56,778 --> 00:07:58,222
+hasn't been touched yet.
+
+161
+00:07:58,222 --> 00:08:01,710
+To get at that, we need to look at what
+burning really is.
+
+162
+00:08:02,510 --> 00:08:04,820
+Think about an iron bolt going rusty.
+
+163
+00:08:04,820 --> 00:08:07,880
+We say it's reacting with oxygen, but
+underneath,
+
+164
+00:08:07,880 --> 00:08:09,815
+something simpler is happening.
+
+165
+00:08:09,815 --> 00:08:12,750
+Oxygen is pulling electrons away from the
+iron.
+
+166
+00:08:13,350 --> 00:08:15,008
+That's what burning is too.
+
+167
+00:08:15,008 --> 00:08:18,877
+Sugar holds its electrons loosely, and
+oxygen wants them badly.
+
+168
+00:08:18,877 --> 00:08:22,869
+So when the electrons go from the sugar to
+the oxygen, they fall.
+
+169
+00:08:22,869 --> 00:08:25,940
+That fall is the whole two thousand eight
+hundred.
+
+170
+00:08:26,540 --> 00:08:28,649
+Losing electrons is called oxidation.
+
+171
+00:08:28,649 --> 00:08:30,529
+Gaining them is called reduction.
+
+172
+00:08:30,529 --> 00:08:32,125
+They always happen together,
+
+173
+00:08:32,125 --> 00:08:36,000
+because an electron that leaves one
+molecule has to land on another.
+
+174
+00:08:36,600 --> 00:08:39,795
+The words are easy to mix up, so use this
+one.
+
+175
+00:08:39,795 --> 00:08:40,350
+OIL RIG.
+
+176
+00:08:40,350 --> 00:08:42,920
+Oxidation is loss, reduction is gain.
+
+177
+00:08:43,520 --> 00:08:47,091
+In a fire, the electrons jump from sugar
+to oxygen in one go,
+
+178
+00:08:47,091 --> 00:08:49,023
+and everything comes out as heat.
+
+179
+00:08:49,023 --> 00:08:53,062
+So if you were designing a cell, and you
+wanted to catch that energy,
+
+180
+00:08:53,062 --> 00:08:54,350
+what would you change?
+
+181
+00:09:00,150 --> 00:09:02,389
+You'd never let them fall in one jump.
+
+182
+00:09:02,389 --> 00:09:06,160
+You'd bring them down a staircase, and put
+a wheel on the steps.
+
+183
+00:09:06,960 --> 00:09:10,838
+For that, you have to keep the electrons
+away from oxygen until you're
+
+184
+00:09:10,838 --> 00:09:11,170
+ready.
+
+185
+00:09:11,170 --> 00:09:13,774
+So the cell doesn't give them to oxygen at
+all.
+
+186
+00:09:13,774 --> 00:09:15,270
+It gives them to a carrier.
+
+187
+00:09:15,870 --> 00:09:18,204
+The main carrier is called NAD.
+
+188
+00:09:18,204 --> 00:09:19,861
+Picture an empty taxi.
+
+189
+00:09:19,861 --> 00:09:25,283
+An enzyme takes two electrons off a piece
+of sugar, along with hydrogen,
+
+190
+00:09:25,283 --> 00:09:27,391
+and puts them into the taxi.
+
+191
+00:09:27,391 --> 00:09:29,500
+A loaded one is called NADH.
+
+192
+00:09:30,100 --> 00:09:34,166
+There's a second carrier, FAD, which does
+the same job,
+
+193
+00:09:34,166 --> 00:09:36,828
+but it stays attached to its enzyme.
+
+194
+00:09:36,828 --> 00:09:39,120
+When it's loaded it's FADH two.
+
+195
+00:09:39,720 --> 00:09:42,801
+The enzymes that load them are called
+dehydrogenases,
+
+196
+00:09:42,801 --> 00:09:45,766
+because what you see leaving the sugar is
+hydrogen.
+
+197
+00:09:45,766 --> 00:09:48,150
+But the electrons are what we care about.
+
+198
+00:09:48,200 --> 00:09:50,374
+And look at what hasn't happened.
+
+199
+00:09:50,374 --> 00:09:54,722
+We've oxidised the sugar, and oxygen
+hasn't been anywhere near it.
+
+200
+00:09:54,722 --> 00:09:59,399
+So if you ever learned that oxidation
+means adding oxygen, let that go.
+
+201
+00:09:59,399 --> 00:10:02,890
+It means losing electrons, and here a taxi
+took them.
+
+202
+00:10:03,490 --> 00:10:08,189
+Your body builds NAD from a vitamin,
+niacin, which is vitamin B three.
+
+203
+00:10:08,189 --> 00:10:12,620
+So what would you expect if somebody's
+diet had almost none of it?
+
+204
+00:10:17,420 --> 00:10:19,049
+They'd run short of taxis.
+
+205
+00:10:19,049 --> 00:10:23,499
+The tissues that suffer first are the ones
+that need the most energy or
+
+206
+00:10:23,499 --> 00:10:28,012
+replace themselves the fastest, so it's
+the skin, the gut and the brain.
+
+207
+00:10:28,012 --> 00:10:30,706
+You get dermatitis, diarrhoea and
+dementia,
+
+208
+00:10:30,706 --> 00:10:32,900
+and the disease is called pellagra.
+
+209
+00:10:33,700 --> 00:10:37,441
+So now we've got loaded taxis, and we've
+got oxygen waiting at the bottom.
+
+210
+00:10:37,441 --> 00:10:39,110
+How far is the fall between them?
+
+211
+00:10:39,910 --> 00:10:42,251
+For electrons, we measure height in volts.
+
+212
+00:10:42,251 --> 00:10:43,700
+It's a bit like a battery.
+
+213
+00:10:43,700 --> 00:10:45,985
+The number is called the redox potential,
+
+214
+00:10:45,985 --> 00:10:48,883
+and the only catch is that the scale is
+upside down.
+
+215
+00:10:48,883 --> 00:10:52,840
+More negative means higher up, and more
+willing to give electrons away.
+
+216
+00:10:53,440 --> 00:10:56,804
+NADH is near the top, at about minus
+nought point three.
+
+217
+00:10:56,804 --> 00:11:00,288
+Oxygen is at the bottom, at about plus
+nought point eight.
+
+218
+00:11:00,288 --> 00:11:02,570
+So the drop is a little over one volt.
+
+219
+00:11:02,620 --> 00:11:03,883
+One volt sounds tiny.
+
+220
+00:11:03,883 --> 00:11:07,792
+But for two electrons, that comes to about
+two hundred and twenty
+
+221
+00:11:07,792 --> 00:11:08,994
+kilojoules per mole.
+
+222
+00:11:08,994 --> 00:11:11,520
+And one ATP costs about thirty to rebuild.
+
+223
+00:11:12,120 --> 00:11:16,600
+So roughly how many ATP could one NADH pay
+for, if nothing was wasted?
+
+224
+00:11:21,400 --> 00:11:22,143
+About seven.
+
+225
+00:11:22,143 --> 00:11:24,496
+A real cell gets two and a half or so,
+
+226
+00:11:24,496 --> 00:11:26,725
+because some is always lost as heat,
+
+227
+00:11:26,725 --> 00:11:31,059
+and because ATP costs more than thirty to
+rebuild under the conditions
+
+228
+00:11:31,059 --> 00:11:31,926
+inside a cell.
+
+229
+00:11:31,926 --> 00:11:35,270
+But you can see why the cell goes to all
+this trouble.
+
+230
+00:11:35,870 --> 00:11:38,350
+The staircase itself is in your
+mitochondria.
+
+231
+00:11:38,350 --> 00:11:40,609
+It's called the electron transport chain,
+
+232
+00:11:40,609 --> 00:11:43,420
+and how it turns the wheel deserves its
+own lesson.
+
+233
+00:11:44,220 --> 00:11:48,393
+So let's go back to that sugar cube, and
+I'd like you to finish this one.
+
+234
+00:11:48,393 --> 00:11:52,338
+The cube on the table and the sugar in
+your cells fall by exactly the
+
+235
+00:11:52,338 --> 00:11:53,024
+same amount.
+
+236
+00:11:53,024 --> 00:11:55,768
+Tell me out loud why yours doesn't need a
+flame,
+
+237
+00:11:55,768 --> 00:11:57,540
+and why you get work out of it.
+
+238
+00:12:03,140 --> 00:12:05,268
+Here's roughly what I'd want to hear.
+
+239
+00:12:05,268 --> 00:12:08,488
+It doesn't need a flame, because enzymes
+lower the bump.
+
+240
+00:12:08,488 --> 00:12:12,685
+And you get work, because the electrons
+come down in steps instead of one
+
+241
+00:12:12,685 --> 00:12:12,973
+jump.
+
+242
+00:12:12,973 --> 00:12:15,330
+Some of each step is used to rebuild ATP,
+
+243
+00:12:15,330 --> 00:12:17,630
+and then ATP is tied to the uphill jobs.
+
+244
+00:12:17,680 --> 00:12:21,556
+If you had the enzymes, the steps and the
+ATP in there somewhere,
+
+245
+00:12:21,556 --> 00:12:22,391
+you've got it.
+
+246
+00:12:22,391 --> 00:12:25,670
+If one was missing, that's the part to
+listen to again.
+
+247
+00:12:26,470 --> 00:12:28,750
+Now the names, so you get the marks.
+
+248
+00:12:29,350 --> 00:12:32,767
+A reaction with a negative delta G is
+called exergonic,
+
+249
+00:12:32,767 --> 00:12:34,072
+and it's spontaneous.
+
+250
+00:12:34,072 --> 00:12:36,682
+One with a positive delta G is endergonic,
+
+251
+00:12:36,682 --> 00:12:38,670
+and it needs an input of energy.
+
+252
+00:12:39,270 --> 00:12:43,507
+An endergonic reaction is driven by
+coupling it to an exergonic one,
+
+253
+00:12:43,507 --> 00:12:47,930
+usually the hydrolysis of ATP, so that the
+overall delta G is negative.
+
+254
+00:12:48,530 --> 00:12:53,044
+A high-energy compound is one that
+releases about as much as ATP does,
+
+255
+00:12:53,044 --> 00:12:54,979
+or more, when it's hydrolysed.
+
+256
+00:12:54,979 --> 00:12:58,655
+And when one of them hands its phosphate
+straight to ADP,
+
+257
+00:12:58,655 --> 00:13:01,170
+that's substrate-level phosphorylation.
+
+258
+00:13:01,770 --> 00:13:02,565
+One more name.
+
+259
+00:13:02,565 --> 00:13:06,713
+Books give delta G with a little circle
+and a dash, delta G nought prime.
+
+260
+00:13:06,713 --> 00:13:09,498
+That's the drop under agreed standard
+conditions,
+
+261
+00:13:09,498 --> 00:13:10,918
+so everybody can compare.
+
+262
+00:13:10,918 --> 00:13:12,736
+In a real cell the drop changes,
+
+263
+00:13:12,736 --> 00:13:15,350
+depending on how much of everything is
+around.
+
+264
+00:13:15,950 --> 00:13:17,204
+So let's use that.
+
+265
+00:13:17,204 --> 00:13:20,759
+A reaction has a delta G nought prime of
+plus five.
+
+266
+00:13:20,759 --> 00:13:24,661
+No ATP is involved, and yet it runs
+forward in the cell.
+
+267
+00:13:24,661 --> 00:13:25,461
+How?
+
+268
+00:13:30,740 --> 00:13:33,062
+Something keeps taking the product away.
+
+269
+00:13:33,062 --> 00:13:34,107
+It's like a queue.
+
+270
+00:13:34,107 --> 00:13:37,879
+If people keep leaving at the front,
+everyone behind can move up.
+
+271
+00:13:37,879 --> 00:13:41,420
+With the product kept low, the real delta
+G drops below zero,
+
+272
+00:13:41,420 --> 00:13:43,800
+even though the standard one is positive.
+
+273
+00:13:44,600 --> 00:13:47,147
+So that was one idea, used over and over.
+
+274
+00:13:47,147 --> 00:13:50,315
+Things only run downhill, and if you need
+to go up,
+
+275
+00:13:50,315 --> 00:13:53,172
+you tie yourself to something falling
+further.
+
+276
+00:13:53,172 --> 00:13:57,210
+It works for a sack on a water wheel, for
+a phosphate on a sugar,
+
+277
+00:13:57,210 --> 00:13:58,390
+and for ATP itself.
+
+278
+00:13:58,990 --> 00:14:02,206
+Next time we'll follow the sugar and fill
+those taxis.
+
+279
+00:14:02,206 --> 00:14:05,184
+That's pyruvate dehydrogenase and the
+Krebs cycle.
+
+280
+00:14:05,184 --> 00:14:07,685
+The summary sheet for this lesson is free,
+
+281
+00:14:07,685 --> 00:14:09,770
+and the link is in the description.
+
+282
+00:14:10,370 --> 00:14:12,000
+See you there.

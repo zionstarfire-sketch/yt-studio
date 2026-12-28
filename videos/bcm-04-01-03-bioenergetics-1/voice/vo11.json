@@ -3,23 +3,23 @@
   "text": "So let's go back to that sugar cube, and I'd like you to finish this one. The cube on the table and the sugar in your cells fall by exactly the same amount. Tell me out loud why yours doesn't need a flame, and why you get work out of it.",
   "who": null,
   "start": 0.0,
-  "end": 20.816
+  "end": 13.32
  },
  {
   "pause": true,
-  "start": 21.416,
-  "end": 26.416
+  "start": 13.92,
+  "end": 18.92
  },
  {
   "text": "Here's roughly what I'd want to hear. It doesn't need a flame, because enzymes lower the bump. And you get work, because the electrons come down in steps instead of one jump. Some of each step is used to rebuild ATP, and then ATP is tied to the uphill jobs.",
   "who": null,
-  "start": 26.416,
-  "end": 46.824
+  "start": 18.92,
+  "end": 33.41
  },
  {
   "text": "If you had the enzymes, the steps and the ATP in there somewhere, you've got it. If one was missing, that's the part to listen to again.",
   "who": null,
-  "start": 47.424,
-  "end": 58.445
+  "start": 33.46,
+  "end": 41.45
  }
 ]

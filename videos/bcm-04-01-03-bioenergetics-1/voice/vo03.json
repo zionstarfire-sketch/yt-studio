@@ -3,36 +3,36 @@
   "text": "Because there's a bump at the top. Picture a boulder sitting in a small dip at the edge of a cliff. It's got a huge drop in front of it, but it has to get over the lip first.",
   "who": null,
   "start": 0.0,
-  "end": 15.918
+  "end": 10.61
  },
  {
   "text": "The bump is called the activation energy. A match gives the sugar enough heat to get over it, and then it goes all at once.",
   "who": null,
-  "start": 16.518,
-  "end": 26.722
+  "start": 11.21,
+  "end": 19.42
  },
  {
   "text": "Your cells don't have a match. They have enzymes, and an enzyme doesn't push the boulder. It makes the bump lower, so that ordinary body heat is enough.",
   "who": null,
-  "start": 27.322,
-  "end": 38.751
+  "start": 20.02,
+  "end": 29.68
  },
  {
   "text": "Notice what the enzyme didn't touch. The top is where it was, and so is the bottom. So the drop, delta G, is exactly the same with or without it.",
   "who": null,
-  "start": 39.351,
-  "end": 51.596
+  "start": 30.28,
+  "end": 41.13
  },
  {
   "text": "That gives you a clean way to think about any reaction. Delta G tells you if it can go. The enzyme decides how fast. A very negative delta G doesn't mean a fast reaction, and the sugar cube is your proof.",
   "who": null,
-  "start": 52.196,
-  "end": 68.931
+  "start": 41.73,
+  "end": 54.43
  },
  {
   "text": "So that's our first question answered. We can burn sugar at thirty-seven degrees because enzymes lower the bump. But we'd still only get heat, all of it wasted. So how do we get work out of it?",
   "who": null,
-  "start": 69.531,
-  "end": 84.633
+  "start": 55.03,
+  "end": 67.47
  }
 ]

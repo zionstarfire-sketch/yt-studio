@@ -3,47 +3,47 @@
   "text": "So now we've got loaded taxis, and we've got oxygen waiting at the bottom. How far is the fall between them?",
   "who": null,
   "start": 0.0,
-  "end": 8.571
+  "end": 5.41
  },
  {
   "text": "For electrons, we measure height in volts. It's a bit like a battery. The number is called the redox potential, and the only catch is that the scale is upside down. More negative means higher up, and more willing to give electrons away.",
   "who": null,
-  "start": 9.371,
-  "end": 26.922
+  "start": 6.21,
+  "end": 19.14
  },
  {
   "text": "NADH is near the top, at about minus nought point three. Oxygen is at the bottom, at about plus nought point eight. So the drop is a little over one volt.",
   "who": null,
-  "start": 27.522,
-  "end": 40.176
+  "start": 19.74,
+  "end": 28.87
  },
  {
   "text": "One volt sounds tiny. But for two electrons, that comes to about two hundred and twenty kilojoules per mole. And one ATP costs about thirty to rebuild.",
   "who": null,
-  "start": 40.776,
-  "end": 51.796
+  "start": 28.92,
+  "end": 37.82
  },
  {
   "text": "So roughly how many ATP could one NADH pay for, if nothing was wasted?",
   "who": null,
-  "start": 52.396,
-  "end": 58.11
+  "start": 38.42,
+  "end": 42.9
  },
  {
   "pause": true,
-  "start": 58.91,
-  "end": 62.91
+  "start": 43.7,
+  "end": 47.7
  },
  {
   "text": "About seven. A real cell gets two and a half or so, because some is always lost as heat, and because ATP costs more than thirty to rebuild under the conditions inside a cell. But you can see why the cell goes to all this trouble.",
   "who": null,
-  "start": 62.91,
-  "end": 81.686
+  "start": 47.7,
+  "end": 61.57
  },
  {
   "text": "The staircase itself is in your mitochondria. It's called the electron transport chain, and how it turns the wheel deserves its own lesson.",
   "who": null,
-  "start": 82.286,
-  "end": 91.673
+  "start": 62.17,
+  "end": 69.72
  }
 ]

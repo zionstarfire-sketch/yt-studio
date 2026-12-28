@@ -3,41 +3,41 @@
   "text": "Think about an iron bolt going rusty. We say it's reacting with oxygen, but underneath, something simpler is happening. Oxygen is pulling electrons away from the iron.",
   "who": null,
   "start": 0.0,
-  "end": 11.02
+  "end": 10.24
  },
  {
   "text": "That's what burning is too. Sugar holds its electrons loosely, and oxygen wants them badly. So when the electrons go from the sugar to the oxygen, they fall. That fall is the whole two thousand eight hundred.",
   "who": null,
-  "start": 11.62,
-  "end": 26.722
+  "start": 10.84,
+  "end": 23.43
  },
  {
   "text": "Losing electrons is called oxidation. Gaining them is called reduction. They always happen together, because an electron that leaves one molecule has to land on another.",
   "who": null,
-  "start": 27.322,
-  "end": 37.935
+  "start": 24.03,
+  "end": 33.49
  },
  {
   "text": "The words are easy to mix up, so use this one. OIL RIG. Oxidation is loss, reduction is gain.",
   "who": null,
-  "start": 38.535,
-  "end": 46.29
+  "start": 34.09,
+  "end": 40.41
  },
  {
   "text": "In a fire, the electrons jump from sugar to oxygen in one go, and everything comes out as heat. So if you were designing a cell, and you wanted to catch that energy, what would you change?",
   "who": null,
-  "start": 46.89,
-  "end": 61.992
+  "start": 41.01,
+  "end": 51.84
  },
  {
   "pause": true,
-  "start": 62.792,
-  "end": 67.792
+  "start": 52.64,
+  "end": 57.64
  },
  {
   "text": "You'd never let them fall in one jump. You'd bring them down a staircase, and put a wheel on the steps.",
   "who": null,
-  "start": 67.792,
-  "end": 76.363
+  "start": 57.64,
+  "end": 63.65
  }
 ]

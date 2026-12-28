@@ -3,47 +3,47 @@
   "text": "But now we've got a debt. Every time ATP falls to ADP, somebody has to push it back up. That's thirty uphill, so by our own rule, it has to be tied to something that falls further than thirty.",
   "who": null,
   "start": 0.0,
-  "end": 15.918
+  "end": 12.51
  },
  {
   "text": "A few molecules can do it directly. One of them is in your muscles, and it's called creatine phosphate. When its phosphate comes off, it drops about forty-three.",
   "who": null,
-  "start": 16.518,
-  "end": 27.947
+  "start": 13.11,
+  "end": 23.17
  },
  {
   "text": "So can creatine phosphate rebuild ATP?",
   "who": null,
-  "start": 28.547,
-  "end": 30.996
+  "start": 23.22,
+  "end": 26.23
  },
  {
   "pause": true,
-  "start": 31.796,
-  "end": 34.796
+  "start": 27.03,
+  "end": 30.03
  },
  {
   "text": "Yes. Forty-three down is enough to pay for thirty up. That's what covers the first few seconds of a sprint, before the slower machinery gets going.",
   "who": null,
-  "start": 34.796,
-  "end": 45.408
+  "start": 30.03,
+  "end": 37.89
  },
  {
   "text": "Two others turn up when you break down sugar. They have long names, phosphoenolpyruvate and one, three-bisphosphoglycerate, but all you need is that they sit above ATP. So they can hand it a phosphate, and it still runs downhill.",
   "who": null,
-  "start": 46.008,
-  "end": 61.927
+  "start": 38.49,
+  "end": 53.53
  },
  {
   "text": "And it explains why ATP is so useful. It sits in the middle. Molecules above it can fill it up, and it can pay for the ones below it, like our sugar with a phosphate on.",
   "who": null,
-  "start": 62.527,
-  "end": 77.22
+  "start": 53.58,
+  "end": 64.26
  },
  {
   "text": "But this is a small income. It only makes a little ATP for each sugar. Most of that huge drop, the two thousand eight hundred, hasn't been touched yet. To get at that, we need to look at what burning really is.",
   "who": null,
-  "start": 77.82,
-  "end": 94.963
+  "start": 64.86,
+  "end": 77.25
  }
 ]

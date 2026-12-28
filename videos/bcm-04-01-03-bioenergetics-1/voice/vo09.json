@@ -3,47 +3,47 @@
   "text": "For that, you have to keep the electrons away from oxygen until you're ready. So the cell doesn't give them to oxygen at all. It gives them to a carrier.",
   "who": null,
   "start": 0.0,
-  "end": 12.245
+  "end": 8.31
  },
  {
   "text": "The main carrier is called NAD. Picture an empty taxi. An enzyme takes two electrons off a piece of sugar, along with hydrogen, and puts them into the taxi. A loaded one is called NADH.",
   "who": null,
-  "start": 12.845,
-  "end": 27.131
+  "start": 8.91,
+  "end": 22.54
  },
  {
   "text": "There's a second carrier, FAD, which does the same job, but it stays attached to its enzyme. When it's loaded it's FADH two.",
   "who": null,
-  "start": 27.731,
-  "end": 37.118
+  "start": 23.14,
+  "end": 32.16
  },
  {
   "text": "The enzymes that load them are called dehydrogenases, because what you see leaving the sugar is hydrogen. But the electrons are what we care about.",
   "who": null,
-  "start": 37.718,
-  "end": 47.922
+  "start": 32.76,
+  "end": 41.19
  },
  {
   "text": "And look at what hasn't happened. We've oxidised the sugar, and oxygen hasn't been anywhere near it. So if you ever learned that oxidation means adding oxygen, let that go. It means losing electrons, and here a taxi took them.",
   "who": null,
-  "start": 48.522,
-  "end": 64.849
+  "start": 41.24,
+  "end": 55.93
  },
  {
   "text": "Your body builds NAD from a vitamin, niacin, which is vitamin B three. So what would you expect if somebody's diet had almost none of it?",
   "who": null,
-  "start": 65.449,
-  "end": 76.061
+  "start": 56.53,
+  "end": 65.66
  },
  {
   "pause": true,
-  "start": 76.861,
-  "end": 80.861
+  "start": 66.46,
+  "end": 70.46
  },
  {
   "text": "They'd run short of taxis. The tissues that suffer first are the ones that need the most energy or replace themselves the fastest, so it's the skin, the gut and the brain. You get dermatitis, diarrhoea and dementia, and the disease is called pellagra.",
   "who": null,
-  "start": 80.861,
-  "end": 98.82
+  "start": 70.46,
+  "end": 85.94
  }
 ]

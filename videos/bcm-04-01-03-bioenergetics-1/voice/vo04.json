@@ -3,53 +3,53 @@
   "text": "Let's take a real job the cell needs to do. As soon as sugar comes into a cell, the cell wants to stick a phosphate onto it, partly so that it can't leave again.",
   "who": null,
   "start": 0.0,
-  "end": 13.878
+  "end": 9.65
  },
  {
   "text": "The trouble is that this one is uphill. Sugar with a phosphate on sits higher than the two of them apart, by about fourteen kilojoules per mole. So left alone, it won't happen.",
   "who": null,
-  "start": 14.478,
-  "end": 27.947
+  "start": 10.25,
+  "end": 21.34
  },
  {
   "text": "People solved this problem long ago with water. If you want to lift a heavy sack, you put a wheel under a waterfall, and tie the sack to the wheel. The water falls, the wheel turns, and the sack goes up.",
   "who": null,
-  "start": 28.547,
-  "end": 45.282
+  "start": 21.94,
+  "end": 34.48
  },
  {
   "text": "The sack isn't breaking any rules. If you add the fall and the lift together, the total still goes down.",
   "who": null,
-  "start": 45.882,
-  "end": 54.045
+  "start": 35.08,
+  "end": 41.04
  },
  {
   "text": "In the cell, the waterfall is a molecule called ATP, losing one of its phosphates. That's a drop of about thirty kilojoules.",
   "who": null,
-  "start": 54.645,
-  "end": 63.624
+  "start": 41.64,
+  "end": 49.1
  },
  {
   "text": "So you've got a fall of thirty, and a lift of fourteen. Does the whole thing go, and what's left over?",
   "who": null,
-  "start": 64.224,
-  "end": 72.796
+  "start": 49.7,
+  "end": 55.57
  },
  {
   "pause": true,
-  "start": 73.596,
-  "end": 77.596
+  "start": 56.37,
+  "end": 60.37
  },
  {
   "text": "It goes. Minus thirty plus fourteen is minus sixteen, so overall we're still heading downhill.",
   "who": null,
-  "start": 77.596,
-  "end": 83.718
+  "start": 60.37,
+  "end": 66.34
  },
  {
   "text": "But the rope matters. If ATP falls apart in one corner of the cell, and the sugar is in another corner, you just get heat. One enzyme has to hold both of them, and pass the phosphate straight from the ATP to the sugar. Here that enzyme is called hexokinase, and this trick is called coupling.",
   "who": null,
-  "start": 84.318,
-  "end": 107.176
+  "start": 66.94,
+  "end": 83.41
  }
 ]

@@ -1,4 +1,4 @@
-# Hooks, titles and captions: Bioenergetics I · free energy (ΔG) and coupled reactions, ATP and high-energy compounds, biological oxidation and redox (~15–16 min)
+# Hooks, titles and captions: Bioenergetics I · free energy (ΔG) and coupled reactions, ATP and high-energy compounds, biological oxidation and redox (14:18)
 
 Written by Claude in the house style. **Picks are in bold.** Search doors follow `plans/search-strategy.md`. The channel's first biochemistry video.
 
@@ -12,7 +12,7 @@ Written by Claude in the house style. **Picks are in bold.** Search doors follow
 ## Title options
 1. **Exergonic vs Endergonic Reactions, ATP & Redox | Bioenergetics Explained (Biochemistry)** (biggest search phrase with a natural "X vs Y"; "bioenergetics" in the title for the course search)
 2. ATP and Bioenergetics Explained: Free Energy (ΔG), High-Energy Compounds & Biological Oxidation
-3. Bioenergetics in 16 Minutes: Gibbs Free Energy, Coupled Reactions, ATP Hydrolysis, NAD vs FAD | Medicine, Nursing, A-Level
+3. Bioenergetics in 14 Minutes: Gibbs Free Energy, Coupled Reactions, ATP Hydrolysis, NAD vs FAD | Medicine, Nursing, A-Level
 
 ## Thumbnail text
 - **WHY ATP PAYS**
@@ -30,18 +30,18 @@ Written by Claude in the house style. **Picks are in bold.** Search doors follow
 > Redox: OIL RIG (oxidation is loss, reduction is gain)
 >
 > 0:00 Why doesn't a sugar cube burn on the table?
-> 0:00 What is Gibbs free energy (ΔG)?
-> 0:00 Activation energy: does a negative ΔG mean a fast reaction?
-> 0:00 Coupled reactions: how ATP drives uphill reactions (hexokinase)
-> 0:00 Why cells use ATP: the energy currency and the ATP–ADP cycle
-> 0:00 Why does ATP hydrolysis release energy?
-> 0:00 High-energy phosphate compounds and creatine phosphate
-> 0:00 Oxidation vs reduction (OIL RIG)
-> 0:00 NAD vs FAD: electron carriers (niacin and pellagra)
-> 0:00 Redox potential and the electron transport chain
-> 0:00 Explain it yourself: why no flame?
-> 0:00 Exergonic vs endergonic, ΔG vs ΔG°′ (exam words)
-> 0:00 The whole idea in one line
+> 0:49 What is Gibbs free energy (ΔG)?
+> 1:49 Activation energy: does a negative ΔG mean a fast reaction?
+> 2:58 Coupled reactions: how ATP drives uphill reactions (hexokinase)
+> 4:22 Why cells use ATP: the energy currency and the ATP–ADP cycle
+> 5:33 Why does ATP hydrolysis release energy?
+> 6:44 High-energy phosphate compounds and creatine phosphate
+> 8:02 Oxidation vs reduction (OIL RIG)
+> 9:06 NAD vs FAD: electron carriers (niacin and pellagra)
+> 10:33 Redox potential and the electron transport chain
+> 11:44 Explain it yourself: why no flame?
+> 12:26 Exergonic vs endergonic, ΔG vs ΔG°′ (exam words)
+> 13:44 The whole idea in one line
 >
 > Free practice questions + mnemonic sheet for this video: {{APP_LINK:description}}
 > Practice questions for this video: [link to the mock exam / web app]

@@ -3,36 +3,36 @@
   "text": "We've been leaning on that number, thirty, and I haven't told you why ATP falls so far. You'll often read that the energy is stored in the last phosphate bond, and that breaking the bond lets it out.",
   "who": null,
   "start": 0.0,
-  "end": 15.51
+  "end": 11.73
  },
  {
   "text": "That can't be right, and you can check it. Pulling two things apart always costs energy. Think of two magnets stuck together. You've never been pushed forward by separating them.",
   "who": null,
-  "start": 16.11,
-  "end": 28.355
+  "start": 12.33,
+  "end": 22.09
  },
  {
   "text": "So where does it come from? Look at ATP itself. It has three phosphates in a row, and at the pH in your body they carry about four negative charges between them, all squashed together at one end. And negatives push each other away.",
   "who": null,
-  "start": 28.955,
-  "end": 46.914
+  "start": 22.69,
+  "end": 37.08
  },
  {
   "text": "So it's a molecule that isn't comfortable. When water comes in and takes off the end phosphate, the charges finally get some space.",
   "who": null,
-  "start": 47.514,
-  "end": 56.902
+  "start": 37.68,
+  "end": 44.98
  },
  {
   "text": "The phosphate that leaves can spread its charge around itself, which it couldn't do while it was attached. And both pieces get surrounded by water, which settles them down even more.",
   "who": null,
-  "start": 57.502,
-  "end": 70.155
+  "start": 45.58,
+  "end": 56.43
  },
  {
   "text": "So the energy didn't come out of the bond. It came from the difference between an uncomfortable molecule at the start and two comfortable ones at the end. It's the hill again. ATP is high up, and ADP and phosphate are lower down.",
   "who": null,
-  "start": 70.755,
-  "end": 88.306
+  "start": 56.48,
+  "end": 70.51
  }
 ]
