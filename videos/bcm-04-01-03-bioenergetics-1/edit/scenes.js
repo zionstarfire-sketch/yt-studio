@@ -87,7 +87,7 @@ Kit({
     K.txt(160, 600, '2. get [work] out of it', { t: w(3, 5, 'get work'), size: 72, font: 'k' }); K.txt(210, 710, 'so far it would all be wasted as heat', { t: w(3, 5, 'only get heat'), size: 60, color: SOFT }); });
 
   // ===== VO04 tie the uphill job to a bigger fall =====
-  wide(K.S[4], c(4, 2) - 0.1, () => { ledge(300, 720, 420, w(4, 0, 'As soon as')); T(510, 750, 'sugar + phosphate', w(4, 0, 'stick a phosphate'), 60); ledge(1100, 420, 420, w(4, 1, 'sits higher')); T(1310, 330, 'sugar–phosphate', w(4, 1, 'Sugar with'), 60);
+  wide(K.S[4], c(4, 2) - 0.1, () => { ledge(300, 720, 420, K.S[4] + 0.2); dot(440, 660, 52, K.S[4] + 0.4, SUG); T(440, 520, 'sugar', K.S[4] + 0.6, 60); dot(560, 684, 30, w(4, 0, 'stick a phosphate'), PH); T(510, 750, 'sugar + phosphate', w(4, 0, 'stick a phosphate'), 60); ledge(1100, 420, 420, w(4, 1, 'sits higher')); T(1310, 330, 'sugar–phosphate', w(4, 1, 'Sugar with'), 60);
     K.arrow(900, 700, 900, 440, w(4, 1, 'sits higher') + 0.3, { bend: 0, width: 9, head: 30, color: RED, sfx: false }); K.txt(930, 540, '+14', { t: w(4, 1, 'fourteen'), size: 90, font: 'k', color: RED });
     B(960, 120, 'an [uphill] job', w(4, 1, 'uphill'), 80); T(960, 880, "left alone, it won't happen", w(4, 1, "won't happen"), 62); });
   FL(c(4, 2), c(4, 4), 2);
@@ -97,19 +97,19 @@ Kit({
     K.arrow(800, 755, 800, 512, w(4, 5, 'a lift'), { bend: 0, width: 9, head: 30, color: RED, sfx: false }); K.txt(840, 580, '+14', { t: w(4, 5, 'a lift'), size: 110, font: 'k', color: RED });
     K.txt(1150, 400, 'Does it go?', { t: w(4, 5, 'Does the whole'), size: 88, font: 'k', out: c(4, 7) }); K.txt(1150, 520, "What's left over?", { t: w(4, 5, "what's left"), size: 66, out: c(4, 7) }); think(4, 6, 1400, 640);
     K.txt(1150, 420, '−30 + 14 = [−16]', { t: w(4, 7, 'Minus thirty'), size: 96, font: 'k' }); K.txt(1150, 560, 'still downhill: it goes', { t: w(4, 7, 'still heading'), size: 64 }); });
-  wide(c(4, 8), next(4), () => { const cx = 960, cy = 470; K.path(ell(cx, cy, 480, 210), { t: w(4, 8, 'One enzyme'), dur: 0.8, width: 6, fill: '#E9D3D0' }); B(cx, 180, '[hexokinase]', w(4, 8, 'hexokinase'), 72);
+  wide(c(4, 8), next(4), () => { const cx = 960, cy = 470, t1 = w(4, 8, 'One enzyme') - 0.2; dot(330, 330, 62, w(4, 8, 'If ATP'), '#CFE0C4', { out: t1 }); T(330, 415, 'ATP', w(4, 8, 'If ATP') + 0.2, 60, { out: t1 }); dot(1590, 330, 70, w(4, 8, 'the sugar is'), SUG, { out: t1 }); T(1590, 420, 'sugar', w(4, 8, 'the sugar is') + 0.2, 60, { out: t1 }); B(cx, 180, 'the [rope] matters', c(4, 8) + 0.2, 80, { out: t1 }); K.path(ell(cx, cy, 480, 210), { t: w(4, 8, 'One enzyme'), dur: 0.8, width: 6, fill: '#E9D3D0' }); B(cx, 180, '[hexokinase]', w(4, 8, 'hexokinase'), 72);
     dot(700, 470, 62, w(4, 8, 'hold both'), '#CFE0C4'); T(700, 555, 'ATP', w(4, 8, 'hold both'), 56); dot(1230, 470, 70, w(4, 8, 'hold both') + 0.3, SUG); T(1230, 555, 'sugar', w(4, 8, 'hold both') + 0.3, 56);
     K.arrow(790, 450, 1130, 450, w(4, 8, 'pass the phosphate'), { bend: 0.25, width: 8, sfx: false }); dot(960, 400, 30, w(4, 8, 'pass the phosphate') + 0.2, PH); T(960, 415 - 5, 'P', w(4, 8, 'pass the phosphate') + 0.3, 40, { silent: true });
     T(960, 740, 'apart: just heat', w(4, 8, 'just get heat'), 60, { color: SOFT }); B(960, 850, 'held together: [coupling]', w(4, 8, 'coupling'), 84); });
 
   // ===== VO05 why not use the sugar directly? =====
-  wide(K.S[5], c(5, 3) - 0.1, () => { K.box(300, 330, 440, 220, w(5, 0, 'The sugar itself'), { width: 6, fill: E }); B(520, 390, '2,800', w(5, 0, 'two thousand'), 90); T(520, 590, 'a gold bar', w(5, 2, 'a gold bar'), 60);
+  wide(K.S[5], c(5, 3) - 0.1, () => { B(960, 130, 'An objection:', K.S[5] + 0.3, 80, { out: w(5, 0, 'Why bother') - 0.2 }); K.box(300, 330, 440, 220, w(5, 0, 'The sugar itself'), { width: 6, fill: E }); B(520, 390, '2,800', w(5, 0, 'two thousand'), 90); T(520, 590, 'a gold bar', w(5, 2, 'a gold bar'), 60);
     dot(1380, 440, 90, w(5, 0, 'the jobs'), '#EFE3C8'); B(1380, 390, '14', w(5, 2, 'needed fourteen'), 80); T(1380, 590, 'a cup of coffee', w(5, 2, 'a cup of coffee'), 60);
     B(960, 130, 'Why bother with ATP?', w(5, 0, 'Why bother'), 80); think(5, 1, 1040, 340); B(960, 790, 'no [change] given: the rest is heat', w(5, 2, 'never getting'), 76); });
-  wide(c(5, 3), c(5, 6) - 0.1, () => { B(960, 120, 'ATP = the [small change]', w(5, 3, 'small change'), 92); [0, 1, 2, 3, 4].forEach(i => { dot(620 + i * 170, 340, 62, w(5, 3, 'Thirty') + i * 0.12, E); T(620 + i * 170, 305, '30', w(5, 3, 'Thirty') + i * 0.12, 56, { font: 'k', silent: true }); });
+  wide(c(5, 3), c(5, 7) - 0.1, () => { B(960, 120, 'ATP = the [small change]', w(5, 3, 'small change'), 92); [0, 1, 2, 3, 4].forEach(i => { dot(620 + i * 170, 340, 62, w(5, 3, 'Thirty') + i * 0.12, E); T(620 + i * 170, 305, '30', w(5, 3, 'Thirty') + i * 0.12, 56, { font: 'k', silent: true }); });
     K.txt(260, 520, 'on you now: about [100 g]', { t: w(5, 4, 'a hundred grams'), size: 72, font: 'k' }); K.txt(260, 640, 'used in a day: about your [body weight]', { t: w(5, 4, 'body weight'), size: 72, font: 'k' });
     K.txt(260, 830, 'How can both be true?', { t: w(5, 5, 'how can'), size: 72 }); think(5, 5 + 1, 1640, 620); });
-  wide(c(5, 7), next(5), () => { B(560, 420, 'ATP', w(5, 7, 'ATP loses'), 110); B(1360, 420, 'ADP + P', w(5, 7, 'becomes ADP'), 110); K.arrow(690, 400, 1120, 400, w(5, 7, 'becomes ADP'), { bend: 0.45, width: 9, head: 30, sfx: false }); T(910, 215, 'pays for jobs', w(5, 7, 'becomes ADP') + 0.4, 58);
+  wide(c(5, 7), next(5), () => { T(960, 70, 'the same molecules, [again and again]', c(5, 7) + 0.3, 66); B(560, 420, 'ATP', w(5, 7, 'ATP loses'), 110); B(1360, 420, 'ADP + P', w(5, 7, 'becomes ADP'), 110); K.arrow(690, 400, 1120, 400, w(5, 7, 'becomes ADP'), { bend: 0.45, width: 9, head: 30, sfx: false }); T(910, 215, 'pays for jobs', w(5, 7, 'becomes ADP') + 0.4, 58);
     K.arrow(1120, 560, 690, 560, w(5, 7, 'The energy from food'), { bend: 0.45, width: 9, head: 30, sfx: false }); T(910, 690, 'food puts it back', w(5, 7, 'puts the phosphate'), 58);
     B(960, 860, "ATP isn't your savings. It's your [pocket].", w(5, 8, "don't think"), 72); });
 
@@ -123,7 +123,7 @@ Kit({
     K.txt(950, 500, 'the [difference], not the bond', { t: w(6, 5, 'the difference'), size: 72, font: 'k' }); });
 
   // ===== VO07 who pays ATP back? [ladder] =====
-  wide(K.S[7], c(7, 1) - 0.1, () => { B(960, 280, 'Who pushes ATP [back up]?', w(7, 0, 'somebody'), 96); T(960, 470, '30 uphill', w(7, 0, 'thirty uphill'), 72); T(960, 580, '→ tie it to something that falls [more] than 30', w(7, 0, 'falls further'), 64); });
+  wide(K.S[7], c(7, 1) - 0.1, () => { B(960, 120, 'Now we have a [debt]', w(7, 0, 'a debt') - 0.5, 80); B(960, 280, 'Who pushes ATP [back up]?', w(7, 0, 'somebody'), 96); T(960, 470, '30 uphill', w(7, 0, 'thirty uphill'), 72); T(960, 580, '→ tie it to something that falls [more] than 30', w(7, 0, 'falls further'), 64); });
   const rung = (y, name, n, t, hi) => { ledge(260, y, 640, t, hi ? INK : SOFT); K.txt(270, y - 78, name, { t: t + 0.1, size: 54 }); K.txt(890, y - 88, String(n), { t: t + 0.2, size: 64, font: 'k', align: 'right' }); };
   wide(c(7, 1), c(7, 6) - 0.1, () => { rung(620, '[ATP]', 30, c(7, 1), true); rung(460, 'creatine phosphate', 43, w(7, 1, 'creatine phosphate')); 
     K.txt(1060, 300, 'Can it rebuild ATP?', { t: w(7, 2, 'can creatine'), size: 76, font: 'k', out: c(7, 4) }); think(7, 3, 1330, 430);
@@ -161,27 +161,27 @@ Kit({
   F3seq(5, [[K.S[10], 0], [c(10, 2), 5], [c(10, 3), 21]]);
   K.cine(K.S[10], c(10, 3) - 0.1, () => { K.txt(120, 110, 'height, measured in volts', { t: w(10, 1, 'in volts'), size: 64 }); K.txt(120, 200, '= [redox potential]', { t: w(10, 1, 'redox potential'), size: 80, font: 'k' }); K.txt(120, 320, 'more negative = higher up', { t: w(10, 1, 'More negative'), size: 58 });
     K.txt(120, 700, 'NADH: −0.3 V', { t: w(10, 2, 'minus nought'), size: 66 }); K.txt(120, 790, 'oxygen: +0.8 V', { t: w(10, 2, 'plus nought'), size: 66 }); K.txt(120, 890, 'drop: a bit over [1 volt]', { t: w(10, 2, 'one volt'), size: 76, font: 'k' }); });
-  wide(c(10, 3), c(10, 6) - 0.1, () => { B(960, 170, '2 electrons, 1 volt = [220] kJ/mol', w(10, 3, 'two hundred'), 84); T(960, 330, 'one ATP costs about 30', w(10, 3, 'one ATP'), 66); B(960, 520, 'How many ATP is that?', w(10, 4, 'how many'), 84); think(10, 5, 960, 660); });
+  wide(c(10, 3), c(10, 6) - 0.1, () => { B(960, 170, '1 volt: sounds tiny', c(10, 3) + 0.2, 84, { out: w(10, 3, 'two hundred') - 0.3 }); B(960, 170, '2 electrons, 1 volt = [220] kJ/mol', w(10, 3, 'two hundred'), 84); T(960, 330, 'one ATP costs about 30', w(10, 3, 'one ATP'), 66); B(960, 520, 'How many ATP is that?', w(10, 4, 'how many'), 84); think(10, 5, 960, 660); });
   FL(c(10, 6), next(10), 3);
   K.cine(c(10, 6), next(10), () => { K.txt(120, 120, '220 ÷ 30 ≈ 7', { t: w(10, 6, 'About seven'), size: 92, font: 'k' }); K.txt(120, 260, 'a real cell: about [2.5]', { t: w(10, 6, 'two and a half'), size: 72, font: 'k' }); K.txt(120, 370, 'some is always lost as heat', { t: w(10, 6, 'lost as heat'), size: 56 }); K.txt(120, 860, '[electron transport chain]', { t: w(10, 7, 'electron transport'), size: 80, font: 'k' }); });
 
   // ===== VO11 back to the table =====
   K.page(K.S[11], c(11, 2) - 0.1, () => { K.theoOut(K.S[11] - 0.3, c(11, 2) + 0.1); K.theo('listen', 1180, 430, 630, { t: K.S[11] + 0.3 }); K.txt(120, 170, '[You] finish it', { t: w(11, 0, 'finish this one'), size: 100, font: 'k' }); K.txt(120, 370, 'same sugar, same fall', { t: w(11, 0, 'exactly the same'), size: 64 });
     K.txt(120, 510, 'Why no flame?', { t: w(11, 0, "why yours"), size: 76, font: 'k' }); K.txt(120, 630, 'Why do you get work?', { t: w(11, 0, 'why you get'), size: 76, font: 'k' }); think(11, 1, 980, 700); });
-  wide(c(11, 2), next(11), () => { [['1  enzymes', 'lower the bump', 'enzymes lower'], ['2  steps', 'electrons come down a staircase', 'in steps'], ['3  ATP', 'rebuilt, then tied to uphill jobs', 'rebuild ATP']].forEach(([a, b, q], i) => { const t = w(11, 2, q), y = 200 + i * 230; K.txt(260, y, '[' + a.slice(3) + ']', { t, size: 100, font: 'k' }); K.txt(820, y + 25, b, { t: t + 0.4, size: 66 }); }); });
+  wide(c(11, 2), next(11), () => { T(960, 70, 'what your answer needs', c(11, 2) + 0.3, 66); [['1  enzymes', 'lower the bump', 'enzymes lower'], ['2  steps', 'electrons come down a staircase', 'in steps'], ['3  ATP', 'rebuilt, then tied to uphill jobs', 'rebuild ATP']].forEach(([a, b, q], i) => { const t = w(11, 2, q), y = 200 + i * 230; K.txt(260, y, '[' + a.slice(3) + ']', { t, size: 100, font: 'k' }); K.txt(820, y + 25, b, { t: t + 0.4, size: 66 }); }); });
 
   // ===== VO12 exam words =====
   card3(K.S[12], c(12, 4), 5, 6);
   K.page(K.S[12], c(12, 2) - 0.1, () => K.compare(X, 200, { title: 'Exergonic', t: w(12, 1, 'negative'), items: [['ΔG [negative]', w(12, 1, 'negative')], ['spontaneous', w(12, 1, 'spontaneous')]] }, { title: 'Endergonic', t: w(12, 1, 'One with'), items: [['ΔG [positive]', w(12, 1, 'positive')], ['needs energy put in', w(12, 1, 'needs an input')]] }, { w: 490, size: 52, titleSize: 64, gap: 95 }));
   K.page(c(12, 2), c(12, 3) - 0.1, () => { K.heading('Coupling', c(12, 2)); stk(X - 20, 280, 1010, 280, w(12, 2, 'driven by'), 'endergonic + ATP hydrolysis\n→ overall ΔG is negative', { size: 62, gap: 105, ding: true }); });
   K.page(c(12, 3), c(12, 4) - 0.1, () => { K.heading('High-energy compound', c(12, 3)); K.txt(X, 280, 'releases about as much as ATP, or more', { t: w(12, 3, 'as much as'), size: 56 }); K.txt(X, 480, '[substrate-level phosphorylation]', { t: w(12, 3, 'substrate-level'), size: 58, font: 'k' }); K.txt(X, 590, 'hands its phosphate straight to ADP', { t: w(12, 3, 'hands its'), size: 56 }); });
-  wide(c(12, 4), next(12), () => { B(960, 90, 'ΔG°′ = the drop under [standard] conditions', w(12, 4, 'delta G nought'), 68); T(960, 215, 'real cell: depends on how much is around', w(12, 4, 'In a real cell'), 58);
+  wide(c(12, 4), next(12), () => { B(960, 90, 'One last name', c(12, 4) + 0.2, 68, { out: w(12, 4, 'delta G nought') - 0.3 }); B(960, 90, 'ΔG°′ = the drop under [standard] conditions', w(12, 4, 'delta G nought'), 68); T(960, 215, 'real cell: depends on how much is around', w(12, 4, 'In a real cell'), 58);
     B(960, 370, 'ΔG°′ = +5, no ATP, but it runs. How?', w(12, 5, 'plus five'), 72, { out: c(12, 7) }); think(12, 6, 960, 520);
     B(960, 370, 'something keeps taking the [product] away', w(12, 7, 'Something'), 72); [0, 1, 2, 3, 4, 5].forEach(i => { const x = 480 + i * 170, t = w(12, 7, 'a queue') + i * 0.12; dot(x, 590, 30, t, '#EFE3C8'); K.path(`M${x - 34} 720 Q ${x} 610 ${x + 34} 720`, { t, dur: 0.3, width: 5, sfx: false }); });
     K.arrow(1400, 640, 1620, 640, w(12, 7, 'leaving'), { bend: 0, width: 8, sfx: false }); B(960, 830, 'standard ΔG [+5], real ΔG below zero', w(12, 7, 'the real delta'), 72); });
 
   // ===== VO13 close =====
-  wide(K.S[13], c(13, 1) - 0.2, () => { stk(300, 190, 1320, 300, w(13, 0, 'Things only'), 'Things only run downhill.\nTo go up, tie yourself to a bigger fall.', { size: 68, gap: 115 }); [['a sack', 'a sack'], ['a phosphate', 'a phosphate'], ['ATP itself', 'ATP itself']].forEach(([s, q], i) => T(480 + i * 480, 650, s, w(13, 0, q), 66)); });
+  wide(K.S[13], c(13, 1) - 0.2, () => { T(960, 60, 'one idea, over and over', K.S[13] + 0.3, 66); stk(300, 190, 1320, 300, w(13, 0, 'Things only'), 'Things only run downhill.\nTo go up, tie yourself to a bigger fall.', { size: 68, gap: 115 }); [['a sack', 'a sack'], ['a phosphate', 'a phosphate'], ['ATP itself', 'ATP itself']].forEach(([s, q], i) => T(480 + i * 480, 650, s, w(13, 0, q), 66)); });
   K.endScreen(c(13, 1), { title: 'Krebs cycle\n& PDH', titleT: w(13, 1, 'pyruvate'), sub: 'follow the sugar, fill the taxis', bye: 'See you there.', byeT: c(13, 2), sources: 'Lehninger · Harper · Lippincott · Guyton & Hall' });
   K.page(c(13, 1) + 1.8, K.END + 1, () => K.txt(960, 875, 'free summary sheet: link in the description', { t: w(13, 1, 'summary sheet'), size: 44, color: SOFT, align: 'center', silent: true }));
 });
