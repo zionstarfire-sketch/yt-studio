@@ -1,3 +1,5 @@
+> **28 Dec 2026: out of date (3-topic version). Claude rewrites it for five topics once the voice is recorded.**
+
 # YouTube upload: Junctions and Signalling (cell junctions, cell signalling, receptors and second messengers)
 
 Title, description (search-phrase chapters, mnemonics, free sheet + practice links, credit line, sources), hashtags, pinned comment and the 3 Shorts' titles/captions: see `hooks-and-captions.md`.

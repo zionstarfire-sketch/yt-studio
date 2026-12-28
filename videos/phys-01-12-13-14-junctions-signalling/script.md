@@ -6,7 +6,7 @@
 **Voice:** the owner records it once (read from `voice/RECORD.md`), for YouTube and Spotify. Every picture is described in words, so nothing depends on the screen.
 **Clips:** Flow 01 cloudy stream · 02 cobblestone cells · 03 tunnels between cells · 04 one receptor, signal multiplying · 05 radio mast. **3D:** A the three junctions · B the G-protein switch · C the Gq pathway · D the switch jammed by cholera toxin.
 **3D/2D for topics 15–16:** all 2D drawings (dog on a stretchy lead, ladder of tens, ballot box, battery).
-**Six questions per topic (owner, 28 Dec 2026):** what it is · what it's for · how it works · what comes out of it · where you meet it in real life · how exams ask it. They run inside the story, never read out as headings.
+**Six teaching steps, followed in order for every topic (owner, 28 Dec 2026):** definition → purpose → mechanism of action → end result → relation to the real world → how exams ask it.
 **The one thing it teaches:** one broken switch drains this man, first of water and then of potassium, and each loss explains what you see at the bedside.
 
 ---
@@ -149,7 +149,8 @@
 **On screen:** the man in bed, legs that won't lift · cell full of K⁺ "140", outside "4 → 2.5" · the question stays up.
 
 ## VO13 · The dog on the lead
-> Potassium is crowded inside, and the resting membrane is full of channels that only let potassium through. They're called leak channels, and they're open all the time. So what will potassium do?
+> Our next topic is the Nernst equation. It's a short sum that turns the crowding of one ion into a voltage. We need it because it can tell us what a small loss of potassium really does to him.
+> But let's see where that voltage comes from first. Potassium is crowded inside, and the resting membrane is full of channels that only let potassium through. They're called leak channels, and they're open all the time. So what will potassium do?
 > *(pause 3 seconds)*
 > It leaves. But it carries a positive charge, so each one that goes takes a plus sign out with it. The big negative proteins inside can't follow. So the inside becomes a little negative, and negative pulls positive back.
 > Picture a dog on a stretchy lead, with the door open. The dog wants to be outside, so it runs. But the further it goes, the harder the lead pulls, until the pull is exactly as strong as the dog. And there it stays.
@@ -165,7 +166,8 @@
 > *(pause 4 seconds)*
 > Somewhere between sixty-one and a hundred and twenty-two. If you do the sum, it's ninety-four. And it was positive charge that left, so the inside is negative. Minus ninety-four millivolts.
 > You've just used the Nernst equation, and that's our fourth core point. It gives you the equilibrium potential, which is the voltage that exactly balances one ion's crowding. It's sixty-one, times the log of outside over inside, for an ion with one positive charge.
-> It's useful because it tells you what voltage each ion is pulling for. In the exam they'll give you two concentrations and ask for the voltage, or only for the sign. So do the ratio first, see which tens it falls between, and then ask which way the positive charge went.
+> It matters on any hospital ward. When a blood test shows a low or a high potassium, this is why the doctors take it seriously. The outside number has moved, so the voltage moves too.
+> In the exam they'll give you two concentrations and ask for the voltage, or only for the sign. So do the ratio first, see which tens it falls between, and then ask which way the positive charge went.
 
 **On screen:** 2D ladder of tens: ×10 = 61, ×100 = 122 · 140 ÷ 4 = 35 lands on the ladder at 94 · the equation written under it.
 
@@ -244,13 +246,13 @@
 - Choo KJL et al. Glucocorticoids for the treatment of anaphylaxis. Cochrane Database Syst Rev 2012;(4):CD007596. PMID: 22513951
 - GBD 2021 Diarrhoeal Diseases Collaborators. Lancet Infect Dis 2025;25(5):519–536. PMID: 39708822 (oral rehydration and the fall in deaths)
 
-## Six-question check (topic × question → section)
-| Topic | What it is | What it's for | How it works | End result | Real life | Exam |
+## Six teaching steps (topic × step → section)
+| Topic | 1 Definition | 2 Purpose | 3 Mechanism | 4 End result | 5 Real world | 6 Exam |
 |---|---|---|---|---|---|---|
 | 12 Junctions | VO02 | VO02 (seal, hold) | VO02 zip, VO03 rivet, VO04 tunnel | VO02–03 what gets through, what tears | bladder, pemphigus, heart | VO04 |
 | 13 Signalling | VO04 | VO04 | VO04 note, room, phone, radio | VO05 who reacts, and how | mosquito bite, fright | VO05 |
 | 14 Receptors, second messengers | VO05, VO07 | VO05, VO07 (whisper to shout) | VO06–07 switch, timer, cyclic AMP | VO07 a little water, then it stops | cholera, whooping cough, insulin, allergy | VO11 |
-| 15 Nernst | VO14 | VO14 | VO13 dog and lead | VO14 −94 mV | VO16 low potassium | VO14 |
+| 15 Nernst | VO13 | VO13 | VO13 dog and lead, VO14 ladder | VO14 −94 mV | VO14 blood test on the ward | VO14 |
 | 16 Resting potential | VO15 | VO15 (ready to fire) | VO15 votes, pump | VO15 −90 / −70 mV | VO12, VO16 weak legs | VO18 |
 
 ## For the owner to check (MBBS)

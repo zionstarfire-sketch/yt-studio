@@ -129,12 +129,13 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 
 ## VO13
 
-1. Potassium is crowded inside, and the resting membrane is full of channels that only let potassium through. They're called leak channels, and they're open all the time. So what will potassium do?
+1. Our next topic is the Nernst equation. It's a short sum that turns the crowding of one ion into a voltage. We need it because it can tell us what a small loss of potassium really does to him.
+2. But let's see where that voltage comes from first. Potassium is crowded inside, and the resting membrane is full of channels that only let potassium through. They're called leak channels, and they're open all the time. So what will potassium do?
 > [stop: no need to wait, the pause is added in the edit]
-2. It leaves. But it carries a positive charge, so each one that goes takes a plus sign out with it. The big negative proteins inside can't follow. So the inside becomes a little negative, and negative pulls positive back.
-3. Picture a dog on a stretchy lead, with the door open. The dog wants to be outside, so it runs. But the further it goes, the harder the lead pulls, until the pull is exactly as strong as the dog. And there it stays.
-4. The crowding is the dog. The voltage is the lead.
-5. And it only takes a few. Fewer than one in ten thousand potassium ions have to leave before the pull is strong enough to hold all the others. So the cell now has a voltage, and it's still full of potassium.
+3. It leaves. But it carries a positive charge, so each one that goes takes a plus sign out with it. The big negative proteins inside can't follow. So the inside becomes a little negative, and negative pulls positive back.
+4. Picture a dog on a stretchy lead, with the door open. The dog wants to be outside, so it runs. But the further it goes, the harder the lead pulls, until the pull is exactly as strong as the dog. And there it stays.
+5. The crowding is the dog. The voltage is the lead.
+6. And it only takes a few. Fewer than one in ten thousand potassium ions have to leave before the pull is strong enough to hold all the others. So the cell now has a voltage, and it's still full of potassium.
 
 ## VO14
 
@@ -144,7 +145,8 @@ Record in a quiet, soft room (a wardrobe or bed with pillows works), phone 15–
 > [stop: no need to wait, the pause is added in the edit]
 4. Somewhere between sixty-one and a hundred and twenty-two. If you do the sum, it's ninety-four. And it was positive charge that left, so the inside is negative. Minus ninety-four millivolts.
 5. You've just used the Nernst equation, and that's our fourth core point. It gives you the equilibrium potential, which is the voltage that exactly balances one ion's crowding. It's sixty-one, times the log of outside over inside, for an ion with one positive charge.
-6. It's useful because it tells you what voltage each ion is pulling for. In the exam they'll give you two concentrations and ask for the voltage, or only for the sign. So do the ratio first, see which tens it falls between, and then ask which way the positive charge went.
+6. It matters on any hospital ward. When a blood test shows a low or a high potassium, this is why the doctors take it seriously. The outside number has moved, so the voltage moves too.
+7. In the exam they'll give you two concentrations and ask for the voltage, or only for the sign. So do the ratio first, see which tens it falls between, and then ask which way the positive charge went.
 
 ## VO15
 

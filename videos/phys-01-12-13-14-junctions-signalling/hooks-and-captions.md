@@ -1,3 +1,5 @@
+> **28 Dec 2026: the video now covers five topics (12–16). Title, chapters and description below are the 3-topic version; Claude rewrites them, with real times, once the voice is recorded. Do not upload with these.**
+
 # Hooks, titles and captions: Junctions and Signalling · cell junctions, cell signalling, receptors and second messengers (~16 min)
 
 Written by Claude in the house style, with the search doors from `plans/search-strategy.md`. **Picks are in bold.** Owner: type "Gs Gi Gq", "cell signalling", "tight junction vs desmosome" and "second messengers" into the YouTube search bar and screenshot the autocomplete; if one phrase is clearly bigger, it becomes title 1.

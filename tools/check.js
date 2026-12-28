@@ -16,6 +16,17 @@ const srv = http.createServer((q, r) => { const f = path.join(root, decodeURICom
   const r = await p.evaluate(() => ({ END: window.timeline.END, pages: window.checkTimes.length, issues: window.layoutCheck(), times: window.checkTimes }));
   console.log(`END ${r.END.toFixed(1)} s (${(r.END / 60).toFixed(1)} min), ${r.pages} pages`);
   r.issues.forEach(s => console.log(s));
+  // HIDDEN: items that only start after their page has closed, so they are never seen (e.g. a countdown on a page that ends too early)
+  (await p.evaluate(() => window.K.items.filter(i => i.kind !== 'page' && i.page && i.page.tout !== undefined && i.tin >= i.page.tout - 0.05).map(i => `HIDDEN t=${i.tin.toFixed(1)} ${i.text !== undefined ? '"' + i.text + '"' : i.kind} (page closes ${i.page.tout.toFixed(1)})`))).forEach(s => console.log(s));
+  // BARE: stretches of 4 s or more where a page shows only text (or nothing): no drawing, 3D, clip or Theo (owner, 28 Dec 2026)
+  const bare = await p.evaluate(() => { const K = window.K, END = window.timeline.END; K.pages.forEach(g => g.el.style.display = 'block');
+    const pic = K.items.filter(i => i.kind !== 'page' && i.tin !== undefined && i.text === undefined && !(i.svg && i.svg.classList.contains('hl'))).map(i => { let a = 1e9; if (i.svg) { const b = i.el.getBBox(); a = Math.max(b.width, 12) * Math.max(b.height, 12); }
+      return { t0: i.tin, t1: Math.min(i.tout ?? 1e9, i.page ? (i.page.tout ?? 1e9) : 1e9), a }; });
+    const vid = K.fulls.concat(K.clips.filter(k => k.n)); const out = []; let s = null;
+    for (let t = 0; t <= END; t += 0.25) { const has = vid.some(k => t >= k.t0 && t < k.t1) || pic.reduce((x, i) => x + (t >= i.t0 && t < i.t1 ? i.a : 0), 0) > 25000;
+      if (!has && s === null) s = t; if ((has || t + 0.25 > END) && s !== null) { if (t - s >= 4) out.push([s, t]); s = null; } } return out; });
+  for (const [a, b] of bare) { const at = await p.evaluate(a => { const K = window.K; let r = ''; for (const v in K.S) K.T[v].forEach((l, i) => { if (K.S[v] + l.start <= a + 0.3) r = `VO${String(v).padStart(2, '0')} line ${i}: ${(l.text || l.words?.map(x => x.w ?? x.word ?? x[0]).join(' ') || '').slice(0, 60)}`; }); return r; }, a);
+    console.log(`BARE ${a.toFixed(1)}-${b.toFixed(1)} (${(b - a).toFixed(1)} s without a picture) ${at}`); }
   if (process.env.TIMES) console.log(r.times.join(','));
   await b.close(); srv.close();
 });

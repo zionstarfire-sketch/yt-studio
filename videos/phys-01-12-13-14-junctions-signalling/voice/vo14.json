@@ -35,9 +35,15 @@
   "end": 77.212
  },
  {
-  "text": "It's useful because it tells you what voltage each ion is pulling for. In the exam they'll give you two concentrations and ask for the voltage, or only for the sign. So do the ratio first, see which tens it falls between, and then ask which way the positive charge went.",
+  "text": "It matters on any hospital ward. When a blood test shows a low or a high potassium, this is why the doctors take it seriously. The outside number has moved, so the voltage moves too.",
   "who": null,
   "start": 77.812,
-  "end": 98.629
+  "end": 92.098
+ },
+ {
+  "text": "In the exam they'll give you two concentrations and ask for the voltage, or only for the sign. So do the ratio first, see which tens it falls between, and then ask which way the positive charge went.",
+  "who": null,
+  "start": 92.698,
+  "end": 108.208
  }
 ]

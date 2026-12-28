@@ -1,37 +1,43 @@
 [
  {
-  "text": "Potassium is crowded inside, and the resting membrane is full of channels that only let potassium through. They're called leak channels, and they're open all the time. So what will potassium do?",
+  "text": "Our next topic is the Nernst equation. It's a short sum that turns the crowding of one ion into a voltage. We need it because it can tell us what a small loss of potassium really does to him.",
   "who": null,
   "start": 0.0,
-  "end": 13.061
+  "end": 15.918
+ },
+ {
+  "text": "But let's see where that voltage comes from first. Potassium is crowded inside, and the resting membrane is full of channels that only let potassium through. They're called leak channels, and they're open all the time. So what will potassium do?",
+  "who": null,
+  "start": 16.518,
+  "end": 33.253
  },
  {
   "pause": true,
-  "start": 13.861,
-  "end": 16.861
+  "start": 34.053,
+  "end": 37.053
  },
  {
   "text": "It leaves. But it carries a positive charge, so each one that goes takes a plus sign out with it. The big negative proteins inside can't follow. So the inside becomes a little negative, and negative pulls positive back.",
   "who": null,
-  "start": 16.861,
-  "end": 32.78
+  "start": 37.053,
+  "end": 52.971
  },
  {
   "text": "Picture a dog on a stretchy lead, with the door open. The dog wants to be outside, so it runs. But the further it goes, the harder the lead pulls, until the pull is exactly as strong as the dog. And there it stays.",
   "who": null,
-  "start": 33.38,
-  "end": 51.339
+  "start": 53.571,
+  "end": 71.531
  },
  {
   "text": "The crowding is the dog. The voltage is the lead.",
   "who": null,
-  "start": 51.939,
-  "end": 56.02
+  "start": 72.131,
+  "end": 76.212
  },
  {
   "text": "And it only takes a few. Fewer than one in ten thousand potassium ions have to leave before the pull is strong enough to hold all the others. So the cell now has a voltage, and it's still full of potassium.",
   "who": null,
-  "start": 56.62,
-  "end": 73.355
+  "start": 76.812,
+  "end": 93.547
  }
 ]
