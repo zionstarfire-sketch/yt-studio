@@ -5,7 +5,7 @@
 # downloads the Whisper models align.py uses (huggingface.co) and the RNNoise denoise model (raw.githubusercontent.com).
 set -e
 cd "$(dirname "$0")"
-python3 -c "import faster_whisper, soundfile, kokoro_onnx" 2>/dev/null || pip install -q faster-whisper soundfile kokoro-onnx
+python3 -c "import faster_whisper, soundfile, kokoro_onnx, av; assert int(av.__version__.split(chr(46))[0]) < 16" 2>/dev/null || pip install -q faster-whisper "av<16" soundfile kokoro-onnx  # newer av breaks faster-whisper 1.2
 
 # Whisper models: the default (MODEL in align.py) and the small one used for the boundary re-check (RESNAP_MODEL).
 model=$(sed -n 's/^MODEL = "\(.*\)".*/\1/p' align.py)
