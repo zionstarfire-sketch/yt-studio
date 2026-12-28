@@ -7,21 +7,29 @@ const CAST = [
   { n: 'ATLAS', c: '#33409c', d: '#232d77', ink: '#0d1033', line: '#c9ccf5', H: 690, r: 68, sh: 74, hp: 44, arm: [38, 31, 30], leg: [44, 34, 27], lean: 0 },
   { n: 'BABA MOSS', c: '#35854f', d: '#23613a', ink: '#0d2617', line: '#0d2617', H: 590, r: 66, sh: 48, hp: 38, arm: [25, 20, 18], leg: [33, 26, 21], lean: 46 },
   { n: 'ZUZU', c: '#f39c0b', d: '#c27800', ink: '#3b2000', line: '#3b2000', H: 420, r: 66, sh: 34, hp: 27, arm: [19, 16, 15], leg: [26, 21, 18], lean: 0 }];
-function limb(p, w, col) { g.fillStyle = col; for (let i = 0; i < 2; i++) { const a = p[i], b = p[i + 1], ra = w[i], rb = w[i + 1], n = Math.atan2(b[1] - a[1], b[0] - a[0]) + Math.PI / 2, c = Math.cos(n), s = Math.sin(n); g.beginPath(); g.moveTo(a[0] + c * ra, a[1] + s * ra); g.lineTo(b[0] + c * rb, b[1] + s * rb); g.arc(b[0], b[1], rb, n, n + Math.PI, true); g.lineTo(a[0] - c * ra, a[1] - s * ra); g.arc(a[0], a[1], ra, n + Math.PI, n + 2 * Math.PI, true); g.fill(); } }
-/* idle with weight: breathing, hips settling from one leg to the other, head following late */
+/* a limb is one tapered curve through its middle point: no elbow or knee corner */
+function hose(p, w, col, soft = .82) {
+  const [a, m, b] = p, c = [a[0] + (b[0] - a[0]) / 2 + (m[0] - (a[0] + b[0]) / 2) * 2 * soft, a[1] + (b[1] - a[1]) / 2 + (m[1] - (a[1] + b[1]) / 2) * 2 * soft], L = [], R = [], N = 28;
+  for (let i = 0; i <= N; i++) { const u = i / N, v = 1 - u, x = v * v * a[0] + 2 * u * v * c[0] + u * u * b[0], y = v * v * a[1] + 2 * u * v * c[1] + u * u * b[1], dx = v * (c[0] - a[0]) + u * (b[0] - c[0]), dy = v * (c[1] - a[1]) + u * (b[1] - c[1]), n = Math.hypot(dx, dy) || 1;
+    const r = u < .5 ? w[0] + (w[1] - w[0]) * u * 2 : w[1] + (w[2] - w[1]) * (u - .5) * 2; L.push([x - dy / n * r, y + dx / n * r]); R.push([x + dy / n * r, y - dx / n * r]); }
+  g.fillStyle = col; g.beginPath(); L.forEach((q, i) => i ? g.lineTo(...q) : g.moveTo(...q)); R.reverse().forEach(q => g.lineTo(...q)); g.closePath(); g.fill();
+  for (const [q, r] of [[a, w[0]], [b, w[2]]]) { g.beginPath(); g.arc(q[0], q[1], r, 0, 7); g.fill(); }
+}
+/* flowing idle: a wave that starts at the hips and arrives later in the chest, head and hands */
 function body(f, x, y, t, ph, mouth) {
-  const H = f.H, b = Math.sin(t * 2.3 + ph), sw = Math.sin(t * 1.15 + ph), late = Math.sin(t * 2.3 + ph - .7), sx = sw * 10;
-  const hipY = y - H * .43 + b * 3, hipX = x + sx, neck = [x + sx * .55 + f.lean, y - H + f.r * 2 + 26 + b * 6 + f.lean * .5], head = [neck[0] + 4 + f.lean * .35, neck[1] - f.r - 4 + late * 3];
+  const H = f.H, wave = lag => Math.sin(t * 2.2 + ph - lag), sway = lag => Math.sin(t * 1.1 + ph - lag * .6), col = f.c;
+  const hip = [x + sway(0) * 18, y - H * .43 + wave(0) * 7], chestY = y - H + f.r * 2 + 30 + wave(.6) * 9, chest = [x + sway(.6) * 13 + f.lean * .8, chestY + f.sh * .7 + f.lean * .4];
+  const neck = [chest[0] + sway(.9) * 4 + f.lean * .25, chest[1] - f.sh * .8], head = [neck[0] + 6 + f.lean * .3 + sway(1.3) * 7, neck[1] - f.r - 2 + wave(1.3) * 6];
   g.fillStyle = 'rgba(90,60,20,.13)'; g.beginPath(); g.ellipse(x + f.lean * .3, y + 6, f.sh * 2.3, 17, 0, 0, 7); g.fill();
-  const leg = (s, col) => { const foot = [x + s * (f.hp + 26), y - f.leg[2]], hip = [hipX + s * f.hp * .42, hipY], knee = [(hip[0] + foot[0]) / 2 + s * 8 + f.lean * .25, (hip[1] + foot[1]) / 2 + 4]; limb([hip, knee, foot], f.leg, col); limb([foot, [foot[0] + 16, foot[1] + 2], [foot[0] + 30, foot[1] + 3]], [f.leg[2], f.leg[2] * .92, f.leg[2] * .8], col); };
-  const arm = (s, col) => { const sh = [neck[0] - f.lean * .12 + s * f.sh * .7, neck[1] + f.arm[0] + 14 - b * 2], el = [sh[0] + s * (18 + f.arm[0] * .5) - late * s * 3, sh[1] + H * .155], ha = [el[0] + s * 3 + 14, el[1] + H * .14 + late * 5]; limb([sh, el, ha], f.arm, col); g.fillStyle = col; g.beginPath(); g.arc(ha[0], ha[1] + 6, f.arm[2] * 1.25, 0, 7); g.fill(); };
-  arm(-1, f.d); leg(-1, f.d);
-  // torso: one smooth tapered mass from the chest to the hips
-  const R = f.sh * .84 + b * 2, chest = [neck[0] - f.lean * .12, neck[1] + R * .92 + 6];
-  { const A = chest, B = [hipX, hipY], ra = R, rb = f.hp, n = Math.atan2(B[1] - A[1], B[0] - A[0]) + Math.PI / 2, c = Math.cos(n), s = Math.sin(n); g.fillStyle = f.c; g.beginPath(); g.moveTo(A[0] + c * ra, A[1] + s * ra); g.quadraticCurveTo((A[0] + B[0]) / 2 + c * rb * .9, (A[1] + B[1]) / 2 + s * rb * .9, B[0] + c * rb, B[1] + s * rb); g.arc(B[0], B[1], rb, n, n + Math.PI, true); g.quadraticCurveTo((A[0] + B[0]) / 2 - c * rb * .9, (A[1] + B[1]) / 2 - s * rb * .9, A[0] - c * ra, A[1] - s * ra); g.arc(A[0], A[1], ra, n + Math.PI, n + 2 * Math.PI, true); g.fill(); }
-  leg(1, f.c); arm(1, f.c);
-  limb([[neck[0], neck[1] + 20], [neck[0] + 2, neck[1]], head], [f.r * .34, f.r * .32, f.r * .4], f.c);
-  g.fillStyle = f.c; g.beginPath(); g.arc(head[0], head[1], f.r, 0, 7); g.fill();
+  const arm = s => { const sh = [chest[0] + s * f.sh * .5, chest[1] - f.sh * .25], ha = [chest[0] + s * (f.sh + 44) + sway(2) * 16 + wave(1.8) * s * 9 + 8, sh[1] + H * .29 + wave(2) * 12]; const el = [(sh[0] + ha[0]) / 2 + s * 26 - sway(1.4) * 6, (sh[1] + ha[1]) / 2 - 8]; hose([sh, el, ha], [f.arm[0] * 1.05, f.arm[1], f.arm[2] * .95], col); };
+  const leg = s => { const top = [hip[0] + s * f.hp * .34, hip[1]], foot = [x + s * (f.hp + 32), y - f.leg[2]], knee = [(top[0] + foot[0]) / 2 + s * 9 + f.lean * .2 + wave(.3) * 3, (top[1] + foot[1]) / 2]; hose([top, knee, foot], [f.leg[0], f.leg[1], f.leg[2]], col); hose([foot, [foot[0] + 17, foot[1] + 1], [foot[0] + 34, foot[1] + 4]], [f.leg[2], f.leg[2] * .9, f.leg[2] * .72], col); };
+  arm(-1); leg(-1); leg(1);
+  // one continuous spine from hips through chest into the neck
+  const R = f.sh * .72 + wave(.4) * 2.5, mid = [(hip[0] + chest[0]) / 2 - f.lean * .25 + sway(.3) * 5, (hip[1] + chest[1]) / 2];
+  hose([hip, mid, chest], [f.hp, (f.hp + R) * .46, R], col, 1);
+  hose([chest, [(chest[0] + neck[0]) / 2, (chest[1] + neck[1]) / 2], head], [R * .8, f.r * .34, f.r * .36], col, 1);
+  arm(1);
+  g.fillStyle = col; g.beginPath(); g.arc(head[0], head[1], f.r, 0, 7); g.fill();
   draw(g, head[0] + f.r * .2, head[1] + f.r * .4, f.r, mouth, f.ink, f.line);
 }
 /* what each one "says": syllables with pauses */
