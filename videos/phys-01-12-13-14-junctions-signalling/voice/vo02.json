@@ -6,44 +6,44 @@
   "end": 5.714
  },
  {
-  "text": "The lining of your gut is one single layer of cells. On one side there's food and bacteria, and on the other side there's your blood. So something has to seal the gaps.",
+  "text": "The lining of your gut is one single layer of cells. On one side there's food and bacteria, and on the other side there's your blood. So something has to seal the gaps, and something has to hold the sheet together. The structures that do it are called cell junctions. They're the places where one cell is joined to the next.",
   "who": null,
   "start": 6.314,
-  "end": 19.784
+  "end": 31.212
  },
  {
   "text": "Think of the zip on a plastic food bag. Near the top of every cell, proteins from two neighbours meet and zip together, all the way around. That's called a tight junction, and the main proteins are the claudins.",
   "who": null,
-  "start": 20.384,
-  "end": 36.302
+  "start": 31.812,
+  "end": 47.731
  },
  {
   "text": "So anything crossing your gut has two choices. It can go between the cells, if the zip lets it past. Or it can go through a cell, in one side and out the other, and then the cell is in charge, because it owns the channels and the pumps.",
   "who": null,
-  "start": 36.902,
-  "end": 56.902
+  "start": 48.331,
+  "end": 68.331
  },
  {
   "text": "And not every zip is closed equally tightly. In the first part of the kidney tubule they're loose, because it has to take back a huge amount of salt and water. In your bladder they're very tight. Why would the bladder need that?",
   "who": null,
-  "start": 57.502,
-  "end": 75.053
+  "start": 68.931,
+  "end": 86.482
  },
  {
   "pause": true,
-  "start": 75.853,
-  "end": 78.853
+  "start": 87.282,
+  "end": 90.282
  },
  {
   "text": "Because it stores urine for hours. If the zips were loose, what your kidneys had just thrown away would seep straight back into your blood.",
   "who": null,
-  "start": 78.853,
-  "end": 89.057
+  "start": 90.282,
+  "end": 100.486
  },
  {
   "text": "So could cholera be opening the zips? It's a fair guess, but that isn't the main problem here. The zips are mostly holding.",
   "who": null,
-  "start": 89.657,
-  "end": 99.045
+  "start": 101.086,
+  "end": 110.473
  }
 ]

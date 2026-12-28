@@ -1,43 +1,37 @@
 [
  {
-  "text": "Most of the exam wording you already have, so here are the few names that are left.",
+  "text": "You already have most of the exam wording, so here are the few names that are left.",
   "who": null,
   "start": 0.0,
   "end": 6.939
  },
  {
-  "text": "Going between cells is the paracellular route, and going through them is transcellular. Desmosomes use cadherins, and antibodies against one of them, desmoglein, cause pemphigus vulgaris. Gap junctions are made of connexins.",
+  "text": "Going between cells is called the paracellular route, and going through them is transcellular.",
   "who": null,
   "start": 7.539,
-  "end": 20.6
- },
- {
-  "text": "Cholera toxin blocks the GTPase activity of Gs alpha, and the channel that stays open is called CFTR.",
-  "who": null,
-  "start": 21.2,
-  "end": 28.547
+  "end": 13.253
  },
  {
   "text": "The Goldman equation is the one that adds up all the votes. When a cell becomes less negative, we say it's depolarised. When it becomes more negative, it's hyperpolarised. Low blood potassium is called hypokalaemia, and it hyperpolarises the resting cell.",
   "who": null,
-  "start": 29.147,
-  "end": 45.882
+  "start": 13.853,
+  "end": 30.588
  },
  {
-  "text": "One last question, the kind they like. Another patient's kidneys have failed, and their potassium has gone up to seven and a half. Is the resting cell more negative, or less?",
+  "text": "And this is how they ask about the resting potential. Another patient's kidneys have failed, and their potassium has gone up to seven and a half. Is the resting cell more negative, or less?",
   "who": null,
-  "start": 46.482,
-  "end": 59.135
+  "start": 31.188,
+  "end": 45.065
  },
  {
   "pause": true,
-  "start": 59.935,
-  "end": 64.935
+  "start": 45.865,
+  "end": 50.865
  },
  {
   "text": "Less. The crowding outside went up, so the ratio is smaller, and the lead goes slack. That brings the heart cells closer to firing, and then their sodium channels start to lock. That's why high potassium is an emergency.",
   "who": null,
-  "start": 64.935,
-  "end": 80.853
+  "start": 50.865,
+  "end": 66.784
  }
 ]

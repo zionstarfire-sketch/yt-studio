@@ -6,6 +6,7 @@
 **Voice:** the owner records it once (read from `voice/RECORD.md`), for YouTube and Spotify. Every picture is described in words, so nothing depends on the screen.
 **Clips:** Flow 01 cloudy stream · 02 cobblestone cells · 03 tunnels between cells · 04 one receptor, signal multiplying · 05 radio mast. **3D:** A the three junctions · B the G-protein switch · C the Gq pathway · D the switch jammed by cholera toxin.
 **3D/2D for topics 15–16:** all 2D drawings (dog on a stretchy lead, ladder of tens, ballot box, battery).
+**Six questions per topic (owner, 28 Dec 2026):** what it is · what it's for · how it works · what comes out of it · where you meet it in real life · how exams ask it. They run inside the story, never read out as headings.
 **The one thing it teaches:** one broken switch drains this man, first of water and then of potassium, and each loss explains what you see at the bedside.
 
 ---
@@ -21,7 +22,7 @@
 
 ## VO02 · First guess: the wall is leaking
 > Let's start with the obvious guess. Maybe water is getting out between the cells.
-> The lining of your gut is one single layer of cells. On one side there's food and bacteria, and on the other side there's your blood. So something has to seal the gaps.
+> The lining of your gut is one single layer of cells. On one side there's food and bacteria, and on the other side there's your blood. So something has to seal the gaps, and something has to hold the sheet together. The structures that do it are called cell junctions. They're the places where one cell is joined to the next.
 > Think of the zip on a plastic food bag. Near the top of every cell, proteins from two neighbours meet and zip together, all the way around. That's called a tight junction, and the main proteins are the claudins.
 > So anything crossing your gut has two choices. It can go between the cells, if the zip lets it past. Or it can go through a cell, in one side and out the other, and then the cell is in charge, because it owns the channels and the pumps.
 > And not every zip is closed equally tightly. In the first part of the kidney tubule they're loose, because it has to take back a huge amount of salt and water. In your bladder they're very tight. Why would the bladder need that?
@@ -45,9 +46,10 @@
 **On screen:** 3D A desmosome · sheet of skin cells splitting between cells | lifting off the base · guess 2 crossed out · "they're doing it themselves".
 
 ## VO04 · Who told them to?
-> And it isn't one cell doing it. It's millions of them. So something must be telling them to.
+> And it isn't one cell doing it. It's millions of them. So something must be telling them to. That's what we mean by cell signalling. A cell sends out a message, and the message changes what a cell does. Without it, your body would be trillions of cells all doing their own thing.
 > Some cells can pass a message straight to the cell next door. They have tiny tunnels between them, called gap junctions, made of proteins called connexins. Charge can run through the tunnels, and so can small molecules. That's how your heart muscle beats together. One cell fires, and the next one gets it directly.
 > That gives us our first core point. Tight junctions seal, desmosomes hold, and gap junctions share. If you know those three verbs, you know what each one is for, and you can work out what goes wrong when it breaks.
+> In the exam, they'll usually describe the patient and leave out the name. Soft blisters that burst, and antibodies against desmoglein, which is one of those cadherins. Which junction has failed? The desmosome, and the disease is pemphigus vulgaris.
 > But most messages have to travel, and what changes is how far.
 > If I write a note to myself, that's a cell releasing something that acts back on itself. We call that autocrine.
 > If I speak to the people in this room, that's paracrine. The message reaches the neighbours and no further. When a mosquito bites you, the histamine that makes the skin around it red is doing that.
@@ -59,13 +61,14 @@
 ## VO05 · Everyone hears it, who listens?
 > But that gives us a problem. If a hormone reaches every cell, why doesn't every cell react?
 > *(pause 3 seconds)*
-> Because a cell can only hear a message if it has the right receiver. We call it a receptor. If a cell doesn't have the receptor, then for that cell the message doesn't exist.
+> Because a cell can only hear a message if it has the right receiver. We call it a receptor. It's a protein that one particular messenger fits, and its job is to pass the message into the cell. If a cell doesn't have the receptor, then for that cell the message doesn't exist.
 > And it goes further than that. The receptor even decides what the message means. Take adrenaline. When you're frightened, the vessels in your skin get narrower, and the vessels in the muscles of your legs get wider. It's the same adrenaline, at the same moment.
 > So how can it do two opposite things?
 > *(pause 4 seconds)*
 > The two vessels have different receptors. In the skin it's mostly one called alpha one, and in the leg muscles it's one called beta two. Adrenaline presses both of them, and each one is wired to do something different on the inside.
 > So a receptor is like a button on the outside of a building. The person pressing it doesn't choose what happens. The wiring does.
 > So here's the second core point. We name a message by how far it travels, autocrine, paracrine, neural or endocrine. But it's the receptor that decides which cell hears it, and what it means.
+> Exams ask this in two ways. They describe how far a message travels, and you give the name. Or they ask how one hormone can do opposite things in two places, and the answer is that the receptors are different.
 
 **On screen:** radio waves over many cells, one lights up · skin vessel narrows | leg vessel widens · a button on a wall with wires going in.
 
@@ -132,6 +135,7 @@
 > *(pause 3 seconds)*
 > Hours. So in a sudden, severe allergic reaction, a steroid can't rescue anybody in the first few minutes, and adrenaline can. You don't have to memorise that. It comes straight from where the receptor is.
 > Third core point. A G protein is on while it holds GTP, and it turns itself off by cutting the GTP to GDP. Gs raises cyclic AMP, Gi lowers it, and Gq raises calcium.
+> And the exam loves toxins here. They name one and ask what happens to cyclic AMP. With cholera and with whooping cough, it goes up. If they want to know exactly what cholera blocks, it's the GTPase on the alpha part of Gs, and the chloride channel left open is called CFTR.
 
 **On screen:** one time line: milliseconds (channel) · seconds (G protein) · minutes to hours (enzyme) · hours to days (genes).
 
@@ -160,11 +164,13 @@
 > Now a healthy cell. A hundred and forty inside, four outside. That's thirty-five times. So where should the voltage be?
 > *(pause 4 seconds)*
 > Somewhere between sixty-one and a hundred and twenty-two. If you do the sum, it's ninety-four. And it was positive charge that left, so the inside is negative. Minus ninety-four millivolts.
-> You've just used the Nernst equation, and that's our fourth core point. It gives you the voltage that exactly balances one ion's crowding. It's sixty-one, times the log of outside over inside, for an ion with one positive charge.
+> You've just used the Nernst equation, and that's our fourth core point. It gives you the equilibrium potential, which is the voltage that exactly balances one ion's crowding. It's sixty-one, times the log of outside over inside, for an ion with one positive charge.
+> It's useful because it tells you what voltage each ion is pulling for. In the exam they'll give you two concentrations and ask for the voltage, or only for the sign. So do the ratio first, see which tens it falls between, and then ask which way the positive charge went.
 
 **On screen:** 2D ladder of tens: ×10 = 61, ×100 = 122 · 140 ÷ 4 = 35 lands on the ladder at 94 · the equation written under it.
 
 ## VO15 · Who gets the vote?
+> That's potassium on its own. The real voltage of a cell that's just sitting there is called the resting membrane potential. And a cell keeps it for the same reason you keep your phone charged, so that it's ready the moment it's needed.
 > But if you put a fine electrode inside a real muscle fibre, you don't read minus ninety-four. You read about minus ninety. In a typical nerve cell it's about minus seventy. So something is pulling it up. Which ion would do that?
 > *(pause 3 seconds)*
 > Sodium. It's crowded outside, about ten times more, so it wants to come in, and it would like the inside to be plus sixty-one.
@@ -194,11 +200,10 @@
 **On screen:** two rows of pictures: gut chain, then muscle chain, one link at a time.
 
 ## VO18 · The exam version
-> Most of the exam wording you already have, so here are the few names that are left.
-> Going between cells is the paracellular route, and going through them is transcellular. Desmosomes use cadherins, and antibodies against one of them, desmoglein, cause pemphigus vulgaris. Gap junctions are made of connexins.
-> Cholera toxin blocks the GTPase activity of Gs alpha, and the channel that stays open is called CFTR.
+> You already have most of the exam wording, so here are the few names that are left.
+> Going between cells is called the paracellular route, and going through them is transcellular.
 > The Goldman equation is the one that adds up all the votes. When a cell becomes less negative, we say it's depolarised. When it becomes more negative, it's hyperpolarised. Low blood potassium is called hypokalaemia, and it hyperpolarises the resting cell.
-> One last question, the kind they like. Another patient's kidneys have failed, and their potassium has gone up to seven and a half. Is the resting cell more negative, or less?
+> And this is how they ask about the resting potential. Another patient's kidneys have failed, and their potassium has gone up to seven and a half. Is the resting cell more negative, or less?
 > *(pause 5 seconds)*
 > Less. The crowding outside went up, so the ratio is smaller, and the lead goes slack. That brings the heart cells closer to firing, and then their sodium channels start to lock. That's why high potassium is an emergency.
 
@@ -238,6 +243,15 @@
 - Dodd A et al. Evidence update for the treatment of anaphylaxis. Resuscitation 2021;163:86–96. PMID: 33895231
 - Choo KJL et al. Glucocorticoids for the treatment of anaphylaxis. Cochrane Database Syst Rev 2012;(4):CD007596. PMID: 22513951
 - GBD 2021 Diarrhoeal Diseases Collaborators. Lancet Infect Dis 2025;25(5):519–536. PMID: 39708822 (oral rehydration and the fall in deaths)
+
+## Six-question check (topic × question → section)
+| Topic | What it is | What it's for | How it works | End result | Real life | Exam |
+|---|---|---|---|---|---|---|
+| 12 Junctions | VO02 | VO02 (seal, hold) | VO02 zip, VO03 rivet, VO04 tunnel | VO02–03 what gets through, what tears | bladder, pemphigus, heart | VO04 |
+| 13 Signalling | VO04 | VO04 | VO04 note, room, phone, radio | VO05 who reacts, and how | mosquito bite, fright | VO05 |
+| 14 Receptors, second messengers | VO05, VO07 | VO05, VO07 (whisper to shout) | VO06–07 switch, timer, cyclic AMP | VO07 a little water, then it stops | cholera, whooping cough, insulin, allergy | VO11 |
+| 15 Nernst | VO14 | VO14 | VO13 dog and lead | VO14 −94 mV | VO16 low potassium | VO14 |
+| 16 Resting potential | VO15 | VO15 (ready to fire) | VO15 votes, pump | VO15 −90 / −70 mV | VO12, VO16 weak legs | VO18 |
 
 ## For the owner to check (MBBS)
 Every fact is from the version checked against PubMed on 24 Dec 2026 (`factcheck.md`, 38 claims), except the four marked NEW.

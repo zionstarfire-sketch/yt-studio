@@ -1,50 +1,56 @@
 [
  {
-  "text": "And it isn't one cell doing it. It's millions of them. So something must be telling them to.",
+  "text": "And it isn't one cell doing it. It's millions of them. So something must be telling them to. That's what we mean by cell signalling. A cell sends out a message, and the message changes what a cell does. Without it, your body would be trillions of cells all doing their own thing.",
   "who": null,
   "start": 0.0,
-  "end": 7.347
+  "end": 21.633
  },
  {
   "text": "Some cells can pass a message straight to the cell next door. They have tiny tunnels between them, called gap junctions, made of proteins called connexins. Charge can run through the tunnels, and so can small molecules. That's how your heart muscle beats together. One cell fires, and the next one gets it directly.",
   "who": null,
-  "start": 7.947,
-  "end": 29.988
+  "start": 22.233,
+  "end": 44.273
  },
  {
   "text": "That gives us our first core point. Tight junctions seal, desmosomes hold, and gap junctions share. If you know those three verbs, you know what each one is for, and you can work out what goes wrong when it breaks.",
   "who": null,
-  "start": 30.588,
-  "end": 46.914
+  "start": 44.873,
+  "end": 61.2
+ },
+ {
+  "text": "In the exam, they'll usually describe the patient and leave out the name. Soft blisters that burst, and antibodies against desmoglein, which is one of those cadherins. Which junction has failed? The desmosome, and the disease is pemphigus vulgaris.",
+  "who": null,
+  "start": 61.8,
+  "end": 77.718
  },
  {
   "text": "But most messages have to travel, and what changes is how far.",
   "who": null,
-  "start": 47.514,
-  "end": 52.412
+  "start": 78.318,
+  "end": 83.216
  },
  {
   "text": "If I write a note to myself, that's a cell releasing something that acts back on itself. We call that autocrine.",
   "who": null,
-  "start": 53.012,
-  "end": 61.584
+  "start": 83.816,
+  "end": 92.388
  },
  {
   "text": "If I speak to the people in this room, that's paracrine. The message reaches the neighbours and no further. When a mosquito bites you, the histamine that makes the skin around it red is doing that.",
   "who": null,
-  "start": 62.184,
-  "end": 76.878
+  "start": 92.988,
+  "end": 107.682
  },
  {
   "text": "If I phone one person, that's a nerve. It has one private line to one cell, and the message gets there in milliseconds.",
   "who": null,
-  "start": 77.478,
-  "end": 86.865
+  "start": 108.282,
+  "end": 117.669
  },
  {
   "text": "And if I go on the radio, that's a hormone. It goes out in the blood, and every cell in the body gets it.",
   "who": null,
-  "start": 87.465,
-  "end": 97.261
+  "start": 118.269,
+  "end": 128.065
  }
 ]

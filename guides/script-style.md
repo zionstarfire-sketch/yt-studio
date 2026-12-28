@@ -17,7 +17,10 @@ The owner, twice: *"those scripts are too flat"* and *"it sounds like reading a 
 
 10. **Five topics per video, one story (owner, 28 Dec 2026, from video 7).** Take five neighbouring topics only if ONE problem or patient can carry all of them, and say near the start which five are coming. About 3,400–3,700 spoken words, 20–21 min. If a topic doesn't fit the story, give it to the next video instead of bolting it on. Judge it by the retention graph of video 7 against videos 4–6.
 11. **Say the core point (owner, 28 Dec 2026).** Each topic ends with one signposted line: "That's our first core point…", 1–3 sentences a student could write down word for word, including the formal name. It appears on screen as a yellow CORE card (n of 5) with the topic's name. The close counts all five again.
-12. **Never just a voice (owner, 28 Dec 2026).** Every page needs a drawing, 3D or clip that shows what's being said, not only words. Text without a picture may stand for at most 4 seconds. `node tools/check.js <scene.html>` lists every longer stretch as BARE: fix them all before rendering.
+12. **Six questions for every topic (owner, 28 Dec 2026).** Each topic must answer all six, in this order, inside the story and without losing the easy tone:
+    **(1) Definition** what it is, in one plain sentence · **(2) Purpose** why the body needs it · **(3) Mechanism** how it works, as cause and effect · **(4) End result** what comes out of it · **(5) Real world** a patient, a drug or something they've seen · **(6) Exam** how it gets asked, and how to spot the answer.
+    Never read the six out as headings. The definition comes right after the question that makes them want it (this replaces "names come last" in rule 7 for the topic's own name). The core point follows (5), then the exam line closes the topic. Before publishing, fill in a 5 × 6 table in the script's notes; an empty box means a line is missing.
+13. **Never just a voice (owner, 28 Dec 2026).** Every page needs a drawing, 3D or clip that shows what's being said, not only words. Text without a picture may stand for at most 4 seconds. `node tools/check.js <scene.html>` lists every longer stretch as BARE: fix them all before rendering.
 
 **Final check:** read only the first line of each section. Do they tell the story by themselves?
 

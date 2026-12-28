@@ -29,9 +29,15 @@
   "end": 58.653
  },
  {
-  "text": "You've just used the Nernst equation, and that's our fourth core point. It gives you the voltage that exactly balances one ion's crowding. It's sixty-one, times the log of outside over inside, for an ion with one positive charge.",
+  "text": "You've just used the Nernst equation, and that's our fourth core point. It gives you the equilibrium potential, which is the voltage that exactly balances one ion's crowding. It's sixty-one, times the log of outside over inside, for an ion with one positive charge.",
   "who": null,
   "start": 59.253,
-  "end": 75.171
+  "end": 77.212
+ },
+ {
+  "text": "It's useful because it tells you what voltage each ion is pulling for. In the exam they'll give you two concentrations and ask for the voltage, or only for the sign. So do the ratio first, see which tens it falls between, and then ask which way the positive charge went.",
+  "who": null,
+  "start": 77.812,
+  "end": 98.629
  }
 ]

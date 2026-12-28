@@ -1,37 +1,43 @@
 [
  {
-  "text": "But if you put a fine electrode inside a real muscle fibre, you don't read minus ninety-four. You read about minus ninety. In a typical nerve cell it's about minus seventy. So something is pulling it up. Which ion would do that?",
+  "text": "That's potassium on its own. The real voltage of a cell that's just sitting there is called the resting membrane potential. And a cell keeps it for the same reason you keep your phone charged, so that it's ready the moment it's needed.",
   "who": null,
   "start": 0.0,
-  "end": 17.143
+  "end": 17.551
+ },
+ {
+  "text": "But if you put a fine electrode inside a real muscle fibre, you don't read minus ninety-four. You read about minus ninety. In a typical nerve cell it's about minus seventy. So something is pulling it up. Which ion would do that?",
+  "who": null,
+  "start": 18.151,
+  "end": 35.294
  },
  {
   "pause": true,
-  "start": 17.943,
-  "end": 20.943
+  "start": 36.094,
+  "end": 39.094
  },
  {
   "text": "Sodium. It's crowded outside, about ten times more, so it wants to come in, and it would like the inside to be plus sixty-one.",
   "who": null,
-  "start": 20.943,
-  "end": 30.739
+  "start": 39.094,
+  "end": 48.89
  },
  {
   "text": "So think of it as a vote. Each ion pulls towards its own number, but what gives it votes is how easily it gets through the membrane. At rest there are lots of open channels for potassium and hardly any for sodium. Potassium has about a hundred votes, and sodium has one.",
   "who": null,
-  "start": 31.339,
-  "end": 52.563
+  "start": 49.49,
+  "end": 70.714
  },
  {
   "text": "And the pump? It throws three sodium out and brings two potassium in, and it burns ATP to do that. It only adds a few millivolts by itself. Its real job is to keep the crowding there. It charges the battery.",
   "who": null,
-  "start": 53.163,
-  "end": 69.898
+  "start": 71.314,
+  "end": 88.049
  },
  {
   "text": "So this is the fifth core point. The resting membrane potential sits close to potassium's number, because the resting membrane is most permeable to potassium. Change the potassium outside, and you change the whole cell.",
   "who": null,
-  "start": 70.498,
-  "end": 84.784
+  "start": 88.649,
+  "end": 102.935
  }
 ]

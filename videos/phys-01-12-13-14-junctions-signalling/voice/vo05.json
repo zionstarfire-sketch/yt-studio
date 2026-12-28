@@ -11,44 +11,50 @@
   "end": 10.739
  },
  {
-  "text": "Because a cell can only hear a message if it has the right receiver. We call it a receptor. If a cell doesn't have the receptor, then for that cell the message doesn't exist.",
+  "text": "Because a cell can only hear a message if it has the right receiver. We call it a receptor. It's a protein that one particular messenger fits, and its job is to pass the message into the cell. If a cell doesn't have the receptor, then for that cell the message doesn't exist.",
   "who": null,
   "start": 10.739,
-  "end": 24.616
+  "end": 32.371
  },
  {
   "text": "And it goes further than that. The receptor even decides what the message means. Take adrenaline. When you're frightened, the vessels in your skin get narrower, and the vessels in the muscles of your legs get wider. It's the same adrenaline, at the same moment.",
   "who": null,
-  "start": 25.216,
-  "end": 43.584
+  "start": 32.971,
+  "end": 51.339
  },
  {
   "text": "So how can it do two opposite things?",
   "who": null,
-  "start": 44.184,
-  "end": 47.449
+  "start": 51.939,
+  "end": 55.204
  },
  {
   "pause": true,
-  "start": 48.249,
-  "end": 52.249
+  "start": 56.004,
+  "end": 60.004
  },
  {
   "text": "The two vessels have different receptors. In the skin it's mostly one called alpha one, and in the leg muscles it's one called beta two. Adrenaline presses both of them, and each one is wired to do something different on the inside.",
   "who": null,
-  "start": 52.249,
-  "end": 69.392
+  "start": 60.004,
+  "end": 77.147
  },
  {
   "text": "So a receptor is like a button on the outside of a building. The person pressing it doesn't choose what happens. The wiring does.",
   "who": null,
-  "start": 69.992,
-  "end": 79.788
+  "start": 77.747,
+  "end": 87.543
  },
  {
   "text": "So here's the second core point. We name a message by how far it travels, autocrine, paracrine, neural or endocrine. But it's the receptor that decides which cell hears it, and what it means.",
   "who": null,
-  "start": 80.388,
-  "end": 94.265
+  "start": 88.143,
+  "end": 102.02
+ },
+ {
+  "text": "Exams ask this in two ways. They describe how far a message travels, and you give the name. Or they ask how one hormone can do opposite things in two places, and the answer is that the receptors are different.",
+  "who": null,
+  "start": 102.62,
+  "end": 118.947
  }
 ]
