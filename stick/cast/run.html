@@ -1,0 +1,76 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas><script type="module">
+import { fighter } from './rig.js';
+import { at as mouthAt } from './mouth.js';
+const out = document.getElementById('c').getContext('2d'), buf = document.createElement('canvas'); buf.width = 1080; buf.height = 1920; const g = buf.getContext('2d');
+const bg = new Image(); bg.src = '../assets/harbour.png'; await bg.decode();
+const clamp = x => Math.min(1, Math.max(0, x)), lerp = (a, b, k) => a + (b - a) * k, inv = (a, b, t) => clamp((t - a) / (b - a)), io = k => k * k * (3 - 2 * k), out3 = k => 1 - (1 - k) ** 3;
+const rnd = i => { const v = Math.sin(i * 91.7 + 13.3) * 43758.5; return v - Math.floor(v); };
+const GY = 1650, SC = .85, H = 640 * SC, CYCLE = .54, SPEED = 1350, GO = .72, PLANT = 3.0, LEAP = 3.18;
+const speed = t => SPEED * io(inv(GO, GO + .4, t)) * (1 - .35 * inv(3.6, 4.4, t));
+const DIST = (() => { const a = [0]; for (let i = 1; i <= 600; i++) a.push(a[i - 1] + speed(i / 100) / 100); return t => { const i = clamp(t / 6) * 600, j = Math.min(599, Math.floor(i)); return lerp(a[j], a[j + 1], i - j); }; })();
+/* one leg through a full cycle: [phase, foot x from the body, foot height]. The other leg runs half a cycle behind. */
+const LEG = [[0, .20, .015], [.12, .04, 0], [.25, -.15, 0], [.37, -.31, .07], [.5, -.34, .25], [.62, -.17, .31], [.75, .08, .23], [.87, .28, .13]];
+function leg(ph) { ph = ((ph % 1) + 1) % 1; const n = LEG.length; let i = n - 1; while (LEG[i][0] > ph) i--; const u = (ph - LEG[i][0]) / .125 > 1 ? 1 : (ph - LEG[i][0]) / ((LEG[(i + 1) % n][0] || 1) - LEG[i][0]);
+  return [1, 2].map(k => { const p0 = LEG[(i + n - 1) % n][k], p1 = LEG[i][k], p2 = LEG[(i + 1) % n][k], p3 = LEG[(i + 2) % n][k]; return .5 * (2 * p1 + (p2 - p0) * u + (2 * p0 - 5 * p1 + 4 * p2 - p3) * u * u + (3 * p1 - p0 - 3 * p2 + p3) * u * u * u); }); }
+function run(ph) {
+  const hy = .447 - .042 * Math.cos(4 * Math.PI * (ph - .12)), nod = .012 * Math.cos(4 * Math.PI * (ph - .2)), hip = [0, hy], chest = [.14, hy + .205], head = [.265 + nod, hy + .33 - nod];
+  const arm = s => [chest[0] - .03 + .2 * s, chest[1] - .15 + .15 * s * s + .06 * s], s = -Math.cos(2 * Math.PI * ph);
+  const a = leg(ph), b = leg(ph + .5);
+  return { hip, chest, head, hf: arm(s), hb: arm(-s), ff: [a[0], Math.max(0, a[1])], fb: [b[0], Math.max(0, b[1])], ef: 1, eb: 1, kf: -1, kb: -1 };
+}
+const K = o => ({ ef: 1, eb: 1, kf: -1, kb: -1, ...o });
+const CROUCH = K({ hip: [-.10, .27], chest: [.11, .37], head: [.25, .47], hf: [.22, .06], hb: [.06, .07], ff: [.06, 0], fb: [-.34, 0] });
+const READY = K({ hip: [-.11, .33], chest: [.11, .40], head: [.26, .49], hf: [.23, .08], hb: [.05, .09], ff: [.06, 0], fb: [-.36, 0] });
+const DRIVE = K({ hip: [.02, .42], chest: [.23, .55], head: [.37, .65], hf: [-.02, .48], hb: [.42, .60], ff: [.20, .20], fb: [-.33, .02] });
+const SINK = K({ hip: [-.02, .33], chest: [.10, .55], head: [.19, .70], hf: [-.16, .40], hb: [-.22, .46], ff: [.20, 0], fb: [-.20, .02] });
+const TUCK = K({ hip: [0, .55], chest: [.07, .80], head: [.12, .97], hf: [.25, .92], hb: [-.20, .86], ff: [.14, .30], fb: [-.10, .26] });
+const KICK = K({ hip: [0, .50], chest: [-.18, .67], head: [-.28, .82], hf: [-.34, .56], hb: [-.44, .80], ff: [.47, .48], fb: [-.10, .24], kf: -.25, kb: 1 });
+const blend = (a, b, k) => { const o = {}; for (const n in a) o[n] = Array.isArray(a[n]) ? a[n].map((v, j) => lerp(v, b[n][j], k)) : lerp(a[n], b[n], k); return o; };
+const cycle = t => (DIST(t) / (SPEED * CYCLE)) + .42;
+function pose(t) {
+  let p, y = 0;
+  if (t < .55) p = blend(CROUCH, READY, io(inv(.05, .5, t)));
+  else if (t < GO) p = blend(READY, CROUCH, out3(inv(.55, .68, t)));                                             // the dip before she goes
+  else if (t < .86) p = blend(CROUCH, DRIVE, out3(inv(GO, .86, t)));
+  else if (t < PLANT) p = blend(DRIVE, run(cycle(t)), io(inv(.86, 1.12, t)));
+  else if (t < LEAP) p = blend(run(cycle(PLANT)), SINK, out3(inv(PLANT, LEAP - .03, t)));
+  else if (t < 3.5) p = blend(SINK, TUCK, out3(inv(LEAP, 3.34, t)));
+  else p = blend(TUCK, KICK, out3(inv(3.5, 3.6, t)));
+  if (t > LEAP) y = 250 * out3(inv(LEAP, 3.55, t)) - 40 * inv(3.7, 4.4, t);
+  return { p: { ...p, joint: true }, y };
+}
+const mouth = [[0, 'rest'], [.55, 'grit'], [1.0, 'grit'], [3.0, 'grit'], [3.55, 'shout']];
+/* the world scrolls while she stays near the middle; nearer rows move faster */
+function layer(y0, h, off) { const x = -(((off % 2160) + 2160) % 2160); for (let i = 0; i < 4; i++) { const px = x + i * 1080; if (px > 1090 || px < -1090) continue; g.save(); if (i % 2) { g.translate(px + 1080, 0); g.scale(-1, 1); } else g.translate(px, 0); g.drawImage(bg, 0, y0, 1080, h, 0, y0, 1080, h + .8); g.restore(); } }
+/* paving stones drawn row by row, so nearer rows can move faster without smearing */
+function floor(d) {
+  g.fillStyle = '#b7a48d'; g.fillRect(-20, 1336, 1120, 600);
+  for (let r = 0, y = 1338; y < 1925; r++) { const h = 24 + r * 9, w = h * 2.5, k = .42 + .58 * (y + h / 2 - 1340) / (GY - 1340), off = d * k + rnd(r) * w, first = Math.floor(off / w) - 1;
+    for (let n = first; n < first + Math.ceil(1100 / w) + 3; n++) { const m = ((n % 40) + 40) % 40, x = n * w - off + (rnd(m * 13 + r) - .5) * w * .28, x2 = (n + 1) * w - off + (rnd((m + 1) % 40 * 13 + r) - .5) * w * .28, tone = rnd(m * 7 + r * 3);
+      g.fillStyle = `rgb(${228 + tone * 14},${214 + tone * 14},${193 + tone * 15})`; g.beginPath(); g.roundRect(x + 2.5, y + 2, x2 - x - 5, h - 4, h * .28); g.fill(); }
+    y += h; }
+}
+function scenery(d) { layer(0, 1232, d * .10); layer(1232, 108, d * .42); floor(d); }
+function puffs(t) { // one burst each time a foot strikes, carried away by the moving ground
+  for (let i = 0; i < 12; i++) { let t0 = GO; while (t0 < PLANT && cycle(t0) < 1 + i * .5) t0 += .01; const a = t - t0; if (t0 >= PLANT || a < 0 || a > .6) continue; const x = 520 + .12 * H - (DIST(t) - DIST(t0)); for (let k = 0; k < 9; k++) { g.fillStyle = `rgba(206,188,156,${.8 * (1 - a / .6)})`; g.beginPath(); g.arc(x + (rnd(i * 9 + k) - .5) * 130 - a * 90, GY - rnd(i * 7 + k) * 60 * a * 3, (10 + rnd(k + i) * 22) * (.6 + a * 2), 0, 7); g.fill(); } }
+  const a = t - GO; if (a > 0 && a < .9) for (let k = 0; k < 18; k++) { g.fillStyle = `rgba(206,188,156,${.85 * (1 - a / .9)})`; g.beginPath(); g.arc(360 - (DIST(t) - DIST(GO)) * .9 - rnd(k) * 260 * a, GY - rnd(k + 30) * 150 * a, (18 + rnd(k + 60) * 30) * (.6 + a), 0, 7); g.fill(); }
+}
+const CAM = [ /* [start, end, t -> cx, cy, zoom, roll] */
+  [0, .72, t => [560, 1455, lerp(1.75, 1.9, io(inv(0, .72, t))), 0]],
+  [.72, 2.02, t => [lerp(610, 540, io(inv(.72, 1.7, t))), 1420, lerp(1.6, 1.42, io(inv(.72, 1.9, t))), lerp(0, -.045, inv(.8, 1.6, t))]],
+  [2.02, 2.5, t => [600, 1650 - H * .74, 2.55 + .15 * inv(2.02, 2.5, t), -.09]],
+  [2.5, 3.18, t => [560, 1400, lerp(1.45, 1.55, inv(2.5, 3.18, t)), .02]],
+  [3.18, 4.5, t => [lerp(560, 600, inv(3.2, 4.4, t)), lerp(1330, 1140, out3(inv(3.18, 3.55, t))), lerp(1.3, 1.5, io(inv(3.55, 4.3, t))), lerp(0, -.12, out3(inv(3.18, 3.5, t)))]]];
+const shot = t => CAM.find(c => t >= c[0] && t < c[1]) || CAM[CAM.length - 1];
+function world(t, s) {
+  let [cx, cy, z, roll] = s[2](t); if (t > GO && t < PLANT) { const c = cycle(t) * 4 * Math.PI; cy += 7 * Math.cos(c); cx += 3 * Math.sin(c * .5); }
+  const co = Math.cos(roll), si = Math.abs(Math.sin(roll)), hw = 540 * co + 960 * si + 6, hh = 960 * co + 540 * si + 6, zz = Math.max(z, hw / 540, hh / 960); cx = Math.min(1080 - hw / zz, Math.max(hw / zz, cx)); cy = Math.min(1920 - hh / zz, Math.max(hh / zz, cy));
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.translate(540, 960); g.rotate(roll); g.scale(zz, zz); g.translate(-cx, -cy); scenery(DIST(t));
+  const { p, y } = pose(t); g.fillStyle = `rgba(90,60,20,${.22 * (1 - y / 500)})`; g.beginPath(); g.ellipse(520, GY + 10, 150 * (1 - y / 600), 16, 0, 0, 7); g.fill();
+  puffs(t); fighter(g, 'ember', p, 520, GY - y, SC, 1, mouthAt(mouth, t));
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  const k = inv(GO + .1, 1.2, t) * (1 - inv(3.7, 4.2, t)); if (k > 0) { g.strokeStyle = `rgba(255,255,255,${.75 * k})`; g.lineCap = 'round'; for (let i = 0; i < 16; i++) { const x = ((rnd(i) * 2400 - t * (2600 + rnd(i + 5) * 1600)) % 2400 + 2400) % 2400 - 600, yy = 380 + rnd(i + 9) * 1450; g.lineWidth = 2 + rnd(i + 2) * 5; g.beginPath(); g.moveTo(x, yy); g.lineTo(x + 140 + rnd(i + 3) * 260, yy); g.stroke(); } }
+}
+window.renderAt = t => { const s = shot(t), N = 7, shutter = 1 / 110; for (let i = 0; i < N; i++) { world(Math.max(s[0], t - shutter * (1 - i / (N - 1))), s); out.globalAlpha = 1 / (i + 1); out.drawImage(buf, 0, 0); } out.globalAlpha = 1; };
+window.ready = true;
+</script></body></html>

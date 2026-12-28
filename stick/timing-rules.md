@@ -9,3 +9,9 @@
 7. The background takes damage in stages: cracks, then the wall breaks apart.
 
 Flash safety: keep under 3 large flashes in any second.
+
+## Running (from the same study)
+- A full cycle: contact, sink, push off, both feet in the air; then the other leg. About 0.27 s a step.
+- Lean forward about 35 degrees; bent arms pump against the legs; the body bobs each step.
+- Knees and elbows must read in action (pose flag `joint`); the back heel folds up toward the hip.
+- The camera follows the runner and the ground rushes past at the speed of the planted foot.

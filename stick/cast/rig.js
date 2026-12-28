@@ -13,6 +13,12 @@ function hose(g, a, m, b, w, soft = .82, bulge = []) {
   g.beginPath(); L.forEach((q, i) => i ? g.lineTo(...q) : g.moveTo(...q)); R.reverse().forEach(q => g.lineTo(...q)); g.closePath(); g.fill();
   for (const [q, r] of [[a, w[0]], [b, w[2]]]) { g.beginPath(); g.arc(q[0], q[1], r, 0, 7); g.fill(); }
 }
+/* a limb in two parts, so the knee or elbow reads in fast action (pose flag: joint) */
+function limb(g, a, m, b, w, joint, bulge) {
+  if (!joint) return hose(g, a, m, b, w, .82, bulge);
+  const half = (p, q) => { const c = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], s = (a[0] + b[0]) / 2 - m[0], t = (a[1] + b[1]) / 2 - m[1]; return [c[0] - s * .09, c[1] - t * .09]; };
+  hose(g, a, half(a, m), m, [w[0], (w[0] + w[1]) / 2, w[1]], 1); hose(g, m, half(m, b), b, [w[1], (w[1] + w[2]) / 2, w[2]], 1);
+}
 /* the middle of a two-part limb: bend = +1 or -1 picks the side */
 function middle(a, b, len, bend) { const dx = b[0] - a[0], dy = b[1] - a[1], d = Math.hypot(dx, dy) || 1, h = Math.sqrt(Math.max(0, (len / 2) ** 2 - (d / 2) ** 2)); return [(a[0] + b[0]) / 2 - dy / d * h * bend, (a[1] + b[1]) / 2 + dx / d * h * bend]; }
 /* pose: hip, chest, head, hf, hb (hands), ff, fb (feet) as [x, y]; bends ef eb kf kb (+1/-1) */
@@ -23,8 +29,8 @@ export function fighter(g, name, p, x, y, scale = 1, dir = 1, mouth = 'rest', o 
   const at = (base, f_, u_) => [base[0] + F[0] * f_ + U[0] * u_, base[1] + F[1] * f_ + U[1] * u_];
   g.save(); g.fillStyle = col;
   const sh = s => at(chest, s * R * (f.muscle || f.bust ? -.62 : .42), R * .34);
-  const arm = (hand, s, bend, pad = 0) => { const a = sh(s), b = P(hand), m = middle(a, b, S(.37), bend * dir); hose(g, a, m, b, [S(f.arm[0]) + pad, S(f.arm[1]) + pad, S(f.arm[2]) + pad], .82, f.muscle ? [[.2, S(.014)], [.66, S(.012)]] : []); if (f.muscle) { g.beginPath(); g.arc(a[0], a[1], S(.062) + pad, 0, 7); g.fill(); g.beginPath(); g.arc(b[0], b[1], S(.048) + pad, 0, 7); g.fill(); } };
-  const leg = (foot, s, bend) => { const a = at(hip, s * S(f.hp) * .34, 0), b = P([foot[0], foot[1] + f.leg[2]]), m = middle(a, b, S(.47), bend * dir); hose(g, a, m, b, [S(f.leg[0]), S(f.leg[1]), S(f.leg[2])], .82, f.muscle ? [[.25, S(.006)], [.72, S(.004)]] : []); const toe = foot[1] < .02 ? [b[0] + S(.055) * dir, b[1] + S(.006)] : [b[0] + (b[0] - m[0]) * .2 + S(.02) * dir, b[1] + (b[1] - m[1]) * .2]; hose(g, b, [(b[0] + toe[0]) / 2, (b[1] + toe[1]) / 2], toe, [S(f.leg[2]), S(f.leg[2]) * .9, S(f.leg[2]) * .7]); };
+  const arm = (hand, s, bend, pad = 0) => { const a = sh(s), b = P(hand), m = middle(a, b, S(.37), bend * dir); limb(g, a, m, b, [S(f.arm[0]) + pad, S(f.arm[1]) + pad, S(f.arm[2]) + pad], p.joint, f.muscle ? [[.2, S(.014)], [.66, S(.012)]] : []); if (f.muscle) { g.beginPath(); g.arc(a[0], a[1], S(.062) + pad, 0, 7); g.fill(); g.beginPath(); g.arc(b[0], b[1], S(.048) + pad, 0, 7); g.fill(); } };
+  const leg = (foot, s, bend) => { const a = at(hip, s * S(f.hp) * .34, 0), b = P([foot[0], foot[1] + f.leg[2]]), m = middle(a, b, S(.47), bend * dir); limb(g, a, m, b, [S(f.leg[0]), S(f.leg[1]), S(f.leg[2])], p.joint, f.muscle ? [[.25, S(.006)], [.72, S(.004)]] : []); const toe = foot[1] < .02 ? [b[0] + S(.055) * dir, b[1] + S(.006)] : [b[0] + (b[0] - m[0]) * .2 + S(.02) * dir, b[1] + (b[1] - m[1]) * .2]; hose(g, b, [(b[0] + toe[0]) / 2, (b[1] + toe[1]) / 2], toe, [S(f.leg[2]), S(f.leg[2]) * .9, S(f.leg[2]) * .7]); };
   const edge = () => { g.strokeStyle = f.shade; g.lineWidth = S(.008); g.lineCap = 'round'; };
   arm(p.hb, -1, p.eb ?? 1); leg(p.fb, -1, p.kb ?? -1); leg(p.ff, 1, p.kf ?? -1);
   const waist = [(hip[0] + chest[0]) / 2, (hip[1] + chest[1]) / 2];
