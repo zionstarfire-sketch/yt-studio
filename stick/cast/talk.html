@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#f8efda}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas><script type="module">
+import { M, at, draw } from './mouth.js';
+const g = document.getElementById('c').getContext('2d');
+/* build: H height, head r, sh half shoulder, hip half hip, arm and leg thickness [top, mid, end], lean */
+const CAST = [
+  { n: 'EMBER', c: '#d42a52', d: '#a81b40', ink: '#35101c', line: '#35101c', H: 640, r: 64, sh: 44, hp: 34, arm: [22, 18, 16], leg: [32, 24, 19], lean: 0 },
+  { n: 'ATLAS', c: '#33409c', d: '#232d77', ink: '#0d1033', line: '#c9ccf5', H: 690, r: 68, sh: 74, hp: 44, arm: [38, 31, 30], leg: [44, 34, 27], lean: 0 },
+  { n: 'BABA MOSS', c: '#35854f', d: '#23613a', ink: '#0d2617', line: '#0d2617', H: 590, r: 66, sh: 48, hp: 38, arm: [25, 20, 18], leg: [33, 26, 21], lean: 46 },
+  { n: 'ZUZU', c: '#f39c0b', d: '#c27800', ink: '#3b2000', line: '#3b2000', H: 420, r: 66, sh: 34, hp: 27, arm: [19, 16, 15], leg: [26, 21, 18], lean: 0 }];
+function limb(p, w, col) { g.fillStyle = col; for (let i = 0; i < 2; i++) { const a = p[i], b = p[i + 1], ra = w[i], rb = w[i + 1], n = Math.atan2(b[1] - a[1], b[0] - a[0]) + Math.PI / 2, c = Math.cos(n), s = Math.sin(n); g.beginPath(); g.moveTo(a[0] + c * ra, a[1] + s * ra); g.lineTo(b[0] + c * rb, b[1] + s * rb); g.arc(b[0], b[1], rb, n, n + Math.PI, true); g.lineTo(a[0] - c * ra, a[1] - s * ra); g.arc(a[0], a[1], ra, n + Math.PI, n + 2 * Math.PI, true); g.fill(); } }
+/* idle with weight: breathing, hips settling from one leg to the other, head following late */
+function body(f, x, y, t, ph, mouth) {
+  const H = f.H, b = Math.sin(t * 2.3 + ph), sw = Math.sin(t * 1.15 + ph), late = Math.sin(t * 2.3 + ph - .7), sx = sw * 10;
+  const hipY = y - H * .43 + b * 3, hipX = x + sx, neck = [x + sx * .55 + f.lean, y - H + f.r * 2 + 26 + b * 6 + f.lean * .5], head = [neck[0] + 4 + f.lean * .35, neck[1] - f.r - 4 + late * 3];
+  g.fillStyle = 'rgba(90,60,20,.13)'; g.beginPath(); g.ellipse(x + f.lean * .3, y + 6, f.sh * 2.3, 17, 0, 0, 7); g.fill();
+  const leg = (s, col) => { const foot = [x + s * (f.hp + 26), y - f.leg[2]], hip = [hipX + s * f.hp * .42, hipY], knee = [(hip[0] + foot[0]) / 2 + s * 8 + f.lean * .25, (hip[1] + foot[1]) / 2 + 4]; limb([hip, knee, foot], f.leg, col); limb([foot, [foot[0] + 16, foot[1] + 2], [foot[0] + 30, foot[1] + 3]], [f.leg[2], f.leg[2] * .92, f.leg[2] * .8], col); };
+  const arm = (s, col) => { const sh = [neck[0] - f.lean * .12 + s * f.sh * .7, neck[1] + f.arm[0] + 14 - b * 2], el = [sh[0] + s * (18 + f.arm[0] * .5) - late * s * 3, sh[1] + H * .155], ha = [el[0] + s * 3 + 14, el[1] + H * .14 + late * 5]; limb([sh, el, ha], f.arm, col); g.fillStyle = col; g.beginPath(); g.arc(ha[0], ha[1] + 6, f.arm[2] * 1.25, 0, 7); g.fill(); };
+  arm(-1, f.d); leg(-1, f.d);
+  // torso: one smooth tapered mass from the chest to the hips
+  const R = f.sh * .84 + b * 2, chest = [neck[0] - f.lean * .12, neck[1] + R * .92 + 6];
+  { const A = chest, B = [hipX, hipY], ra = R, rb = f.hp, n = Math.atan2(B[1] - A[1], B[0] - A[0]) + Math.PI / 2, c = Math.cos(n), s = Math.sin(n); g.fillStyle = f.c; g.beginPath(); g.moveTo(A[0] + c * ra, A[1] + s * ra); g.quadraticCurveTo((A[0] + B[0]) / 2 + c * rb * .9, (A[1] + B[1]) / 2 + s * rb * .9, B[0] + c * rb, B[1] + s * rb); g.arc(B[0], B[1], rb, n, n + Math.PI, true); g.quadraticCurveTo((A[0] + B[0]) / 2 - c * rb * .9, (A[1] + B[1]) / 2 - s * rb * .9, A[0] - c * ra, A[1] - s * ra); g.arc(A[0], A[1], ra, n + Math.PI, n + 2 * Math.PI, true); g.fill(); }
+  leg(1, f.c); arm(1, f.c);
+  limb([[neck[0], neck[1] + 20], [neck[0] + 2, neck[1]], head], [f.r * .34, f.r * .32, f.r * .4], f.c);
+  g.fillStyle = f.c; g.beginPath(); g.arc(head[0], head[1], f.r, 0, 7); g.fill();
+  draw(g, head[0] + f.r * .2, head[1] + f.r * .4, f.r, mouth, f.ink, f.line);
+}
+/* what each one "says": syllables with pauses */
+let seed = 5; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+function speech(rest, from, to, loud) { const k = [[0, rest], [from - .1, rest]]; let t = from; while (t < to) { const n = 3 + Math.floor(rnd() * 5); for (let i = 0; i < n && t < to; i++) { const v = ['A', 'E', 'O', 'F', 'L', 'A', 'E'][Math.floor(rnd() * 7)]; k.push([t, loud && rnd() < .3 ? 'shout' : v]); t += .1 + rnd() * .09; if (rnd() < .28) { k.push([t, rnd() < .5 ? 'F' : 'rest']); t += .09; } } k.push([t + .06, rest]); k.push([t + .3 + rnd() * .2, rest]); t += .42 + rnd() * .2; } return k; }
+const TURNS = [[0, .3, 2.6, 'smirk'], [1, 2.9, 5.2, 'rest'], [2, 5.5, 7.8, 'smile'], [3, 8.1, 10.4, 'smile']];
+const KEYS = TURNS.map(([i, a, b, rest]) => speech(rest, a, b, i === 3));
+const EXTRA = [[11, 'grin'], [11.5, 'shout'], [12, 'grit']];
+KEYS.forEach(k => { const last = k[k.length - 1][1]; k.push([10.6, last], [11, 'grin'], [11.35, 'grin'], [11.65, 'shout'], [11.95, 'shout'], [12.25, 'grit'], [12.7, 'grit'], [13, last]); });
+window.renderAt = t => {
+  g.fillStyle = '#f8efda'; g.fillRect(0, 0, 1080, 1920);
+  g.fillStyle = '#efe2c4'; g.fillRect(0, 930, 1080, 140);
+  const X = [140, 420, 705, 940];
+  CAST.forEach((f, i) => { body(f, X[i], 1000, t, i * 1.7, at(KEYS[i], t)); g.fillStyle = f.d; g.font = 'bold 30px sans-serif'; g.textAlign = 'center'; g.fillText(f.n, X[i], 1052); });
+  // close-up: whoever is talking
+  let who = 0; TURNS.forEach(([i, a]) => { if (t >= a - .25) who = i; }); if (t >= 10.6) who = Math.min(3, Math.floor((t - 10.6) / .6));
+  const f = CAST[who], cy = 1500 + Math.sin(t * 2.3) * 6;
+  g.fillStyle = f.c; g.beginPath(); g.moveTo(410, 1920); g.quadraticCurveTo(470, 1780, 500, cy + 270); g.lineTo(580, cy + 270); g.quadraticCurveTo(610, 1780, 670, 1920); g.fill();
+  g.beginPath(); g.arc(540, cy, 340, 0, 7); g.fill();
+  draw(g, 610, cy + 130, 340, at(KEYS[who], t), f.ink, f.line);
+};
+window.ready = true;
+</script></body></html>
