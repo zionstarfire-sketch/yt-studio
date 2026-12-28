@@ -1,0 +1,121 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:K;src:url(/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { track, joints, draw, smear, EASE } from './rig.js';
+const W = 1080, H = 1920, out = document.getElementById('c').getContext('2d');
+const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; };
+const [buf, g] = mk(W, H);
+let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const clamp = x => Math.min(1, Math.max(0, x));
+
+// ---------- painted city, three layers, drawn once
+function city(w, base, hmin, hmax, cols, detail, alpha) { const [c, x] = mk(w, 1900);
+  for (let px = -60; px < w;) { const bw = 190 + rnd() * 210, bh = hmin + rnd() * (hmax - hmin), col = cols[Math.floor(rnd() * cols.length)], y = base - bh;
+    const gr = x.createLinearGradient(0, y, 0, base); gr.addColorStop(0, col[0]); gr.addColorStop(1, col[1]); x.fillStyle = gr; x.fillRect(px, y, bw, bh);
+    x.fillStyle = 'rgba(255,240,210,.35)'; x.fillRect(px, y, 14, bh); x.fillStyle = 'rgba(40,20,60,.22)'; x.fillRect(px + bw - 26, y, 26, bh);
+    x.fillStyle = col[1]; x.fillRect(px - 10, y - 16, bw + 20, 24); if (rnd() < .5) x.fillRect(px + bw * .3, y - 70, 54, 60);
+    if (detail) for (let wy = y + 50; wy < base - 120; wy += 108) for (let wx = px + 30; wx < px + bw - 70; wx += 84) {
+      x.fillStyle = rnd() < .18 ? '#ffd98a' : 'rgba(54,36,84,.55)'; x.fillRect(wx, wy, 44, 64); x.fillStyle = 'rgba(255,235,205,.6)'; x.fillRect(wx - 6, wy + 64, 56, 8); x.fillRect(wx + 20, wy, 4, 64); }
+    for (let i = 0; i < 260; i++) { x.fillStyle = rnd() < .5 ? 'rgba(255,255,255,.05)' : 'rgba(30,10,40,.05)'; x.fillRect(px + rnd() * bw, y + rnd() * bh, 3 + rnd() * 26, 3 + rnd() * 8); }
+    px += bw + 6 + rnd() * 30; }
+  if (alpha) { x.globalCompositeOperation = 'source-atop'; x.fillStyle = `rgba(255,190,150,${alpha})`; x.fillRect(0, 0, w, 1900); }
+  return c; }
+const far = city(3600, 1500, 350, 900, [['#c99bb0', '#dcae9e'], ['#b795bd', '#d9a9a6']], false, .45);
+const mid = city(4200, 1560, 420, 1150, [['#c8735f', '#8f4a62'], ['#d99a62', '#a1605c'], ['#8d6b93', '#5f4673']], true, .16);
+const road = (() => { const [c, x] = mk(4800, 900); const gr = x.createLinearGradient(0, 0, 0, 900); gr.addColorStop(0, '#a07486'); gr.addColorStop(1, '#4a3357'); x.fillStyle = gr; x.fillRect(0, 0, 4800, 900);
+  x.fillStyle = '#e8b9a4'; x.fillRect(0, 0, 4800, 16); x.fillStyle = '#c9939a'; x.fillRect(0, 16, 4800, 58);
+  for (let i = 0; i < 2600; i++) { x.fillStyle = rnd() < .5 ? 'rgba(255,230,220,.09)' : 'rgba(30,10,40,.12)'; const y = 80 + rnd() * 820; x.fillRect(rnd() * 4800, y, 4 + rnd() * 40, 2 + rnd() * 5); }
+  x.fillStyle = 'rgba(255,226,170,.75)'; for (let i = 0; i < 4800; i += 320) x.fillRect(i, 240, 150, 16); return c; })();
+
+// ---------- the two fighters
+const stand = { h: 244, lean: .02, head: 0, rot: 0, hf: [22, 178], hb: [-30, 176], ff: [46, 0], fb: [-48, 0] };
+const guard = { h: 216, lean: .2, head: -.05, hf: [118, 26], hb: [60, 66], ff: [96, 0], fb: [-100, 0] };
+const hero = track([
+  [0, { ...stand, x: -250, face: 1 }], [1.55, { h: 240, head: .06 }], [2.2, { h: 238, hf: [20, 176] }],
+  [2.42, { hf: [182, 2], hb: [-60, 160], lean: -.03, ff: [70, 0], fb: [-80, 0], h: 232 }, 'snap'], [3.0, { hf: [186, 4] }],
+  [3.25, { lean: -.62, head: -.2, hf: [-30, 150], hb: [-110, 110], h: 218 }, 'out'],   // lean under the hook
+  [3.55, { lean: -.05, h: 230 }], [3.75, { h: 168, lean: .5, head: .1, hf: [70, 110], hb: [-90, 90], ff: [105, 0], fb: [-110, 0] }, 'out'], // duck the kick
+  [4.1, { h: 236, lean: 0, x: -250 }], [4.3, { x: -330, h: 290, lean: -.16, ff: [70, 120], fb: [-20, 80], hf: [60, 60], hb: [-90, 40] }, 'out'], // hop back
+  [4.55, { x: -330, h: 205, lean: .12, ff: [110, 0], fb: [-110, 0] }, 'in'],
+  [5.45, { h: 168, lean: -.12, head: .12, hb: [-150, 20], hf: [120, 40], ff: [130, 0], fb: [-120, 0] }, 'soft'], // wind up, gathering mass
+  [5.62, { h: 160, lean: -.2, hb: [-175, 0] }, 'io'],
+  [5.74, { x: -40, h: 190, lean: .46, hb: [196, 6], hf: [-120, 40], ff: [150, 0], fb: [-170, 10] }, 'in'], // palm strike
+  [6.35, {}], [7.3, { x: -40, h: 196, lean: .36, hb: [180, 20] }], [8.1, { ...stand, x: -40 }, 'io'], [10, { head: -.04 }]]);
+const rival = track([
+  [0, { ...guard, x: 520, face: -1 }], [.7, { h: 206 }, 'soft'], [1.25, { h: 216 }, 'soft'],
+  [1.65, { h: 150, lean: .55, x: 555, hf: [-40, 110], hb: [-130, 60], ff: [120, 0], fb: [-120, 0] }, 'out'], // crouch before the dash
+  [1.95, { x: 330, h: 210, lean: .75, hf: [-110, 80], hb: [-150, 20], ff: [130, 70], fb: [-170, 90] }, 'in'],
+  [2.22, { x: 175, h: 196, lean: .15, hf: [-70, 30], hb: [90, 30], ff: [120, 0], fb: [-90, 0] }, 'out'], // cock the punch
+  [2.42, { x: 105, h: 208, lean: .38, hf: [184, 6], hb: [-80, 60], ff: [110, 0], fb: [-130, 0] }, 'in'], // punch meets the palm
+  [2.95, { x: 108 }], [3.05, { x: 130, lean: -.1, hf: [30, 60], hb: [-120, -40], h: 222 }, 'out'],
+  [3.22, { x: 40, lean: .34, hb: [150, -95], hf: [-60, 60], h: 214 }, 'snap'],                         // hook
+  [3.45, { x: 70, lean: -.05, hb: [-20, 90], hf: [50, 30] }],
+  [3.74, { x: 60, h: 250, lean: -.55, ff: [215, 355], fb: [-20, 0], hf: [-30, 90], hb: [-110, 20] }, 'snap'], // high kick
+  [3.98, { ff: [120, 120], lean: -.1, h: 232 }, 'io'],
+  [4.35, { x: 130, h: 208, lean: .22, ff: [100, 0], fb: [-100, 0], hf: [118, 26], hb: [60, 66] }],
+  [4.95, { x: 150, h: 205 }], [5.55, { x: 130, h: 180, lean: .5, hf: [-80, 80], hb: [110, 40] }, 'io'],
+  [5.74, { x: 185, h: 215, lean: .1, hf: [130, -10], hb: [40, 60] }, 'out'],
+  [5.86, {}],                                                                                    // hit stop
+  [6.2, { x: 660, h: 430, lean: -.75, head: -.5, rot: -.7, hf: [190, -20], hb: [150, -90], ff: [190, 210], fb: [130, 130] }, 'out'],
+  [6.75, { x: 930, h: 470, rot: -4.4, lean: -.2, hf: [90, 60], hb: [30, 90], ff: [90, 130], fb: [40, 100] }, 'lin'],
+  [7.15, { x: 1040, h: 170, rot: -6.283, lean: .6, head: -.1, hf: [120, 170], hb: [-130, 30], ff: [130, 0], fb: [-120, 0] }, 'in'], // lands
+  [7.9, { x: 1140, h: 140, lean: .7 }, 'out'], [8.6, {}], [10, { h: 168, lean: .45 }]]);
+
+// ---------- effects
+const hits = [[2.42, 20, 60, [-58, -396]], [5.74, 46, 130, [125, -340]], [7.15, 16, 30, [1040, 0]]];
+const debris = Array.from({ length: 70 }, () => ({ a: -Math.PI * (.08 + rnd() * .84), v: 500 + rnd() * 1500, s: 8 + rnd() * 26, r: rnd() * 7, x: -200 + rnd() * 400, o: rnd() }));
+function ring(x, y, k, R, col) { if (k <= 0 || k >= 1) return; g.strokeStyle = col; g.globalAlpha = 1 - k; g.lineWidth = 40 * (1 - k) + 2; g.beginPath(); g.ellipse(x, y, R * EASE.out(k), R * .8 * EASE.out(k), 0, 0, 7); g.stroke(); g.globalAlpha = 1; }
+function chunk(x, y, s, r) { g.save(); g.translate(x, y); g.rotate(r); g.fillStyle = '#7d5570'; g.strokeStyle = '#1b1430'; g.lineWidth = 4; g.beginPath(); g.moveTo(-s, -s * .4); g.lineTo(s * .2, -s); g.lineTo(s, s * .3); g.lineTo(-s * .3, s * .8); g.closePath(); g.fill(); g.stroke(); g.restore(); }
+function cracks(x, t0, t, len) { const k = EASE.out(clamp((t - t0) * 5)); if (t < t0) return; let s = 99; const r = () => (s = s * 16807 % 2147483647) / 2147483647;
+  g.strokeStyle = '#3a2340'; g.lineCap = 'round'; for (let i = 0; i < 11; i++) { const a = i / 11 * 6.28 + r(); let px = x, py = 6; g.lineWidth = 9; g.beginPath(); g.moveTo(px, py); for (let j = 1; j <= 5; j++) { px += Math.cos(a) * len / 5 * k + (r() - .5) * 40 * k; py += Math.sin(a) * len / 5 * .26 * k + (r() - .5) * 12 * k; g.lineTo(px, Math.max(4, py)); } g.stroke(); } }
+function orb(x, y, R, t) { if (R <= 1) return; const gr = g.createRadialGradient(x, y, R * .2, x, y, R * 2.6); gr.addColorStop(0, 'rgba(190,230,255,.95)'); gr.addColorStop(.35, 'rgba(120,130,255,.55)'); gr.addColorStop(1, 'rgba(90,60,200,0)'); g.fillStyle = gr; g.beginPath(); g.arc(x, y, R * 2.6, 0, 7); g.fill();
+  for (let i = 0; i < 3; i++) { g.strokeStyle = i % 2 ? '#bfe6ff' : '#ffffff'; g.lineWidth = 6; g.beginPath(); g.ellipse(x, y, R * (1.5 + i * .3), R * (.42 + i * .1), t * (5 + i) + i * 2.1, 0, 5.2); g.stroke(); }
+  g.fillStyle = '#140b2e'; g.strokeStyle = '#fff'; g.lineWidth = 7; g.beginPath(); g.arc(x, y, R * .72, 0, 7); g.fill(); g.stroke(); }
+
+// ---------- camera: [time, x, y, zoom]
+const cam = track([[0, { x: 120, y: -330, z: .84 }], [1.3, { x: 160, y: -320, z: .9 }, 'soft'], [2.0, { x: 60, z: 1.0 }], [2.42, { x: -60, y: -330, z: 1.34 }, 'in'], [2.95, { z: 1.4 }, 'lin'],
+  [3.2, { x: -90, y: -340, z: 1.08 }, 'out'], [4.1, { x: -100, z: 1.04 }], [4.6, { x: -100, y: -320, z: .92 }], [5.55, { x: -260, y: -340, z: 1.45 }, 'io'], [5.74, { x: 0, y: -330, z: 1.2 }, 'in'],
+  [5.86, { z: 1.26 }], [6.5, { x: 560, y: -420, z: .74 }, 'out'], [7.2, { x: 800, y: -320, z: .7 }], [8.0, { x: 520, y: -310, z: .66 }], [8.9, { x: 30, y: -420, z: 1.3 }, 'io'], [10, { y: -430, z: 1.42 }, 'lin']]);
+
+function world(t) {
+  const c = cam(t); let sx = 0, sy = 0;
+  for (const [t0, amp] of hits) if (t >= t0) { const k = Math.exp(-(t - t0) * 7); sx += Math.sin(t * 83) * amp * k; sy += Math.cos(t * 71) * amp * k; }
+  const sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, '#5d6fc0'); sky.addColorStop(.42, '#f0a98f'); sky.addColorStop(.7, '#ffdcae'); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = sky; g.fillRect(0, 0, W, H);
+  g.fillStyle = '#fff3d0'; g.beginPath(); g.arc(800 - c.x * .02, 560 - (c.y + 330) * .05, 130, 0, 7); g.fill();
+  const layer = (img, depth, ix, iy) => { const z = 1 + (c.z - 1) * depth; g.setTransform(z, 0, 0, z, W / 2 + sx * depth, H * .62 + sy * depth); g.drawImage(img, -c.x * depth + ix, -c.y * depth - 330 * depth + iy + 330 * depth - 330 * (1 - depth)); };
+  layer(far, .28, -1800, -1180); layer(mid, .55, -2100, -1370);
+  g.setTransform(c.z, 0, 0, c.z, W / 2 - c.x * c.z + sx, H * .62 - c.y * c.z + sy);
+  g.drawImage(road, -2400, -40);
+  cracks(-250, 2.42, t, 380); cracks(-40, 5.74, t, 640); cracks(1040, 7.15, t, 300); if (t > 8.3) cracks(-40, 8.3, t, 1000);
+  const H1 = joints(hero, t), R1 = joints(rival, t);
+  for (const J of [H1, R1]) { g.fillStyle = 'rgba(35,15,50,.32)'; g.beginPath(); g.ellipse(J.hip[0], 14, 140 * clamp(1 - (-J.hip[1] - 240) / 500), 24, 0, 0, 7); g.fill(); }
+  // ripples from the clash and the strike
+  for (const [t0, , , p] of hits) { ring(p[0], p[1], (t - t0) * 2.4, p[1] ? 420 : 240, '#fff'); ring(p[0], p[1], (t - t0 - .08) * 2.0, p[1] ? 560 : 300, '#bfe6ff'); }
+  if (t > 5.74 && t < 6.4) { const k = (t - 5.74) / .66; g.fillStyle = `rgba(215,240,255,${.85 * (1 - k)})`; g.beginPath(); g.moveTo(110, -340); g.lineTo(1500, -640 - 260 * k); g.lineTo(1500, -130 + 200 * k); g.closePath(); g.fill(); }
+  smear(g, rival, t, 'hf', '#ffffff'); smear(g, rival, t, 'hb', '#ffffff'); smear(g, rival, t, 'ff', '#ffffff'); smear(g, rival, t, 'hip', '#4fd6c2'); smear(g, hero, t, 'hb', '#bfe6ff');
+  draw(g, R1, '#18a999', '#0f766d', { eye: t > 5.74 && t < 7.9 ? 'shock' : 'angry' });
+  draw(g, H1, '#ffb01f', '#d9820c', { eye: t > 5.45 && t < 6.6 ? 'angry' : 'calm', scarf: { t, dir: 1, lift: t > 4.6 && t < 7 ? 9 : -4 } });
+  // gravity gathering: rubble lifts and spirals into the hand
+  const charge = clamp((t - 4.55) / 1.0);
+  if (t > 4.55 && t < 5.74) { for (const d of debris.slice(0, 34)) { const k = clamp(charge * 1.5 - d.o * .5); if (!k || k >= 1) continue; const e = EASE.in(k), x0 = H1.hb[0] + d.x * 2.4; chunk(x0 + (H1.hb[0] - x0) * e + Math.sin(k * 9 + d.r) * 60 * (1 - k), -10 + (H1.hb[1] + 10) * e, d.s * (1 - k * .7), d.r + t * 6); } }
+  orb(H1.hb[0], H1.hb[1], t < 5.74 ? 46 * EASE.out(charge) + Math.sin(t * 40) * 4 * charge : 120 * clamp(1 - (t - 5.74) * 4), t);
+  if (t > 8.3) for (const d of debris) { const k = clamp((t - 8.3 - d.o * .6) / 1.2); if (k) chunk(-40 + d.x * 2.6, -k * (140 + d.v * .35) + Math.sin(t * 3 + d.r) * 14, d.s * .8, d.r + t); }
+  for (const [t0, , n, p] of hits) { const u = t - t0; if (u < 0 || u > 1.6) continue; for (const d of debris.slice(0, n / 2)) { const y = Math.sin(d.a) * d.v * u + 1500 * u * u; chunk(p[0] + d.x * .5 + Math.cos(d.a) * d.v * u, Math.min(-6, y), d.s * .8, d.r + u * 9); } }
+  for (const [t0, x] of [[1.65, 560], [2.42, -250], [4.55, -330], [5.74, -40], [7.15, 1040], [7.45, 1100]]) { const u = t - t0; if (u < 0 || u > .9) continue; g.fillStyle = `rgba(255,226,208,${.55 * (1 - u / .9)})`; for (let i = 0; i < 9; i++) { g.beginPath(); g.arc(x + (i - 4) * (40 + 190 * u), -20 - u * 60 - (i % 3) * 20, 24 + u * 60, 0, 7); g.fill(); } }
+}
+function text(s, x, y, size, fill, k, tilt = 0) { if (k <= 0) return; out.save(); out.translate(x, y); out.rotate(tilt); const p = EASE.back(clamp(k)); out.scale(p, p); out.font = `${size}px K`; out.textAlign = 'center'; out.lineJoin = 'round'; out.lineWidth = size * .24; out.strokeStyle = '#1b1430'; out.strokeText(s, 0, 0); out.fillStyle = fill; out.fillText(s, 0, 0); out.restore(); }
+
+window.renderAt = t => {
+  // motion blur: average several instants inside the shutter
+  const N = 5; out.setTransform(1, 0, 0, 1, 0, 0);
+  for (let i = 0; i < N; i++) { world(t - (1 / 60) * (i / N)); out.globalAlpha = 1 / (i + 1); out.drawImage(buf, 0, 0); }
+  out.globalAlpha = 1;
+  for (const t0 of [2.42, 5.74]) if (t >= t0 && t < t0 + .07) { out.globalCompositeOperation = 'difference'; out.fillStyle = '#fff'; out.fillRect(0, 0, W, H); out.globalCompositeOperation = 'source-over'; } // impact frame
+  if (t < 1.7) { text('THE STRONGEST PUNCH ON EARTH', 540, 280, 58, '#fff', t * 3); text('vs a man who weighs a star', 540, 370, 56, '#ffd45c', (t - .35) * 3); }
+  if (t > 2.6 && t < 3.0) text('that was it?', 320, 560, 58, '#ffd45c', (t - 2.6) * 6, -.05);
+  if (t > 4.6 && t < 5.7) { text('GRAVITY  × 1 NEUTRON STAR', 540, 300, 62, '#bfe6ff', (t - 4.6) * 4); }
+  if (t > 8.5) { text('POWER USED', 540, 300, 70, '#fff', (t - 8.5) * 3); text('1 of 10', 540, 460, 150, '#ffd45c', (t - 8.85) * 3, -.03); }
+};
+await document.fonts.load('40px K'); window.ready = true;
+</script></body></html>
