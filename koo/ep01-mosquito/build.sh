@@ -10,7 +10,7 @@ import json, subprocess
 t = [0.0]
 for i in range(1, 7):
     d = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f'koo/ep01-mosquito/voice/vo{i:02d}.mp3']))
-    t.append(round(t[-1] + d + (0.45 if i < 6 else 1.2), 3))
+    t.append(round(t[-1] + d + (1.3 if i < 6 else 1.95), 3))
 json.dump(t, open('koo/ep01-mosquito/timings.json', 'w'))
 PY
 dur=$(python3 -c "import json;print(json.load(open('$ep/timings.json'))[-1])")

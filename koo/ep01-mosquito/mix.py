@@ -15,7 +15,7 @@ def env(n, fade=.15):
     e = np.ones(n); f = min(int(fade*SR), n//2); e[:f] = np.linspace(0,1,f); e[-f:] = np.linspace(1,0,f); return e
 def tt(d): return np.arange(int(d*SR)) / SR
 for i in range(6):
-    put(load(f'koo/ep01-mosquito/voice/vo{i+1:02d}.mp3'), t[i] + .2, peak=.8)
+    put(load(f'koo/ep01-mosquito/voice/vo{i+1:02d}.mp3'), t[i] + .45, peak=.8)
 # alarm
 x = tt(1.6); put(np.sin(2*np.pi*1180*x) * (np.sin(2*np.pi*7*x) > 0) * (np.sin(2*np.pi*1.6*x) > -.3) * env(len(x), .02), t[0] + .9, .09)
 # wing buzz
